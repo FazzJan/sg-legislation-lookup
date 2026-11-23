@@ -1,151 +1,167 @@
 [
  {
   "section": "11",
-  "offence": "Unauthorised possession or use of guns, major parts of guns or gun accessories",
+  "offence": "Unauthorised storage, possession or use of a gun, major part of a gun or gun accessory",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40: every offence under Part 2 is arrestable for CPC purposes — overrides term defaults)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable (max 5 years for prohibited guns / major parts — CPC default)",
-  "punishment": "s.17: varies by type (prohibited gun: individual up to 5 years + fine up to $100,000 / per-gun limits; other guns up to 36 months + $50,000; major parts similar; accessories lower). See s.17 for full table."
+  "bail": "depends",
+  "bailText": "Not bailable where the maximum is 3 years and upwards (guns, major parts, prohibited gun accessories: 36 months to 5 years). Bailable for other gun accessories (24 months)",
+  "punishment": "s.17(1), individual: prohibited gun: imprisonment not exceeding 5 years and fine (not exceeding $10,000 per fully assembled prohibited gun or $100,000 in total, whichever is lower; otherwise not exceeding $100,000); other gun: imprisonment not exceeding 36 months and fine ($5,000 per gun or $50,000 total, whichever is lower; otherwise $50,000); major part of prohibited gun: 5 years and $100,000; major part of other gun: 36 months and $50,000; prohibited gun accessory: 36 months and $40,000; other gun accessory: 24 months and $20,000. Non-individuals: fine only (s.17(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "12",
-  "offence": "Unauthorised manufacture, disposal or taking part in manufacture of guns, major parts or gun accessories",
+  "offence": "Unauthorised manufacture, disposal or repair (or taking part) of a gun, major part of a gun or gun accessory",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40: every offence under Part 2 is arrestable for CPC purposes — overrides term defaults)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable (max 5 years for prohibited — CPC default)",
-  "punishment": "s.17: same penalty bands as s.11 depending on whether prohibited gun/part/accessory involved. See SSO s.17."
+  "bail": "depends",
+  "bailText": "Not bailable where the maximum is 3 years and upwards (guns, major parts, prohibited gun accessories: 36 months to 5 years). Bailable for other gun accessories (24 months)",
+  "punishment": "s.17(1), individual: prohibited gun: imprisonment not exceeding 5 years and fine (not exceeding $10,000 per fully assembled prohibited gun or $100,000 in total, whichever is lower; otherwise not exceeding $100,000); other gun: imprisonment not exceeding 36 months and fine ($5,000 per gun or $50,000 total, whichever is lower; otherwise $50,000); major part of prohibited gun: 5 years and $100,000; major part of other gun: 36 months and $50,000; prohibited gun accessory: 36 months and $40,000; other gun accessory: 24 months and $20,000. Non-individuals: fine only (s.17(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "13",
-  "offence": "Unauthorised possession of digital blueprints for manufacture of guns (e.g. 3D printing)",
+  "offence": "Unauthorised possession of digital blueprint for manufacture of a gun or major part of a gun on a 3D printer or electronic milling machine",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See Act (3D-printed / digital gun manufacture)",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both; repeat offender: fine not exceeding $25,000 or imprisonment not exceeding 18 months or both. Non-individual: fine not exceeding $25,000 (repeat $50,000) (s.17(2))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "14",
-  "offence": "Unauthorised trade in guns, major parts or gun accessories",
+  "offence": "Unauthorised import or export (or taking part) of a gun, major part of a gun or gun accessory",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See GEWCA s.17",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bail": "depends",
+  "bailText": "Not bailable where the maximum is 3 years and upwards (guns, major parts, prohibited gun accessories: 36 months to 5 years). Bailable for other gun accessories (24 months)",
+  "punishment": "s.17(1), individual: prohibited gun: imprisonment not exceeding 5 years and fine (not exceeding $10,000 per fully assembled prohibited gun or $100,000 in total, whichever is lower; otherwise not exceeding $100,000); other gun: imprisonment not exceeding 36 months and fine ($5,000 per gun or $50,000 total, whichever is lower; otherwise $50,000); major part of prohibited gun: 5 years and $100,000; major part of other gun: 36 months and $50,000; prohibited gun accessory: 36 months and $40,000; other gun accessory: 24 months and $20,000. Non-individuals: fine only (s.17(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "15",
   "offence": "Unauthorised supply or conveyance of guns, major parts or gun accessories",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See GEWCA s.17",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bail": "depends",
+  "bailText": "Not bailable where the maximum is 3 years and upwards (guns, major parts, prohibited gun accessories: 36 months to 5 years). Bailable for other gun accessories (24 months)",
+  "punishment": "s.17(1), individual: prohibited gun: imprisonment not exceeding 5 years and fine (not exceeding $10,000 per fully assembled prohibited gun or $100,000 in total, whichever is lower; otherwise not exceeding $100,000); other gun: imprisonment not exceeding 36 months and fine ($5,000 per gun or $50,000 total, whichever is lower; otherwise $50,000); major part of prohibited gun: 5 years and $100,000; major part of other gun: 36 months and $50,000; prohibited gun accessory: 36 months and $40,000; other gun accessory: 24 months and $20,000. Non-individuals: fine only (s.17(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "16",
   "offence": "Unauthorised acquisition of guns, major parts of guns, or gun accessories",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See GEWCA s.17 (same scale as ss.11-15)",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bail": "depends",
+  "bailText": "Not bailable where the maximum is 3 years and upwards (guns, major parts, prohibited gun accessories: 36 months to 5 years). Bailable for other gun accessories (24 months)",
+  "punishment": "s.17(1), individual: prohibited gun: imprisonment not exceeding 5 years and fine (not exceeding $10,000 per fully assembled prohibited gun or $100,000 in total, whichever is lower; otherwise not exceeding $100,000); other gun: imprisonment not exceeding 36 months and fine ($5,000 per gun or $50,000 total, whichever is lower; otherwise $50,000); major part of prohibited gun: 5 years and $100,000; major part of other gun: 36 months and $50,000; prohibited gun accessory: 36 months and $40,000; other gun accessory: 24 months and $20,000. Non-individuals: fine only (s.17(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "18",
   "offence": "Breach of gun, etc., licence conditions",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
   "bail": "yes",
-  "bailText": "Bailable (max typically 12-18 months)",
-  "punishment": "Individual (gun/major part): fine not exceeding $10,000 or imprisonment not exceeding 12 months or both; repeat: fine not exceeding $25,000 or imprisonment not exceeding 18 months or both. See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Individual, gun or major part: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both (repeat: $25,000 or 18 months or both); individual, gun accessory: fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (repeat: $10,000 or 12 months or both). Non-individuals: fine only (s.18(3))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
-  "section": "19",
-  "offence": "Unauthorised shooting range or paintball range operations",
+  "section": "19(1), 19(2)",
+  "offence": "Carrying on shooting range or paintball range business without licence, or at an unapproved place",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (max 36 months)",
-  "punishment": "See GEWCA s.20: individual — imprisonment not exceeding 36 months and fine not exceeding $50,000",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Individual: imprisonment not exceeding 36 months and fine not exceeding $50,000; non-individual: fine not exceeding $100,000 (s.20(1))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "19(3)",
+  "offence": "Carrying on shooting range or paintball range business in breach of licence conditions",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both; repeat offender: $25,000 or 18 months or both. Non-individual: fine not exceeding $25,000 (repeat $50,000) (s.20(2))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "21",
   "offence": "Unauthorised use of explosive or explosive precursor",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40: every offence under Part 2 is arrestable for CPC purposes — overrides term defaults)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable (max 5 years for prohibited explosive — CPC default)",
-  "punishment": "s.27: prohibited explosive individual up to 5 years + $100,000; other explosive up to 36 months + $50,000; precursor up to 24 months + $50,000. See SSO s.27."
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "22",
-  "offence": "Unauthorised possession of explosive or explosive precursor",
+  "offence": "Unauthorised storage or possession of an explosive or explosive precursor",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40: every offence under Part 2 is arrestable for CPC purposes — overrides term defaults)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable (max 5 years for prohibited explosive — CPC default)",
-  "punishment": "s.27: same as s.21 depending on prohibited explosive / other explosive / precursor. See SSO s.27."
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "29",
-  "offence": "Unauthorised possession of weapons and noxious substances",
+  "offence": "Unauthorised possession of a weapon or noxious substance",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40: every offence under Part 2 is arrestable for CPC purposes — overrides term defaults)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
   "bail": "depends",
-  "bailText": "Bailable or not depending on max (prohibited weapon up to 36 months; other up to 24 months — CPC default for under/at 3 years boundary)",
-  "punishment": "s.34: prohibited weapon individual up to 36 months + $40,000; other weapon or noxious substance up to 24 months + $20,000. See SSO s.34."
+  "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
+  "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "30",
-  "offence": "Unauthorised manufacture, etc., of weapons",
+  "offence": "Unauthorised manufacture, disposal or repair of a weapon (or manufacture/disposal of a noxious substance)",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
-  "bail": "no",
-  "bailText": "Not bailable (where max >=3 years)",
-  "punishment": "See GEWCA s.34: prohibited weapon — individual up to 36 months + fine up to $40,000; other weapon/noxious — up to 24 months + fine up to $20,000",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bail": "depends",
+  "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
+  "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "36",
-  "offence": "Loss of guns and explosives, etc. (failure to take reasonable steps to keep safe / prevent loss or unauthorised possession)",
+  "offence": "Failing to keep a gun, explosive, weapon, etc. safely, or failing to report its loss, theft or destruction to the Licensing Officer",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
   "bail": "yes",
-  "bailText": "Bailable (check max term on SSO)",
-  "punishment": "See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 12 months or both (s.36(3))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
   "section": "37",
   "offence": "Misuse of licence (alter, part with, or use another's licence)",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (GEWCA s.40 — every offence under Part 2 is arrestable for CPC purposes)",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (max 36 months)",
-  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 36 months or both",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 36 months or both (s.37(2))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  }
 ]

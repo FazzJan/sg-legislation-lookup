@@ -3,88 +3,132 @@
   "section": "18",
   "offence": "Unlawful conduct of betting operations, gaming or lotteries",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (expressly arrestable under s.18(5))",
+  "arrestText": "May arrest without warrant (s.18(5): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (repeat: fine up to $700,000 and imprisonment up to 10 years)",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Where the conduct is described in s.6(2), 8(3) or 10(2): fine not exceeding $200,000 and imprisonment not exceeding 5 years; repeat: $300,000 and 7 years (s.18(2), (3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "19",
-  "offence": "Betting operation, gaming or lottery outside of approved gambling venue",
+  "offence": "Betting operation, gaming or lottery outside an approved gambling venue",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (s.19(5): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See Act (similar scale to s.18 for organisers)",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Where the conduct is described in s.6(2), 8(3) or 10(2): fine not exceeding $200,000 and imprisonment not exceeding 5 years; repeat: $300,000 and 7 years (s.19(2), (3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "20",
   "offence": "Gambling with unlicensed gambling service provider or at unlawful gambling place",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (expressly arrestable under s.20(4))",
+  "arrestText": "May arrest without warrant (s.20(4): an arrestable offence)",
   "process": "Warrant",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 6 months or both",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 6 months or both (s.20(3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "21",
   "offence": "Having financial interest in unlawful gambling service",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (s.21(6): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years (s.21(4))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
+ },
+ {
+  "section": "22",
+  "offence": "Conducting betting, gaming or lottery that is not approved, or not in conformity with approved rules",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.22(7): an arrestable offence)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Where the conduct is described in s.6(2), 8(3) or 10(2) (as the case may be): fine not exceeding $200,000 and imprisonment not exceeding 5 years; repeat: $300,000 and 7 years (s.22(4), (5))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "23",
-  "offence": "Owning or allowing place to be used for unlawful gambling",
+  "offence": "Owner or occupier using, or allowing place to be used, as an unlawful gambling place",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (s.23(4): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years (s.23(3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
+ },
+ {
+  "section": "24",
+  "offence": "Organising or managing, or assisting in organising or managing, an unlawful gambling place",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.24(5): an arrestable offence)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Where the conduct is described in s.6(2), 8(3) or 10(2): fine not exceeding $200,000 and imprisonment not exceeding 5 years; repeat: $300,000 and 7 years (s.24(2), (3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
+ },
+ {
+  "section": "25",
+  "offence": "Financing an unlawful gambling place",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.25(6): an arrestable offence)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Where the conduct is described in s.6(2), 8(3) or 10(2): fine not exceeding $200,000 and imprisonment not exceeding 5 years; repeat: $300,000 and 7 years (s.25(3), (4))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "26",
-  "offence": "Being in an unlawful gambling place",
+  "offence": "Being found in, or entering or leaving, an unlawful gambling place",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (s.26(4): an arrestable offence)",
   "process": "Warrant",
   "bail": "yes",
-  "bailText": "Bailable (generally; check Act)",
-  "punishment": "See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 6 months or both (s.26(3))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
-  "section": "27",
-  "offence": "Prohibited or unapproved gaming machine use",
+  "section": "27(1), 27(2)",
+  "offence": "Conducting gaming with, or using/operating, a prohibited or unapproved gaming machine",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (s.27(7): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (where max >=3 years) / see Act",
-  "punishment": "See Act",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years. Conduct described in s.8(3): $200,000 and 5 years; repeat $300,000 and 7 years (s.27(3), (4))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
+ },
+ {
+  "section": "27(5)",
+  "offence": "Playing a game of chance for a prize on a prohibited or unapproved gaming machine",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.27(7): an arrestable offence)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 6 months or both (s.27(5))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  },
  {
   "section": "36",
-  "offence": "Possession of unlawful gambling instruments",
+  "offence": "Possession of suspected unlawful gambling instrument at or near unlawful gambling",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (expressly arrestable under s.36(4))",
+  "arrestText": "May arrest without warrant (s.36(4): an arrestable offence)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (repeat higher)",
-  "note": "Restored from history after accidental deletion; re-verify on SSO."
+  "bailText": "Not bailable (maximum term 3 years and upwards)",
+  "punishment": "Fine not exceeding $500,000 and imprisonment not exceeding 7 years (mandatory); repeat offender: fine not exceeding $700,000 and imprisonment not exceeding 10 years (s.36(1))",
+  "verified": "Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026"
  }
 ]
