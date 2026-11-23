@@ -174,7 +174,7 @@
   ],
   "arrestPower": {
    "type": "listed",
-   "provision": "ss.64(13), 65(12), 67, 70, 127",
+   "provision": "ss.64(13), 65(12), 67, 70, 96(4), 127",
    "summary": "Several sections carry their own arrest power; s.127 is a qualified power. Otherwise CPC term defaults apply."
   }
  },
@@ -250,6 +250,22 @@
    "provision": "ss.63D, 64E, 174",
    "summary": "s.63D: a family violence offence is arrestable for the CPC. s.64E: enforcement officers' power of arrest without warrant. s.174(1): the Director-General, or an authorised police officer (sergeant or above), immigration officer or departmental officer, may arrest a person reasonably believed liable for an offence under ss.140–148 (listed subsections).",
    "verified": "Sources PDF, in force from 17/8/2026"
+  }
+ },
+ {
+  "id": "CYPA1993",
+  "code": "CYPA1993",
+  "name": "Children and Young Persons Act 1993",
+  "short": "CYPA",
+  "aliases": [
+   "CYPA",
+   "Children and Young Persons Act"
+  ],
+  "arrestPower": {
+   "type": "none",
+   "provision": "s.22 (Director-General / protector only)",
+   "summary": "No police arrest override in the Act; CPC term defaults apply. s.22 lets the Director-General or a protector, during or after an inquiry under s.9, 18 or 21, arrest or cause to be arrested a person reasonably believed to have committed an offence under s.6, 8, 16 or 17. Prosecution needs PP consent or a complaint under s.24.",
+   "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
   }
  }
 ]

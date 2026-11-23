@@ -49,6 +49,30 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **23 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 1–60 (s.73 to s.154, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is now marked `verified`. **Next run: start at row 61 (s.155).**
+  - **B. Row audit (27 rows)**:
+    - GCA 2022 ss.18, 19, 20, 21, 23, 26, 27, 36 against `Sources/Gambling Control Act 2022.pdf` (in force from 21/9/2026). Replaced "See Act" punishments with the actual figures, including the lower s.6(2)/8(3)/10(2) tier and repeat-offender tier, and cited each section's own arrestable-offence subsection. s.27 is now 27(1), 27(2). Restoration notes removed.
+    - GEWCA 2021 ss.11–16, 18, 19, 21, 22, 29, 30, 36, 37 against `Sources/Guns, Explosives and Weapons Control Act 2021.pdf` (in force from 1/7/2025). Corrections:
+      - s.13 is 12 months (18 months for a repeat offender) under s.17(2), so it is **bailable** (was "not bailable").
+      - ss.11, 12, 14, 15, 16, 21, 22 and 30: bail is now `depends`. For example, other gun accessories and explosive precursors carry 24 months, so those are bailable.
+      - ss.11–16: full s.17 penalty bands. ss.21–22: s.27 bands. ss.29–30: s.34 bands. s.36: 12 months (s.36(3)). s.37: 36 months (s.37(2)).
+      - s.19 is now 19(1), 19(2) (s.20(1)).
+      - Restoration notes removed.
+    - RTA 1961 ss.35(1), 35(2), 43(4), 84, 127 and the row filed as "116", against `Sources/Road Traffic Act 1961.pdf` (in force from 23/9/2026). Corrections:
+      - The "116" row (taking and driving away without consent) is **s.96(1)**: fine up to $1,000 or up to 3 months, arrestable under s.96(4), bailable. s.116 is speed trials. Added 96(4) to the RTA arrest-power list in `acts.json`.
+      - Vehicle forfeiture for repeat offenders is under s.35AA, not s.35(4).
+      - s.84 punishments are from s.84(8)/(9) and the s.131(2) general penalty. Arrest is now `conditional` (s.127(6)).
+      - s.127 status settled from the text.
+      - Restoration notes removed.
+  - **C. Added (15 rows)**:
+    - New Act: Children and Young Persons Act 1993 (`CYPA1993`) from `Sources/Children and Young Persons Act 1993.pdf` (in force from 1/7/2026). 10 rows: ss.6, 7, 8(1), 8(2)/(3), 14(2), 16(1), 16(2), 17, 21(3), 26. Arrest power is "none" for police (CPC term defaults); the s.22 Director-General/protector arrest power is recorded.
+    - GCA ss.22, 24, 25, 27(5).
+    - GEWCA s.19(3).
+  - **D. Charge templates (4)**: PC 354(2), 379A, 381, 392 (robbery), wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026). 26 templates in total. None is in CPC s.124(3), so none has dateRange; none is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: Massage Establishments Act 2017 is uploaded but not yet indexed. IA s.57D(1) bail (validator warning) still needs checking. The newly uploaded MDA PDF is not yet used for a row audit.
+
 - **13 Nov 2026 (5)**: NPC finder tab. Boundaries come from data.gov.sg "Singapore Police Force NPC Boundary" (source updated 30/06/2026), 141 shapes simplified to about 1 m. Addresses are found with the OneMap search API in the browser. NPC names for 26 codes plus APD; BD, BK, JE, SK and WL are shown as codes until confirmed.
 
 - **13 Nov 2026 (4)**: 12 more charge templates (PC 325, 326, 377BA, 380, 384, 406, 408(1), 409(1), 417, 426, 447, 448), wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026), 22 in total. The generator now supports common intention (read with s.34), attempt (read with s.512(1) or (2), using s.512 as in that text), and a saved-charges list.

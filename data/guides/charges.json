@@ -203,6 +203,43 @@
    ]
   },
   {
+   "section": "354(2)",
+   "title": "Assault or criminal force to outrage modesty of a person below 14 years of age",
+   "punishable": "section 354(2) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "age",
+     "label": "Victim's age at the time",
+     "placeholder": "12"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "touching her buttocks with your hand"
+    },
+    {
+     "id": "force",
+     "label": "Assault or criminal force",
+     "type": "select",
+     "options": [
+      "use criminal force on",
+      "assault"
+     ]
+    }
+   ],
+   "particulars": "did {force} one {victim}, a person below 14 years of age (then {age} years old), to wit, by {act}, intending to outrage the modesty of the said {victim}",
+   "notes": [
+    "s.354(2) applies where the s.354(1) offence is committed against a person below 14 years of age. Max: 5 years, or fine, or caning, or any combination.",
+    "Statutory mental element: \"intending to outrage or knowing it to be likely that he will thereby outrage the modesty\". Pick the limb that fits the evidence."
+   ]
+  },
+  {
    "section": "377BA",
    "title": "Word or gesture intended to insult modesty",
    "punishable": "section 377BA of the Penal Code 1871",
@@ -262,6 +299,44 @@
    ]
   },
   {
+   "section": "379A",
+   "title": "Theft of a motor vehicle or a component part of a motor vehicle",
+   "punishable": "section 379A(1) of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "property",
+     "label": "Vehicle or part",
+     "placeholder": "one Honda motorcycle bearing registration number FBA1234X"
+    },
+    {
+     "id": "kind",
+     "label": "Which",
+     "type": "select",
+     "options": [
+      "a motor vehicle",
+      "a component part of a motor vehicle"
+     ]
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "3,000"
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    }
+   ],
+   "particulars": "did commit theft of {property}, {kind}, valued at about S${value}, in the possession of one {victim}",
+   "notes": [
+    "Max: 7 years, and liable to fine (s.379A(1)).",
+    "On conviction the court must disqualify the offender from holding or obtaining a driving licence, for a period running from release from imprisonment, unless it finds special reasons (s.379A(2)).",
+    "\"Component part\" includes any tyre, accessory or equipment attached to the vehicle; \"motor vehicle\" includes a trailer drawn by a motor vehicle (s.379A(3))."
+   ]
+  },
+  {
    "section": "380",
    "title": "Theft in dwelling house, etc.",
    "punishable": "section 380 of the Penal Code 1871",
@@ -303,6 +378,45 @@
    ]
   },
   {
+   "section": "381",
+   "title": "Theft by clerk or servant of property in possession of master",
+   "punishable": "section 381 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "role",
+     "label": "Capacity",
+     "type": "select",
+     "options": [
+      "a clerk",
+      "a servant",
+      "employed in the capacity of a clerk",
+      "employed in the capacity of a servant"
+     ]
+    },
+    {
+     "id": "employer",
+     "label": "Master or employer",
+     "placeholder": "ABC Trading Pte Ltd (UEN 201912345K)"
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "S$800 in cash from the shop's cash register"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "800"
+    }
+   ],
+   "particulars": "being {role} of {employer}, did commit theft of {property}, valued at about S${value}, in the possession of your employer, the said {employer}",
+   "notes": [
+    "Max: 7 years, and liable to fine.",
+    "If the property was entrusted to the accused rather than only in the employer's possession, consider criminal breach of trust by a clerk or servant (s.408)."
+   ]
+  },
+  {
    "section": "384",
    "title": "Extortion",
    "punishable": "section 384 of the Penal Code 1871",
@@ -332,6 +446,61 @@
    "particulars": "did commit extortion by intentionally putting one {victim} in fear of {harm}, and thereby dishonestly inducing the said {victim} to deliver {property} to {recipient}",
    "notes": [
     "Extortion is defined in s.383. Punishment (from 17/8/2026): imprisonment of not less than 2 and not more than 7 years, and liable to caning."
+   ]
+  },
+  {
+   "section": "392",
+   "title": "Robbery",
+   "punishable": "section 392 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "cause",
+     "label": "Caused or attempted",
+     "type": "select",
+     "options": [
+      "voluntarily caused",
+      "attempted to cause"
+     ]
+    },
+    {
+     "id": "harm",
+     "label": "What (s.390(2))",
+     "type": "select",
+     "options": [
+      "hurt",
+      "wrongful restraint",
+      "fear of instant death",
+      "fear of instant hurt",
+      "fear of instant wrongful restraint"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "punching him on the face"
+    }
+   ],
+   "particulars": "did commit robbery of {property}, valued at about S${value}, from one {victim}, and in committing the said theft you {cause} {harm} to the said {victim}, to wit, by {act}",
+   "notes": [
+    "Theft is robbery if, in order to commit it, in committing it, or in carrying away the property, the offender voluntarily causes or attempts to cause death, hurt or wrongful restraint, or fear of instant death, hurt or wrongful restraint (s.390(2)). For robbery by extortion, see s.390(3).",
+    "Punishment: imprisonment of not less than 2 and not more than 10 years, and caning of not less than 6 strokes. If committed after 7 p.m. and before 7 a.m.: not less than 3 and not more than 14 years, and not less than 12 strokes. State the time in the charge.",
+    "Hurt caused in committing robbery: s.394. Gang-robbery (5 or more persons): ss.391, 395."
    ]
   },
   {
