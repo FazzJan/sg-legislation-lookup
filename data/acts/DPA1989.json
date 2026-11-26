@@ -7,26 +7,29 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 2 years"
+  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 2 years",
+  "verified": "Sources/Destitute Persons Act 1989.pdf, in force from 1/7/2026"
  },
  {
   "section": "16",
-  "offence": "Escape from lawful custody of welfare home / police under the Act",
+  "offence": "Escaping from police custody under the Act, leaving a welfare home without permission, or failing to return after permitted leave (s.16)",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if reasonably suspected of s.16 or s.17 and refuses or fails to accompany a police officer to, or appear before, a Magistrate's Court (DPA s.18). Not a general warrantless-arrest offence",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable (max 6 months — CPC default for other laws)",
-  "punishment": "Imprisonment not exceeding 6 months"
+  "punishment": "Imprisonment not exceeding 6 months",
+  "verified": "Sources/Destitute Persons Act 1989.pdf, in force from 1/7/2026"
  },
  {
   "section": "17",
-  "offence": "Behaving in disorderly manner in welfare home",
+  "offence": "Resident of a welfare home assaulting or attacking an officer, aggravating or repeatedly assaulting another resident, or wilfully destroying welfare home property (s.17)",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if reasonably suspected of s.16 or s.17 and refuses or fails to accompany a police officer to, or appear before, a Magistrate's Court (DPA s.18). Not a general warrantless-arrest offence",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable (max 2 years — CPC default for other laws)",
-  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 2 years"
+  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 2 years",
+  "verified": "Sources/Destitute Persons Act 1989.pdf, in force from 1/7/2026"
  }
 ]

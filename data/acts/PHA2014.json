@@ -1,53 +1,58 @@
 [
  {
   "section": "3",
-  "offence": "Intentionally causing harassment, alarm, distress or humiliation",
+  "offence": "Intentionally causing harassment, alarm, distress or humiliation (threatening, abusive, insulting, sexual or indecent words, behaviour or communication, or publishing identity information) (s.3(1))",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if committed in a police officer's view (PHA s.18(1)). Not a general warrantless-arrest offence if not in view",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (enhanced under s.8)"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (s.3(2)). Subsequent conviction (s.8(1)(a)): fine not exceeding $10,000 or imprisonment not exceeding 12 months or both. Against a vulnerable person (s.8A) or a person in an intimate relationship with the offender (s.8B), where s.8 does not apply: up to twice the maximum.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  },
  {
   "section": "4",
-  "offence": "Harassment, alarm, distress or humiliation",
+  "offence": "Harassment, alarm, distress or humiliation: threatening, abusive, insulting, sexual or indecent words, behaviour or communication perceived by a person likely to be caused harassment, alarm, distress or humiliation (s.4(1))",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if committed in a police officer's view (PHA s.18(1)). Not a general warrantless-arrest offence if not in view",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 (enhanced under s.8)"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 (s.4(2)). Subsequent conviction (s.8(1)(b)): fine not exceeding $10,000 or imprisonment not exceeding 6 months or both. Against a vulnerable person (s.8A) or a person in an intimate relationship with the offender (s.8B), where s.8 does not apply: up to twice the maximum.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  },
  {
   "section": "5",
-  "offence": "Fear, provocation or facilitation of violence",
+  "offence": "Fear, provocation or facilitation of violence: threatening, abusive or insulting words, behaviour or communication (s.5(1)), or publishing identity information (s.5(1A))",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if committed in a police officer's view (PHA s.18(1)). Not a general warrantless-arrest offence if not in view",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both (s.5(2)). Subsequent conviction (s.8(1)(c)): fine not exceeding $10,000 or imprisonment not exceeding 2 years or both. Against a vulnerable person (s.8A) or a person in an intimate relationship with the offender (s.8B), where s.8 does not apply: up to twice the maximum.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  },
  {
   "section": "6",
-  "offence": "Offences in relation to public servant or public service worker",
+  "offence": "Offences in relation to a public servant or public service worker: threatening, abusive, insulting, sexual or indecent words, behaviour or communication in relation to the execution of duty (s.6(1)), or publishing identity information (s.6(1A))",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if committed in a police officer's view (PHA s.18(1)). Not a general warrantless-arrest offence if not in view",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both (s.6(3)). Subsequent conviction (s.8(1)(d)): fine not exceeding $10,000 or imprisonment not exceeding 2 years or both.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  },
  {
   "section": "7",
-  "offence": "Unlawful stalking",
+  "offence": "Unlawful stalking (s.7(1))",
   "arrest": "conditional",
   "arrestText": "May arrest without warrant only if committed in a police officer's view (PHA s.18(1)). Not a general warrantless-arrest offence if not in view",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both (enhanced for subsequent)"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both (s.7(6)). Subsequent conviction (s.8(1)(e)): fine not exceeding $10,000 or imprisonment not exceeding 2 years or both. Against a vulnerable person (s.8A) or a person in an intimate relationship with the offender (s.8B), where s.8 does not apply: up to twice the maximum.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  },
  {
   "section": "10",
@@ -56,7 +61,8 @@
   "arrestText": "May arrest without warrant if committed in a police officer's view (PHA s.18(1)). Also may arrest without warrant a person reasonably suspected of s.10(1) in circumstances prescribed in regulations (PHA s.18(2))",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 6 months or both; subsequent s.10 conviction: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both (s.8)"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (s.10(1)). Subsequent s.10 conviction (s.8(2)): fine not exceeding $10,000 or imprisonment not exceeding 12 months or both. Against a vulnerable person (s.8A) or a person in an intimate relationship with the offender (s.8B), where s.8 does not apply: up to twice the maximum.",
+  "verified": "Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026"
  }
 ]

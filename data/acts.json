@@ -267,5 +267,21 @@
    "summary": "No police arrest override in the Act; CPC term defaults apply. s.22 lets the Director-General or a protector, during or after an inquiry under s.9, 18 or 21, arrest or cause to be arrested a person reasonably believed to have committed an offence under s.6, 8, 16 or 17. Prosecution needs PP consent or a complaint under s.24.",
    "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
   }
+ },
+ {
+  "id": "MEA2017",
+  "code": "MEA2017",
+  "name": "Massage Establishments Act 2017",
+  "short": "MEA",
+  "aliases": [
+   "MEA",
+   "Massage Establishments Act"
+  ],
+  "arrestPower": {
+   "type": "none",
+   "provision": "none (s.24 gives investigation, entry and search powers only)",
+   "summary": "The Act has no arrest provision, so the CPC term defaults apply. s.24 lets the Licensing Officer or a police officer require identity, information, documents or attendance, and enter and search without warrant (breaking in if needed) a place where an offence under the Act is reasonably suspected.",
+   "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+  }
  }
 ]

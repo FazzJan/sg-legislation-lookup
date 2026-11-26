@@ -1,0 +1,112 @@
+[
+ {
+  "section": "5(1)",
+  "offence": "Carrying on the business of providing massage services in an establishment for massage without a licence for those premises (punishable under s.5(4))",
+  "arrest": "depends",
+  "arrestText": "First offence (max 2 years): shall not arrest without warrant. Repeat offender under s.5(5) (max 5 years): may arrest without warrant (CPC First Schedule defaults). The Act has no arrest provision",
+  "process": "Summons (first offence) / Warrant (repeat offender)",
+  "bail": "depends",
+  "bailText": "Bailable for a first offence; not bailable for a repeat offender (CPC defaults by maximum term)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.5(4)(a)); repeat offender (s.5(4)(b), s.5(5)): fine not exceeding $20,000 or imprisonment not exceeding 5 years or both",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "5(2)",
+  "offence": "Advertising or holding out as carrying on the business of providing massage services in an establishment for massage without a valid licence for those premises (punishable under s.5(4))",
+  "arrest": "depends",
+  "arrestText": "First offence (max 2 years): shall not arrest without warrant. Repeat offender under s.5(5) (max 5 years): may arrest without warrant (CPC First Schedule defaults). The Act has no arrest provision",
+  "process": "Summons (first offence) / Warrant (repeat offender)",
+  "bail": "depends",
+  "bailText": "Bailable for a first offence; not bailable for a repeat offender (CPC defaults by maximum term)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.5(4)(a)); repeat offender (s.5(4)(b), s.5(5)): fine not exceeding $20,000 or imprisonment not exceeding 5 years or both",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "5(3)",
+  "offence": "Owner or occupier allowing premises to be used by a person known to be carrying on an unlicensed massage business there (punishable under s.5(4))",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default: maximum under 3 years). The Act has no arrest provision",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.5(4)(a)). The s.5(5) repeat-offender definition covers only s.5(1) and s.5(2)",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "13(1), 13(2)",
+  "offence": "Licensee employing an individual without the Licensing Officer's approval, or employing a person likely to provide or abet sexual services, a person below 18, or a person who has not passed a required medical screening (punishable under s.13(3))",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default: maximum under 3 years). The Act has no arrest provision",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default)",
+  "punishment": "Fine not exceeding $5,000; second or subsequent conviction: fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.13(3))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "19(4)",
+  "offence": "Defendant failing to vacate and lock premises, or to hand over the keys within 24 hours, as required by a premises closure order (s.19(2))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). The Act has no arrest provision",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default)",
+  "punishment": "Fine not exceeding $15,000 or imprisonment not exceeding 3 years or both (s.19(4))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "20(1)",
+  "offence": "Tampering with, opening, breaking, replacing or removing a lock securing premises under a premises closure order without the Commissioner's prior permission (punishable under s.20(2))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). The Act has no arrest provision",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default)",
+  "punishment": "Fine not exceeding $15,000 or imprisonment not exceeding 3 years or both (s.20(2))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "21(1)",
+  "offence": "Entering premises subject to a premises closure order in force without the Commissioner's permission or in breach of a condition of entry (punishable under s.21(2))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). The Act has no arrest provision",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default)",
+  "punishment": "Fine not exceeding $15,000 or imprisonment not exceeding 3 years or both (s.21(2))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "24(7)",
+  "offence": "Without reasonable excuse, refusing or failing to provide information, a document or an article required under s.24(1)(a) or (b), or to comply with a written notice to attend under s.24(1)(c)",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default: maximum under 3 years). The Act has no arrest provision",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default)",
+  "punishment": "Fine not exceeding $5,000; second or subsequent conviction: fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.24(7))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "26(2)",
+  "offence": "Licensee without reasonable excuse refusing or failing to provide records, accounts or other information required by an inspecting officer under s.26(1)",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default: maximum under 3 years). The Act has no arrest provision",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default)",
+  "punishment": "Fine not exceeding $5,000; second or subsequent conviction: fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.26(2))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "27(1)",
+  "offence": "False declaration or statement to obtain a licence; refusing entry to or obstructing an inspecting officer; or failing to comply with a licence condition (s.27(1)(a)-(c))",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default: maximum under 3 years). The Act has no arrest provision",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default)",
+  "punishment": "Fine not exceeding $5,000 (s.27(1)(d)); repeat offender under s.27(2): fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.27(1)(e))",
+  "verified": "Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026"
+ }
+]

@@ -7,26 +7,29 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (expressly under MA s.86)",
-  "punishment": "Individual 1st: fine $30,000-$300,000 and imprisonment not exceeding 4 years; also liable to caning not more than 6 strokes (higher mandatory strokes if damage or hurt caused). Subsequent: fine $30,000-$300,000 and imprisonment not exceeding 7 years. Body corporate: fine $50,000-$500,000"
+  "punishment": "Individual (s.19(1)(b)): fine of $30,000 to $300,000 and imprisonment not exceeding 4 years; second or subsequent offence: fine of $30,000 to $300,000 and imprisonment not exceeding 7 years. Body corporate (s.19(1)(a)): fine of $50,000 to $500,000. Caning (s.19(2)): liable to not more than 6 strokes on a first conviction, not more than 12 strokes on a second or subsequent conviction",
+  "verified": "Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026"
  },
  {
   "section": "47",
-  "offence": "Harassment on behalf of unlicensed moneylender",
+  "offence": "Harassment by or on behalf of an unlicensed moneylender (threatening, abusive or insulting words or behaviour, or any act likely to cause alarm or annoyance, in connection with a loan) (s.47(1), (2))",
   "arrest": "yes",
   "arrestText": "May arrest without warrant (expressly arrestable and non-bailable under MA s.86 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (expressly under MA s.86)",
-  "punishment": "Imprisonment up to 5 years and fine $5,000-$50,000; caning (minimum applies if damage caused)"
+  "punishment": "Individual: imprisonment not exceeding 5 years and liable to fine of $5,000 to $50,000; second or subsequent offence: imprisonment of 2 to 9 years and liable to fine of $6,000 to $60,000. Body corporate (s.47(1)(c)): fine of $10,000 to $100,000. Caning (s.47(3)): first conviction liable to not more than 6 strokes, or mandatory 3-6 strokes if property damaged, 5-8 if hurt caused, 6-12 if both; second or subsequent conviction liable to not more than 12 strokes, or mandatory 5-10 / 6-12 / 9-18 strokes",
+  "verified": "Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026"
  },
  {
   "section": "48",
-  "offence": "Abetment of s.47 (instructions, transport, lookout, or verifying a s.47(1) act)",
-  "arrest": "check",
-  "arrestText": "s.86 expressly deems only s.19 and s.47 arrestable and non-bailable. Abetment of s.47 is punishable under PC Chapter 5 — confirm on SSO",
+  "offence": "Abetment of s.47 (deemed abetment under PC Chapter 5: giving instructions for, providing or arranging transport for, or acting as or arranging a lookout for, a s.47(1) act in connection with a demand for repayment of an unlicensed loan; or verifying that such an act was carried out)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant. s.48 makes these acts abetment of s.47 under PC Chapter 5. The CPC First Schedule entries for abetment (PC ss.109 and 116) follow the offence abetted, and s.47 is deemed arrestable and non-bailable by MA s.86",
   "process": "Warrant",
-  "bail": "check",
-  "bailText": "Check Act (s.86 names s.19 and s.47 only)",
-  "punishment": "Punishable as abetment of s.47 under Penal Code Chapter 5 — see Act"
+  "bail": "no",
+  "bailText": "Not bailable (follows the offence abetted, s.47, which is non-bailable under MA s.86; CPC First Schedule entries for PC ss.109 and 116)",
+  "punishment": "As for abetment under the Penal Code: if the s.47 act is committed in consequence, the punishment for s.47 (imprisonment not exceeding 5 years and liable to fine of $5,000 to $50,000, plus caning under s.47(3)) (PC s.109); if not committed, PC s.116 applies",
+  "verified": "Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026; PC ss.109/116 entries in the CPC First Schedule"
  }
 ]
