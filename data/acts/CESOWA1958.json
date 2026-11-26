@@ -1,32 +1,68 @@
 [
  {
+  "section": "3",
+  "offence": "Carrying or possessing a corrosive or explosive substance in circumstances raising a reasonable presumption of intent to use it, or enable another to use it, to cause hurt",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards; s.3 is not one of the ss.6-8 express provisions)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC First Schedule default)",
+  "punishment": "Imprisonment not exceeding 10 years and liable to caning (as amended by Act 21 of 2025 wef 17/8/2026)",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
+ },
+ {
   "section": "4",
   "offence": "Using corrosive or explosive substance or offensive weapon to cause hurt",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: punishable with imprisonment for life; s.4 is not one of the ss.6-8 express provisions)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "Imprisonment for life and caning with not less than 6 strokes"
+  "bailText": "Not bailable (CPC First Schedule default)",
+  "punishment": "Imprisonment for life and caning with not less than 6 strokes",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
  },
  {
-  "section": "6",
+  "section": "5",
+  "offence": "Consorting with, or being found in the company of, a person carrying a corrosive or explosive substance in contravention of s.3",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: same punishment as s.3, up to 10 years; s.5 is not one of the ss.6-8 express provisions)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC First Schedule default)",
+  "punishment": "The like punishment as the person consorted with (s.3: imprisonment not exceeding 10 years and liable to caning)",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "6(1)",
   "offence": "Carrying offensive weapons in public places",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (expressly arrestable under s.6(4))",
+  "arrestText": "May arrest without warrant (deemed arrestable under s.6(4))",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (expressly non-bailable under s.6(4))",
-  "punishment": "Imprisonment not exceeding 3 years and caning with not less than 6 strokes (prohibited weapon under GEWCA: up to 5 years + caning >= 6 strokes)"
+  "bailText": "Not bailable (deemed non-bailable under s.6(4))",
+  "punishment": "Imprisonment not exceeding 3 years and liable to caning (s.6(1), as amended by Act 21 of 2025 wef 17/8/2026). If the weapon is a prohibited weapon under GEWCA 2021 (s.6(1A)): imprisonment not exceeding 5 years and caning with not less than 6 strokes",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
  },
  {
-  "section": "7",
-  "offence": "Offences relating to scheduled weapons",
+  "section": "7(1)",
+  "offence": "Otherwise than for a lawful purpose, carrying or possessing, manufacturing, selling, hiring, or lending or giving any scheduled weapon (s.7(1))",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant",
+  "arrestText": "May arrest without warrant (deemed arrestable under s.7(3))",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable",
-  "punishment": "See Act (scheduled weapons — serious penalties including caning)"
+  "bailText": "Not bailable (deemed non-bailable under s.7(3))",
+  "punishment": "Imprisonment not exceeding 5 years and liable to caning; second or subsequent offence (s.7(4)): imprisonment of not less than 2 and not more than 8 years and liable to caning",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "8(1)",
+  "offence": "Consorting with, or being found in the company of, a person carrying an offensive weapon in a public place in contravention of s.6",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable under s.8(2))",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (deemed non-bailable under s.8(2))",
+  "punishment": "The like punishment as the person consorted with (s.6(1): imprisonment not exceeding 3 years and liable to caning; prohibited weapon under s.6(1A): imprisonment not exceeding 5 years and caning with not less than 6 strokes)",
+  "verified": "Sources/Corrosive and Explosive Substances and Offensive W.pdf, in force from 17/8/2026"
  }
 ]

@@ -49,6 +49,33 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **26 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 61–120 (s.155 to s.204A, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. One difference: s.195 (first item, offence punishable with 7 years or more) punishment is now "The same as for the offence, but not caning" (the word "but not caning" was missing). Each row is marked `verified`. **Next run: start at row 121 (s.204B).**
+  - **B. Row audit (18 rows)**:
+    - MA 2008 ss.19, 47, 48 against `Sources/Moneylenders Act 2008.pdf` (in force from 16/10/2026). Corrections:
+      - s.19: caning is "liable to" only (not more than 6 strokes, or 12 for a repeat offence, under s.19(2)). The data wrongly said there were higher mandatory strokes where damage or hurt was caused. That rule is in s.47(3), not s.19.
+      - s.47: added the repeat-offence tier (2–9 years, $6,000–$60,000), the body-corporate fine and the full s.47(3) caning bands.
+      - s.48: status settled. s.48 deems these acts abetment of s.47 under PC Chapter 5. The CPC First Schedule entries for PC ss.109/116 follow the offence abetted, and s.47 is arrestable and non-bailable (s.86), so s.48 is now arrest `yes`, bail `no`. Restoration note removed.
+    - PHA 2014 ss.3, 4, 5, 6, 7, 10 against `Sources/Protection from Harassment Act 2014.pdf` (in force from 17/8/2026). Each punishment now cites its penalty subsection and the s.8 repeat tier. The s.8A (vulnerable person) and s.8B (intimate partner) doubling is noted for ss.3, 4, 5, 7 and 10; it does not apply to s.6. Descriptions now include the s.5(1A) and s.6(1A) identity-information limbs. Status is unchanged.
+    - VA 1966 ss.3, 4 against `Sources/Vandalism Act 1966.pdf`. This is the 2020 Revised Edition, with amendments up to 1/12/2021; it has no later in-force date, so a newer consolidation would help. Both rows are correct. s.4 is now s.4(2), the penalty subsection.
+    - CESOWA 1958 ss.4, 6, 7 against `Sources/Corrosive and Explosive Substances and Offensive W.pdf` (in force from 17/8/2026). Corrections:
+      - s.6(1): Act 21 of 2025 (wef 17/8/2026) changed the penalty to "liable to caning". The mandatory "not less than 6 strokes" now applies only to prohibited weapons under s.6(1A).
+      - s.7(1): replaced "See Act" with 5 years and liable to caning, or 2–8 years and liable to caning for a second or subsequent offence.
+      - s.4 arrest text now cites the CPC default.
+      - Sections renamed 6(1) and 7(1).
+    - DPA 1989 ss.4, 16, 17 against `Sources/Destitute Persons Act 1989.pdf` (in force from 1/7/2026). All correct. The s.16 and s.17 descriptions now list each limb.
+    - IA 1959 s.57D(1) against `Sources/Immigration Act 1959.pdf` (in force from 30/9/2026). The punishment text no longer mixes in the s.57D(4) limb, which clears the validator bail warning; s.57D(4) is now its own row.
+  - **C. Added (15 rows)**:
+    - New Act: Massage Establishments Act 2017 (`MEA2017`) from `Sources/Massage Establishments Act 2017.pdf` (in force from 17/8/2026). 10 rows: ss.5(1), 5(2), 5(3), 13(1)/(2), 19(4), 20(1), 21(1), 24(7), 26(2), 27(1). The Act has no arrest provision, so arrest power is "none" and the CPC term defaults apply. s.5(1)/(2) is `depends`: 2 years for a first offence, 5 years for a repeat offender. The premises-closure offences (ss.19–21, 3 years) are arrestable and not bailable. The Exemption Order and Rules PDFs were not indexed.
+    - CESOWA ss.3, 5, 8(1).
+    - IA ss.57D(2), 57D(4).
+  - **D. Charge templates (4)**:
+    - PC 382, 394 and 451, wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026).
+    - PHA s.3 (`"act": "PHA2014"`, punishable under s.3(2)), wording from the PHA PDF (in force from 17/8/2026).
+    - 30 templates in total. None is in CPC s.124(3) and none is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of MDA, CMA, IA (other rows), LCSCA, MOPONA, MRHA, POA, WC or RTA (rows not yet verified).
+
 - **23 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 1–60 (s.73 to s.154, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is now marked `verified`. **Next run: start at row 61 (s.155).**
   - **B. Row audit (27 rows)**:

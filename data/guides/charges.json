@@ -882,6 +882,189 @@
     "Criminal intimidation is a named offence (CPC s.123 illustration (c)). Max: 2 years, or fine, or both. If the threat is to cause death or grievous hurt, destruction of property by fire, or an offence punishable with death or 7 years or more: max 10 years.",
     "Check the s.503 definition for threats to a person in whom the victim is interested."
    ]
+  },
+  {
+   "section": "382",
+   "title": "Theft after preparation made for causing death, hurt or restraint",
+   "punishable": "section 382 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "harm",
+     "label": "Preparation for causing",
+     "type": "select",
+     "options": [
+      "death",
+      "hurt",
+      "restraint",
+      "fear of death",
+      "fear of hurt",
+      "fear of restraint"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "In order to",
+     "type": "select",
+     "options": [
+      "commit such theft",
+      "effect your escape after committing such theft",
+      "retain property taken by such theft"
+     ]
+    },
+    {
+     "id": "prep",
+     "label": "Preparation made (to wit)",
+     "placeholder": "carrying a knife concealed in your waistband"
+    }
+   ],
+   "particulars": "did commit theft of {property}, valued at about S${value}, in the possession of one {victim}, having made preparation for causing {harm} to any person in order to {purpose}, to wit, by {prep}",
+   "notes": [
+    "Max: 10 years, and liable to caning (s.382 as amended by Act 21 of 2025 wef 17/8/2026).",
+    "The preparation may be for causing death, hurt or restraint, or fear of death, hurt or restraint, to any person, in order to commit the theft, escape after it, or retain the property (see illustrations (a) and (b))."
+   ]
+  },
+  {
+   "section": "394",
+   "title": "Voluntarily causing hurt in committing robbery",
+   "punishable": "section 394 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person hurt (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Hurt caused (to wit)",
+     "placeholder": "punching him on the face"
+    },
+    {
+     "id": "stage",
+     "label": "Committing or attempting",
+     "type": "select",
+     "options": [
+      "in committing robbery",
+      "in attempting to commit robbery"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "owner",
+     "label": "Robbed from",
+     "placeholder": "the said Tan Ah Kow"
+    }
+   ],
+   "particulars": "did voluntarily cause hurt to one {victim}, to wit, by {act}, {stage} of {property}, valued at about S${value}, from {owner}",
+   "notes": [
+    "Punishment: imprisonment of not less than 5 and not more than 20 years, and caning of not less than 12 strokes.",
+    "s.394 already covers hurt caused in attempting to commit robbery, so choose \"in attempting to commit robbery\" rather than ticking attempt (s.512).",
+    "The same punishment applies to any other person jointly concerned in committing or attempting the robbery. For gang-robbery (5 or more persons), see s.395; armed robbery or grievous hurt, s.397."
+   ]
+  },
+  {
+   "section": "451",
+   "title": "House-breaking in order to commit an offence punishable with imprisonment",
+   "punishable": "section 451 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "premises",
+     "label": "Building entered",
+     "placeholder": "the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "use",
+     "label": "Building used as",
+     "type": "select",
+     "options": [
+      "a human dwelling",
+      "a place for the custody of property",
+      "a place for worship"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "intent",
+     "label": "Offence intended",
+     "placeholder": "theft"
+    }
+   ],
+   "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, in order to commit an offence punishable with imprisonment, namely {intent}",
+   "notes": [
+    "House-breaking is defined in s.442 (criminal trespass by entering into or remaining in a building, tent, container or vessel used as a human dwelling, or a building used for worship or the custody of property). Max: 10 years, and liable to fine.",
+    "Where the offence intended is punishable with death or imprisonment for life, see ss.449–450. Plain house-breaking: s.448. After preparation for hurt, assault or wrongful restraint: s.452."
+   ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "3",
+   "title": "Intentionally causing harassment, alarm or distress",
+   "punishable": "section 3(2) of the Protection from Harassment Act 2014",
+   "named": false,
+   "fields": [
+    {
+     "id": "feeling",
+     "label": "Intended and caused",
+     "type": "select",
+     "options": [
+      "harassment",
+      "alarm",
+      "distress",
+      "humiliation"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Target person (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "means",
+     "label": "Means (s.3(1)(a)–(c))",
+     "placeholder": "use threatening words"
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "shouting \"I will kill you\" at him"
+    }
+   ],
+   "particulars": "did, with intent to cause {feeling} to one {victim}, {means} towards the said {victim}, to wit, by {act}, and as a result caused the said {victim} {feeling}",
+   "notes": [
+    "s.3(1): with intent to cause harassment, alarm, distress or humiliation to the target person, by any means (a) using threatening, abusive, insulting, sexual or indecent words or behaviour, (b) making a threatening, abusive, insulting, sexual or indecent communication, or (c) publishing identity information of the target person or a related person, and as a result causing the target person or any other person harassment, alarm, distress or humiliation. If the victim is not the target person, name the victim separately.",
+    "Max (s.3(2)): fine up to $5,000, or imprisonment up to 6 months, or both. Subsequent conviction (s.8(1)(a)): fine up to $10,000, or up to 12 months, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
+    "Defence: the accused's conduct was reasonable (s.3(3)). Arrest without warrant only if committed in a police officer's view (s.18(1))."
+   ]
   }
  ]
 }

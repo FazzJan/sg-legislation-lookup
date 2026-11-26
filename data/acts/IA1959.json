@@ -276,7 +276,30 @@
   "arrestText": "May arrest without warrant if the officer reasonably believes the person has committed an offence under this Act or the regulations (IA s.51(3) — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable (CPC default — max 6 months)",
-  "punishment": "Fine not exceeding $2,500 or imprisonment not exceeding 6 months or both (s.57D(1)). Separate limbs: s.57D(2) same penalty for an immigration officer wearing uniform otherwise than in the course of duty / authorised purpose; s.57D(4) manufacture/sale limb is fine not exceeding $10,000 or imprisonment not exceeding 3 years or both — confirm that limb on SSO if charging it"
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $2,500 or imprisonment not exceeding 6 months or both (s.57D(1))",
+  "verified": "Sources/Immigration Act 1959.pdf, in force from 30/9/2026"
+ },
+ {
+  "section": "57D(2)",
+  "offence": "Immigration officer wearing an immigration officer uniform or using immigration officer insignia otherwise than in the course of duty or for a purpose authorised in writing by the Controller",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant if the officer reasonably believes the person has committed an offence under this Act or the regulations (IA s.51(3) — no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: maximum under 3 years)",
+  "punishment": "Fine not exceeding $2,500 or imprisonment not exceeding 6 months or both (s.57D(2))",
+  "verified": "Sources/Immigration Act 1959.pdf, in force from 30/9/2026"
+ },
+ {
+  "section": "57D(4)",
+  "offence": "Manufacturing immigration officer uniforms or insignia otherwise than under an agreement with the Government, or selling, giving or providing them to a person who is not an immigration officer or otherwise authorised (defences in s.57D(5))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant if the officer reasonably believes the person has committed an offence under this Act or the regulations (IA s.51(3) — no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: maximum 3 years and upwards)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both (s.57D(4))",
+  "verified": "Sources/Immigration Act 1959.pdf, in force from 30/9/2026"
  }
 ]
