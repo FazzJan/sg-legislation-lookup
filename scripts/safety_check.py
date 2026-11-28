@@ -49,6 +49,10 @@ def count(path, key):
 count("data/guides/charges.json", "templates")
 count("data/geo/npc.json", "features")
 
+_pt = at_base("data/geo/postal.json")
+if _pt and json.loads((root / "data/geo/postal.json").read_text())["count"] < json.loads(_pt)["count"] * 0.95:
+    fail.append("data/geo/postal.json: postal codes dropped by more than 5%")
+
 for f in (root / "data").rglob("*.json"):
     t = f.read_text()
     if not t.strip():

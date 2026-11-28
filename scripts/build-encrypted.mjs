@@ -36,6 +36,8 @@ cpSync('icons', 'dist/icons', { recursive: true });
 cpSync('fonts', 'dist/fonts', { recursive: true });
 cpSync('manifest.webmanifest', 'dist/manifest.webmanifest');
 cpSync('sw.js', 'dist/sw.js');
+mkdirSync('dist/data/geo', { recursive: true });
+cpSync('data/geo/postal.json', 'dist/data/geo/postal.json'); // public OneMap data, left unencrypted so it loads separately
 writeFileSync('dist/data/vault.json', JSON.stringify({ v: 1, iterations, salt: b64(salt), iv: b64(iv), data: b64(data) }));
 writeFileSync('dist/robots.txt', 'User-agent: *\nDisallow: /\n');
 console.log(`dist/ built: ${acts.length} statutes, ${lists.flat().length} rows, ${data.length} encrypted bytes`);
