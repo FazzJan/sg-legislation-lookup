@@ -13,8 +13,8 @@ Singapore offence lookup: arrestable, bailable, process and maximum punishment, 
 Runs entirely in the browser; there is no server.
 
 - **Phone:** offline, from Google's libphonenumber data in `js/osint-phone.js` (country, line type, the telco a number block was first issued to). Rebuild with `pip install phonenumbers && python3 scripts/build_osint_phone.py`.
-- **IP / VPN / Tor, domain, email, UEN:** free public services that allow browser requests: ipinfo.io, proxycheck.io, the Tor directory (Onionoo), RDAP, Google DNS-over-HTTPS, crt.sh, data.gov.sg (ACRA open data), and the X4BNet VPN and datacentre lists on GitHub. Only what the user types is sent to them; if one does not answer, the result says so.
-- **Image:** camera details and GPS are read on the device. Reverse search opens Google Lens, Bing, Yandex or TinEye.
+- **IP / VPN / Tor, domain, email, UEN:** free public services that allow browser requests: ipinfo.io, the Tor directory (Onionoo), RDAP, Google DNS-over-HTTPS, crt.sh, data.gov.sg (ACRA open data), and the X4BNet VPN and datacentre lists on GitHub. Only what the user types is sent to them; if one does not answer, the result says so. proxycheck.io stopped answering browser pages in Nov 2026, so it is a link-out.
+- **Image:** camera details and GPS are read on the device. Reverse search opens Google Lens, Bing, Yandex or TinEye. Google blocks photo uploads from other sites since Nov 2026, so on a phone the Lens button uses the share menu, and on a computer it copies the photo for pasting into Lens.
 - **Username:** link-outs only. Sites block other pages from checking profiles, so bulk checks go through WhatsMyName and similar free sites.
 
 Static site with no build step and no runtime dependencies. Open `index.html` through any static server (`python3 -m http.server`).

@@ -536,6 +536,7 @@ async function loadNpc() {
   if (!b.npcGeo || !b.npcNames) { outdated(); return; }
   npc = { geo: b.npcGeo, names: b.npcNames };
   $('npcMeta').textContent = `Boundaries: ${npc.geo.source}, updated ${npc.geo.sourceUpdated}. NPC names are expanded from the codes in that file; codes without a confirmed name are shown as-is.`;
+  loadPostal().then((p) => { $('npcMeta').textContent += ` Addresses: ${p.count.toLocaleString('en-SG')} postal codes, ${p.source}`; }).catch(() => {});
   $('npcStatus').textContent = 'Enter a 6-digit postal code, an address, or coordinates.';
 }
 function outdated() {
@@ -609,6 +610,54 @@ function renderNpcRows(items) {
       <div class="links"><a href="${maps}" target="_blank" rel="noopener">View on map</a><span class="secondary">${it.lat.toFixed(5)}, ${it.lng.toFixed(5)}</span></div></div>`;
   }).join('');
 }
+/* Postal codes: data/geo/postal.json, loaded on first search and kept on the device. */
+let postal = null;
+function loadPostal() {
+  return postal || (postal = fetch('data/geo/postal.json').then((r) => {
+    if (!r.ok) throw new Error(`postal ${r.status}`);
+    return r.json();
+  }).then((d) => {
+    const lines = d.rows.split('\n');
+    const idx = new Map();
+    lines.forEach((l, i) => idx.set(l.slice(0, 6), i));
+    return { ...d, lines, idx };
+  }).catch((err) => { postal = null; throw err; }));
+}
+function postalRow(line) {
+  const [code, lat, lng, addr] = line.split('|');
+  return { code, lat: +lat, lng: +lng, label: `${addr ? `${addr}, ` : ''}Singapore ${code}` };
+}
+const ABBR = {
+  AVE: 'AVENUE', AV: 'AVENUE', ST: 'STREET', RD: 'ROAD', DR: 'DRIVE', CRES: 'CRESCENT', CRS: 'CRESCENT', CL: 'CLOSE',
+  LOR: 'LORONG', LRG: 'LORONG', JLN: 'JALAN', BT: 'BUKIT', TG: 'TANJONG', UPP: 'UPPER', UP: 'UPPER', NTH: 'NORTH',
+  STH: 'SOUTH', CTRL: 'CENTRAL', CTR: 'CENTRE', PK: 'PARK', PL: 'PLACE', TER: 'TERRACE', TERR: 'TERRACE', HTS: 'HEIGHTS',
+  GDNS: 'GARDENS', GDN: 'GARDEN', SQ: 'SQUARE', BLVD: 'BOULEVARD', HWY: 'HIGHWAY', LK: 'LINK', WK: 'WALK', RISE: 'RISE',
+  AMK: 'ANG MO KIO', CCK: 'CHOA CHU KANG', TPY: 'TOA PAYOH', BB: 'BUKIT BATOK', BP: 'BUKIT PANJANG', JW: 'JURONG WEST',
+  JE: 'JURONG EAST', SK: 'SENGKANG', PG: 'PUNGGOL', YS: 'YISHUN', HG: 'HOUGANG', TAMP: 'TAMPINES', IND: 'INDUSTRIAL',
+};
+function addrTokens(q) {
+  let t = q.toUpperCase().replace(/SINGAPORE\s*\d{6}/g, ' ').replace(/[^A-Z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);
+  t = t.filter((w) => !['BLK', 'BLOCK', 'SINGAPORE', 'S', 'NO'].includes(w));
+  return t.flatMap((w) => (ABBR[w] || w).split(' '));
+}
+function searchAddress(p, q) {
+  const words = addrTokens(q);
+  if (!words.length) return [];
+  const blk = /^\d+[A-Z]?$/.test(words[0]) ? words[0] : null;
+  const rest = blk ? words.slice(1) : words;
+  if (!rest.length) return [];
+  const res = [];
+  for (const line of p.lines) {
+    const addr = line.slice(line.indexOf('|', line.indexOf('|', 7) + 1) + 1);
+    const pad = ` ${addr} `;
+    if (blk && !addr.startsWith(`${blk} `)) continue;
+    if (rest.every((w) => (/^\d/.test(w) ? pad.includes(` ${w} `) : pad.includes(` ${w}`)))) {
+      res.push(line);
+      if (res.length > 200) break;
+    }
+  }
+  return res;
+}
 async function npcSearch(q) {
   q = q.trim();
   if (!q) return;
@@ -619,23 +668,31 @@ async function npcSearch(q) {
     renderNpcRows([{ label: `${lat}, ${lng}`, lat, lng }]);
     return;
   }
-  $('npcStatus').textContent = 'Searching OneMap…';
+  $('npcStatus').textContent = 'Looking up…';
   $('npcResults').innerHTML = '';
-  try {
-    const url = `https://www.onemap.gov.sg/api/common/elastic/search?searchVal=${encodeURIComponent(q)}&returnGeom=Y&getAddrDetails=Y&pageNum=1`;
-    const res = await fetch(url, { headers: { Accept: 'application/json' } });
-    if (!res.ok) throw new Error(`OneMap returned ${res.status}`);
-    const data = await res.json();
-    const items = (data.results || []).slice(0, 8).map((r) => ({
-      label: r.ADDRESS || r.SEARCHVAL, lat: parseFloat(r.LATITUDE), lng: parseFloat(r.LONGITUDE),
-    })).filter((r) => Number.isFinite(r.lat) && Number.isFinite(r.lng));
-    if (!items.length) { $('npcStatus').textContent = `No address found for “${q}”.`; return; }
-    $('npcStatus').textContent = `${data.found > items.length ? `Showing ${items.length} of ${data.found}` : `${items.length} result${items.length === 1 ? '' : 's'}`} from OneMap`;
-    renderNpcRows(items);
-  } catch (err) {
+  let p;
+  try { p = await loadPostal(); } catch (err) {
     console.warn(err);
-    $('npcStatus').innerHTML = 'Could not reach OneMap. You need internet for address search. Offline, enter coordinates instead, e.g. <code>1.3691, 103.8483</code>.';
+    $('npcStatus').innerHTML = 'The postal code list has not been downloaded to this device yet. Connect to the internet once and try again, or enter coordinates, e.g. <code>1.3691, 103.8483</code>.';
+    return;
   }
+  const gmaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${q} Singapore`)}`;
+  const notFound = (what) => {
+    $('npcStatus').innerHTML = `${what} Newer buildings may be missing from the list (data from ${esc(p.sourceUpdated)}). Find it on <a href="${gmaps}" target="_blank" rel="noopener">Google Maps</a>, copy the coordinates and enter them here.`;
+  };
+  const code = q.replace(/\s+/g, '').replace(/^S(?=\d{6}$)/i, '');
+  if (/^\d{6}$/.test(code)) {
+    const i = p.idx.get(code);
+    if (i == null) { notFound(`Postal code ${esc(code)} is not in the list.`); return; }
+    $('npcStatus').textContent = 'Found in the postal code list';
+    renderNpcRows([postalRow(p.lines[i])]);
+    return;
+  }
+  const hits = searchAddress(p, q);
+  if (!hits.length) { notFound(`No address found for “${esc(q)}”.`); return; }
+  const shown = hits.slice(0, 8).map(postalRow);
+  $('npcStatus').textContent = hits.length > shown.length ? `Showing ${shown.length} of ${hits.length > 200 ? 'over 200' : hits.length} matches. Add a block number or postal code to narrow it down.` : `${shown.length} match${shown.length === 1 ? '' : 'es'}`;
+  renderNpcRows(shown);
 }
 
 /* ---------- exhibit application helper ---------- */

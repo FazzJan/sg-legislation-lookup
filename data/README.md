@@ -9,6 +9,7 @@ All data is plain, human-readable JSON so every change shows up clearly in a dif
 | `guides/cpc-part19.json` | Case property guide (CPC Part 19). |
 | `geo/npc.json` | NPC boundaries, simplified from `Sources/SingaporePoliceForceNPCBoundary.geojson` by `scripts/build_npc.py`. Re-run the script when the source is replaced. |
 | `geo/npc-names.json` | Display names for NPC and Division codes (editable). |
+| `geo/postal.json` | Every postal code with its location and address (`postal\|lat\|lng\|address` per line), for the NPC finder. Built by `scripts/build_postal.py` from community copies of OneMap's postal code data (22 Jun 2023, gaps filled from Jun 2020). Not encrypted on the published site: it is public data. |
 | `meta.json` | `asOf` date shown in the footer; update it when the data is reviewed. |
 | `acts/<ID>.json` | The offence rows for that statute. `PC1871.json` is the Penal Code part of the CPC 2010 First Schedule (470 rows). |
 
@@ -48,6 +49,8 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 `Sources/` holds PDF consolidations downloaded from SSO by the owner. SSO can't be reached from the cloud sessions, so these are the reference texts for verification. Extract text with `pdftotext -layout "Sources/<Act>.pdf" -`. Each PDF states its "version in force from" date on every page.
 
 ## Change log
+
+- **28 Nov 2026**: OneMap's address search now needs a login (returns 401), so the NPC finder looks addresses up on the device in `geo/postal.json` (123,060 postal codes with addresses, from community copies of OneMap data dated 22 Jun 2023, gaps filled from Jun 2020). Postal codes and street addresses (with common short forms such as AMK, Ave, St, Blk) work offline. Buildings newer than the list are not found; the app links to Google Maps so coordinates can be entered. Also: Google Lens rejects photo uploads from other sites (403), so the Lens button now uses the share menu on phones and copy-and-paste on computers; proxycheck.io no longer answers browser pages, so it is a link-out in the IP check; crt.sh is given 30 s.
 
 - **26 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 61–120 (s.155 to s.204A, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. One difference: s.195 (first item, offence punishable with 7 years or more) punishment is now "The same as for the offence, but not caning" (the word "but not caning" was missing). Each row is marked `verified`. **Next run: start at row 121 (s.204B).**

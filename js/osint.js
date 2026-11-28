@@ -212,7 +212,7 @@
     const rev = isIPv4(ip) ? `${ip.split('.').reverse().join('.')}.in-addr.arpa` : null;
     const [info, pc, rdap, onio, ptr, vpn, dc] = await Promise.all([
       getJSON(`https://ipinfo.io/${ip}/json`),
-      getJSON(`https://proxycheck.io/v2/${ip}?vpn=1&asn=1&risk=1`),
+      null, // proxycheck.io stopped answering browser pages (Nov 2026); it is a link-out below
       getJSON(`https://rdap.org/ip/${ip}`),
       getJSON(`https://onionoo.torproject.org/details?search=${enc(ip)}&limit=5`, {}, 12000),
       rev ? doh(rev, 'PTR') : null,
@@ -243,19 +243,18 @@
     const yn = (v) => (v == null ? 'Could not check' : v ? 'Yes' : 'No');
     const rows = [['Address', ip], ['Network owner', org], ['Approx. location', loc], ['Hostname', (ptr && ptr[0]) || (info && info.hostname)],
       ['Registered block', rdap && rdap.name ? `${rdap.name}${rdap.startAddress ? ` (${rdap.startAddress} – ${rdap.endAddress})` : ''}` : ''],
-      ['On VPN list', yn(onVpn)], ['On datacentre list', yn(onDc)], ['Tor exit', relays == null ? 'Could not check' : exit ? 'Yes' : 'No'],
-      ['proxycheck.io', pc ? `proxy: ${p.proxy || '?'}${pType ? `, type: ${pType}` : ''}${p.risk != null ? `, risk ${p.risk}/100` : ''}` : 'Could not check']];
+      ['On VPN list', yn(onVpn)], ['On datacentre list', yn(onDc)], ['Tor exit', relays == null ? 'Could not check' : exit ? 'Yes' : 'No']];
     if (relay) {
       rows.push(['Tor relay name', `${relay.nickname || '?'} · ${(relay.flags || []).join(', ') || 'no flags'}`]);
       rows.push(['Tor relay active', `${(relay.first_seen || '?').slice(0, 10)} to ${(relay.last_seen || '?').slice(0, 10)}${relay.running ? ' (running now)' : ''}`]);
       if (relay.contact) rows.push(['Relay operator contact', String(relay.contact).slice(0, 140)]);
     }
-    const missing = [[info, 'ipinfo.io'], [pc, 'proxycheck.io'], [rdap, 'RDAP'], [onio, 'Tor directory']].filter((x) => !x[0]).map((x) => x[1]);
+    const missing = [[info, 'ipinfo.io'], [rdap, 'RDAP'], [onio, 'Tor directory']].filter((x) => !x[0]).map((x) => x[1]);
     const day = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
     out(card({
       title: 'IP address', verdict, level, rows,
       links: [['Was it Tor on a past date? (ExoneraTor)', `https://metrics.torproject.org/exonerator.html?ip=${enc(ip)}&timestamp=${day}&lang=en`],
-        ['AbuseIPDB', `https://www.abuseipdb.com/check/${enc(ip)}`], ['Shodan', `https://www.shodan.io/host/${enc(ip)}`],
+        ['VPN check (proxycheck.io)', `https://proxycheck.io/v2/${enc(ip)}?vpn=1&asn=1&risk=1`], ['AbuseIPDB', `https://www.abuseipdb.com/check/${enc(ip)}`], ['Shodan', `https://www.shodan.io/host/${enc(ip)}`],
         ['ipinfo.io', `https://ipinfo.io/${enc(ip)}`], ['Network (bgp.he.net)', `https://bgp.he.net/ip/${enc(ip)}`]],
       note: `A clean result does not rule out a VPN: residential proxies and new VPN ranges are often missed. Mobile addresses are shared by many subscribers, and location is approximate. Tor status is for today; for an incident, use ExoneraTor with the date of the event.${missing.length ? ` No answer from: ${missing.join(', ')}.` : ''}`,
     }));
@@ -293,7 +292,7 @@
     if (!embed) status('Checking…');
     const [rdap, a, aaaa, mx, ns, txt, crt] = await Promise.all([
       getJSON(`https://rdap.org/domain/${d}`), doh(d, 'A'), doh(d, 'AAAA'), doh(d, 'MX'), doh(d, 'NS'), doh(d, 'TXT'),
-      embed ? null : getJSON(`https://crt.sh/?q=${enc(`%.${d}`)}&output=json`, {}, 15000),
+      embed ? null : getJSON(`https://crt.sh/?q=${enc(`%.${d}`)}&output=json`, {}, 30000),
     ]);
     const rows = [];
     if (rdap) {
@@ -474,7 +473,7 @@
           <a class="btn tinted small-btn" href="https://www.bing.com/visualsearch" target="_blank" rel="noopener noreferrer">Bing</a>
           <a class="btn tinted small-btn" href="https://yandex.com/images/" target="_blank" rel="noopener noreferrer">Yandex</a>
           <a class="btn tinted small-btn" href="https://tineye.com/" target="_blank" rel="noopener noreferrer">TinEye</a></div>`,
-        note: 'Google Lens opens with this photo. If it opens empty, use “Share to Google app” on iPhone, or upload it on the Lens page. Bing, Yandex and TinEye need the photo uploaded on their page. These find where the same or similar pictures appear online.',
+        note: 'Google no longer accepts photos sent from other websites. On a phone, Google Lens opens the share menu: pick Google Lens or the Google app. On a computer, the photo is copied and Lens opens: press Ctrl+V there. Bing, Yandex and TinEye need the photo uploaded on their page. These find where the same or similar pictures appear online.',
       }));
       $('lensUpload').addEventListener('click', () => lensUpload(f));
       if (share) $('shareImg').addEventListener('click', () => navigator.share({ files: [f] }).catch(() => {}));
@@ -494,15 +493,27 @@
       }));
     });
   }
-  function lensUpload(file) {
-    // Posts the photo straight to Google Lens in a new tab, as Google's own "search image" feature does.
-    const form = document.createElement('form');
-    form.method = 'POST'; form.action = `https://lens.google.com/v3/upload?ep=ccm&s=&st=${Date.now()}`;
-    form.enctype = 'multipart/form-data'; form.target = '_blank'; form.hidden = true;
-    const input = document.createElement('input');
-    input.type = 'file'; input.name = 'encoded_image';
-    try { const dt = new DataTransfer(); dt.items.add(file); input.files = dt.files; } catch (_) { window.open('https://lens.google.com/', '_blank', 'noopener'); return; }
-    form.appendChild(input); document.body.appendChild(form); form.submit(); form.remove();
+  async function lensUpload(file) {
+    // Google now refuses photos posted from other websites (403, Nov 2026).
+    // Phone: hand the photo to the share sheet (pick Google Lens / the Google app).
+    // Computer: copy the photo, open Lens, and the user pastes it (Ctrl+V / Cmd+V).
+    const touch = matchMedia('(pointer: coarse)').matches;
+    if (touch && navigator.canShare && navigator.canShare({ files: [file] })) {
+      try { await navigator.share({ files: [file] }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    let copied = false;
+    try {
+      const png = (async () => {
+        const bmp = await createImageBitmap(file);
+        const c = document.createElement('canvas'); c.width = bmp.width; c.height = bmp.height;
+        c.getContext('2d').drawImage(bmp, 0, 0);
+        return new Promise((res) => c.toBlob(res, 'image/png'));
+      })();
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]);
+      copied = true;
+    } catch (_) {}
+    window.open('https://lens.google.com/', '_blank', 'noopener');
+    status(copied ? 'Photo copied. On the Google Lens page, press Ctrl+V (Cmd+V on Mac) to search with it.' : 'Google Lens is open. Drag the photo onto it or choose “upload a file”.');
   }
 
   /* ---------------------------------------------------------------- UEN / ACRA */

@@ -256,7 +256,8 @@
       <summary>How this works</summary>
       <div class="disclosure-body">
         <ol class="plain-list">
-          <li>The postal code or address is looked up on <b>OneMap</b> (Singapore Land Authority) to get its location. Only what you type is sent, and this step needs internet.</li>
+          <li>The postal code or address is looked up in a <b>postal code list</b> kept on your device (OneMap data, about 123,000 postal codes). Nothing you type is sent anywhere, and after the first download it works offline.</li>
+          <li>Buildings newer than the list may be missing. Then find the place on Google Maps and enter its coordinates.</li>
           <li>The location is checked against the <b>SPF NPC boundary</b> map from data.gov.sg, on your device.</li>
           <li>You can also enter coordinates directly (e.g. <code>1.3691, 103.8483</code>), which works offline.</li>
           <li>Results within 50 m of a boundary are flagged. Check the exact location in those cases.</li>
