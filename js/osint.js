@@ -25,6 +25,8 @@
     ['vehicle', 'Vehicle plate', 'Plate number, e.g. SBA 1234 Z'],
     ['imei', 'IMEI', '15-digit IMEI (dial *#06# on the phone)'],
     ['nric', 'NRIC · FIN', 'NRIC or FIN, e.g. S1234567D'],
+    ['mykad', 'Malaysian IC', 'MyKad number, e.g. 900101-14-5678'],
+    ['bank', 'Bank account', 'Singapore bank account number'],
   ];
   let tab = 'phone';
   let bound = false;
@@ -754,6 +756,80 @@
     }));
   }
 
+  /* ---------------------------------------------------------------- Malaysian IC (MyKad), offline */
+  const MY_PB = {};
+  [['01 21 22 23 24', 'Johor'], ['02 25 26 27', 'Kedah'], ['03 28 29', 'Kelantan'], ['04 30', 'Melaka'], ['05 31 59', 'Negeri Sembilan'],
+    ['06 32 33', 'Pahang'], ['07 34 35', 'Penang'], ['08 36 37 38 39', 'Perak'], ['09 40', 'Perlis'], ['10 41 42 43 44', 'Selangor'],
+    ['11 45 46', 'Terengganu'], ['12 47 48 49', 'Sabah'], ['13 50 51 52 53', 'Sarawak'], ['14 54 55 56 57', 'Kuala Lumpur'], ['15 58', 'Labuan'], ['16', 'Putrajaya'],
+  ].forEach(([codes, s]) => codes.split(' ').forEach((c) => { MY_PB[c] = `${s}, Malaysia`; }));
+  Object.assign(MY_PB, {
+    60: 'Brunei', 61: 'Indonesia', 62: 'Cambodia', 63: 'Laos', 64: 'Myanmar', 65: 'Philippines', 66: 'Singapore', 67: 'Thailand', 68: 'Vietnam',
+    71: 'Born outside Malaysia, registered before 2001', 72: 'Born outside Malaysia, registered before 2001', 74: 'China', 75: 'India', 76: 'Pakistan',
+    77: 'Saudi Arabia', 78: 'Sri Lanka', 79: 'Bangladesh', 82: 'Unknown state', 83: 'Asia-Pacific (e.g. Australia, New Zealand)', 84: 'South America',
+    85: 'Africa', 86: 'Western Europe', 87: 'Britain or Ireland', 88: 'Middle East', 89: 'Far East (e.g. Japan, Korea, Taiwan)',
+    90: 'Caribbean or Central America', 91: 'North America', 92: 'Eastern Europe', 93: 'Other countries (e.g. Afghanistan, Nepal, Hong Kong)',
+    98: 'Stateless', 99: 'Refugee, UN, Mecca or unspecified',
+  });
+  function myKad(q) {
+    const d = String(q).replace(/[\s-]/g, '');
+    if (!/^\d{12}$/.test(d)) return null;
+    const yy = +d.slice(0, 2), mm = +d.slice(2, 4), dd = +d.slice(4, 6);
+    const nowYY = new Date().getFullYear() % 100;
+    const year = (yy <= nowYY ? 2000 : 1900) + yy;
+    const dt = new Date(Date.UTC(year, mm - 1, dd));
+    const dateOk = dt.getUTCMonth() === mm - 1 && dt.getUTCDate() === dd;
+    const pb = d.slice(6, 8);
+    return { d, year, dt, dateOk, pb, place: MY_PB[+pb] || MY_PB[pb] || null, male: +d[11] % 2 === 1 };
+  }
+  function runMyKad(q) {
+    const r = myKad(q);
+    if (!r) return out(card({ title: 'Malaysian IC (MyKad)', verdict: 'Not a MyKad number', level: 'warn', note: 'A MyKad number has 12 digits: YYMMDD-PB-####, e.g. 900101-14-5678.' }));
+    const fmtd = `${r.d.slice(0, 6)}-${r.d.slice(6, 8)}-${r.d.slice(8)}`;
+    const age = r.dateOk ? Math.floor((Date.now() - r.dt) / (365.2425 * 864e5)) : null;
+    const problems = [];
+    if (!r.dateOk) problems.push('The first six digits are not a real date, so the number is mistyped or not genuine.');
+    if (!r.place) problems.push(`Place code ${r.pb} is not in use, so the number is mistyped or not genuine.`);
+    out(card({
+      title: 'Malaysian IC (MyKad)', verdict: problems.length ? 'Does not look like a genuine MyKad number' : 'Well-formed MyKad number', level: problems.length ? 'bad' : 'good',
+      rows: [['IC number', fmtd],
+        ['Date of birth', r.dateOk ? `${r.dt.toLocaleDateString('en-SG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} (age ${age})` : 'Invalid date'],
+        ['Place of birth', r.place ? `${r.place} (code ${r.pb})` : `Unknown code ${r.pb}`], ['Sex', r.male ? 'Male (last digit odd)' : 'Female (last digit even)']],
+      items: problems,
+      note: 'Decoded on this device; nothing is sent. The century is a guess (00 to this year = 2000s). Born-abroad codes 71/72 were used before 2001. Malaysia has no public name lookup for IC numbers.',
+    }));
+  }
+
+  /* ---------------------------------------------------------------- Singapore bank account number, offline */
+  // Lengths from the ABS FAST fact sheet (abs.org.sg, 2026) and bank guidance; branch code included where the bank requires it.
+  const BANK_LEN = {
+    6: ['MUFG Bank'],
+    9: ['POSB (all 9-digit accounts are POSB)'],
+    10: ['DBS (first 3 digits = branch code)', 'UOB (first 3 digits = branch code)', 'OCBC (older 10-digit, first 3 digits = branch code)', 'Standard Chartered', 'Citibank', 'CIMB (savings start with 1, current with 2)', 'Deutsche Bank'],
+    11: ['Maybank', 'ICICI Bank', 'BNP Paribas', 'Mizuho Bank'],
+    12: ['OCBC (3-digit branch code + 9 digits)', 'HSBC (3-digit branch code + 9 digits)'],
+    14: ['State Bank of India (branch code + account)'],
+    15: ['Bank of China'],
+    18: ['HL Bank'],
+  };
+  function runBank(q) {
+    const d = q.replace(/[\s\-.]/g, '');
+    if (!/^\d{6,19}$/.test(d)) return out(card({ title: 'Bank account number', verdict: 'Enter the account number, digits only', level: 'warn', note: 'Dashes and spaces are fine; letters are not. For a PayNow number or UEN use the Phone or UEN tab.' }));
+    const cands = (BANK_LEN[d.length] || []).slice();
+    if (d.length === 10) {
+      if (/^[12]/.test(d)) cands.sort((a, b) => (b.startsWith('CIMB') ? 1 : 0) - (a.startsWith('CIMB') ? 1 : 0));
+    }
+    const rows = [['Number', d], ['Length', `${d.length} digits`]];
+    const items = [];
+    if ((d.length === 15 || d.length === 16) && luhnDigit(d.slice(0, -1)) === d.slice(-1)) items.push('This passes the card-number check: it may be a credit or debit card number, not an account.');
+    if (d.length === 9) items.push('9 digits: POSB. The branch code for all POSB accounts is 081.');
+    if (d.length === 7) items.push('7 digits may be a DBS account written without its 3-digit branch code in front.');
+    const verdict = cands.length === 1 ? cands[0] : cands.length ? `${cands.length} banks use ${d.length}-digit account numbers` : `No Singapore bank is known to use ${d.length}-digit numbers`;
+    out(card({
+      title: 'Bank account number', verdict, level: cands.length ? 'good' : 'warn', rows: rows.concat([['Possible banks', cands.join(' · ') || 'None known']]), items,
+      note: 'Worked out from the number’s length only, on this device. Several banks share 10-digit numbers, so confirm with the bank (for example, by a production order). Digital banks (GXS, Trust, MariBank) are not covered yet. Account holder names are never public.',
+    }));
+  }
+
   /* ---------------------------------------------------------------- UEN / ACRA */
   const ACRA_SETS = [['d_3f960c10fed6145404ca7b821f263b87', 'ACRA'], ['d_b1d2b840ab9e993570c037b706b39bb8', 'Other agencies']];
   const UEN_TYPES = {
@@ -812,6 +888,7 @@
     const s = q.trim();
     if (cryptoKind(s)) return 'crypto';
     if (/^[STFGM]\d{7}[A-Z]$/i.test(s.replace(/\s+/g, ''))) return 'nric';
+    if (/^\d{6}-\d{2}-\d{4}$/.test(s) && myKad(s).dateOk && myKad(s).place) return 'mykad';
     const dg = s.replace(/[\s\-/]/g, '');
     if (/^\d{15}$/.test(dg) && luhnDigit(dg.slice(0, 14)) === dg[14] && !/^\+/.test(s)) return 'imei';
     { const pc = plateCheck(s); if (pc && pc.ok && /^[A-Z]{1,3}\s?\d{1,4}\s?[A-Z]$/i.test(s)) return 'vehicle'; }
@@ -831,7 +908,7 @@
     $('osintForm').hidden = t === 'image';
     $('osintImage').hidden = t !== 'image';
     $('osintInput').placeholder = def[2];
-    $('osintInput').inputMode = t === 'phone' || t === 'imei' ? 'tel' : t === 'email' ? 'email' : t === 'link' ? 'url' : 'text';
+    $('osintInput').inputMode = t === 'phone' || t === 'imei' || t === 'bank' || t === 'mykad' ? 'tel' : t === 'email' ? 'email' : t === 'link' ? 'url' : 'text';
     if (!keepOut) { out(''); status(''); }
     if (location.hash !== `#osint/${t}`) history.replaceState(null, '', `#osint/${t}`);
   }
@@ -841,7 +918,8 @@
     const d = detect(q);
     // Obvious mismatch (e.g. an email typed on the Phone tab): switch to the right tab.
     const keep = (tab === 'username' && d === 'domain') || (tab === 'uen' && d === 'phone') || (tab === 'domain' && d === 'link') || (tab === 'link' && d === 'domain')
-      || (tab === 'vehicle' && d !== 'link') || (tab === 'imei' && d === 'phone') || (tab === 'phone' && d === 'imei');
+      || (tab === 'vehicle' && d !== 'link') || (tab === 'imei' && d === 'phone') || (tab === 'phone' && d === 'imei')
+      || ((tab === 'bank' || tab === 'mykad') && ['phone', 'imei', 'mykad'].includes(d));
     if (d && d !== tab && !keep) setTab(d, true);
     $('osintGo').disabled = true;
     try {
@@ -856,6 +934,8 @@
       else if (tab === 'vehicle') runVehicle(q);
       else if (tab === 'imei') runImei(q);
       else if (tab === 'nric') runNric(q);
+      else if (tab === 'mykad') runMyKad(q);
+      else if (tab === 'bank') runBank(q);
     } catch (err) {
       console.error(err); status('Something went wrong with this check. Try again.');
     } finally { $('osintGo').disabled = false; }
@@ -880,5 +960,5 @@
   };
 
   // Exposed for automated tests only.
-  window.__osint = { parsePhone, readExif, uenKind, detect, specialRange, inRanges, nricCheck, plateCheck, luhnDigit, cryptoKind };
+  window.__osint = { parsePhone, readExif, uenKind, detect, specialRange, inRanges, nricCheck, plateCheck, luhnDigit, cryptoKind, myKad };
 })();

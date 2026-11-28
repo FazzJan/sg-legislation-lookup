@@ -18,6 +18,7 @@ Runs entirely in the browser; there is no server.
 - **Link · URL:** phishing signs checked on the device (brand names on unofficial sites, look-alike characters, short links, risky endings, @ tricks), domain age from RDAP, then urlscan.io, VirusTotal, Google Safe Browsing and archive buttons to save evidence.
 - **Crypto wallet:** detects Bitcoin, Ethereum/EVM and TRON addresses; live balances from mempool.space, the publicnode Ethereum RPC (ETH and USDT) and TronGrid (TRX and USDT); explorer and Chainabuse links.
 - **Vehicle plate, IMEI, NRIC · FIN:** check letters/digits worked out on the device (plate mod-19 checksum, IMEI Luhn, NRIC/FIN mod-11). Nothing is sent. Wrong plate letters list valid plates one misread away. No public service returns an owner or person for these.
+- **Malaysian IC, bank account:** MyKad numbers decoded on the device (date of birth, place of birth, sex). Singapore bank account numbers matched to banks by length (ABS FAST fact sheet), with a card-number warning.
 - **Username:** link-outs only. Sites block other pages from checking profiles, so bulk checks go through WhatsMyName and similar free sites.
 
 Static site with no build step and no runtime dependencies. Open `index.html` through any static server (`python3 -m http.server`).

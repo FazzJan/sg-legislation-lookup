@@ -50,7 +50,7 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
-- **28 Nov 2026 (2)**: OSINT tab gains Link · URL, Crypto wallet, Vehicle plate, IMEI and NRIC · FIN checks (see the main README).
+- **28 Nov 2026 (2)**: OSINT tab gains Link · URL, Crypto wallet, Vehicle plate, IMEI, NRIC · FIN, Malaysian IC and bank account checks (see the main README).
 
 - **28 Nov 2026**: OneMap's address search now needs a login (returns 401), so the NPC finder looks addresses up on the device in `geo/postal.json` (123,060 postal codes with addresses, from community copies of OneMap data dated 22 Jun 2023, gaps filled from Jun 2020). Postal codes and street addresses (with common short forms such as AMK, Ave, St, Blk) work offline. Buildings newer than the list are not found; the app links to Google Maps so coordinates can be entered. Also: Google Lens rejects photo uploads from other sites (403), so the Lens button now uses the share menu on phones and copy-and-paste on computers; proxycheck.io no longer answers browser pages, so it is a link-out in the IP check; crt.sh is given 30 s.
 
