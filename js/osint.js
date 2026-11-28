@@ -20,6 +20,11 @@
     ['username', 'Username', 'Username or handle, without spaces'],
     ['image', 'Image', ''],
     ['uen', 'UEN · ACRA', 'UEN or business name'],
+    ['link', 'Link · URL', 'Suspicious link, e.g. https://dbs-sg.help/login'],
+    ['crypto', 'Crypto wallet', 'Bitcoin, Ethereum or TRON (USDT) address'],
+    ['vehicle', 'Vehicle plate', 'Plate number, e.g. SBA 1234 Z'],
+    ['imei', 'IMEI', '15-digit IMEI (dial *#06# on the phone)'],
+    ['nric', 'NRIC · FIN', 'NRIC or FIN, e.g. S1234567D'],
   ];
   let tab = 'phone';
   let bound = false;
@@ -516,6 +521,239 @@
     status(copied ? 'Photo copied. On the Google Lens page, press Ctrl+V (Cmd+V on Mac) to search with it.' : 'Google Lens is open. Drag the photo onto it or choose “upload a file”.');
   }
 
+  /* ---------------------------------------------------------------- NRIC / FIN (offline) */
+  const NRIC_TABLE = { S: ['JZIHGFEDCBA', 0], T: ['JZIHGFEDCBA', 4], F: ['XWUTRQPNMLK', 0], G: ['XWUTRQPNMLK', 4], M: ['XWUTRQPNJLK', 3] };
+  function nricCheck(id) {
+    const m = String(id).toUpperCase().replace(/\s+/g, '').match(/^([STFGM])(\d{7})([A-Z])?$/);
+    if (!m) return null;
+    const [, p, d, given] = m;
+    const sum = [2, 7, 6, 5, 4, 3, 2].reduce((s, w, i) => s + w * +d[i], 0);
+    const [alpha, off] = NRIC_TABLE[p];
+    const want = alpha[(sum + off) % 11];
+    return { p, d, given: given || '', want, ok: given ? given === want : null };
+  }
+  function runNric(q) {
+    const r = nricCheck(q);
+    if (!r) return out(card({ title: 'NRIC · FIN', verdict: 'Not an NRIC or FIN', level: 'warn', note: 'Format: one letter (S, T, F, G or M), seven digits, one check letter, e.g. S1234567D.' }));
+    const full = `${r.p}${r.d}${r.given || r.want}`;
+    const kind = {
+      S: 'Singapore citizen or PR, registered before 2000',
+      T: 'Singapore citizen or PR, registered from 2000',
+      F: 'Foreigner (FIN), issued before 2000',
+      G: 'Foreigner (FIN), issued 2000 to 2021',
+      M: 'Foreigner (FIN), issued from 2022',
+    }[r.p];
+    const yy = +r.d.slice(0, 2);
+    let year = '';
+    if (r.p === 'T') year = `20${r.d.slice(0, 2)}`;
+    else if (r.p === 'S' && yy >= 68) year = `19${r.d.slice(0, 2)}`;
+    const verdict = r.ok === null ? `Check letter should be ${r.want}` : r.ok ? 'Valid check letter' : `Check letter is wrong: should be ${r.want}, not ${r.given}`;
+    const rows = [['Number', full], ['Type', kind]];
+    if (year) rows.push(['Birth year (likely)', `${year}. For citizens born in Singapore, the first two digits are the birth year. For people who became PR or citizens later, they are usually the year of registration.`]);
+    if (r.p === 'S' && yy < 68) rows.push(['Birth year', 'Not encoded: numbers starting 00–67 were issued in the first registration (1960s) or to later PRs.']);
+    out(card({
+      title: 'NRIC · FIN', verdict, level: r.ok === false ? 'bad' : 'good', rows,
+      note: 'Checked on this device; nothing is sent. A valid check letter only means the number is well-formed, not that it belongs to anyone. There is no public lookup that returns a name or address for an NRIC; use official police systems for that. The M-series check uses the publicly reverse-engineered method.',
+    }));
+  }
+
+  /* ---------------------------------------------------------------- IMEI (offline) */
+  function luhnDigit(s) {
+    let sum = 0;
+    for (let i = 0; i < s.length; i++) {
+      let n = +s[s.length - 1 - i];
+      if (i % 2 === 0) { n *= 2; if (n > 9) n -= 9; }
+      sum += n;
+    }
+    return String((10 - (sum % 10)) % 10);
+  }
+  function runImei(q) {
+    const d = q.replace(/[\s\-/.]/g, '');
+    if (!/^\d{14,16}$/.test(d)) return out(card({ title: 'IMEI', verdict: 'Not an IMEI', level: 'warn', note: 'An IMEI has 15 digits (14 without the check digit, 16 for IMEISV). Dial *#06# on the phone, or check the box or SIM tray.' }));
+    const body = d.slice(0, 14);
+    const want = luhnDigit(body);
+    let verdict, level;
+    if (d.length === 14) { verdict = `Check digit should be ${want}: full IMEI ${body}${want}`; level = 'good'; }
+    else if (d.length === 16) { verdict = 'IMEISV (software version form): no check digit to verify'; level = 'good'; }
+    else if (d[14] === want) { verdict = 'Valid IMEI check digit'; level = 'good'; }
+    else { verdict = `Check digit is wrong: should be ${want}, not ${d[14]}. Likely a typo.`; level = 'bad'; }
+    const imei = `${body}${d.length === 16 ? want : d.length === 15 ? d[14] : want}`;
+    out(card({
+      title: 'IMEI', verdict, level,
+      rows: [['IMEI', imei], ['TAC (model code)', `${d.slice(0, 8)}: the first 8 digits identify the make and model`], ['Serial', d.slice(8, 14)]],
+      links: [['Model (imei.info)', `https://www.imei.info/?imei=${enc(imei)}`], ['TAC lookup (Google)', `https://www.google.com/search?q=${enc(`TAC ${d.slice(0, 8)}`)}`]],
+      note: 'Checked on this device. A valid check digit only means the number is well-formed. Dual-SIM phones have two IMEIs. Blacklist status is held by telcos, not public sites.',
+    }));
+  }
+
+  /* ---------------------------------------------------------------- vehicle plate (offline) */
+  const PLATE_LETTERS = 'AZYXUTSRPMLKJHGEDCB';
+  function plateCheck(q) {
+    const m = String(q).toUpperCase().replace(/[\s\-]/g, '').match(/^([A-Z]{1,3})(\d{1,4})([A-Z])?$/);
+    if (!m) return null;
+    const [, pre, num, given] = m;
+    const two = pre.length === 3 ? pre.slice(1) : pre.length === 2 ? pre : ` ${pre}`;
+    const v = [...two].map((c) => (c === ' ' ? 0 : c.charCodeAt(0) - 64)).concat([...num.padStart(4, '0')].map(Number));
+    const sum = v.reduce((s, x, i) => s + x * [9, 4, 5, 4, 3, 2][i], 0);
+    const want = PLATE_LETTERS[sum % 19];
+    return { pre, num, given: given || '', want, ok: given ? given === want : null };
+  }
+  const PLATE_CLASS = [
+    [/^SH/, 'Taxi (SH series)'], [/^(SBS|SMB|TIB)/, 'Public bus (SBS Transit / SMRT / Tower Transit)'], [/^PH/, 'Private hire car (PH)'], [/^S/, 'Private car (S series)'], [/^E/, 'Private car (early E series)'],
+    [/^F/, 'Motorcycle (F series)'], [/^G/, 'Goods vehicle (G series)'], [/^Y/, 'Heavy goods vehicle / bus (Y series)'], [/^P[A-Z]/, 'Bus or private hire (P series)'],
+    [/^Q/, 'Company-registered vehicle (Q series)'], [/^W/, 'Engineering plant / special vehicle (W series)'], [/^CB/, 'Company bus (CB)'], [/^TR/, 'Trailer (TR)'], [/^RU/, 'Recovery vehicle (RU)'],
+  ];
+  function runVehicle(q) {
+    const r = plateCheck(q);
+    if (!r) return out(card({ title: 'Vehicle plate', verdict: 'Not a Singapore plate format', level: 'warn', note: 'Format: 1–3 letters, 1–4 digits, one check letter, e.g. SBA 1234 Z. Malaysian plates have no check letter.' }));
+    const full = `${r.pre} ${r.num} ${r.given || r.want}`;
+    const cls = (PLATE_CLASS.find(([re]) => re.test(r.pre)) || [0, 'Not sure: special or older series'])[1];
+    const verdict = r.ok === null ? `Check letter should be ${r.want}: ${full}` : r.ok ? 'Valid check letter' : `Check letter is wrong: should be ${r.want}, not ${r.given}. A misread plate, or a fake one.`;
+    const plain = `${r.pre}${r.num}${r.given || r.want}`;
+    const alts = plateCandidates(q);
+    out(card({
+      title: 'Vehicle plate', verdict, level: r.ok === false ? 'bad' : 'good',
+      rows: [['Plate', full], ['Series', cls]].concat(alts.length ? [['Valid plates one misread away', alts.join(' · ')]] : []),
+      html: `<div class="osint-links"><button type="button" class="btn filled small-btn" data-copy="${esc(plain)}">Copy ${esc(plain)}</button></div>`,
+      links: [['Road tax expiry (LTA)', 'https://onemotoring.lta.gov.sg/content/onemotoring/home/digitalservices/Enquire_Road_Tax_Expiry_Date.html'],
+        ['Google', `https://www.google.com/search?q=${enc(`"${plain}"`)}`], ['Carousell / sgCarMart', `https://www.google.com/search?q=${enc(`${plain} sgcarmart OR carousell`)}`]],
+      note: 'Checked on this device. A wrong check letter usually means a misread digit or letter: try likely swaps (8/B, 0/D, 1/I). LTA does not accept the plate in the address, so copy it and paste it on the LTA page. Owner details are not public.',
+    }));
+  }
+  function plateCandidates(q) {
+    // For a plate with a wrong check letter, list common misreads that give a valid plate.
+    const r = plateCheck(q); if (!r || r.ok !== false) return [];
+    const swaps = { 0: 'D8', 8: 'B0', 1: '7', 7: '1', 5: '6S', 6: '58', 3: '8', B: '8', D: '0', S: '5' };
+    const s = `${r.pre}${r.num}`; const res = new Set();
+    for (let i = 0; i < s.length; i++) for (const c of (swaps[s[i]] || '')) {
+      const t = s.slice(0, i) + c + s.slice(i + 1);
+      const p = plateCheck(`${t}${r.given}`); if (p && p.ok) res.add(`${p.pre} ${p.num} ${r.given}`);
+    }
+    return [...res].slice(0, 8);
+  }
+
+  /* ---------------------------------------------------------------- crypto wallet */
+  function cryptoKind(s) {
+    if (/^(bc1[ac-hj-np-z02-9]{11,71}|[13][a-km-zA-HJ-NP-Z1-9]{25,34})$/.test(s)) return 'btc';
+    if (/^0x[0-9a-fA-F]{40}$/.test(s)) return 'eth';
+    if (/^T[1-9A-HJ-NP-Za-km-z]{33}$/.test(s)) return 'tron';
+    return null;
+  }
+  const USDT = { tron: 'TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t', eth: '0xdAC17F958D2ee523a2206206994597C13D831ec7' };
+  const fmt = (n, dp = 4) => Number(n).toLocaleString('en-SG', { maximumFractionDigits: dp });
+  async function ethRpc(method, params) {
+    const j = await getJSON('https://ethereum-rpc.publicnode.com', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) }, 10000);
+    return j && j.result;
+  }
+  async function runCrypto(q) {
+    const a = q.trim();
+    const k = cryptoKind(a);
+    if (!k) return out(card({ title: 'Crypto wallet', verdict: 'Not a recognised wallet address', level: 'warn', note: 'Supported: Bitcoin (starts with 1, 3 or bc1), Ethereum and other EVM chains (0x + 40 characters), TRON (starts with T, 34 characters). USDT in scams is usually on TRON.' }));
+    status('Checking the blockchain…');
+    const rows = [['Address', a]];
+    let links = [];
+    let chainNote = '';
+    if (k === 'btc') {
+      const j = await getJSON(`https://mempool.space/api/address/${a}`, {}, 12000);
+      rows.push(['Chain', 'Bitcoin']);
+      if (j) {
+        const c = j.chain_stats, m = j.mempool_stats;
+        rows.push(['Balance', `${fmt((c.funded_txo_sum - c.spent_txo_sum) / 1e8, 8)} BTC`], ['Total received', `${fmt(c.funded_txo_sum / 1e8, 8)} BTC`], ['Transactions', `${c.tx_count}${m.tx_count ? ` (+${m.tx_count} pending)` : ''}`]);
+      } else rows.push(['Balance', 'Could not check']);
+      links = [['mempool.space', `https://mempool.space/address/${a}`], ['Blockchair', `https://blockchair.com/bitcoin/address/${a}`]];
+    } else if (k === 'eth') {
+      const pad = a.slice(2).toLowerCase().padStart(64, '0');
+      const [bal, n, usdt] = await Promise.all([ethRpc('eth_getBalance', [a, 'latest']), ethRpc('eth_getTransactionCount', [a, 'latest']),
+        ethRpc('eth_call', [{ to: USDT.eth, data: `0x70a08231${pad}` }, 'latest'])]);
+      rows.push(['Chain', 'Ethereum (the same address can also exist on BNB Chain, Polygon, Arbitrum and others)'],
+        ['ETH balance', bal ? `${fmt(Number(BigInt(bal)) / 1e18, 6)} ETH` : 'Could not check'],
+        ['USDT (ERC-20)', usdt ? `${fmt(Number(BigInt(usdt)) / 1e6, 2)} USDT` : 'Could not check'],
+        ['Transactions sent', n ? String(parseInt(n, 16)) : 'Could not check']);
+      links = [['Etherscan', `https://etherscan.io/address/${a}`], ['BscScan (BNB Chain)', `https://bscscan.com/address/${a}`], ['Polygonscan', `https://polygonscan.com/address/${a}`], ['Blockscout', `https://eth.blockscout.com/address/${a}`]];
+      chainNote = ' "Transactions sent" counts only outgoing transfers; incoming ones are on Etherscan.';
+    } else {
+      const j = await getJSON(`https://api.trongrid.io/v1/accounts/${a}`, {}, 12000);
+      rows.push(['Chain', 'TRON']);
+      const acc = j && j.data && j.data[0];
+      if (j && !acc) rows.push(['Status', 'Not activated: this address has never received anything']);
+      else if (acc) {
+        const t = (acc.trc20 || []).find((o) => o[USDT.tron]);
+        rows.push(['USDT (TRC-20)', `${fmt((t ? +t[USDT.tron] : 0) / 1e6, 2)} USDT`], ['TRX balance', `${fmt((acc.balance || 0) / 1e6, 2)} TRX`],
+          ['First active', acc.create_time ? new Date(acc.create_time).toLocaleDateString('en-SG', { day: 'numeric', month: 'short', year: 'numeric' }) : '']);
+      } else rows.push(['Balance', 'Could not check']);
+      links = [['Tronscan', `https://tronscan.org/#/address/${a}`], ['Tronscan USDT transfers', `https://tronscan.org/#/address/${a}/transfers`]];
+    }
+    status('');
+    links.push(['Scam reports (Chainabuse)', `https://www.chainabuse.com/address/${a}`], ['Google', `https://www.google.com/search?q=${enc(`"${a}"`)}`]);
+    out(card({
+      title: 'Crypto wallet', verdict: { btc: 'Bitcoin address', eth: 'Ethereum / EVM address', tron: 'TRON address (USDT TRC-20 is common in scams)' }[k], level: 'good', rows, links,
+      note: `Balances are live from public blockchain services; only the address is sent.${chainNote} To trace funds, open the explorer and follow the outgoing transfers. Deposits into an exchange (Binance, OKX, Coinhako and others) can be traced to an account holder by request to that exchange.`,
+    }));
+  }
+
+  /* ---------------------------------------------------------------- suspicious link */
+  const SHORTENERS = /^(bit\.ly|tinyurl\.com|t\.ly|t\.co|is\.gd|cutt\.ly|rebrand\.ly|ow\.ly|s\.id|shorturl\.at|rb\.gy|tiny\.cc|bit\.do|lnkd\.in|wa\.link|linktr\.ee|qrco\.de|goo\.su|v\.gd|u\.to)$/;
+  const BRANDS = [
+    ['singpass', /(^|\.)singpass\.gov\.sg$/], ['gov', /\.gov\.sg$/], ['dbs', /(^|\.)(dbs\.com(\.sg)?|posb\.com\.sg)$/], ['posb', /(^|\.)(dbs\.com(\.sg)?|posb\.com\.sg)$/],
+    ['ocbc', /(^|\.)ocbc\.com(\.sg)?$/], ['uob', /(^|\.)uob\.com\.sg$/], ['cpf', /(^|\.)cpf\.gov\.sg$/], ['iras', /(^|\.)iras\.gov\.sg$/],
+    ['ica', /(^|\.)ica\.gov\.sg$/], ['police', /(^|\.)police\.gov\.sg$/], ['onemotoring', /(^|\.)lta\.gov\.sg$/], ['lta', /(^|\.)lta\.gov\.sg$/],
+    ['singpost', /(^|\.)singpost\.com$/], ['shopee', /(^|\.)shopee\.sg$/], ['lazada', /(^|\.)lazada\.sg$/], ['carousell', /(^|\.)carousell\.(sg|com)$/],
+    ['paynow', /\.gov\.sg$|dbs|ocbc|uob/], ['paypal', /(^|\.)paypal\.com$/], ['apple', /(^|\.)apple\.com$/], ['microsoft', /(^|\.)(microsoft|live|office)\.com$/],
+    ['grab', /(^|\.)grab\.com$/], ['ezlink', /(^|\.)ezlink\.com\.sg$/], ['simplygo', /(^|\.)simplygo\.com\.sg$/], ['ntuc', /(^|\.)fairprice\.com\.sg$/],
+  ];
+  const RISKY_TLD = /\.(top|xyz|icu|click|link|cyou|buzz|sbs|cfd|shop|online|site|live|rest|monster|bond|vip|help|support|info|cc|ws|pw|tk|ml|ga|cf|gq|work|fit|asia|lat|today)$/;
+  async function runLink(q) {
+    let raw = q.trim();
+    if (!/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)) raw = `http://${raw}`;
+    let u;
+    try { u = new URL(raw); } catch (_) { return out(card({ title: 'Link check', verdict: 'Not a web address', level: 'warn', note: 'Paste the full link, e.g. https://example.com/login.' })); }
+    const host = u.hostname.toLowerCase().replace(/^www\./, '');
+    const flags = [];
+    if (u.username || u.password || /@/.test(q.split('?')[0].replace(/^[a-z]+:\/\//i, '').split('/')[0])) flags.push(['bad', 'Has an @ before the site name: the real site is what comes after the @.']);
+    if (isIPv4(host) || /^\[.*\]$/.test(host)) flags.push(['bad', 'Uses a bare IP address instead of a site name.']);
+    if (/(^|\.)xn--/.test(host)) flags.push(['bad', 'Uses look-alike characters (punycode): the name may imitate a real site.']);
+    if (SHORTENERS.test(host)) flags.push(['warn', 'Short link: it hides the real destination. urlscan.io shows where it goes.']);
+    if (RISKY_TLD.test(host)) flags.push(['warn', `Ends in .${host.split('.').pop()}, a cheap domain ending often used for scam sites.`]);
+    if (host.split('.').length > 4) flags.push(['warn', 'Many dots in the site name, a common trick to hide the real domain.']);
+    if (u.protocol === 'http:' && /^http:/i.test(q.trim())) flags.push(['warn', 'Not encrypted (http, not https).']);
+    const text = `${host}${u.pathname}`.toLowerCase();
+    BRANDS.forEach(([b, real]) => { if (text.includes(b) && !real.test(host) && !flags.some((f) => f[1].includes(`"${b}"`))) flags.push(['bad', `Mentions "${b}" but is not that organisation's official site.`]); });
+    if (/login|verify|update|secure|account|otp|refund|claim|reward|parcel|delivery|unlock|suspend/i.test(text)) flags.push(['warn', 'Wording common in phishing (login, verify, refund, parcel and similar).']);
+    status('Checking the domain…');
+    const reg = host.includes('.') && !isIPv4(host) ? host.split('.').slice(-(/\.(com|gov|edu|org|net)\.[a-z]{2}$/.test(host) ? 3 : 2)).join('.') : null;
+    const rdap = reg ? await getJSON(`https://rdap.org/domain/${reg}`, {}, 9000) : null;
+    status('');
+    let regDate = '';
+    if (rdap) {
+      const ev = (rdap.events || []).find((e) => e.eventAction === 'registration');
+      if (ev && ev.eventDate) {
+        const days = Math.floor((Date.now() - new Date(ev.eventDate)) / 864e5);
+        regDate = `${ev.eventDate.slice(0, 10)} (${days < 60 ? `${days} days ago` : days < 730 ? `${Math.round(days / 30)} months ago` : `${Math.round(days / 365)} years ago`})`;
+        if (days < 90) flags.push(['bad', `Domain registered only ${days} days ago. Most scam sites are under 3 months old.`]);
+      }
+    }
+    const bad = flags.filter((f) => f[0] === 'bad').length;
+    const level = bad ? 'bad' : flags.length ? 'warn' : 'good';
+    const verdict = bad ? 'High risk: strong signs of a scam or phishing link' : flags.length ? 'Caution: some warning signs' : 'No obvious warning signs (not proof it is safe)';
+    const e = enc(u.href);
+    out(card({
+      title: 'Link check', verdict, level,
+      rows: [['Link', u.href], ['Site', host], ['Registered domain', reg || ''], ['Domain registered', regDate || (reg ? 'Not shown by the registry' : '')]],
+      items: flags.map((f) => `${f[0] === 'bad' ? '⚠️' : '•'} ${f[1]}`),
+    }) + card({
+      title: 'Check it safely',
+      links: [['urlscan.io (screenshot, redirects)', `https://urlscan.io/search/#${enc(host)}`], ['Scan a new copy (urlscan.io)', 'https://urlscan.io/'],
+        ['VirusTotal', `https://www.virustotal.com/gui/search/${enc(e)}`], ['Google Safe Browsing', `https://transparencyreport.google.com/safe-browsing/search?url=${e}`],
+        ['ScamShield', 'https://www.scamshield.gov.sg/']],
+      html: `<div class="osint-links"><button type="button" class="btn tinted small-btn" data-osint-go="domain" data-q="${esc(host)}">Domain details for ${esc(host)}</button></div>`,
+      note: 'Do not open a suspected link directly on your own phone. These services visit it for you and show a screenshot and where it redirects.',
+    }) + card({
+      title: 'Save as evidence',
+      links: [['Save to archive.today', `https://archive.ph/?run=1&url=${e}`], ['Save to Wayback Machine', `https://web.archive.org/save/${u.href}`], ['Past copies (Wayback)', `https://web.archive.org/web/*/${u.href}`]],
+      note: 'Archiving makes a time-stamped copy that stays available after the scam site is taken down. Also screenshot the page with the address bar visible.',
+    }));
+  }
+
   /* ---------------------------------------------------------------- UEN / ACRA */
   const ACRA_SETS = [['d_3f960c10fed6145404ca7b821f263b87', 'ACRA'], ['d_b1d2b840ab9e993570c037b706b39bb8', 'Other agencies']];
   const UEN_TYPES = {
@@ -572,7 +810,13 @@
   /* ---------------------------------------------------------------- tabs and wiring */
   function detect(q) {
     const s = q.trim();
+    if (cryptoKind(s)) return 'crypto';
+    if (/^[STFGM]\d{7}[A-Z]$/i.test(s.replace(/\s+/g, ''))) return 'nric';
+    const dg = s.replace(/[\s\-/]/g, '');
+    if (/^\d{15}$/.test(dg) && luhnDigit(dg.slice(0, 14)) === dg[14] && !/^\+/.test(s)) return 'imei';
+    { const pc = plateCheck(s); if (pc && pc.ok && /^[A-Z]{1,3}\s?\d{1,4}\s?[A-Z]$/i.test(s)) return 'vehicle'; }
     if (/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(s)) return 'email';
+    if (/^https?:\/\/|^[a-z0-9.-]+\.[a-z]{2,}\/\S/i.test(s)) return 'link';
     if (isIPv4(s) || isIPv6(s) || /\.onion\/?$/i.test(s)) return 'ip';
     if (uenKind(s.toUpperCase().replace(/\s+/g, ''))) return 'uen';
     const digits = s.replace(/[\s\-().]/g, '');
@@ -587,7 +831,7 @@
     $('osintForm').hidden = t === 'image';
     $('osintImage').hidden = t !== 'image';
     $('osintInput').placeholder = def[2];
-    $('osintInput').inputMode = t === 'phone' ? 'tel' : t === 'email' ? 'email' : 'text';
+    $('osintInput').inputMode = t === 'phone' || t === 'imei' ? 'tel' : t === 'email' ? 'email' : t === 'link' ? 'url' : 'text';
     if (!keepOut) { out(''); status(''); }
     if (location.hash !== `#osint/${t}`) history.replaceState(null, '', `#osint/${t}`);
   }
@@ -596,7 +840,9 @@
     if (!q) return;
     const d = detect(q);
     // Obvious mismatch (e.g. an email typed on the Phone tab): switch to the right tab.
-    if (d && d !== tab && !(tab === 'username' && d === 'domain') && !(tab === 'uen' && d === 'phone')) setTab(d, true);
+    const keep = (tab === 'username' && d === 'domain') || (tab === 'uen' && d === 'phone') || (tab === 'domain' && d === 'link') || (tab === 'link' && d === 'domain')
+      || (tab === 'vehicle' && d !== 'link') || (tab === 'imei' && d === 'phone') || (tab === 'phone' && d === 'imei');
+    if (d && d !== tab && !keep) setTab(d, true);
     $('osintGo').disabled = true;
     try {
       if (tab === 'phone') runPhone(q);
@@ -605,6 +851,11 @@
       else if (tab === 'email') await runEmail(q);
       else if (tab === 'username') runUsername(q);
       else if (tab === 'uen') await runUEN(q);
+      else if (tab === 'link') await runLink(q);
+      else if (tab === 'crypto') await runCrypto(q);
+      else if (tab === 'vehicle') runVehicle(q);
+      else if (tab === 'imei') runImei(q);
+      else if (tab === 'nric') runNric(q);
     } catch (err) {
       console.error(err); status('Something went wrong with this check. Try again.');
     } finally { $('osintGo').disabled = false; }
@@ -617,6 +868,8 @@
       $('osintTabs').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (b) { setTab(b.dataset.t); if (b.dataset.t !== 'image') $('osintInput').focus(); } });
       $('osintForm').addEventListener('submit', (e) => { e.preventDefault(); run(); });
       $('osintOut').addEventListener('click', (e) => {
+        const cp = e.target.closest('[data-copy]');
+        if (cp) { navigator.clipboard.writeText(cp.dataset.copy).then(() => { cp.textContent = 'Copied'; }, () => {}); return; }
         const b = e.target.closest('[data-osint-go]');
         if (b) { setTab(b.dataset.osintGo); $('osintInput').value = b.dataset.q; run(); }
       });
@@ -627,5 +880,5 @@
   };
 
   // Exposed for automated tests only.
-  window.__osint = { parsePhone, readExif, uenKind, detect, specialRange, inRanges };
+  window.__osint = { parsePhone, readExif, uenKind, detect, specialRange, inRanges, nricCheck, plateCheck, luhnDigit, cryptoKind };
 })();
