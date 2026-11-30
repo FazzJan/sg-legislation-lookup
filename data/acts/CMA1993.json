@@ -1,13 +1,14 @@
 [
  {
-  "section": "3",
+  "section": "3(1)",
   "offence": "Unauthorised access to computer material",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
-  "bail": "yes",
-  "bailText": "Bailable for basic first offence (max 2 years); not bailable if damage caused (max 7 years) — CPC default for other laws",
-  "punishment": "1st: fine not exceeding $5,000 or imprisonment not exceeding 2 years or both; subsequent: fine not exceeding $10,000 or 3 years or both; if damage caused: fine not exceeding $50,000 or 7 years or both"
+  "bail": "depends",
+  "bailText": "Depends (CPC default for other laws): first offence max 2 years → bailable; second or subsequent conviction max 3 years, damage caused (s.3(2)) max 7 years, or protected computer (s.11) max 20 years → not bailable",
+  "punishment": "s.3(1)(a): fine up to $5,000 or imprisonment up to 2 years or both; s.3(1)(b) second or subsequent conviction: fine up to $10,000 or up to 3 years or both; s.3(2) if damage caused: fine up to $50,000 or up to 7 years or both. Protected computer (s.11(1)): in lieu, fine up to $100,000 or up to 20 years or both.",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
   "section": "4",
@@ -17,7 +18,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 10 years — CPC default for other laws)",
-  "punishment": "Fine not exceeding $50,000 or imprisonment not exceeding 10 years or both"
+  "punishment": "s.4(3): fine up to $50,000 or imprisonment up to 10 years or both. Applies to intent to commit an offence involving property, fraud, dishonesty or bodily harm punishable with imprisonment of not less than 2 years (s.4(2)).",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
   "section": "5",
@@ -26,77 +28,96 @@
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (max 3 years / 5 years subsequent / 7 years if damage — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or 5 years or both; if damage caused: fine not exceeding $50,000 or 7 years or both"
+  "bailText": "Not bailable (CPC default for other laws: max 3 years or more; 5 years repeat, 7 years if damage, 20 years if protected computer)",
+  "punishment": "s.5(1)(a): fine up to $10,000 or imprisonment up to 3 years or both; s.5(1)(b) second or subsequent conviction: fine up to $20,000 or up to 5 years or both; s.5(2) if damage caused: fine up to $50,000 or up to 7 years or both. Protected computer (s.11(1)): in lieu, fine up to $100,000 or up to 20 years or both.",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
   "section": "6",
-  "offence": "Unauthorised use or interception of computer service",
+  "offence": "Knowingly (a) securing access without authority to a computer to obtain a computer service, (b) intercepting without authority any function of a computer by an electromagnetic, acoustic, mechanical or other device, or (c) using a computer or device to commit (a) or (b)",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (max 3 years / 5 years subsequent / 7 years if damage — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or 5 years or both; if damage caused: fine not exceeding $50,000 or 7 years or both"
+  "bailText": "Not bailable (CPC default for other laws: max 3 years or more; 5 years repeat, 7 years if damage, 20 years if protected computer)",
+  "punishment": "s.6(1)(d): fine up to $10,000 or imprisonment up to 3 years or both; s.6(1)(e) second or subsequent conviction: fine up to $20,000 or up to 5 years or both; s.6(2) if damage caused: fine up to $50,000 or up to 7 years or both. Protected computer (s.11(1)): in lieu, fine up to $100,000 or up to 20 years or both.",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
   "section": "7",
-  "offence": "Unauthorised obstruction of use of computer",
+  "offence": "Knowingly and without authority or lawful excuse (a) interfering with, interrupting or obstructing the lawful use of a computer, or (b) impeding or preventing access to, or impairing the usefulness or effectiveness of, any program or data stored in a computer",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (max 3 years / 5 years subsequent / 7 years if damage — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or 5 years or both; if damage caused: fine not exceeding $50,000 or 7 years or both"
+  "bailText": "Not bailable (CPC default for other laws: max 3 years or more; 5 years repeat, 7 years if damage, 20 years if protected computer)",
+  "punishment": "s.7(1)(c): fine up to $10,000 or imprisonment up to 3 years or both; s.7(1)(d) second or subsequent conviction: fine up to $20,000 or up to 5 years or both; s.7(2) if damage caused: fine up to $50,000 or up to 7 years or both. Protected computer (s.11(1)): in lieu, fine up to $100,000 or up to 20 years or both.",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
-  "section": "8",
-  "offence": "Unauthorised disclosure of access code",
+  "section": "8(1)",
+  "offence": "Knowingly and without authority disclosing any password, access code or other means of access to a program or data, for wrongful gain, for an unlawful purpose, or knowing it is likely to cause wrongful loss",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years first / 5 years subsequent — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both"
+  "punishment": "s.8(2)(a): fine up to $10,000 or imprisonment up to 3 years or both; s.8(2)(b) second or subsequent conviction: fine up to $20,000 or up to 5 years or both",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
-  "section": "8A",
+  "section": "8A(1)",
   "offence": "User of the national digital identity service discloses password/access code or other means of access knowing or having reasonable grounds to believe it is for committing or facilitating an offence",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years — CPC default for other laws)",
-  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both"
+  "punishment": "s.8A(1): fine up to $10,000 or imprisonment up to 3 years or both. s.8A(5) (Act 21 of 2025, wef 30/12/2025): an individual is also liable to caning of up to 12 strokes if he or she knew the purpose was a scam offence, or the means of access was proved to have been used for a scam offence and he or she cannot prove reasonable steps to prevent that.",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
-  "section": "8B",
+  "section": "8B(1)",
   "offence": "Obtaining or retaining, or supplying / offering to supply / transmitting / making available, any credential of another person in relation to the national digital identity service",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years first / 5 years subsequent — CPC default for other laws)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both"
+  "punishment": "s.8B(5)(a): fine up to $10,000 or imprisonment up to 3 years or both; s.8B(5)(b) second or subsequent conviction: fine up to $20,000 or up to 5 years or both. Individuals are also liable to caning of up to 12 strokes where a scam offence is involved: s.8B(5A) for obtaining/retaining, s.8B(5B) for supplying etc. (Act 21 of 2025, wef 30/12/2025).",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
-  "section": "9",
-  "offence": "Supplying, etc., personal information obtained in contravention of certain provisions",
+  "section": "9(1)",
+  "offence": "Knowing or having reason to believe that personal information about an individual was obtained in contravention of s.3, 4, 5 or 6, (a) obtaining or retaining it, or (b) supplying, offering to supply, transmitting or making it available (exceptions in s.9(2)–(3))",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years first / 5 years subsequent — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both"
+  "punishment": "s.9(5)(a): fine up to $10,000 or imprisonment up to 3 years or both; s.9(5)(b) second or subsequent conviction: fine up to $20,000 or up to 5 years or both",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  },
  {
-  "section": "10",
-  "offence": "Obtaining or supplying items for use in offences under ss.3-7",
+  "section": "10(1)",
+  "offence": "Obtaining or retaining, or making, supplying, offering to supply or making available, a device (including a program) or password / access code for use in committing an offence under s.3, 4, 5, 6 or 7",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if reasonably suspected of committing an offence under this Act (CMA s.19 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years first / 5 years subsequent — CPC default)",
-  "punishment": "1st: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; subsequent: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both"
+  "punishment": "s.10(3)(a): fine up to $10,000 or imprisonment up to 3 years or both; s.10(3)(b) second or subsequent conviction: fine up to $20,000 or up to 5 years or both",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
+ },
+ {
+  "section": "11(1)",
+  "offence": "Offence under s.3, 5, 6 or 7 in the course of which access to a protected computer is obtained (security, defence or international relations; confidential law-enforcement sources; communications, banking and finance, public utilities, public transport or public key infrastructure; public safety and emergency services: s.11(2))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant any person reasonably suspected of committing an offence under this Act (CMA s.19)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default for other laws: max 20 years)",
+  "punishment": "In lieu of the punishment in s.3, 5, 6 or 7: fine up to $100,000 or imprisonment up to 20 years or both. Knowledge that the computer is protected is presumed if an electronic or other warning of the enhanced penalty was exhibited (s.11(3)).",
+  "verified": "Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025"
  }
 ]
