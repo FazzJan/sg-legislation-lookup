@@ -6,8 +6,9 @@
   "arrestText": "May arrest without warrant if the person has committed or is reasonably suspected of an offence under this Act (MDA s.25 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (CPC default — max imprisonment 3 years or more; death / life possible at specified quantities — see Second Schedule)",
-  "punishment": "Second Schedule via s.33 — class and quantity dependent (can include death at specified quantities). Do not use a single headline figure. Open SSO Second Schedule / s.33B for courier exceptions."
+  "bailText": "Not bailable (CPC default: max imprisonment 3 years or more; death at specified quantities)",
+  "punishment": "Second Schedule (s.33). General (s.5(1)): Class A max 20 years and 15 strokes, min 5 years and 5 strokes; Class B max 20 years and 10 strokes, min 3 years and 3 strokes; Class C max 10 years and 5 strokes, min 2 years and 2 strokes. Specified quantities (e.g. opium, morphine, diamorphine, cocaine, cannabis, methamphetamine) carry higher bands up to death; check the Second Schedule row for the drug and quantity, and s.33B.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "6",
@@ -16,8 +17,9 @@
   "arrestText": "May arrest without warrant if the person has committed or is reasonably suspected of an offence under this Act (MDA s.25 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (CPC default — max imprisonment 3 years or more; death possible for specified drugs — see Second Schedule)",
-  "punishment": "Second Schedule via s.33 — class / specified-drug dependent. Confirm the live table on SSO."
+  "bailText": "Not bailable (CPC default: max imprisonment 3 years or more; death for specified drugs)",
+  "punishment": "Second Schedule (s.33). General (s.6(1)): Class A or B max 30 years or imprisonment for life and 15 strokes, min 10 years and 5 strokes; Class C max 20 years and 15 strokes, min 5 years and 5 strokes. Manufacture of morphine, diamorphine, cocaine or methamphetamine (or their salts/esters): death (Second Schedule s.6(2)–(5)); see s.33B.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "7",
@@ -27,7 +29,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — max imprisonment 3 years or more; death / life possible at specified quantities — see Second Schedule)",
-  "punishment": "Second Schedule via s.33 — class and quantity dependent (can include death at specified quantities). Also see s.33B courier exceptions."
+  "punishment": "Second Schedule (s.33). General (s.7(1)): Class A or B max 30 years or imprisonment for life and 15 strokes, min 5 years and 5 strokes; Class C max 20 years and 15 strokes, min 3 years and 5 strokes. Specified quantities carry higher bands up to death; check the Second Schedule row for the drug and quantity, and s.33B courier exceptions.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "8(a)",
@@ -36,8 +39,9 @@
   "arrestText": "May arrest without warrant if the person has committed or is reasonably suspected of an offence under this Act (MDA s.25 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (CPC default — general max 10 years; higher quantity bands in Second Schedule exceed 3 years)",
-  "punishment": "Second Schedule general band: maximum 10 years or $20,000 or both (subject to s.33(3B)). Higher min/max and caning apply at specified quantities of named drugs — confirm the live Second Schedule on SSO."
+  "bailText": "Not bailable (CPC default: general max 10 years)",
+  "punishment": "Second Schedule: general (any controlled drug not otherwise provided) max 10 years or $20,000 or both, subject to s.33(3B). Specified quantities of cannabis, cannabis mixture, cannabis resin, cocaine, diamorphine, methamphetamine, morphine and opium: max 20 years and 10 strokes (min 10 years and 5 strokes), or max 30 years and 15 strokes (min 20 years and 10 strokes) above the upper threshold. s.33(3B) repeat (previous conviction under s.8(a) or 11I(1)(a)): 2 to 10 years and liable to fine up to $20,000.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "8(b)",
@@ -47,7 +51,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — s.33(3A) max 10 years)",
-  "punishment": "s.33(3A) (offence on or after 1 Apr 2019): imprisonment not less than 1 year and not more than 10 years, and liable to a fine not exceeding $20,000, unless punished under s.33(4)/(4AA)/(4AB) or s.33A for that same offence. Second Schedule 8(b) row was deleted by Act 1 of 2019. Confirm s.33A long-term imprisonment bands on SSO."
+  "punishment": "s.33(3A) (offence on or after 1 Apr 2019): imprisonment not less than 1 year and not more than 10 years, and liable to a fine up to $20,000, unless punished under s.33(4), (4AA) or (4AB) or s.33A for the same offence. The Second Schedule 8(b) row was deleted by Act 1 of 2019.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "8A",
@@ -57,7 +62,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (same scale as s.8(b))",
-  "punishment": "Dealt with as if the s.8(b) offence were committed in Singapore — same s.33(3A) / s.33A scale."
+  "punishment": "Dealt with as if the s.8(b) offence were committed in Singapore — same s.33(3A) / s.33A scale.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "9",
@@ -67,7 +73,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — max 3 years is '3 years or upwards')",
-  "punishment": "Second Schedule: maximum 3 years or $10,000 or both"
+  "punishment": "Second Schedule: maximum 3 years or $10,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "10",
@@ -77,17 +84,30 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — max 20 years)",
-  "punishment": "Second Schedule: maximum 20 years or $40,000 or both; minimum 3 years or $5,000 or both"
+  "punishment": "Second Schedule: maximum 20 years or $40,000 or both; minimum 3 years or $5,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "10A(1)",
+  "offence": "Manufacturing, supplying, possessing, importing or exporting any controlled equipment, material or substance, knowing or having reason to believe it is to be used in or for the unlawful manufacture of a controlled drug (s.6)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 20 years)",
+  "punishment": "Second Schedule: max 20 years or $200,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "11",
-  "offence": "Owner, tenant, occupier or person in charge permits or suffers premises to be used for consumption contrary to s.8(b), or for unlawful trafficking or manufacture of a controlled drug",
+  "offence": "Owner, tenant, occupier or person in charge of any place or premises permitting or suffering it to be opened, kept or used for (a) consumption of a controlled drug contrary to s.8(b), or (b) unlawful trafficking in or manufacturing of a controlled drug",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if the person has committed or is reasonably suspected of an offence under this Act (MDA s.25 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
-  "bailText": "Not bailable (CPC default — max 10 years)",
-  "punishment": "Second Schedule: maximum 10 years or $40,000 or both; minimum 2 years or $4,000 or both"
+  "bailText": "Not bailable (CPC default: max 10 years; Class C max 5 years)",
+  "punishment": "Second Schedule: Class A or B max 10 years or $40,000 or both, min 2 years or $4,000 or both; Class C max 5 years or $10,000 or both, min 12 months or $2,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "11A",
@@ -97,7 +117,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — min 3 years / max 20 years)",
-  "punishment": "Imprisonment not less than 3 years and not more than 20 years, and liable to caning of not more than 10 strokes (s.11A(1))"
+  "punishment": "Imprisonment not less than 3 years and not more than 20 years, and liable to caning of not more than 10 strokes (s.11A(1))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
   "section": "11B",
@@ -107,16 +128,62 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — max 10 years)",
-  "punishment": "Imprisonment not exceeding 10 years (s.11B(3)). If previous conviction under s.11B(1)/(2) or s.11N(1)/(2): imprisonment not less than 2 years and not more than 10 years (s.11B(3A))"
+  "punishment": "Imprisonment not exceeding 10 years (s.11B(3)). If previous conviction under s.11B(1)/(2) or s.11N(1)/(2): imprisonment not less than 2 years and not more than 10 years (s.11B(3A))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
-  "section": "30",
-  "offence": "Obstructs an officer in the exercise of any power under this Act; fails to comply with a lawful requirement; without reasonable excuse fails to furnish information in possession that is required; or furnishes information known or believed to be false",
+  "section": "11E",
+  "offence": "Person aged 21 or above causing or procuring a young person or vulnerable person to commit an offence under s.5(1) (trafficking) or s.7 (import / export)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 30 years)",
+  "punishment": "Second Schedule: Class A or B max 30 years and 15 strokes (min 10 years and 10 strokes for Class A; 6 years and 6 strokes for Class B); Class C max 20 years and 15 strokes, min 4 years and 4 strokes",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "30(1)(a)–(c)",
+  "offence": "(a) Obstructing an officer of the Bureau, police officer, officer of customs or other public officer in the exercise of any power under this Act; (b) failing to comply with a lawful requirement of such officer; (c) without reasonable excuse failing to furnish information required by such officer",
   "arrest": "yes",
   "arrestText": "May arrest without warrant if the person has committed or is reasonably suspected of an offence under this Act (MDA s.25 — no in-view limit; overrides CPC term defaults)",
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (CPC default — max 3 years)",
-  "punishment": "Second Schedule: maximum 3 years or $5,000 or both; minimum 6 months or $1,000 or both"
+  "punishment": "Second Schedule: max 3 years or $5,000 or both; min 6 months or $1,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "30(1)(d)",
+  "offence": "Furnishing to an officer of the Bureau, police officer, officer of customs or other public officer any information which the person knows or has reason to believe to be false",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: max 12 months)",
+  "punishment": "Second Schedule: max 12 months or $5,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "31(2)",
+  "offence": "Without reasonable excuse, failing to provide a urine specimen within the time required by an officer of the Bureau, immigration officer or police officer (sergeant and above) under s.31(1), (1A) or (1B)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 10 years)",
+  "punishment": "s.33(3A) (offence on or after 1 Apr 2019): imprisonment not less than 1 year and not more than 10 years, and liable to a fine up to $20,000, unless punished under s.33(4), (4AA) or (4AB) or s.33A. The Second Schedule 31(2) row was deleted by Act 1 of 2019.",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "31(2A)",
+  "offence": "Without reasonable excuse, failing to comply with an order of the Director under s.31(1A) to present himself or herself and provide a urine specimen (supervision of former drug addicts)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 4 years)",
+  "punishment": "Second Schedule: max 4 years or $10,000 or both",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  }
 ]

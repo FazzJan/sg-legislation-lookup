@@ -1065,6 +1065,160 @@
     "Max (s.3(2)): fine up to $5,000, or imprisonment up to 6 months, or both. Subsequent conviction (s.8(1)(a)): fine up to $10,000, or up to 12 months, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
     "Defence: the accused's conduct was reasonable (s.3(3)). Arrest without warrant only if committed in a police officer's view (s.18(1))."
    ]
+  },
+  {
+   "section": "395",
+   "title": "Gang-robbery",
+   "punishable": "section 395 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "others",
+     "label": "Others committing / aiding (4 or more)",
+     "placeholder": "Lim Ah Seng, Ong Boon Huat, Raj s/o Kumar and Muhammad Ali bin Ahmad"
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    }
+   ],
+   "particulars": "did commit gang-robbery, to wit, you, together with {others}, being 5 or more persons, conjointly committed robbery of {property}, valued at about S${value}, from one {victim}",
+   "notes": [
+    "Gang-robbery (s.391): 5 or more persons conjointly commit or attempt robbery, or the persons committing or attempting it and those present and aiding together number 5 or more. Every person so committing, attempting or aiding commits gang-robbery. Robbery is defined in s.390.",
+    "Punishment (s.395): imprisonment of not less than 5 and not more than 20 years, and caning of not less than 12 strokes.",
+    "Murder in committing gang-robbery: s.396 (death or life). Armed or causing grievous hurt: s.397. Preparation: s.399. Belonging to a gang of robbers: s.400."
+   ]
+  },
+  {
+   "section": "465",
+   "title": "Forgery",
+   "punishable": "section 465 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "document",
+     "label": "False document / electronic record",
+     "placeholder": "a medical certificate dated 1 March 2026 purportedly issued by ABC Clinic"
+    },
+    {
+     "id": "act",
+     "label": "How it was made (to wit)",
+     "placeholder": "altering the dates on the said medical certificate"
+    },
+    {
+     "id": "intent",
+     "label": "Intent (s.463)",
+     "type": "select",
+     "options": [
+      "to cause damage or injury to the public",
+      "to cause damage or injury to any person",
+      "to support any claim or title",
+      "to cause any person to part with property",
+      "to cause any person to enter into any express or implied contract",
+      "to commit fraud",
+      "that fraud may be committed"
+     ]
+    }
+   ],
+   "particulars": "did commit forgery by making a false document or electronic record, namely {document}, to wit, by {act}, with intent {intent}",
+   "notes": [
+    "Forgery (s.463): making any false document or electronic record, or part of one, with intent to cause damage or injury to the public or any person, to support any claim or title, to cause any person to part with property or enter into a contract, or to commit fraud or that fraud may be committed. Making a false document is defined in s.464.",
+    "Max (s.465): 4 years, or fine, or both. Forgery of court records or public registers: s.466. Valuable security or will: s.467. For the purpose of cheating: s.468."
+   ]
+  },
+  {
+   "section": "468",
+   "title": "Forgery for the purpose of cheating",
+   "punishable": "section 468 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "document",
+     "label": "False document / electronic record",
+     "placeholder": "a payslip in the name of XYZ Pte Ltd for February 2026"
+    },
+    {
+     "id": "act",
+     "label": "How it was made (to wit)",
+     "placeholder": "creating the said payslip using a computer and stating a monthly salary of S$8,000"
+    },
+    {
+     "id": "kind",
+     "label": "Document or electronic record",
+     "type": "select",
+     "options": [
+      "document",
+      "electronic record"
+     ]
+    }
+   ],
+   "particulars": "did commit forgery of {document}, to wit, by {act}, intending that the {kind} forged shall be used for the purpose of cheating",
+   "notes": [
+    "s.468: forgery (s.463) intending that the document or electronic record forged shall be used for the purpose of cheating (s.415). Max: 10 years, and liable to fine.",
+    "If the forged document was then used, consider a separate charge under s.471."
+   ]
+  },
+  {
+   "section": "471",
+   "title": "Using as genuine a forged document or forged electronic record",
+   "punishable": "section 471 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "manner",
+     "label": "Fraudulently / dishonestly",
+     "type": "select",
+     "options": [
+      "fraudulently",
+      "dishonestly"
+     ]
+    },
+    {
+     "id": "document",
+     "label": "Forged document / electronic record",
+     "placeholder": "a medical certificate dated 1 March 2026 purportedly issued by ABC Clinic"
+    },
+    {
+     "id": "kind",
+     "label": "Document or electronic record",
+     "type": "select",
+     "options": [
+      "document",
+      "electronic record"
+     ]
+    },
+    {
+     "id": "knowledge",
+     "label": "Knew / had reason to believe",
+     "type": "select",
+     "options": [
+      "knew",
+      "had reason to believe"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How it was used (to wit)",
+     "placeholder": "submitting it to your employer, XYZ Pte Ltd, to account for your absence from work"
+    }
+   ],
+   "particulars": "did {manner} use as genuine {document}, which you {knowledge} to be a forged {kind}, to wit, by {act}",
+   "notes": [
+    "s.471: whoever fraudulently or dishonestly uses as genuine any document or electronic record which he knows or has reason to believe to be forged is punished in the same manner as if he had forged it. Forged document: s.470.",
+    "The punishment follows the forgery provision that would apply (e.g. s.465: 4 years, or fine, or both; s.468: 10 years and liable to fine). Cite that section with s.471 in the charge (e.g. \"punishable under section 471 read with section 465\").",
+    "CPC First Schedule: arrestable, bailable; triable by the court that tries the forgery offence."
+   ]
   }
  ]
 }

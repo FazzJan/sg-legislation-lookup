@@ -50,6 +50,28 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **30 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 121–180 (s.204B to s.268B, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is marked `verified`. **Next run: start at row 181 (s.268C).**
+  - **B. Row audit (22 rows)**:
+    - CMA 1993 ss.3–10 (10 rows) against `Sources/Computer Misuse Act 1993.pdf` (in force from 30/12/2025). Corrections:
+      - s.3: bail is now `depends`. A first offence (2 years) is bailable, but a repeat conviction (3 years), damage (s.3(2), 7 years) or a protected computer (s.11, 20 years) is not.
+      - ss.3, 5, 6, 7: added the s.11(1) protected-computer tier (fine up to $100,000 or up to 20 years or both).
+      - ss.8A, 8B: added the caning of up to 12 strokes for scam offences (s.8A(5), s.8B(5A)/(5B), Act 21 of 2025, wef 30/12/2025).
+      - Each punishment now cites its penalty subsection. Rows renamed 3(1), 8(1), 8A(1), 8B(1), 9(1), 10(1).
+    - MDA 1973 ss.5, 6, 7, 8(a), 8(b), 8A, 9, 10, 11, 11A, 11B, 30 (12 rows) against `Sources/Misuse of Drugs Act 1973.pdf` (in force from 1/6/2026). Corrections:
+      - ss.5, 6, 7: replaced "confirm on SSO" with the Second Schedule Class A/B/C bands. s.6 notes the death penalty for manufacturing morphine, diamorphine, cocaine or methamphetamine.
+      - s.8(a): added the specified-quantity bands and the s.33(3B) repeat tier.
+      - s.11: added the Class C band (max 5 years or $10,000; min 12 months or $2,000).
+      - s.30: renamed 30(1)(a)–(c). Para (d), furnishing false information, carries only 12 months under the Second Schedule, so it is now its own row and is bailable.
+      - The other rows were correct.
+  - **C. Added (10 rows)**:
+    - MDA ss.10A(1), 11E, 30(1)(d), 31(2), 31(2A).
+    - CYPA ss.67(2), 104, 105, 116(2), from `Sources/Children and Young Persons Act 1993.pdf` (in force from 1/7/2026). Police have no arrest power under the Act, so the CPC defaults apply (not arrestable, summons, bailable).
+    - CMA s.11(1).
+  - **D. Charge templates (4)**: PC 395 (gang-robbery), 465 (forgery), 468 (forgery for the purpose of cheating) and 471 (using a forged document as genuine). Wording is from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026). There are now 34 templates. None is in CPC s.124(3), and none is punishable with death or life imprisonment. The s.471 note says to cite the forgery punishment section with it.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of IA (other rows), LCSCA, MOPONA, MRHA, POA, WC or RTA (rows not yet verified). The MDA psychoactive-substance offences (Part 2A, ss.11F–11N) are not yet indexed.
+
 - **28 Nov 2026 (2)**: OSINT tab gains Link · URL, Crypto wallet, Vehicle plate, IMEI, NRIC · FIN, Malaysian IC and bank account checks (see the main README).
 
 - **28 Nov 2026**: OneMap's address search now needs a login (returns 401), so the NPC finder looks addresses up on the device in `geo/postal.json` (123,060 postal codes with addresses, from community copies of OneMap data dated 22 Jun 2023, gaps filled from Jun 2020). Postal codes and street addresses (with common short forms such as AMK, Ave, St, Blk) work offline. Buildings newer than the list are not found; the app links to Google Maps so coordinates can be entered. Also: Google Lens rejects photo uploads from other sites (403), so the Lens button now uses the share menu on phones and copy-and-paste on computers; proxycheck.io no longer answers browser pages, so it is a link-out in the IP check; crt.sh is given 30 s.
