@@ -7,7 +7,30 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $1,000"
+  "punishment": "Fine not exceeding $1,000",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "9",
+  "offence": "Negligently suffering a ferocious dog to be at large without a muzzle",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $5,000; if the dog has bitten or attempted to bite any person, the dog may be killed by order of a Magistrate's Court",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "10(1)",
+  "offence": "Owner of a dog which causes injury to any person",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $5,000, plus compensation not exceeding $2,000 to the injured person (s.10(2))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "11",
@@ -17,7 +40,19 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Typically fine (see Act)"
+  "punishment": "Fine not exceeding $1,000 (s.11(1)); spitting (s.11(1)(f)) after a previous conviction under that paragraph: fine not exceeding $2,000 (s.11(2))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "13(1)",
+  "offence": "Obstructing a public road (laying articles, leaving fallen articles, depositing things, vehicles causing obstruction, kite-flying or games obstructing traffic, low projections)",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $5,000",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "14",
@@ -27,17 +62,41 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $1,000"
+  "punishment": "Fine not exceeding $1,000",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
-  "section": "14A",
-  "offence": "Making of harassing or obscene telephone calls to emergency telephone numbers",
+  "section": "14A(1)",
+  "offence": "Making a telephone call to an emergency telephone number with intent to annoy, abuse, threaten or harass the person who answers",
   "arrest": "conditional",
-  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Not a general warrantless-arrest offence if not in view (max 1 year)",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max term is under 3 years, so it is not otherwise arrestable without warrant (CPC default)",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 1 year or both"
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 1 year or both (s.14A(1)); using a public telephone: fine not exceeding $10,000 or imprisonment not exceeding 2 years or both (s.14A(3)(a))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "14A(2)",
+  "offence": "Making a telephone call to an emergency telephone number and making or soliciting obscene, lewd or indecent communication or sound",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (max imprisonment 3 years — CPC default for other laws; also MOA s.40 if in view)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both (s.14A(2)); using a public telephone: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both (s.14A(3)(b))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "14B(1)",
+  "offence": "Subscriber to a telephone service used to commit an offence under s.14A (unless due diligence proved; not for public telephone service)",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $5,000",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "14D",
@@ -47,7 +106,30 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable (max 3 years — CPC default)",
-  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both. Defence if legitimate purpose related to public order, public safety, national security, or prevention/investigation/prosecution of offences"
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both. Defence if legitimate purpose related to public order, public safety, national security, or prevention/investigation/prosecution of offences",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "14E(1)",
+  "offence": "Publishing identity information of a public servant (or related person) with a false statement of fact, to deter the public servant from duty or because of the lawful discharge of duty",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (max imprisonment 3 years — CPC default for other laws; also MOA s.40 if in view)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "17",
+  "offence": "Depositing a corpse or dying person in a public place, or in a private place without the owner's consent",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "19",
@@ -57,7 +139,8 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $1,000; subsequent: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both"
+  "punishment": "Fine not exceeding $1,000; subsequent: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "20",
@@ -67,7 +150,8 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (subsequent: fine up to $5,000 or imprisonment up to 12 months or both)"
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (subsequent: fine up to $5,000 or imprisonment up to 12 months or both)",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "21",
@@ -77,7 +161,8 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable (fine only)",
-  "punishment": "Fine not exceeding $1,000 (s.21(1) — no actual / more than nominal damage cases)"
+  "punishment": "Fine not exceeding $1,000 (s.21(1) — no actual / more than nominal damage cases)",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "22",
@@ -87,17 +172,30 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable (max 6 months)",
-  "punishment": "Imprisonment not exceeding 6 months"
+  "punishment": "Imprisonment not exceeding 6 months",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "22A(2)",
+  "offence": "Carrying a truncheon, handcuffs or other specified weapon or equipment in a public place without authority",
+  "arrest": "conditional",
+  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Max punishment is under 3 years or fine only, so it is not otherwise arrestable without warrant (CPC default)",
+  "process": "Warrant / Summons (context-dependent)",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 1 month or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "27",
   "offence": "Rogues and vagabonds (various idle/disorderly conduct)",
   "arrest": "conditional",
-  "arrestText": "May arrest without warrant only if committed in a police officer's view (MOA s.40). Not a general warrantless-arrest offence if not in view",
+  "arrestText": "May arrest without warrant if committed in a police officer's view (MOA s.40). Also, any person may arrest anyone found offending against Part 4 and deliver him or her to a police officer (s.28)",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both"
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both (s.27(1) and (2))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "27A",
@@ -107,16 +205,84 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both"
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "32",
+  "offence": "Touting for business: persistently soliciting, or soliciting so as to cause annoyance, in a public road, public place, place of public resort or vehicle on a public road",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.34)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (max under 3 years; s.34 does not affect bail)",
+  "punishment": "Fine of $1,000 to $5,000 or imprisonment not exceeding 6 months or both; second or subsequent conviction: fine of $2,000 to $10,000 or imprisonment not exceeding 1 year or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "33(1)",
+  "offence": "Touting in or near a public office (court, Government office or department)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.34)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (max under 3 years; s.34 does not affect bail)",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  },
  {
   "section": "35",
   "offence": "Fraudulent possession of property",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (CPC s.64(1)(d) — possession of anything reasonably suspected to be stolen or fraudulently obtained; also MOA s.40 if in officer's view)",
+  "arrestText": "May arrest without warrant under CPC s.64(1)(d) (possesses anything reasonably suspected to be stolen or fraudulently obtained, and reasonably suspected of an offence in acquiring it); also MOA s.40 if in the officer's view",
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable (max 1 year)",
-  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 1 year or both"
+  "punishment": "Fine not exceeding $3,000 or imprisonment not exceeding 1 year or both",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39B(1)",
+  "offence": "Providing a SIM card registered using one's own personal information, knowing or having reasonable grounds to believe it is for committing an offence or causing wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; any other case: fine not exceeding $20,000 (s.39B(4)). Liable to caning of up to 12 strokes in scam cases (s.39B(5))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39C(1)",
+  "offence": "Providing or consenting to use of one's personal information to register a SIM card, knowing or having reasonable grounds to believe the SIM card will be used for an offence or wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; any other case: fine not exceeding $20,000 (s.39C(4)). Liable to caning of up to 12 strokes in scam cases (s.39C(5))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39D(1)",
+  "offence": "Buying, renting, borrowing or receiving a SIM card registered using another person's personal information (or an unregistered SIM card), intending to use or supply it for an offence or wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39D(9)). Liable to caning of up to 12 strokes in scam cases (s.39D(10))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39D(2)",
+  "offence": "Selling, renting, lending or supplying a SIM card registered using another person's personal information (or an unregistered SIM card), knowing or having reasonable grounds to believe it will be used for an offence or wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39D(9)). Liable to caning of up to 12 strokes in scam cases (s.39D(11))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  }
 ]

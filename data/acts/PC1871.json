@@ -1987,7 +1987,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 months, or fine, or both"
+  "punishment": "Imprisonment for 6 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "269",
@@ -1997,7 +1998,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "270",
@@ -2007,7 +2009,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 4 years, or fine, or both"
+  "punishment": "Imprisonment for 4 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "271",
@@ -2017,7 +2020,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 2 years, or fine, or both"
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "272",
@@ -2027,7 +2031,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "273",
@@ -2037,7 +2042,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "274",
@@ -2047,7 +2053,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "275",
@@ -2057,7 +2064,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "276",
@@ -2067,7 +2075,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "277",
@@ -2077,7 +2086,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "278",
@@ -2087,7 +2097,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "279",
@@ -2097,7 +2108,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "280",
@@ -2107,7 +2119,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "281",
@@ -2117,7 +2130,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "282",
@@ -2127,7 +2141,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "283",
@@ -2137,7 +2152,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine"
+  "punishment": "Fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "284(1)(a)",
@@ -2147,7 +2163,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "284(1)(b)",
@@ -2157,7 +2174,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "284(1)(c)",
@@ -2167,7 +2185,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "284(1)(d)",
@@ -2177,7 +2196,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 years, or fine, or both"
+  "punishment": "Imprisonment for 6 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "284(1)(e)",
@@ -2187,7 +2207,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(a)",
@@ -2197,7 +2218,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(b)",
@@ -2207,7 +2229,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(c)",
@@ -2217,7 +2240,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 18 months, or fine, or both"
+  "punishment": "Imprisonment for 18 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(d)",
@@ -2227,7 +2251,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(e)",
@@ -2237,7 +2262,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 years, or fine, or both"
+  "punishment": "Imprisonment for 6 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "285(1)(f)",
@@ -2247,7 +2273,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "287(1)(a)",
@@ -2257,7 +2284,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "287(1)(b)",
@@ -2267,7 +2295,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "287(1)(c)",
@@ -2277,7 +2306,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 years, or fine, or both"
+  "punishment": "Imprisonment for 3 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "287(1)(d)",
@@ -2287,7 +2317,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 years, or fine, or both"
+  "punishment": "Imprisonment for 6 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "287(1)(e)",
@@ -2297,7 +2328,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "288(1)(a)",
@@ -2307,7 +2339,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "288(1)(b)",
@@ -2317,7 +2350,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "289(1)(a)",
@@ -2327,7 +2361,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "289(1)(b)",
@@ -2337,7 +2372,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "289(1)(c)",
@@ -2347,7 +2383,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 years, or fine, or both"
+  "punishment": "Imprisonment for 6 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "289(1)(d)",
@@ -2357,7 +2394,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 7 years, or fine, or both"
+  "punishment": "Imprisonment for 7 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "290(a)",
@@ -2367,7 +2405,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Fine"
+  "punishment": "Fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "290(b)",
@@ -2377,7 +2416,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 months, or fine, or both"
+  "punishment": "Imprisonment for 3 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "290(c)",
@@ -2387,7 +2427,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 months, or fine, or both"
+  "punishment": "Imprisonment for 3 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "291",
@@ -2397,7 +2438,8 @@
   "process": "Summons",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 6 months, or fine, or both"
+  "punishment": "Imprisonment for 6 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "292(1)",
@@ -2407,17 +2449,63 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 months, or fine, or both"
+  "punishment": "Imprisonment for 3 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "292(1A)",
-  "offence": "Sale, etc., of obscene objects depicting minor below 16 years of age",
+  "offence": "Sale, etc., by electronic means of obscene objects to 10 or more individuals",
   "arrest": "yes",
   "arrestText": "May arrest without warrant",
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 2 years, or fine, or both"
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292(1B)",
+  "offence": "Sale, etc., of obscene objects depicting minor below 18 years of age in case mentioned in section 292(1A)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 4 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292(1B)",
+  "offence": "Sale, etc., of obscene objects depicting minor below 18 years of age in any other case",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292(1C)",
+  "offence": "Sale, etc., by electronic means, on 2 or more occasions, of obscene objects depicting minor below 18 years of age to total number of 10 or more individuals",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 4 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292(1C)",
+  "offence": "Sale, etc., by electronic means, on 2 or more occasions, of obscene objects to total number of 10 or more individuals in any other case",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "292A",
@@ -2427,7 +2515,30 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 2 years, or fine, or both"
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292B(1)",
+  "offence": "Obscene object on online location",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 5 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
+ },
+ {
+  "section": "292B(2)",
+  "offence": "Obscene object depicting minor below 18 years of age on online location",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable",
+  "punishment": "Imprisonment for 7 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "293",
@@ -2437,7 +2548,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for one year, or fine, or both"
+  "punishment": "Imprisonment for one year, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "294",
@@ -2447,7 +2559,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 3 months, or fine, or both"
+  "punishment": "Imprisonment for 3 months, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "302",
@@ -2457,7 +2570,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Death"
+  "punishment": "Death",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304(a)",
@@ -2467,7 +2581,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for life, or imprisonment for 20 years, and fine, or caning"
+  "punishment": "Imprisonment for life, or imprisonment for 20 years, and fine, or caning",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304(b)",
@@ -2477,7 +2592,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 15 years, or fine, or caning, or any combination of such punishments"
+  "punishment": "Imprisonment for 15 years, or fine, or caning, or any combination of such punishments",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304A(a)",
@@ -2487,7 +2603,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 5 years, or fine, or both"
+  "punishment": "Imprisonment for 5 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304A(b)",
@@ -2497,7 +2614,8 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable",
-  "punishment": "Imprisonment for 2 years, or fine, or both"
+  "punishment": "Imprisonment for 2 years, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304B",
@@ -2507,7 +2625,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 20 years, and fine, or caning"
+  "punishment": "Imprisonment for life, or imprisonment for 30 years, and fine, or caning",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "304C",
@@ -2517,7 +2636,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 20 years, and fine, or caning"
+  "punishment": "Imprisonment for life, or imprisonment for 30 years, and fine, or caning",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "305(1)(a)",
@@ -2527,7 +2647,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Death, or imprisonment for life, or imprisonment for 20 years, and fine"
+  "punishment": "Death, or imprisonment for life, or imprisonment for 20 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "305(1)(b)",
@@ -2537,7 +2658,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 15 years, and fine"
+  "punishment": "Imprisonment for 15 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "305(1)(c)",
@@ -2547,7 +2669,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for life, or imprisonment for 20 years, and fine"
+  "punishment": "Imprisonment for life, or imprisonment for 20 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "306",
@@ -2557,7 +2680,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 10 years, and fine"
+  "punishment": "Imprisonment for 10 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "307(1)",
@@ -2567,7 +2691,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for 15 years, and fine"
+  "punishment": "Imprisonment for 15 years, and fine",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "307(1)",
@@ -2577,7 +2702,8 @@
   "process": "Warrant",
   "bail": "no",
   "bailText": "Not bailable",
-  "punishment": "Imprisonment for life, or imprisonment for 20 years, and caning, or fine, or both"
+  "punishment": "Imprisonment for life, or imprisonment for 20 years, and caning, or fine, or both",
+  "verified": "CPC 2010 First Schedule, Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026"
  },
  {
   "section": "307(2)",

@@ -1219,6 +1219,215 @@
     "The punishment follows the forgery provision that would apply (e.g. s.465: 4 years, or fine, or both; s.468: 10 years and liable to fine). Cite that section with s.471 in the charge (e.g. \"punishable under section 471 read with section 465\").",
     "CPC First Schedule: arrestable, bailable; triable by the court that tries the forgery offence."
    ]
+  },
+  {
+   "section": "354A(1)",
+   "title": "Outraging modesty in certain circumstances",
+   "punishable": "section 354A(1) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "caused",
+     "label": "Caused or attempted to cause",
+     "type": "select",
+     "options": [
+      "voluntarily cause",
+      "voluntarily attempt to cause"
+     ]
+    },
+    {
+     "id": "harm",
+     "label": "Harm (s.354A(1))",
+     "type": "select",
+     "options": [
+      "hurt",
+      "wrongful restraint",
+      "fear of instant death",
+      "fear of instant hurt",
+      "fear of instant wrongful restraint",
+      "death"
+     ]
+    },
+    {
+     "id": "means",
+     "label": "How the harm was caused (to wit)",
+     "placeholder": "pinning her arms against the wall"
+    },
+    {
+     "id": "act",
+     "label": "s.354 act intended (to wit)",
+     "placeholder": "touching her breasts with your hand"
+    }
+   ],
+   "particulars": "did, in order to commit an offence under section 354 of the Penal Code 1871 against one {victim}, namely, to use criminal force on the said {victim} intending to outrage the modesty of the said {victim}, to wit, by {act}, {caused} to the said {victim} {harm}, to wit, by {means}",
+   "notes": [
+    "s.354A(1): whoever, in order to commit or to facilitate the commission of an offence under s.354 against any person, voluntarily causes or attempts to cause to that person death, or hurt, or wrongful restraint, or fear of instant death, instant hurt or instant wrongful restraint. Choose \"to facilitate the commission of\" in the wording if the s.354 offence was not itself committed.",
+    "Punishment: imprisonment of not less than 2 years and not more than 10 years, and caning (mandatory). In a lift in any building, or against a person below 14 years of age: s.354A(2), 3 to 10 years and caning.",
+    "CPC First Schedule: arrestable, warrant, not bailable; District Court. Listed in the CPC Seventh Schedule (sentences for enhanced public protection)."
+   ]
+  },
+  {
+   "section": "452",
+   "title": "House-breaking after preparation made for causing hurt, etc.",
+   "punishable": "section 452 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "premises",
+     "label": "Building entered",
+     "placeholder": "the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "use",
+     "label": "Building used as",
+     "type": "select",
+     "options": [
+      "a human dwelling",
+      "a place for the custody of property",
+      "a place for worship"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "prep",
+     "label": "Preparation made for",
+     "type": "select",
+     "options": [
+      "causing hurt to any person",
+      "assaulting any person",
+      "wrongfully restraining any person",
+      "putting any person in fear of hurt",
+      "putting any person in fear of assault",
+      "putting any person in fear of wrongful restraint"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Preparation (to wit)",
+     "placeholder": "arming yourself with a knife"
+    }
+   ],
+   "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, having made preparation for {prep}, to wit, by {how}",
+   "notes": [
+    "s.452: whoever commits house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault, or of wrongful restraint. House-breaking: s.442.",
+    "Max: 10 years, and liable to fine or to caning.",
+    "CPC First Schedule: arrestable, warrant, not bailable; Magistrate's Court or District Court."
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "20",
+   "title": "Riotous, disorderly or indecent behaviour in a public place",
+   "punishable": "section 20 of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "kind",
+     "label": "Behaviour",
+     "type": "select",
+     "options": [
+      "riotous",
+      "disorderly",
+      "indecent"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Type of place (s.20)",
+     "type": "select",
+     "options": [
+      "a public road",
+      "a public place",
+      "a place of public amusement or resort",
+      "the immediate vicinity of a court",
+      "a court",
+      "the immediate vicinity of a public office",
+      "a public office",
+      "the immediate vicinity of a police station",
+      "a police station",
+      "the immediate vicinity of a place of worship",
+      "a place of worship"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "shouting vulgarities and kicking at passers-by"
+    }
+   ],
+   "particulars": "were found behaving in a {kind} manner in {where}, to wit, by {act}",
+   "notes": [
+    "s.20: any person who is found guilty of any riotous, disorderly or indecent behaviour in any public road or in any public place or place of public amusement or resort, or in the immediate vicinity of, or in, any court, public office, police station or place of worship.",
+    "Max: fine up to $2,000, or imprisonment up to 6 months, or both. Second or subsequent conviction: fine up to $5,000, or up to 12 months, or both.",
+    "Arrest without warrant only if committed in a police officer's view (MOA s.40(1)). Bailable."
+   ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "4",
+   "title": "Harassment, alarm, distress or humiliation",
+   "punishable": "section 4(2) of the Protection from Harassment Act 2014",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "Means (s.4(1)(a)–(b))",
+     "type": "select",
+     "options": [
+      "use threatening words",
+      "use abusive words",
+      "use insulting words",
+      "use sexual words",
+      "use indecent words",
+      "use threatening behaviour",
+      "use abusive behaviour",
+      "use insulting behaviour",
+      "use sexual behaviour",
+      "use indecent behaviour",
+      "make a threatening communication",
+      "make an abusive communication",
+      "make an insulting communication",
+      "make a sexual communication",
+      "make an indecent communication"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "shouting \"you are a useless idiot\" at him"
+    },
+    {
+     "id": "victim",
+     "label": "Person who perceived it (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "feeling",
+     "label": "Likely to be caused",
+     "type": "select",
+     "options": [
+      "harassment",
+      "alarm",
+      "distress",
+      "humiliation"
+     ]
+    }
+   ],
+   "particulars": "did {means}, to wit, by {act}, which was heard, seen or otherwise perceived by one {victim}, a person likely to be caused {feeling}, in contravention of section 4(1) of the Protection from Harassment Act 2014",
+   "notes": [
+    "s.4(1): an individual or entity must not by any means (a) use any threatening, abusive, insulting, sexual or indecent words or behaviour, or (b) make any threatening, abusive, insulting, sexual or indecent communication, which is heard, seen or otherwise perceived by any person (the victim) likely to be caused harassment, alarm, distress or humiliation. No intent is needed (contrast s.3). Sexual or indecent content with a legitimate purpose related to science, medicine, education or art is excluded (s.4(1A)).",
+    "Max (s.4(2)): fine up to $5,000. Subsequent conviction (s.8(1)(b)): fine up to $10,000, or up to 6 months, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
+    "Defences (s.4(3)): no reason to believe the words, behaviour or communication would be perceived by the victim, or the conduct was reasonable. Arrest without warrant only if committed in a police officer's view (s.18(1))."
+   ]
   }
  ]
 }
