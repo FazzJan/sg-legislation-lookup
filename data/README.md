@@ -11,7 +11,7 @@ All data is plain, human-readable JSON so every change shows up clearly in a dif
 | `geo/npc-names.json` | Display names for NPC and Division codes (editable). |
 | `geo/postal.json` | Every postal code with its location and address (`postal\|lat\|lng\|address` per line), for the NPC finder. Built by `scripts/build_postal.py` from community copies of OneMap's postal code data (22 Jun 2023, gaps filled from Jun 2020). Not encrypted on the published site: it is public data. |
 | `meta.json` | `asOf` date shown in the footer; update it when the data is reviewed. |
-| `acts/<ID>.json` | The offence rows for that statute. `PC1871.json` is the Penal Code part of the CPC 2010 First Schedule (470 rows). |
+| `acts/<ID>.json` | The offence rows for that statute. `PC1871.json` is the Penal Code part of the CPC 2010 First Schedule (476 rows). |
 
 ## Row fields
 
@@ -49,6 +49,25 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 `Sources/` holds PDF consolidations downloaded from SSO by the owner. SSO can't be reached from the cloud sessions, so these are the reference texts for verification. Extract text with `pdftotext -layout "Sources/<Act>.pdf" -`. Each PDF states its "version in force from" date on every page.
 
 ## Change log
+
+- **3 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 181–240 (s.268C to s.307(1) second item, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. Each row is marked `verified`. Differences, all from Act 21 of 2025 (wef 17/8/2026) and confirmed in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026):
+    - s.292(1A): the entry is now "Sale, etc., by electronic means of obscene objects to 10 or more individuals" (was the old "depicting minor below 16 years" wording). Status and punishment unchanged.
+    - Added the 6 missing rows: s.292(1B) (two items: 4 years and fine; 2 years, or fine, or both), s.292(1C) (two items, same split), s.292B(1) (5 years and fine) and s.292B(2) (7 years and fine). All arrestable, warrant, bailable. `PC1871.json` now has 476 rows.
+    - s.304B and s.304C: punishment is now "Imprisonment for life, or imprisonment for 30 years, and fine, or caning" (was 20 years, no life).
+    - **Next run: start at s.307(2) (row 247 after the insertions).**
+  - **B. Row audit (28 rows)**:
+    - LCSCA 2015, all 16 rows, against `Sources/Liquor Control (Supply and Consumption) Act 2015.pdf`. That PDF is the 2020 Revised Edition (amendments up to 1/12/2021, in operation 31/12/2021) with no later in-force date, so a newer consolidation would help. All punishments and statuses were correct. Each punishment now cites its penalty subsection; ss.14(1), 14(2), 14(4) now note the s.16 Liquor Control Zone enhancement (1.5x). Arrest text reworded to match s.30.
+    - MOPONA 1906, all 12 existing rows, against `Sources/Miscellaneous Offences (Public Order and Nuisance).pdf` (in force from 17/8/2026). Corrections:
+      - s.11: punishment was "Typically fine (see Act)"; now fine up to $1,000 (s.11(1)), and up to $2,000 for repeat spitting (s.11(2)).
+      - s.14A renamed 14A(1) (emergency-number harassment calls) and the s.14A(3)(a) public-telephone tier added (fine up to $10,000 or 2 years). The obscene-call limb is now its own row, 14A(2).
+      - s.27: arrest text adds s.28 (any person may arrest anyone found offending against Part 4).
+      - s.35: arrest text now gives the full CPC s.64(1)(d) condition.
+      - The other rows were correct.
+  - **C. Added (14 rows, MOPONA)**: ss.9, 10(1), 13(1), 14A(2), 14B(1), 14E(1), 17, 22A(2), 32, 33(1), 39B(1), 39C(1), 39D(1), 39D(2), from the MOPONA PDF (in force from 17/8/2026). Touting (ss.32, 33) is arrestable under s.34 but bailable (under 3 years). The SIM-card offences (Part 6A) are arrestable under s.39I and carry 3 years, so they are not bailable; caning of up to 12 strokes applies in scam cases (Act 21 of 2025, wef 30/12/2025). ss.14A(2) and 14E(1) carry 3 years: arrestable and not bailable under the CPC default. The others are arrestable only in an officer's view (s.40) and bailable.
+  - **D. Charge templates (4)**: PC 354A(1) and PC 452 (wording from `Sources/Penal Code 1871.pdf`, in force from 15/9/2026); MOPONA s.20 (`"act": "MOPONA1906"`, punishable under s.20) and PHA s.4 (`"act": "PHA2014"`, punishable under s.4(2)), wording from the PDFs (in force from 17/8/2026). There are now 38 templates. None is in CPC s.124(3), and none is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of IA (other rows), MRHA, POA, WC or RTA (rows not yet verified). The MDA psychoactive-substance offences (Part 2A, ss.11F–11N) and the MOPONA SIM-card offences ss.39E–39G are not yet indexed.
 
 - **30 Nov 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 121–180 (s.204B to s.268B, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is marked `verified`. **Next run: start at row 181 (s.268C).**
