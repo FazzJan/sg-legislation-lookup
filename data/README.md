@@ -50,6 +50,21 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **7 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 247–306 (s.307(2) to s.366, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is marked `verified`. **Next run: start at row 307 (s.367).**
+  - **B. Row audit (17 rows)**: POA 2009, all 17 existing rows, against `Sources/Public Order Act 2009.pdf` (in force from 1/10/2025). All punishments and statuses were correct. Changes:
+    - Rows renamed to the subsection that sets the penalty: 26(5), 27(3), 28(2), 31(2), 32A(4).
+    - s.26(5) now also covers using a prohibited item so that it enters the area (s.26(3)(b)). s.39 now cites s.29(3) and s.38(2).
+    - ss.16(1), 16(2), 16(4) cite their penalty paragraphs and the 5-year repeat-offender rule (s.16(5)).
+    - Arrest text reworded: arrestable only in an officer's view (s.40), otherwise the CPC default applies.
+  - **C. Added (15 rows)**:
+    - MDA Part 2A (psychoactive substances): ss.11F(1), 11G(1), 11H(1), 11I(1)(a), 11I(1)(b) (punished under s.33(3C)/(3D)), 11K(1), 11L(1), 11M(1), 11N, from `Sources/Misuse of Drugs Act 1973.pdf` (in force from 1/6/2026). All arrestable (s.25) and not bailable (3 years or more).
+    - MOPONA Part 6A SIM-card offences: ss.39E(1), 39F(1), 39G(1), from the MOPONA PDF (in force from 17/8/2026). Arrestable (s.39I), not bailable (3 years). 39F and 39G carry caning of up to 12 strokes in scam cases; 39E does not.
+    - POA ss.6A(5), 30(5), 30(10) (12 months: arrestable only in view, bailable).
+  - **D. Charge templates (4)**: PC 385, 420(2) (cheating by remote communication, s.416B) and 427(1) (mischief disrupting a key service), wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026); Vandalism Act s.3 (`"act": "VA1966"`), wording from `Sources/Vandalism Act 1966.pdf` (2020 Revised Edition). There are now 42 templates. None is in CPC s.124(3), and none is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of IA (other rows), MRHA, WC or RTA (rows not yet verified). The POA PDF is in force from 1/10/2025 and the Vandalism Act and LCSCA PDFs are 2020 Revised Editions, so newer consolidations would help.
+
 - **3 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 181–240 (s.268C to s.307(1) second item, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. Each row is marked `verified`. Differences, all from Act 21 of 2025 (wef 17/8/2026) and confirmed in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026):
     - s.292(1A): the entry is now "Sale, etc., by electronic means of obscene objects to 10 or more individuals" (was the old "depicting minor below 16 years" wording). Status and punishment unchanged.

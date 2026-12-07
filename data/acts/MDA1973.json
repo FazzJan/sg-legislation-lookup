@@ -143,6 +143,105 @@
   "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
  },
  {
+  "section": "11F(1)",
+  "offence": "Trafficking, offering to traffic, or doing or offering to do an act preparatory to or for the purpose of trafficking, in a psychoactive substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 10 years (20 years for a repeat offender))",
+  "punishment": "Imprisonment not less than 2 and not more than 10 years, and liable to a fine of $4,000 to $10,000 (s.11F(3)). Previous conviction under s.11F(1), 11H(1), 5(1) or 7: imprisonment 4 to 20 years, and liable to a fine of $8,000 to $20,000 (s.11F(4)). Offender 21 or above and the intended recipient is a young or vulnerable person: imprisonment 4 to 20 years and 4 to 15 strokes of the cane (s.11F(5)). Defence: legitimate purpose other than human consumption (s.11F(6))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11G(1)",
+  "offence": "Manufacturing a psychoactive substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 20 years)",
+  "punishment": "Imprisonment not less than 5 and not more than 20 years, and liable to a fine of $10,000 to $20,000 (s.11G(2)). Defence: legitimate purpose other than human consumption (s.11G(3))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11H(1)",
+  "offence": "Importing into or exporting from Singapore a psychoactive substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 20 years)",
+  "punishment": "Imprisonment not less than 3 and not more than 20 years, and liable to a fine of $6,000 to $20,000 (s.11H(2)). Previous conviction under s.11H(1), 11F(1), 5(1) or 7: imprisonment 4 to 20 years, and liable to a fine of $8,000 to $20,000 (s.11H(3)). Offender 21 or above and the intended recipient is a young or vulnerable person: imprisonment 4 to 20 years and 4 to 15 strokes of the cane (s.11H(4))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11I(1)(a)",
+  "offence": "Possession of a psychoactive substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 10 years)",
+  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 10 years or both (s.11I(2)). Previous conviction under s.11I(1)(a) or 8(a): imprisonment 2 to 10 years, and liable to a fine not exceeding $20,000 (s.11I(3)). Defence: legitimate purpose other than human consumption (s.11I(4))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11I(1)(b)",
+  "offence": "Smoking, administering to oneself or otherwise consuming a psychoactive substance (citizens and PRs also outside Singapore, s.11J)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 10 years)",
+  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 10 years or both (s.33(3C)). Previous conviction under s.8(b), 11I(1)(b), 31(2) or 31A(2), or previous DRC admission under s.34(2), or SAF Act s.34 consumption conviction: imprisonment 3 to 10 years (s.33(3D))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11K(1)",
+  "offence": "Possession of a pipe, syringe, utensil, apparatus or other article intended for consuming a psychoactive substance in contravention of s.11I(1)(b)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 3 years)",
+  "punishment": "Fine not exceeding $10,000 or imprisonment not exceeding 3 years or both (s.11K(2))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11L(1)",
+  "offence": "Owner, tenant, occupier or person in charge of any place or premises permitting it to be opened, kept or used for consuming a psychoactive substance, or for unlawful trafficking in or manufacture of a psychoactive substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine of $2,000 to $10,000 or imprisonment of 12 months to 5 years or both (s.11L(2))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11M(1)",
+  "offence": "Arranging or planning a gathering of 2 or more persons knowing that a psychoactive substance is or is to be consumed or unlawfully trafficked there",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 20 years)",
+  "punishment": "Imprisonment not less than 3 and not more than 20 years, and liable to caning of not more than 10 strokes (s.11M(2)). Offender 21 or above and the gathering includes a young or vulnerable person: imprisonment 5 to 20 years and 3 to 10 strokes (s.11M(3))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
+  "section": "11N",
+  "offence": "Person 21 or above in possession of a psychoactive substance or paraphernalia: (1) knowingly or recklessly leaves it exposed or unlocked where a child has or is likely to have access; or (2) permits, or fails to take all reasonable steps to prevent, a young person consuming it",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person who has committed or is reasonably suspected of an offence under this Act (MDA s.25(1); no in-view limit; overrides CPC term defaults)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 10 years)",
+  "punishment": "Imprisonment not exceeding 10 years (s.11N(3)). Previous conviction under s.11N(1)/(2) or 11B(1)/(2): imprisonment 2 to 10 years (s.11N(4))",
+  "verified": "Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026"
+ },
+ {
   "section": "30(1)(a)–(c)",
   "offence": "(a) Obstructing an officer of the Bureau, police officer, officer of customs or other public officer in the exercise of any power under this Act; (b) failing to comply with a lawful requirement of such officer; (c) without reasonable excuse failing to furnish information required by such officer",
   "arrest": "yes",

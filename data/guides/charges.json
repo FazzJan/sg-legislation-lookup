@@ -1428,6 +1428,171 @@
     "Max (s.4(2)): fine up to $5,000. Subsequent conviction (s.8(1)(b)): fine up to $10,000, or up to 6 months, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
     "Defences (s.4(3)): no reason to believe the words, behaviour or communication would be perceived by the victim, or the conduct was reasonable. Arrest without warrant only if committed in a police officer's view (s.18(1))."
    ]
+  },
+  {
+   "section": "385",
+   "title": "Putting person in fear of harm in order to commit extortion",
+   "punishable": "section 385 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person put in fear (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "puts",
+     "label": "Puts or attempts",
+     "type": "select",
+     "options": [
+      "did put",
+      "did attempt to put"
+     ]
+    },
+    {
+     "id": "harm",
+     "label": "Harm (fear of ...)",
+     "placeholder": "harm to his body"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "sending him a text message stating \"pay $5,000 or your family will get hurt\""
+    }
+   ],
+   "particulars": "in order to commit extortion, {puts} one {victim} in fear of {harm}, to wit, by {how}",
+   "notes": [
+    "s.385: whoever, in order to commit extortion, puts or attempts to put any person in fear of any harm to that person or to any other person, in body, mind, reputation or property, whether such harm is to be caused legally or illegally. Extortion: s.383.",
+    "Max (from 17/8/2026, Act 21 of 2025): imprisonment of not less than 2 and not more than 5 years, and liable to caning.",
+    "If the fear is of death or grievous hurt, check s.387. If extortion was completed, use s.384.",
+    "CPC First Schedule: arrestable, warrant, not bailable."
+   ]
+  },
+  {
+   "section": "420(2)",
+   "title": "Cheating by remote communication and dishonestly inducing delivery of property",
+   "punishable": "section 420(2) of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "means",
+     "label": "Remote communication (s.416B(2))",
+     "placeholder": "messages sent through the Carousell application"
+    },
+    {
+     "id": "deception",
+     "label": "Deception (\"into believing that ...\")",
+     "placeholder": "you would deliver a PlayStation 5 to him upon payment"
+    },
+    {
+     "id": "property",
+     "label": "Property delivered",
+     "placeholder": "S$650 transferred by PayNow"
+    },
+    {
+     "id": "recipient",
+     "label": "Delivered to",
+     "placeholder": "a bank account held in your name"
+    }
+   ],
+   "particulars": "did cheat by remote communication one {victim}, to wit, by deceiving the said {victim} through {means} into believing that {deception}, and by such manner of deception you dishonestly induced the said {victim} to deliver {property} to {recipient}",
+   "notes": [
+    "s.416B: a person cheats by remote communication if the deception is conducted mainly by way of remote communication with the victim, meaning communication through the Internet, telephone or any other communication device, television or radio, or any other electronic or other technology for facilitating communication (with exclusions in s.416B(2)).",
+    "Max (s.420(2)): 10 years and caning of not less than 6 strokes, and liable to fine (Act 21 of 2025, wef 30/12/2025). Caning is mandatory.",
+    "CPC First Schedule: arrestable, warrant, not bailable."
+   ]
+  },
+  {
+   "section": "427(1)",
+   "title": "Mischief causing disruption to key service, etc.",
+   "punishable": "section 427(1) of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "cutting the signalling cables at the track side of Bishan MRT station"
+    },
+    {
+     "id": "disruption",
+     "label": "Disruption to",
+     "type": "select",
+     "options": [
+      "the provision of a key service",
+      "the performance of a duty or function of the Government or a public agency",
+      "the exercise of a power by the Government or a public agency"
+     ]
+    },
+    {
+     "id": "detail",
+     "label": "Service or function affected",
+     "placeholder": "the provision of rail transport services on the North-South Line"
+    },
+    {
+     "id": "knowledge",
+     "label": "Causes or knows likely to cause",
+     "type": "select",
+     "options": [
+      "which caused",
+      "which you knew was likely to cause"
+     ]
+    }
+   ],
+   "particulars": "did commit mischief by {act}, {knowledge} a disruption to {disruption}, namely {detail}",
+   "notes": [
+    "s.427(1): whoever commits mischief by doing any act which causes, or which he knows is likely to cause, a disruption to (a) the provision of any key service, or (b) the performance of any duty or function of, or the exercise of any power by, the Government or a public agency. Mischief: s.425. 'Key service' is defined in s.427(2) (e.g. water, electricity, telecommunications, emergency services, payments and banking, healthcare, food supply, public transport).",
+    "Max: 10 years, or fine, or both.",
+    "CPC First Schedule: arrestable, warrant, not bailable. For ordinary mischief use s.426."
+   ]
+  },
+  {
+   "act": "VA1966",
+   "section": "3",
+   "title": "Act of vandalism",
+   "punishable": "section 3 of the Vandalism Act 1966",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "spray-painting the words \"O$P$\" with red paint"
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "the wall of the lift lobby at Blk 123 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "ptype",
+     "label": "Public or private property",
+     "type": "select",
+     "options": [
+      "public property",
+      "private property"
+     ]
+    },
+    {
+     "id": "authority",
+     "label": "Without (s.2(a))",
+     "type": "select",
+     "options": [
+      "without the written authority of an authorised officer or representative of the Government",
+      "without the written consent of the owner or occupier"
+     ]
+    }
+   ],
+   "particulars": "did commit an act of vandalism, to wit, by {act} on {property}, being {ptype}, {authority}",
+   "notes": [
+    "s.2 'act of vandalism': (a) without the written authority (public property) or written consent of the owner or occupier (private property): (i) writing, drawing, painting, marking or inscribing any word, slogan, caricature, drawing, mark, symbol or other thing; (ii) affixing, posting up or displaying any poster, placard, advertisement, bill, notice, paper or other document; (iii) hanging or displaying any flag, bunting, standard, banner or the like; or (b) stealing, destroying or damaging any public property. For limb (b) the authority clause is not an element: edit it out of the draft.",
+    "Max (s.3): fine up to $2,000 or up to 3 years, and caning of 3 to 8 strokes (subject to CPC ss.325(1) and 330(1)). No caning on a first conviction for delible marking (pencil, crayon, chalk) under (a)(i), or for (a)(ii) or (a)(iii) acts.",
+    "s.3 also covers attempting or causing an act of vandalism. Arrestable and not bailable (VA s.6).",
+    "Source: Sources/Vandalism Act 1966.pdf, 2020 Revised Edition (amendments up to 1/12/2021)."
+   ]
   }
  ]
 }
