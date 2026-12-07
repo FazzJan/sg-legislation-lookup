@@ -284,5 +284,38 @@
   "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
   "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39D(9)). Liable to caning of up to 12 strokes in scam cases (s.39D(11))",
   "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39E(1)",
+  "offence": "In exchange for any consideration, buying or renting (or offering to), or selling or renting (or offering to) to another person, a SIM card registered using another person's personal information",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39E(3)). Defences in s.39E(2)",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39F(1)",
+  "offence": "Possessing a SIM card registered using another person's personal information, or an unregistered SIM card, intending to use or supply it to commit or facilitate an offence or to cause wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39F(6)). Individual: also liable to caning of up to 12 strokes in scam cases (s.39F(7)). Presumption of intent for a compromised SIM card or more than 10 such SIM cards (s.39F(3)–(4))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "39G(1)",
+  "offence": "Retailer or telecommunication licensee (or its employee) registering a SIM card using a person's personal information knowing or having reasonable grounds to believe there was no authorisation or the information is false or misleading, where the card is to be or is used for an offence or wrongful gain or loss",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (deemed arrestable offence under MOA s.39I; also max 3 years — CPC default)",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (max 3 years or more — CPC default for other laws)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 3 years or both; second or subsequent conviction: fine not exceeding $20,000 or imprisonment not exceeding 5 years or both. Any other case: fine not exceeding $20,000 ($40,000 for a repeat conviction) (s.39G(2)). Individual: also liable to caning of up to 12 strokes in scam cases (s.39G(3))",
+  "verified": "Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026"
  }
 ]
