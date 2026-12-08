@@ -79,7 +79,129 @@
    ],
    "particulars": "did voluntarily cause hurt to one {victim}, to wit, by {act}",
    "notes": [
-    "Max: 3 years, or fine up to $5,000, or both. Not for cases under s.323A (grievous hurt caused) or s.334 (grave and sudden provocation)."
+    "Max: 3 years, or fine up to $5,000, or both. Not for cases under s.323A (grievous hurt caused) or s.334 (grave and sudden provocation).",
+    "Elements: (1) an act by the accused, (2) done intending or knowing it likely to cause hurt (s.321), (3) hurt actually caused (bodily pain, disease or infirmity, s.319). Medical report or photos prove (3).",
+    "Pick the right section: grievous hurt caused but not intended → s.323A; grievous hurt intended → s.325; weapon or dangerous means → s.324 / s.326; grave and sudden provocation → s.334.",
+    "Victim's relationship can enhance the maximum: vulnerable person s.74A, below 14 s.74B, intimate relationship s.74C, close relationship s.74D. See the worked examples."
+   ],
+   "examples": [
+    {
+     "title": "One punch, stranger",
+     "scenario": "Dispute over a parking lot; the accused punched the victim once on the face.",
+     "values": {
+      "victim": "Goh Boon Huat, NRIC No. S7612345A",
+      "act": "punching him once on his face"
+     },
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "12th March 2026",
+      "time": "9.15 pm",
+      "place": "the open-air carpark of Blk 511 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "Several blows in one incident",
+     "scenario": "Same incident, but the accused punched and kicked the victim several times. One charge covers the whole assault.",
+     "values": {
+      "victim": "Goh Boon Huat, NRIC No. S7612345A",
+      "act": "punching his face and kicking his body several times"
+     },
+     "changes": "List every act in the to-wit, joined with 'and'. One continuous assault is one charge, not one charge per blow.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "12th March 2026",
+      "time": "9.15 pm",
+      "place": "the open-air carpark of Blk 511 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "Victim is the accused's wife (intimate relationship)",
+     "scenario": "The accused slapped his wife during a quarrel at home.",
+     "values": {
+      "victim": "Siti Nurhaliza binte Ahmad, NRIC No. S8923456B",
+      "act": "slapping her face twice"
+     },
+     "changes": "Ends 'read with section 74C(2)'. s.74C lets the court impose up to twice the maximum where the victim was or is in an intimate relationship with the accused (factors in s.74C(5): same household, shared tasks, finances, sexual relationship, shared care of a child, how they present to others).",
+     "readWith": "74C(2)",
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "3rd May 2026",
+      "time": "11.40 pm",
+      "place": "Blk 625 Hougang Avenue 8 #08-112"
+     }
+    },
+    {
+     "title": "Victim is a household member (close relationship)",
+     "scenario": "The accused punched his elderly father, who lives with him.",
+     "values": {
+      "victim": "Tan Ah Seng, NRIC No. S4512345C",
+      "act": "punching his chest"
+     },
+     "changes": "Ends 'read with section 74D(2)'. s.74D (close relationship) needs the same household and frequent contact (s.74D(5)-(6)). Only one of ss.73 to 74D can enhance the same offence (s.74E); if the father is also a vulnerable person, choose s.74A or s.74D, not both.",
+     "readWith": "74D(2)",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "20th June 2026",
+      "time": "8.00 am",
+      "place": "Blk 123 Serangoon Central #05-45"
+     }
+    },
+    {
+     "title": "Two attackers together (common intention)",
+     "scenario": "The accused and a friend surrounded the victim and both punched him.",
+     "values": {
+      "victim": "Ong Jun Wei, NRIC No. T0345678D",
+      "act": "punching his face and body"
+     },
+     "changes": "'together with [co-accused], and in furtherance of the common intention of you both' and 'read with section 34'. Frame a matching charge for the co-accused.",
+     "s34": true,
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "1st August 2026",
+      "time": "2.10 am",
+      "place": "the void deck of Blk 450 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Victim under 14",
+     "scenario": "The accused hit a 10-year-old neighbour's child with his open hand.",
+     "values": {
+      "victim": "Ryan Lee Jun Kai, Birth Certificate No. T1612345E",
+      "act": "slapping his face"
+     },
+     "changes": "Ends 'read with section 74B(2)': up to twice the maximum where the accused knew or ought reasonably to have known the victim was below 14. Use the child's Birth Certificate number if there is no NRIC yet.",
+     "readWith": "74B(2)",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "5.30 pm",
+      "place": "the corridor outside Blk 312 Hougang Avenue 5 #03-201"
+     }
+    }
    ]
   },
   {
@@ -133,9 +255,93 @@
    "particulars": "did voluntarily cause grievous hurt to one {victim}, to wit, by {act}, thereby causing {injury}",
    "notes": [
     "Max: 10 years, and liable to fine or caning. Not for cases under s.323A, s.334A or s.335.",
-    "Grievous hurt is defined in s.320. State the specific injury."
+    "Grievous hurt is defined in s.320. State the specific injury.",
+    "s.325 needs grievous hurt intended or known to be likely (s.322). If the accused meant only simple hurt but grievous hurt resulted, charge s.323A instead.",
+    "Grievous hurt kinds (s.320): (a) emasculation; (aa) death; (b), (c) permanent loss of sight or hearing of an eye or ear; (d), (e) loss or permanent impairment of a member or joint; (f) permanent disfigurement of head or face; (g) fracture or dislocation; (h) endangering life, or 20 days of severe pain or unable to follow ordinary pursuits; (i) non-consensual penetration causing severe bodily pain."
    ],
-   "named": false
+   "named": false,
+   "examples": [
+    {
+     "title": "Fracture from a punch",
+     "scenario": "The accused punched the victim, fracturing his nose. CT scan confirms the fracture.",
+     "values": {
+      "victim": "Muthu s/o Raman, NRIC No. S7834567F",
+      "act": "punching his face",
+      "injury": "a fracture of his nasal bone"
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "14th February 2026",
+      "time": "1.20 am",
+      "place": "the coffee shop at Blk 101 Yishun Avenue 5"
+     }
+    },
+    {
+     "title": "Dislocation",
+     "scenario": "The accused twisted the victim's arm behind her back until her shoulder dislocated.",
+     "values": {
+      "victim": "Jasmine Koh Li Ting, NRIC No. S9012378G",
+      "act": "forcefully twisting her right arm behind her back",
+      "injury": "a dislocation of her right shoulder"
+     },
+     "changes": "Name the exact s.320 limb in the injury: here (g) fracture or dislocation of a bone.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "2nd April 2026",
+      "time": "10.05 pm",
+      "place": "Blk 680 Choa Chu Kang Crescent #12-34"
+     }
+    },
+    {
+     "title": "20 days of severe pain / unable to work (s.320(h))",
+     "scenario": "No fracture, but the victim was on medical leave for 30 days with severe back injuries.",
+     "values": {
+      "victim": "Wong Mei Ling, NRIC No. S6823456H",
+      "act": "pushing her down a flight of stairs",
+      "injury": "hurt which caused her to be, during the space of 20 days, unable to follow her ordinary pursuits"
+     },
+     "changes": "For s.320(h) use the statute's words. Proof: medical certificates covering at least 20 days, or doctor's evidence of severe bodily pain.",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "5th May 2026",
+      "time": "6.45 pm",
+      "place": "the staircase of Blk 22 Toa Payoh Lorong 7"
+     }
+    },
+    {
+     "title": "Group assault (common intention)",
+     "scenario": "Three men attacked one victim; the victim's jaw was fractured.",
+     "values": {
+      "victim": "Daniel Ng Wei Ming, NRIC No. T0156789J",
+      "act": "punching and kicking his head and body",
+      "injury": "a fracture of his mandible"
+     },
+     "changes": "Read with s.34 for each attacker who shared the common intention. Name one co-accused per charge or list them all ('together with A and B, and in furtherance of the common intention of you all').",
+     "s34": true,
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "30th June 2026",
+      "time": "3.40 am",
+      "place": "the pavement outside the club at 3 River Valley Road"
+     }
+    }
+   ]
   },
   {
    "section": "326",
@@ -156,7 +362,7 @@
     {
      "id": "act",
      "label": "Act done (to wit)",
-     "placeholder": "punching him on the face"
+     "placeholder": "slashing his left forearm with the said knife"
     },
     {
      "id": "injury",
@@ -164,11 +370,75 @@
      "placeholder": "a deep laceration requiring surgery"
     }
    ],
-   "particulars": "did voluntarily cause grievous hurt to one {victim} by means of {means}, to wit, by {act}, thereby causing {injury}",
+   "particulars": "did voluntarily cause grievous hurt to one {victim}, by means of {means}, to wit, by {act}, thereby causing {injury}",
    "notes": [
-    "Punishable with imprisonment for life, or up to 15 years, plus fine or caning. Not for cases under s.335."
+    "Punishable with imprisonment for life, or up to 15 years, plus fine or caning. Not for cases under s.335.",
+    "Without grievous hurt (only simple hurt) by the same means → s.324 (max 7 years, or fine, or caning, or any combination)."
    ],
-   "named": false
+   "named": false,
+   "examples": [
+    {
+     "title": "Knife slash",
+     "scenario": "The accused slashed the victim's forearm with a kitchen knife; tendons severed, surgery needed.",
+     "values": {
+      "victim": "Ahmad Hafiz bin Yusof, NRIC No. S8734561K",
+      "means": "a kitchen knife, being an instrument for cutting",
+      "act": "slashing his left forearm with the said knife",
+      "injury": "a laceration of his left forearm with severed flexor tendons"
+     },
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "8th January 2026",
+      "time": "11.55 pm",
+      "place": "Blk 210 Bishan Street 23 #04-12"
+     }
+    },
+    {
+     "title": "Hot liquid (heated substance)",
+     "scenario": "The accused threw boiling water at the victim, causing burns that endangered life.",
+     "values": {
+      "victim": "Lee Siew Hong, NRIC No. S5923456L",
+      "means": "boiling water, being a heated substance",
+      "act": "pouring the said boiling water onto her chest and arms",
+      "injury": "burns over 20% of her body surface area, which endangered her life"
+     },
+     "changes": "The 'means' names the actual item, then the s.326 category it falls under (instrument for cutting, heated substance, corrosive substance, animal, etc.).",
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. S9534567H",
+      "age": "30"
+     },
+     "when": {
+      "date": "19th March 2026",
+      "time": "7.30 am",
+      "place": "Blk 401 Pasir Ris Drive 6 #06-88"
+     }
+    },
+    {
+     "title": "Weapon of offence likely to cause death",
+     "scenario": "The accused hit the victim's head with a metal pole, fracturing his skull.",
+     "values": {
+      "victim": "Kumar s/o Subramaniam, NRIC No. S7234512M",
+      "means": "a metal pole, being an instrument which, used as a weapon of offence, is likely to cause death",
+      "act": "striking his head with the said metal pole",
+      "injury": "a fracture of his skull"
+     },
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "22nd July 2026",
+      "time": "4.15 am",
+      "place": "the bus stop along Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
   },
   {
    "section": "354(1)",
@@ -295,7 +565,89 @@
    "particulars": "did commit theft of {property}, valued at about S${value}, in the possession of one {victim}",
    "notes": [
     "Theft is a named offence (CPC s.123 illustration (c)). Max: 3 years, or fine, or both.",
-    "For a motor vehicle or a component part, use s.379A."
+    "For a motor vehicle or a component part, use s.379A.",
+    "Elements: dishonest intention, moving movable property, out of the possession of a person, without that person's consent (s.378). Value is not an element but is always stated."
+   ],
+   "examples": [
+    {
+     "title": "Phone left on a table",
+     "scenario": "The accused took a phone the victim left on a hawker centre table.",
+     "values": {
+      "property": "one black Samsung Galaxy S25 mobile phone",
+      "value": "1,100",
+      "victim": "Chua Hui Min, NRIC No. S9223456N"
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "4th March 2026",
+      "time": "12.40 pm",
+      "place": "Ang Mo Kio 628 Market and Food Centre"
+     }
+    },
+    {
+     "title": "Shop theft (company victim)",
+     "scenario": "The accused walked out of a supermarket without paying for groceries.",
+     "values": {
+      "property": "assorted grocery items",
+      "value": "86.40",
+      "victim": "NTUC FairPrice Co-operative Limited (UEN S83CS0191L), represented by its employee Lim Kah Hong, NRIC No. S8234567P"
+     },
+     "changes": "When a company owns the property, name the company (and UEN) as the person in possession, represented by the staff member. Itemise in a schedule if there are many items.",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "11th April 2026",
+      "time": "6.20 pm",
+      "place": "the FairPrice outlet at Blk 712 Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Bicycle from a bicycle bay",
+     "scenario": "The accused cut the lock and took a bicycle from a void deck.",
+     "values": {
+      "property": "one blue Java foldable bicycle",
+      "value": "450",
+      "victim": "Teo Jun Hao, NRIC No. T0412345Q"
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "17th May 2026",
+      "time": "3.05 am",
+      "place": "the bicycle bay at the void deck of Blk 260 Compassvale Street"
+     }
+    },
+    {
+     "title": "Repeated shop theft over weeks (amalgamated)",
+     "scenario": "The accused took items from the same shop on 6 occasions in 5 weeks.",
+     "values": {
+      "property": "cosmetic products",
+      "value": "412.70",
+      "victim": "Watsons Personal Care Stores Pte Ltd (UEN 199601234R)"
+     },
+     "changes": "Amalgamated (CPC s.124(4)): give the number of occasions, the date range, and the TOTAL value across all occasions. Same victim and same method make a course of conduct.",
+     "amalgamated": {
+      "count": "6",
+      "from": "1st June 2026",
+      "to": "5th July 2026",
+      "places": "the Watsons outlet at Hougang Mall, 90 Hougang Avenue 10"
+     },
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. S9534567H",
+      "age": "30"
+     }
+    }
    ]
   },
   {
@@ -334,6 +686,49 @@
     "Max: 7 years, and liable to fine (s.379A(1)).",
     "On conviction the court must disqualify the offender from holding or obtaining a driving licence, for a period running from release from imprisonment, unless it finds special reasons (s.379A(2)).",
     "\"Component part\" includes any tyre, accessory or equipment attached to the vehicle; \"motor vehicle\" includes a trailer drawn by a motor vehicle (s.379A(3))."
+   ],
+   "examples": [
+    {
+     "title": "Motorcycle",
+     "scenario": "The accused started a parked motorcycle with a modified key and rode off.",
+     "values": {
+      "property": "one Yamaha motorcycle bearing registration number FBX1234K",
+      "kind": 0,
+      "value": "4,500",
+      "victim": "Rahman bin Said, NRIC No. S8023456R"
+     },
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "2nd February 2026",
+      "time": "4.30 am",
+      "place": "the motorcycle lot at Blk 118 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Component part",
+     "scenario": "The accused removed and took the side mirrors of a parked car.",
+     "values": {
+      "property": "two side mirrors of the motor car bearing registration number SMB2345L",
+      "kind": 1,
+      "value": "1,300",
+      "victim": "Seah Boon Keng, NRIC No. S6923456S"
+     },
+     "changes": "Choose 'a component part of a motor vehicle'. Tyres, accessories and equipment attached to the vehicle count (s.379A(3)).",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "9th August 2026",
+      "time": "1.15 am",
+      "place": "the multi-storey carpark of Blk 330 Hougang Avenue 1"
+     }
+    }
    ]
   },
   {
@@ -374,7 +769,53 @@
    ],
    "particulars": "did commit theft in {premises}, a building used as {use}, of {property}, valued at about S${value}, in the possession of one {victim}",
    "notes": [
-    "Applies to theft in any building, tent or vessel used as a human dwelling or for the custody of property. Max: 7 years, and liable to fine."
+    "Applies to theft in any building, tent or vessel used as a human dwelling or for the custody of property. Max: 7 years, and liable to fine.",
+    "If the thief is the victim's own employee or domestic worker, s.381 (theft by clerk or servant) is usually the better fit. See the s.381 examples."
+   ],
+   "examples": [
+    {
+     "title": "Theft in a flat (dwelling)",
+     "scenario": "A visitor took cash from a drawer in the victim's bedroom.",
+     "values": {
+      "premises": "the residential unit at Blk 155 Serangoon North Avenue 1 #07-230",
+      "use": 0,
+      "property": "S$600 in cash",
+      "value": "600",
+      "victim": "Yeo Kim Lan, NRIC No. S5512345T"
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "21st January 2026",
+      "time": "3.00 pm",
+      "place": "Blk 155 Serangoon North Avenue 1 #07-230"
+     }
+    },
+    {
+     "title": "Theft from a storeroom (custody of property)",
+     "scenario": "The accused entered a building's storeroom and took tools.",
+     "values": {
+      "premises": "the storeroom at the ground floor of 21 Woodlands Close",
+      "use": 1,
+      "property": "one Bosch cordless drill and one Makita angle grinder",
+      "value": "680",
+      "victim": "Wee Builders Pte Ltd (UEN 201812345D)"
+     },
+     "changes": "Choose 'a place for the custody of property' for stores, warehouses and similar buildings.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "6th June 2026",
+      "time": "10.30 pm",
+      "place": "21 Woodlands Close"
+     }
+    }
    ]
   },
   {
@@ -414,6 +855,71 @@
    "notes": [
     "Max: 7 years, and liable to fine.",
     "If the property was entrusted to the accused rather than only in the employer's possession, consider criminal breach of trust by a clerk or servant (s.408)."
+   ],
+   "examples": [
+    {
+     "title": "Domestic worker takes employer's jewellery",
+     "scenario": "The live-in domestic worker took a gold necklace from her employer's jewellery box.",
+     "values": {
+      "role": 1,
+      "employer": "Mdm Lau Mei Fong, NRIC No. S6234567U",
+      "property": "one 916 gold necklace",
+      "value": "2,800"
+     },
+     "changes": "A domestic worker is a 'servant'; the employer is the master. Name the employer who possessed the property.",
+     "accused": {
+      "name": "Maria Santos Dela Cruz",
+      "id": "FIN No. G1234567N",
+      "age": "34"
+     },
+     "when": {
+      "date": "15th March 2026",
+      "time": "2.00 pm",
+      "place": "Blk 233 Ang Mo Kio Avenue 3 #09-1520"
+     }
+    },
+    {
+     "title": "Cashier takes cash from the till",
+     "scenario": "A retail cashier pocketed cash from the register over one shift.",
+     "values": {
+      "role": 3,
+      "employer": "Daily Mart Pte Ltd (UEN 202012345E)",
+      "property": "S$350 in cash from the shop's cash register",
+      "value": "350"
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "30th April 2026",
+      "time": "9.45 pm",
+      "place": "Daily Mart at Blk 465 Jurong West Street 41"
+     }
+    },
+    {
+     "title": "Repeated over months (amalgamated)",
+     "scenario": "The same cashier took cash on about 20 shifts over 3 months.",
+     "values": {
+      "role": 3,
+      "employer": "Daily Mart Pte Ltd (UEN 202012345E)",
+      "property": "a total of S$4,120 in cash from the shop's cash register",
+      "value": "4,120"
+     },
+     "changes": "Amalgamate when the incidents form a course of conduct; state the TOTAL value.",
+     "amalgamated": {
+      "count": "20",
+      "from": "1st May 2026",
+      "to": "31st July 2026",
+      "places": "Daily Mart at Blk 465 Jurong West Street 41"
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     }
+    }
    ]
   },
   {
@@ -745,7 +1251,51 @@
    "particulars": "did cheat one {victim}, by deceiving the said {victim} into believing that {deception}, and by such manner of deception you dishonestly induced the said {victim} to deliver {property} to {recipient}",
    "notes": [
     "Cheating is a named offence (CPC s.123 illustration (c)). Max: 10 years, and liable to fine or caning or both.",
-    "If the cheating was by remote communication, check s.420(2)."
+    "If the cheating was by remote communication, check s.420(2).",
+    "Elements: deception (s.415), dishonest inducement, and the victim delivering property (or making, altering or destroying a valuable security) because of it.",
+    "If the deception was mainly by phone, chat app, online marketplace or other remote communication, use s.420(2) (mandatory caning, at least 6 strokes)."
+   ],
+   "examples": [
+    {
+     "title": "Fake gold sold in person",
+     "scenario": "The accused sold 'gold' bars that were gold-plated brass.",
+     "values": {
+      "victim": "Koh Ah Lian, NRIC No. S4823456V",
+      "deception": "the two bars you were selling to her were 999 gold bars",
+      "property": "S$5,200 in cash",
+      "recipient": "you"
+     },
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "10th February 2026",
+      "time": "4.00 pm",
+      "place": "the coffee shop at Blk 721 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "Borrowing on a false story",
+     "scenario": "The accused borrowed money claiming his mother was hospitalised; she was not.",
+     "values": {
+      "victim": "Ng Siew Ling, NRIC No. S7923456W",
+      "deception": "your mother had been admitted to Tan Tock Seng Hospital and you needed money to pay her hospital bill",
+      "property": "S$1,500 in cash",
+      "recipient": "you"
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "3rd June 2026",
+      "time": "8.30 pm",
+      "place": "Blk 108 Bishan Street 12 #02-14"
+     }
+    }
    ]
   },
   {
@@ -1167,6 +1717,66 @@
    "notes": [
     "s.468: forgery (s.463) intending that the document or electronic record forged shall be used for the purpose of cheating (s.415). Max: 10 years, and liable to fine.",
     "If the forged document was then used, consider a separate charge under s.471."
+   ],
+   "examples": [
+    {
+     "title": "Fake medical certificate",
+     "scenario": "The accused edited a real MC to add two more days and submitted it to his employer.",
+     "values": {
+      "document": "a medical certificate purportedly issued by Raffles Medical Clinic for the period 4th to 7th March 2026",
+      "act": "altering the dates on a genuine medical certificate using a photo-editing application",
+      "kind": 1
+     },
+     "changes": "Choose 'electronic record' if it was created or altered and kept digitally; 'document' if on paper. Using the forged MC is a separate s.471 charge.",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "8th March 2026",
+      "time": "9.00 pm",
+      "place": "Blk 455 Sengkang West Way #11-210"
+     }
+    },
+    {
+     "title": "Fake payslip for a loan",
+     "scenario": "The accused made a payslip showing a higher salary to apply for a bank loan.",
+     "values": {
+      "document": "a payslip in the name of XYZ Logistics Pte Ltd for February 2026 stating a monthly salary of S$6,800",
+      "act": "creating the said payslip using a computer and printing it",
+      "kind": 0
+     },
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. S9534567H",
+      "age": "30"
+     },
+     "when": {
+      "date": "1st March 2026",
+      "time": "10.30 pm",
+      "place": "Blk 210 Yishun Street 21 #07-12"
+     }
+    },
+    {
+     "title": "Fake bank-transfer screenshot",
+     "scenario": "The accused edited a screenshot to show a transfer that never happened, to make a seller release goods.",
+     "values": {
+      "document": "a screenshot purporting to show a PayLah! transfer of S$900 to one Benjamin Goh",
+      "act": "editing a screenshot of the PayLah! application using a photo-editing application",
+      "kind": 1
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "7.40 pm",
+      "place": "Blk 102 Punggol Field #15-04"
+     }
+    }
    ]
   },
   {
@@ -1505,6 +2115,73 @@
     "s.416B: a person cheats by remote communication if the deception is conducted mainly by way of remote communication with the victim, meaning communication through the Internet, telephone or any other communication device, television or radio, or any other electronic or other technology for facilitating communication (with exclusions in s.416B(2)).",
     "Max (s.420(2)): 10 years and caning of not less than 6 strokes, and liable to fine (Act 21 of 2025, wef 30/12/2025). Caning is mandatory.",
     "CPC First Schedule: arrestable, warrant, not bailable."
+   ],
+   "examples": [
+    {
+     "title": "Carousell non-delivery",
+     "scenario": "The accused advertised a PS5 on Carousell, took payment by PayNow, and never delivered.",
+     "values": {
+      "victim": "Jeremy Lim Zhi Hao, NRIC No. T0234567X",
+      "means": "messages sent through the Carousell application",
+      "deception": "you would deliver a PlayStation 5 console to him upon payment",
+      "property": "S$650 by PayNow",
+      "recipient": "a DBS bank account numbered 123-456789-0 held in your name"
+     },
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "5th March 2026",
+      "time": "9.10 pm",
+      "place": "Blk 345 Clementi Avenue 5 #10-20"
+     }
+    },
+    {
+     "title": "WhatsApp impersonation of a friend",
+     "scenario": "The accused, posing as the victim's friend on WhatsApp, asked for an urgent loan.",
+     "values": {
+      "victim": "Ho Pei Shan, NRIC No. S8623456Y",
+      "means": "WhatsApp messages sent from the mobile number +65 8123 4567",
+      "deception": "you were her friend Alicia Tay and urgently needed a loan of S$2,000",
+      "property": "S$2,000 by FAST transfer",
+      "recipient": "an OCBC bank account numbered 601-234567-001 held in your name"
+     },
+     "changes": "Place = where the ACCUSED was when sending the messages, if known; otherwise where the victim was deceived. Check with your supervisor for cross-border cases.",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "14th July 2026",
+      "time": "11.20 am",
+      "place": "Blk 512 Woodlands Drive 14 #06-33"
+     }
+    },
+    {
+     "title": "Phone call scam, money to a mule account",
+     "scenario": "The accused called the victim pretending to be a bank officer and got her to transfer savings.",
+     "values": {
+      "victim": "Tay Bee Hwa, NRIC No. S5323456Z",
+      "means": "telephone calls made to her mobile phone",
+      "deception": "you were an officer of DBS Bank and her account had been compromised, and she had to transfer her savings to a safe account",
+      "property": "S$18,000 by internet banking transfer",
+      "recipient": "a UOB bank account numbered 345-678-901-2 held in the name of one Koh Wen Jie"
+     },
+     "changes": "When the money went to someone else's account, name that account holder as the recipient. The account holder may face separate charges (e.g. money mule offences).",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "10.00 am",
+      "place": "Blk 615 Hougang Avenue 8 #03-151"
+     }
+    }
    ]
   },
   {
@@ -1592,6 +2269,776 @@
     "Max (s.3): fine up to $2,000 or up to 3 years, and caning of 3 to 8 strokes (subject to CPC ss.325(1) and 330(1)). No caning on a first conviction for delible marking (pencil, crayon, chalk) under (a)(i), or for (a)(ii) or (a)(iii) acts.",
     "s.3 also covers attempting or causing an act of vandalism. Arrestable and not bailable (VA s.6).",
     "Source: Sources/Vandalism Act 1966.pdf, 2020 Revised Edition (amendments up to 1/12/2021)."
+   ]
+  },
+  {
+   "section": "323A",
+   "title": "Voluntarily causing hurt which causes grievous hurt",
+   "punishable": "section 323A of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "punching him once on his face"
+    },
+    {
+     "id": "injury",
+     "label": "Grievous hurt actually caused",
+     "placeholder": "a fracture of his skull"
+    }
+   ],
+   "particulars": "did voluntarily cause hurt to one {victim}, to wit, by {act}, and the hurt which you actually caused was grievous, to wit, {injury}, although the hurt which you intended to cause or knew yourself to be likely to cause was not grievous",
+   "notes": [
+    "Max: 5 years, or fine up to $10,000, or both (s.323A).",
+    "Use when the accused meant (or knew he was likely to cause) only simple hurt, but grievous hurt actually resulted, e.g. one punch, victim falls and fractures his skull (the section's illustration).",
+    "If grievous hurt was intended or known to be likely, charge s.325 (or s.326 with a weapon) instead."
+   ],
+   "examples": [
+    {
+     "title": "One punch, fall, skull fracture",
+     "scenario": "The accused punched the victim once; he fell backwards and hit his head on the kerb.",
+     "values": {
+      "victim": "Lee Boon Chye, NRIC No. S6712345A",
+      "act": "punching his face once, causing him to fall and hit his head on the kerb",
+      "injury": "a fracture of his skull"
+     },
+     "changes": "Describe how the simple act led to the grievous result in the to-wit; the injury names the s.320 kind.",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "27th March 2026",
+      "time": "1.50 am",
+      "place": "the pavement outside 50 Circular Road"
+     }
+    },
+    {
+     "title": "Shove leading to a broken wrist",
+     "scenario": "The accused shoved the victim, who fell and broke her wrist.",
+     "values": {
+      "victim": "Chong Mei Yee, NRIC No. S7023459B",
+      "act": "shoving her with both hands, causing her to fall onto the floor",
+      "injury": "a fracture of her right wrist"
+     },
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. S9534567H",
+      "age": "30"
+     },
+     "when": {
+      "date": "11th June 2026",
+      "time": "7.10 pm",
+      "place": "the lift lobby of Blk 638 Hougang Avenue 8"
+     }
+    }
+   ]
+  },
+  {
+   "section": "328",
+   "title": "Causing hurt by means of poison, etc., with intent to commit an offence",
+   "punishable": "section 328 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "administer {substance}, to one {victim}",
+      "cause {substance}, to be taken by one {victim}"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "substance",
+     "label": "Substance (what, being which kind)",
+     "placeholder": "zolpidem, being a stupefying substance"
+    },
+    {
+     "id": "intent",
+     "label": "Intent or knowledge",
+     "type": "select",
+     "options": [
+      "with intent to cause hurt to the said {victim}",
+      "with intent to commit or to facilitate the commission of an offence, to wit, theft",
+      "knowing it to be likely that you would thereby cause hurt to the said {victim}"
+     ]
+    }
+   ],
+   "particulars": "did {mode}, {intent}",
+   "notes": [
+    "Max: 10 years, and liable to fine or caning (s.328).",
+    "Substance kinds in the section: poison; any stupefying or intoxicating substance; any substance harmful to the human body to inhale, swallow or receive into the blood. Name the actual substance, then the kind it falls under.",
+    "For the second intent option, change 'theft' to the offence intended (e.g. outrage of modesty, rape). Proof: toxicology report and how the substance was given."
+   ],
+   "examples": [
+    {
+     "title": "Spiked drink to steal",
+     "scenario": "The accused put sleeping pills into the victim's beer, then took his wallet when he fell asleep.",
+     "values": {
+      "mode": 0,
+      "victim": "Tay Jun Rong, NRIC No. S8834567C",
+      "substance": "zolpidem, being a stupefying substance, which you had dissolved in his beer",
+      "intent": 1
+     },
+     "changes": "Pick the intent option 'to commit or to facilitate the commission of an offence' and name the offence (theft). Charge the theft separately.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "14th April 2026",
+      "time": "11.30 pm",
+      "place": "the bar at 8 Boat Quay"
+     }
+    },
+    {
+     "title": "Laxative in a colleague's food",
+     "scenario": "The accused secretly mixed a large dose of laxative into a colleague's lunch to make her ill.",
+     "values": {
+      "mode": 1,
+      "victim": "Eunice Toh Hui Wen, NRIC No. S9123456D",
+      "substance": "a large dose of bisacodyl laxative mixed into her lunch, being a substance which is harmful to the human body to swallow",
+      "intent": 0
+     },
+     "changes": "'cause to be taken by' fits when the victim took it herself without knowing.",
+     "accused": {
+      "name": "Chen Jia Hui",
+      "id": "NRIC No. T0298765K",
+      "age": "23"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "12.15 pm",
+      "place": "the pantry of the office at 1 Raffles Place #20-01"
+     }
+    }
+   ]
+  },
+  {
+   "section": "177",
+   "title": "Furnishing false information to a public servant (legally bound to furnish)",
+   "punishable": "section 177{limb} of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Penalty limb",
+     "type": "select",
+     "options": [
+      "(1)(a)",
+      "(2)(a)"
+     ]
+    },
+    {
+     "id": "subject",
+     "label": "Subject you were legally bound to give information on",
+     "placeholder": "your personal particulars"
+    },
+    {
+     "id": "servant",
+     "label": "Public servant (rank, name, unit)",
+     "placeholder": "Sergeant Lim Wei Ming of Ang Mo Kio Police Division"
+    },
+    {
+     "id": "info",
+     "label": "False information given (to wit)",
+     "placeholder": "that your name was Tan Ah Beng"
+    }
+   ],
+   "particulars": "being legally bound to furnish information on {subject} to {servant}, a public servant, did furnish as true information on the said subject, to wit, {info}, which information you knew or had reason to believe to be false",
+   "notes": [
+    "s.177(1)(a), individual: up to 6 months, or fine up to $5,000, or both. s.177(2)(a): up to 3 years, or fine, or both, where the information respects the commission of an offence, preventing an offence, or the arrest of an offender.",
+    "The legal duty must exist (e.g. CPC s.22 duty to state facts when examined by police, or a duty to give particulars when asked). Name it in your notes; if there was no legal duty, consider s.182 instead.",
+    "Individuals only in these templates; a company is punished by fine under (1)(b) or (2)(b)."
+   ],
+   "examples": [
+    {
+     "title": "Gave a false name when stopped",
+     "scenario": "Stopped for a check, the accused gave his brother's name to avoid a warrant.",
+     "values": {
+      "limb": 1,
+      "subject": "your personal particulars",
+      "servant": "Sergeant Lim Wei Ming of Ang Mo Kio Police Division",
+      "info": "that your name was Lim Wei Kang and your NRIC number was S9012346E"
+     },
+     "changes": "Giving false particulars to avoid arrest respects the apprehension of an offender, so use the higher limb (2)(a).",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "18th May 2026",
+      "time": "2.30 am",
+      "place": "the taxi stand at Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "False account in a recorded statement",
+     "scenario": "As a witness, the accused told the IO he was not at the scene, which CCTV disproves.",
+     "values": {
+      "limb": 1,
+      "subject": "the facts and circumstances of the case under investigation",
+      "servant": "Inspector Farah binte Ismail of Ang Mo Kio Police Division",
+      "info": "that you were at home at Blk 501 Ang Mo Kio Avenue 5 #04-12 for the whole evening of 1st May 2026"
+     },
+     "changes": "Statement recorded under CPC s.22: the person is bound to state truly what he knows (s.22(2)). The information concerns an offence under investigation, so limb (2)(a) applies.",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "6th May 2026",
+      "time": "3.00 pm",
+      "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
+     }
+    }
+   ]
+  },
+  {
+   "section": "182",
+   "title": "False information intending a public servant to use lawful power to injury or annoyance",
+   "punishable": "section 182 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "servant",
+     "label": "Public servant (rank, name, unit)",
+     "placeholder": "Sergeant Lim Wei Ming of Ang Mo Kio Police Division"
+    },
+    {
+     "id": "info",
+     "label": "False information (to wit)",
+     "placeholder": "that your mobile phone had been stolen at Ang Mo Kio Hub"
+    },
+    {
+     "id": "outcome",
+     "label": "What the false information was meant to cause",
+     "type": "select",
+     "options": [
+      "to use the lawful power of such public servant to the injury or annoyance of any person",
+      "to do or omit anything which such public servant ought not to do or omit if the true state of facts respecting which such information was given were known by him"
+     ]
+    }
+   ],
+   "particulars": "did give to {servant}, a public servant, information which you knew or believed to be false, to wit, {info}, intending thereby to cause, or knowing it to be likely that you would thereby cause, the said public servant {outcome}",
+   "notes": [
+    "Max: 2 years, or fine, or both (s.182). Arrestable since 30 Jan 2026 (S 42/2026).",
+    "Most false police reports fit option 2 (the officer investigates something he would not if he knew the truth). Option 1 fits reports aimed at getting someone else investigated or searched (illustrations (a)-(c)).",
+    "Attach the report number and time in your notes; the 'information' should quote or closely paraphrase the false part."
+   ],
+   "examples": [
+    {
+     "title": "False theft report for an insurance claim",
+     "scenario": "The accused lost his phone but reported it stolen so he could claim insurance.",
+     "values": {
+      "servant": "Staff Sergeant Rohan s/o Pillai of Ang Mo Kio Police Division",
+      "info": "that your mobile phone had been stolen from your bag at Ang Mo Kio Hub on 2nd March 2026, as stated in police report A/20260302/1234",
+      "outcome": 1
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "2nd March 2026",
+      "time": "8.40 pm",
+      "place": "Ang Mo Kio North Neighbourhood Police Centre, 10 Ang Mo Kio Street 62"
+     }
+    },
+    {
+     "title": "False assault report against a neighbour",
+     "scenario": "After a quarrel, the accused falsely reported that her neighbour hit her.",
+     "values": {
+      "servant": "Sergeant Ng Jia Wen of Ang Mo Kio Police Division",
+      "info": "that your neighbour, one Ho Kar Wai, had slapped you outside your flat, as stated in police report A/20260415/5678",
+      "outcome": 0
+     },
+     "changes": "Use option 1 when the report targets a named or describable person, who suffers the investigation (annoyance).",
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. S9534567H",
+      "age": "30"
+     },
+     "when": {
+      "date": "15th April 2026",
+      "time": "10.15 pm",
+      "place": "Blk 622 Ang Mo Kio Avenue 4 #07-301"
+     }
+    }
+   ]
+  },
+  {
+   "section": "267B",
+   "title": "Committing affray",
+   "punishable": "section 267B of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "others",
+     "label": "Other person(s) fighting (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    }
+   ],
+   "particulars": "did commit an affray, to wit, by fighting in a public place with {others}, thereby disturbing the public peace",
+   "notes": [
+    "Affray (s.267A): 2 or more persons disturb the public peace by fighting in a public place. Max (s.267B): 1 year, or fine up to $5,000, or both.",
+    "Every fighter can be charged; each charge names the others. The place in the charge must be public (road, void deck, coffee shop, MRT station).",
+    "If one side only defended himself, consider hurt charges against the attacker instead."
+   ],
+   "examples": [
+    {
+     "title": "Two men at a coffee shop",
+     "scenario": "Two drunk patrons exchanged blows at a coffee shop, upsetting customers.",
+     "values": {
+      "others": "Goh Kian Seng, NRIC No. S7823456F"
+     },
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "26th January 2026",
+      "time": "11.50 pm",
+      "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Group fight at a void deck",
+     "scenario": "Three youths fought another two at a void deck.",
+     "values": {
+      "others": "Muhammad Danial bin Rosli, NRIC No. T0512345G, Ken Ong Jia Le, NRIC No. T0523456H, and two other persons"
+     },
+     "changes": "List every identified fighter on the other side, then 'and N other persons' for those not identified.",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "9th May 2026",
+      "time": "1.30 am",
+      "place": "the void deck of Blk 155 Rivervale Crescent"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "14(2)",
+   "title": "Drunk in a public place and causing annoyance",
+   "punishable": "section 14(2){limb} of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Penalty limb",
+     "type": "select",
+     "options": [
+      "(c)",
+      "(d)"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Where",
+     "type": "select",
+     "options": [
+      "appear in a public place",
+      "appear in premises which it was a trespass for you to enter"
+     ]
+    },
+    {
+     "id": "persons",
+     "label": "Person(s) annoyed",
+     "placeholder": "members of the public"
+    },
+    {
+     "id": "conduct",
+     "label": "Conduct (to wit)",
+     "placeholder": "shouting vulgarities and kicking chairs"
+    }
+   ],
+   "particulars": "whilst drunk, did {where}, and there conducted yourself in such a manner as to cause annoyance to {persons}, to wit, by {conduct}",
+   "notes": [
+    "First offence (c): fine up to $1,000, or up to 6 months, or both. Repeat offender (d): fine up to $2,000, or up to 6 months, or both.",
+    "Drunk means speech, balance, coordination or behaviour noticeably affected, reasonably believed to be from liquor (s.14(6)). Record these signs in the FIR.",
+    "Inside a Liquor Control Zone, s.16 allows up to 1.5 times the penalty: end 'read with section 16'. See the example.",
+    "Refusing a direction to leave under s.14(3)(a) is a separate offence under s.14(4)."
+   ],
+   "examples": [
+    {
+     "title": "Shouting at a void deck",
+     "scenario": "The accused, visibly drunk, shouted vulgarities at residents passing a void deck.",
+     "values": {
+      "limb": 0,
+      "where": 0,
+      "persons": "residents passing by",
+      "conduct": "shouting vulgarities and kicking the void deck chairs"
+     },
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "4th April 2026",
+      "time": "11.10 pm",
+      "place": "the void deck of Blk 547 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Inside a Liquor Control Zone",
+     "scenario": "Same conduct, but at Geylang, a Liquor Control Zone.",
+     "values": {
+      "limb": 0,
+      "where": 0,
+      "persons": "members of the public",
+      "conduct": "shouting and challenging passers-by to fight"
+     },
+     "changes": "Ends 'read with section 16' because the offence was in a Liquor Control Zone (up to 1.5 times the penalty).",
+     "readWith": "16",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "13th June 2026",
+      "time": "2.20 am",
+      "place": "Geylang Road outside Lorong 18"
+     }
+    },
+    {
+     "title": "Trespassing into a condominium",
+     "scenario": "The accused, drunk, wandered into a condominium lobby and harassed the guard.",
+     "values": {
+      "limb": 1,
+      "where": 1,
+      "persons": "the security officer on duty, one Mohd Rizal bin Hamid",
+      "conduct": "shouting at him and refusing to leave"
+     },
+     "changes": "Option 2 for premises he had no right to enter. Limb (d) here because the accused is a repeat offender; keep his antecedent in the case notes.",
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "29th August 2026",
+      "time": "3.40 am",
+      "place": "the lobby of The Panorama, 2 Ang Mo Kio Avenue 2"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "6(1)",
+   "title": "Carrying an offensive weapon in a public place",
+   "punishable": "section 6(1) of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "carry",
+      "have in your possession",
+      "have under your control"
+     ]
+    },
+    {
+     "id": "weapon",
+     "label": "Weapon (to wit)",
+     "placeholder": "a knife with a blade of about 15 cm"
+    }
+   ],
+   "particulars": "did, in a public road or place, {mode} an offensive weapon, to wit, {weapon}, otherwise than with lawful authority or for a lawful purpose",
+   "notes": [
+    "Max: 3 years, and liable to caning (s.6(1)). 'Offensive weapon' includes any instrument likely to cause hurt if used as a weapon of offence (s.2).",
+    "The accused must prove a lawful purpose (s.6(2)). Lawful purposes include work, religion, theatre or film, ornamental display, authorised slaughter or hunting, gardening and animal husbandry (s.6(1B)). Record his explanation in the statement.",
+    "If the item is a prohibited weapon under the Guns, Explosives and Weapons Control Act 2021, s.6(1A) applies (up to 5 years and at least 6 strokes). If it is a scheduled weapon (e.g. karambit, parang, knuckle knife), consider s.7(1)."
+   ],
+   "examples": [
+    {
+     "title": "Knife in a bag at an MRT station",
+     "scenario": "Bag check found a kitchen knife; the accused said it was 'for protection'.",
+     "values": {
+      "mode": 0,
+      "weapon": "a kitchen knife with a blade of about 20 cm"
+     },
+     "changes": "'For protection' is not a lawful purpose. Note his explanation in the statement.",
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "7th March 2026",
+      "time": "6.50 pm",
+      "place": "Ang Mo Kio MRT Station, 2450 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "Baton kept in a car",
+     "scenario": "During a road block, a metal baton was found under the driver's seat.",
+     "values": {
+      "mode": 2,
+      "weapon": "an extendable metal baton"
+     },
+     "changes": "'have under your control' fits items in his vehicle rather than on his body.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "21st June 2026",
+      "time": "1.05 am",
+      "place": "the road block along Yio Chu Kang Road"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "7(1)",
+   "title": "Carrying or possessing a scheduled weapon otherwise than for a lawful purpose",
+   "punishable": "section 7(1) of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "What was done",
+     "type": "select",
+     "options": [
+      "carry",
+      "have in your possession",
+      "have under your control",
+      "sell",
+      "offer for sale",
+      "lend to another person",
+      "give to another person"
+     ]
+    },
+    {
+     "id": "weapon",
+     "label": "Scheduled weapon (to wit)",
+     "placeholder": "a karambit"
+    },
+    {
+     "id": "intent",
+     "label": "Intention (s.7(1A)(a))",
+     "type": "select",
+     "options": [
+      "intending to injure, or endanger the safety of, another person",
+      "intending to cause reasonable fear of the infliction of injury to another person",
+      "intending to destroy or damage any property"
+     ]
+    }
+   ],
+   "particulars": "did, otherwise than for a lawful purpose, {act} a scheduled weapon, to wit, {weapon}, {intent}, your possession of the said weapon not being authorised by a licence or class licence under, or exempt from, the Guns, Explosives and Weapons Control Act 2021",
+   "notes": [
+    "Max: 5 years, and liable to caning; second or subsequent offence: 2 to 8 years and liable to caning (s.7(1)).",
+    "Scheduled weapons are listed in the First Schedule to the Guns, Explosives and Weapons Control Act 2021, e.g. swords incl. parang and machete (item 7), karambit, kris, push dagger, throwing knife (item 8), nunchaku (item 20), axe (item 22).",
+    "s.7(1A): the act is 'otherwise than for a lawful purpose' if done with one of the listed intentions AND the possession is unlicensed and not exempt. The draft names both; check this wording with your supervisor, it is new (wef 1 Jul 2025).",
+    "No intention to harm proven? The weapon may still be charged under s.6(1) if carried in a public place."
+   ],
+   "examples": [
+    {
+     "title": "Karambit carried to a fight",
+     "scenario": "The accused brought a karambit to settle a dispute and showed it to the victim.",
+     "values": {
+      "act": 0,
+      "weapon": "a karambit",
+      "intent": 1
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "16th April 2026",
+      "time": "10.30 pm",
+      "place": "the basketball court beside Blk 231 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Parang kept at home to attack someone",
+     "scenario": "Messages show the accused kept a parang at home intending to attack a rival.",
+     "values": {
+      "act": 1,
+      "weapon": "a parang with a blade of about 45 cm",
+      "intent": 0
+     },
+     "changes": "s.7 does not need a public place, so possession at home can be charged.",
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "5.00 pm",
+      "place": "Blk 610 Hougang Avenue 4 #10-220"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "8(1)",
+   "title": "Consorting with a person carrying an offensive weapon",
+   "punishable": "section 8(1) of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "consort with",
+      "be found in the company of"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Person carrying the weapon (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "weapon",
+     "label": "Weapon (to wit)",
+     "placeholder": "a knife with a blade of about 15 cm"
+    }
+   ],
+   "particulars": "did {mode} one {other}, who was carrying an offensive weapon, to wit, {weapon}, in contravention of section 6(1) of the Corrosive and Explosive Substances and Offensive Weapons Act 1958, in circumstances which raise a reasonable presumption that you knew that the said {other} was carrying the said weapon",
+   "notes": [
+    "Punishment: the same as for the person carrying the weapon (s.8(1)), i.e. the s.6(1) punishment. Arrestable and non-bailable (s.8(2)).",
+    "Defence: the accused proves he had reasonable grounds to believe the weapon was carried for a lawful purpose. Record what he knew in his statement.",
+    "Charge the carrier under s.6(1) first; this charge depends on that contravention."
+   ],
+   "examples": [
+    {
+     "title": "Walking with a friend carrying a knife",
+     "scenario": "The accused walked with his friend, who openly carried a knife, to confront a rival.",
+     "values": {
+      "mode": 0,
+      "other": "Muhammad Danial bin Rosli, NRIC No. T0512345G",
+      "weapon": "a knife with a blade of about 18 cm"
+     },
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "23rd May 2026",
+      "time": "12.40 am",
+      "place": "the footpath along Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "11",
+   "title": "Unauthorised possession of a gun, major part of a gun or gun accessory",
+   "offenceUnder": "section 11(1) of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 17(1){pen} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "pen",
+     "label": "Penalty limb (individual)",
+     "type": "select",
+     "options": [
+      "(a)(i)",
+      "(b)(i)",
+      "(c)(i)",
+      "(d)(i)",
+      "(e)(i)",
+      "(f)(i)"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "a gun, to wit, one 9mm semi-automatic pistol"
+    },
+    {
+     "id": "where",
+     "label": "Where it was kept (exact spot)",
+     "placeholder": "in your bedroom at the said place"
+    }
+   ],
+   "particulars": "did store or otherwise possess, {where}, {item}, not being a person granted a licence, or a class licensee authorised under a class licence, to store or possess the same at that place, nor a person exempt under section 87, 88 or 89 of the Guns, Explosives and Weapons Control Act 2021",
+   "notes": [
+    "Penalty limbs in s.17(1), individual: (a)(i) prohibited gun: up to 5 years and fine; (b)(i) other gun: up to 36 months and fine; (c)(i) major part of a prohibited gun: up to 5 years and fine up to $100,000; (d)(i) major part of another gun: up to 36 months and fine up to $50,000; (e)(i) prohibited gun accessory: up to 36 months and fine up to $40,000; (f)(i) other gun accessory: up to 24 months and fine up to $20,000.",
+    "Using a gun without a licence is s.11(2), same penalty section.",
+    "Classification (prohibited gun, major part, accessory) needs an expert report; confirm the limb before charging. Check the gun definitions in s.2 against the expert report."
+   ],
+   "examples": [
+    {
+     "title": "Pistol found at home",
+     "scenario": "A search found a pistol in the accused's wardrobe; no licence.",
+     "values": {
+      "pen": 1,
+      "item": "a gun, to wit, one 9mm semi-automatic pistol",
+      "where": "in your bedroom at the said place"
+     },
+     "changes": "Limb (b)(i) assumes the expert classifies it as a gun other than a prohibited gun; change to (a)(i) if prohibited.",
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "10th October 2026",
+      "time": "6.00 am",
+      "place": "Blk 220 Ang Mo Kio Avenue 1 #06-31"
+     }
+    },
+    {
+     "title": "Gun accessory in a vehicle",
+     "scenario": "A suppressor was found in the boot of the accused's car.",
+     "values": {
+      "pen": 4,
+      "item": "a gun accessory, to wit, one firearm suppressor",
+      "where": "in the boot of the motor car bearing registration number SMC1234D at the said place"
+     },
+     "changes": "Check whether the accessory is 'prohibited' to choose (e)(i) or (f)(i).",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "12th November 2026",
+      "time": "9.30 pm",
+      "place": "the carpark of Blk 401 Ang Mo Kio Avenue 10"
+     }
+    }
    ]
   }
  ]
