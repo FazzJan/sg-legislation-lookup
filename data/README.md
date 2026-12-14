@@ -13,6 +13,22 @@ All data is plain, human-readable JSON so every change shows up clearly in a dif
 | `meta.json` | `asOf` date shown in the footer; update it when the data is reviewed. |
 | `acts/<ID>.json` | The offence rows for that statute. `PC1871.json` is the Penal Code part of the CPC 2010 First Schedule (476 rows). |
 
+### Worked examples in charge templates
+
+A template may carry `examples`: worked charges shown under the sample, each with a copy button.
+
+| Field | Meaning |
+| --- | --- |
+| `title`, `scenario` | Short name and one-line facts. |
+| `values` | A value for every field (`select` fields take the option's index or text). |
+| `accused`, `when` | Optional `{name, id, age}` and `{date, time, place}`; otherwise the standard sample is used. |
+| `s34`, `attempt` | `true` to read with s.34 / s.512 (Penal Code only). |
+| `amalgamated` | `{count, from, to, places}` for a CPC s.124(4) charge. |
+| `readWith` | Extra section(s) to read with, e.g. `"74C(2)"`, or `"16"` for a Liquor Control Zone. |
+| `changes`, `tips` | What this example changes compared with the basic charge, and extra notes. |
+
+A template may also set `offenceUnder` when the offence and penalty sections differ (e.g. GEWCA s.11(1), punishable under s.17(1)); the ending then reads "an offence under …, punishable under …". `punishable` may use `{field}` placeholders, e.g. a select field for the penalty limb.
+
 ## Row fields
 
 | Field | Meaning |
