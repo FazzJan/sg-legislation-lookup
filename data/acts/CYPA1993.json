@@ -152,5 +152,16 @@
   "bailText": "Bailable (CPC default: fine only)",
   "punishment": "Fine up to $2,000",
   "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "28(2)",
+  "offence": "Without lawful authority removing a child or young person from the custody of the person to whose care he or she was committed under the Act; knowingly assisting or inducing the child or young person to escape; or knowingly harbouring or concealing an escaped child or young person, preventing his or her return, or assisting another to do so",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: max 6 months)",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (s.28(2))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
  }
 ]
