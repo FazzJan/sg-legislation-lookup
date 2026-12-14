@@ -2272,6 +2272,172 @@
    ]
   },
   {
+   "section": "411(2)",
+   "title": "Receiving or retaining a stolen motor vehicle or component part",
+   "punishable": "section 411(2) of the Penal Code 1871",
+   "named": false,
+   "dateRange": true,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Receive or retain",
+     "type": "select",
+     "options": [
+      "receive",
+      "retain"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Vehicle or part",
+     "placeholder": "one Honda motorcycle bearing registration number FBA1234X"
+    },
+    {
+     "id": "kind",
+     "label": "Which",
+     "type": "select",
+     "options": [
+      "a motor vehicle",
+      "a component part of a motor vehicle"
+     ]
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "3,000"
+    }
+   ],
+   "particulars": "did {mode} stolen property, to wit, {property}, {kind}, valued at about S${value}, knowing or having reason to believe the same to be stolen property",
+   "notes": [
+    "s.411(1): \"receives or retains any property, knowing or having reason to believe the property to be stolen property\". s.411(2) applies where the stolen property is a motor vehicle or a component part of one as defined in s.379A(3).",
+    "Max (s.411(2)): 5 years, and liable to fine; the court may also disqualify the offender from holding or obtaining a driving licence for a period it orders, from release from imprisonment.",
+    "Defence: reasonable excuse to receive or retain, and reasonable care as soon as practicable after the knowledge or reason to believe (s.411(3)).",
+    "Gross sum and date range allowed (CPC s.124(3)(a)).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "449",
+   "title": "House-breaking in order to commit an offence punishable with death",
+   "punishable": "section 449 of the Penal Code 1871",
+   "named": false,
+   "deathOrLife": true,
+   "fields": [
+    {
+     "id": "premises",
+     "label": "Building entered",
+     "placeholder": "the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "use",
+     "label": "Building used as",
+     "type": "select",
+     "options": [
+      "a human dwelling",
+      "a place for the custody of property",
+      "a place for worship"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "intent",
+     "label": "Offence intended",
+     "placeholder": "murder"
+    }
+   ],
+   "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, in order to commit an offence punishable with death, namely {intent}",
+   "notes": [
+    "Max: imprisonment for life, or up to 15 years, and if not sentenced to life, also liable to fine.",
+    "House-breaking is defined in s.442. Where the offence intended is punishable with imprisonment for life, use s.450; with imprisonment, s.451.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "450",
+   "title": "House-breaking in order to commit an offence punishable with imprisonment for life",
+   "punishable": "section 450 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "premises",
+     "label": "Building entered",
+     "placeholder": "the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "use",
+     "label": "Building used as",
+     "type": "select",
+     "options": [
+      "a human dwelling",
+      "a place for the custody of property",
+      "a place for worship"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "In the possession of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "intent",
+     "label": "Offence intended",
+     "placeholder": "robbery"
+    }
+   ],
+   "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, in order to commit an offence punishable with imprisonment for life, namely {intent}",
+   "notes": [
+    "Max: 15 years, and liable to fine.",
+    "House-breaking is defined in s.442. Where the offence intended is punishable with death, use s.449; with imprisonment, s.451.",
+    "Check the offence intended is punishable with imprisonment for life (for example, robbery between 7 pm and 7 am, s.392).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "act": "MDA1973",
+   "section": "8(b)",
+   "title": "Consumption of a controlled drug or specified drug",
+   "punishable": "section 33(3A) of the Misuse of Drugs Act 1973",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "smoke",
+      "administer to yourself",
+      "consume"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Drug type (s.8(b))",
+     "type": "select",
+     "options": [
+      "a controlled drug, other than a specified drug",
+      "a specified drug"
+     ]
+    },
+    {
+     "id": "drug",
+     "label": "Drug (to wit)",
+     "placeholder": "methamphetamine"
+    }
+   ],
+   "particulars": "did {mode} {kind}, to wit, {drug}, without authorisation under the Misuse of Drugs Act 1973, which is an offence under section 8(b) of the Misuse of Drugs Act 1973",
+   "notes": [
+    "s.8: \"Except as authorised by this Act, it shall be an offence for a person to ... (b) smoke, administer to himself or herself or otherwise consume (i) a controlled drug, other than a specified drug; or (ii) a specified drug.\" \"Specified drug\" means a drug in the Fourth Schedule (s.2). Choose s.8(b)(i) or (ii) to match the drug.",
+    "Max (s.33(3A), offences on or after 1 April 2019): 1 to 10 years, and liable to a fine up to $20,000.",
+    "With a previous conviction under s.11I(1)(b) or 31A(2), a previous DRC admission under s.34(2), or a previous SAF Act s.34 consumption conviction: minimum 3 years (s.33(4AA)), and check s.33(4) and s.33A (long-term imprisonment) before charging. Change \"punishable\" to the subsection that applies.",
+    "Consumed outside Singapore by a citizen or PR: s.8A.",
+    "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ]
+  },
+  {
    "section": "323A",
    "title": "Voluntarily causing hurt which causes grievous hurt",
    "punishable": "section 323A of the Penal Code 1871",
