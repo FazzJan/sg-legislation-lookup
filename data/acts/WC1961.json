@@ -118,5 +118,104 @@
   "bail": "no",
   "bailText": "Not bailable (confirm max term on SSO — typically multi-year)",
   "punishment": "Confirm exact punishment on SSO (Part 11 offence; listed in s.174)."
+ },
+ {
+  "section": "143(1)",
+  "offence": "Owner, occupier or manager of premises induces or knowingly permits a girl below 16 years of age to resort to or be on the premises for the purpose of sexual penetration (except by way of marriage)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.143(1).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.143(2))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "144(1)",
+  "offence": "Owner, occupier or manager of premises induces or knowingly permits a woman with a mental impairment to resort to or be on the premises for the purpose of sexual penetration (except by way of marriage). Defence if the person did not know and had no reason to suspect the impairment (s.144(2))",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.144(1).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.144(3))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "147(1)",
+  "offence": "Keeping, managing or assisting in the management of a place of assignation",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.147(1).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.147(1A))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "147(2)",
+  "offence": "Keeping, managing or assisting in the management of a club or place of public resort used as a place of assignation",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.147(2).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 7 years)",
+  "punishment": "Imprisonment not exceeding 7 years, and liable to a fine not exceeding $100,000; repeat offender: imprisonment not exceeding 10 years, and liable to a fine not exceeding $150,000 (s.147(3))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "148(1)",
+  "offence": "Keeping, managing or assisting in the management of a brothel",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.148(1).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.148(5); a previous conviction under any of s.148(1) to (4) counts, s.148(5A))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "148(2)",
+  "offence": "Tenant, lessee, occupier or person in charge of a place used as a brothel (defence: no knowledge and could not with reasonable diligence have ascertained it)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.148(2).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.148(5); a previous conviction under any of s.148(1) to (4) counts, s.148(5A))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "148(3)",
+  "offence": "Tenant, lessee, occupier or person in charge lets the place or part of it, and it is used as a brothel (defence: no knowledge and could not with reasonable diligence have ascertained it when letting)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.148(3).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.148(5); a previous conviction under any of s.148(1) to (4) counts, s.148(5A))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "148(4)",
+  "offence": "Owner or owner's agent lets a place or part of it, and it is used as a brothel (defence: no knowledge and could not with reasonable diligence have ascertained it when letting)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (CPC First Schedule default: maximum 3 years and upwards). WC s.174(1) also lets the Director-General or an authorised officer (police sergeant or above, immigration officer or departmental officer) arrest any person reasonably believed liable to prosecution for s.148(4).",
+  "process": "Warrant",
+  "bail": "no",
+  "bailText": "Not bailable (CPC default: max 5 years)",
+  "punishment": "Fine not exceeding $100,000 or imprisonment not exceeding 5 years or both; repeat offender: fine not exceeding $150,000 or imprisonment not exceeding 7 years or both (s.148(5); a previous conviction under any of s.148(1) to (4) counts, s.148(5A))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
+ },
+ {
+  "section": "174(3)",
+  "offence": "Obstructing or hindering the Director-General or an authorised officer in arresting a suspected person under s.174(1), or in seizing or detaining any article, book, document or account",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The s.174(1) arrest power does not list s.174(3).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: max 12 months)",
+  "punishment": "Fine not exceeding $1,000 or imprisonment not exceeding 12 months or both (s.174(3))",
+  "verified": "Sources/Women’s Charter 1961.pdf, in force from 17/8/2026"
  }
 ]

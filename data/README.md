@@ -50,6 +50,30 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **14 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 307–366 (s.367 to s.377BH(2), in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. Each row is marked `verified`. The Act 21 of 2025 (wef 17/8/2026) changes listed above for s.376E(4), s.376EA(4) and s.377BD(6)/(7) had not in fact been applied. Fixed, and confirmed in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026):
+    - s.376E(4)(a): now 7 years, or fine, or both (was 4 years).
+    - s.376E(4)(b): now 5 years, or fine, or both (was 3 years).
+    - s.376EA(4): now 5 years, or fine, or both (was 3 years).
+    - Added the 2 missing rows: s.377BD(6) (producing intimate image or recording: 2 years, or fine, or both) and s.377BD(7) (victim below 14: 2 years, and fine, or caning). Both arrestable, warrant, not bailable. `PC1871.json` now has 478 rows.
+    - Status was unchanged for every row. **Next run: start at row 369 (s.377BI(2)).**
+  - **B. Row audit (27 rows)**: IA 1959, all 27 rows not yet verified (ss.5, 6(1), 6(2), 9(5), 15(3)(a), 15(3)(b), 36, 57(1)(a) to 57(1)(n), 57A, 57B, 57C), against `Sources/Immigration Act 1959.pdf` (in force from 30/9/2026). All punishments and statuses were correct, and every IA row is now verified. Changes:
+    - s.57(1)(e): replaced "Caning may apply ... confirm s.57(1A) on SSO" with the actual rule. Employing more than 5 immigration offenders at the same time adds caning (s.57(1A)). If the offender cannot be caned, the fine in lieu is up to $10,000 (s.57(1B)).
+    - s.9(5): the s.9(6) higher band is now stated in full: 2 to 5 years, and liable to a fine up to $10,000 and to caning. The fine in lieu of caning is up to $6,000 (s.9(7)).
+    - Minor wording only for s.5 (bail text) and s.57(1)(a).
+  - **C. Added (10 rows)**:
+    - WC 1961 ss.143(1), 144(1), 147(1), 147(2), 148(1), 148(2), 148(3), 148(4), from `Sources/Women’s Charter 1961.pdf` (in force from 17/8/2026). All carry 5 years (s.147(2): 7 years), with higher repeat-offender tiers, so they are arrestable and not bailable under the CPC default. The arrest text also cites the s.174(1) power.
+    - WC s.174(3), obstructing an arrest or seizure under s.174(1): 12 months, not arrestable, summons, bailable.
+    - CYPA s.28(2), removing a committed child or young person from care, or harbouring one who has escaped: 6 months, not arrestable, summons, bailable. Source: `Sources/Children and Young Persons Act 1993.pdf` (in force from 1/7/2026).
+  - **D. Charge templates (4)**:
+    - PC 411(2): receiving or retaining a stolen motor vehicle or component part. `dateRange` is set because s.411 is in CPC s.124(3)(a).
+    - PC 449: house-breaking to commit an offence punishable with death. `deathOrLife` is set because the maximum is life imprisonment.
+    - PC 450: house-breaking to commit an offence punishable with life imprisonment (maximum 15 years).
+    - MDA s.8(b): consumption (`"act": "MDA1973"`), punishable under s.33(3A). The notes cover the s.33(4AA) minimum and s.33A.
+    - Wording is from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026) and `Sources/Misuse of Drugs Act 1973.pdf` (in force from 1/6/2026). There are now 46 templates.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of MRHA (15 rows), WC (the 12 older rows) or RTA (12 rows not yet verified).
+
 - **7 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 247–306 (s.307(2) to s.366, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. No differences found. Each row is marked `verified`. **Next run: start at row 307 (s.367).**
   - **B. Row audit (17 rows)**: POA 2009, all 17 existing rows, against `Sources/Public Order Act 2009.pdf` (in force from 1/10/2025). All punishments and statuses were correct. Changes:
