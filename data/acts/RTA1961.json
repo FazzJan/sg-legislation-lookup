@@ -86,21 +86,23 @@
   "section": "65(3)",
   "offence": "Careless driving causing grievous hurt",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (RTA s.65(12); overrides CPC term defaults)",
+  "arrestText": "May arrest without warrant any person who has committed or is committing an offence under s.65 (RTA s.65(12); overrides CPC term defaults)",
   "process": "Warrant",
-  "bail": "yes",
-  "bailText": "Bailable (CPC default — max 2 years first / 4 years repeat, under or at 3 years boundary — confirm)",
-  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 2 years or both (first); repeat higher. Confirm exact on SSO s.65(7) or equivalent after 2025 amendments"
+  "bail": "depends",
+  "bailText": "First offence (max 2 years): bailable under the CPC default. Repeat offender (max 4 years) is not bailable (3 years and upwards)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 2 years or both (s.65(7)(a)); repeat offender: fine not exceeding $10,000 or imprisonment not exceeding 4 years or both (s.65(7)(b)). Serious offender: additional fine $2,000–$10,000 and imprisonment up to 12 months (s.65(7)(c)); serious repeat offender: additional fine $5,000–$20,000 and imprisonment up to 2 years (s.65(7)(d)). Disqualification under s.65(9)/(10)",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "65(4)",
   "offence": "Careless driving causing hurt",
   "arrest": "yes",
-  "arrestText": "May arrest without warrant (RTA s.65(12); overrides CPC term defaults)",
+  "arrestText": "May arrest without warrant any person who has committed or is committing an offence under s.65 (RTA s.65(12); overrides CPC term defaults)",
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable (CPC default — max 12 months)",
-  "punishment": "Fine not exceeding $2,500 or imprisonment not exceeding 12 months or both (first); confirm exact tier on SSO"
+  "punishment": "Fine not exceeding $2,500 or imprisonment not exceeding 12 months or both (s.65(8)(a)); repeat offender: fine not exceeding $5,000 or imprisonment not exceeding 2 years or both (s.65(8)(b)). Serious offender: additional fine $2,000–$10,000 or imprisonment up to 12 months or both (s.65(8)(c)); serious repeat offender: additional fine $5,000–$20,000 and imprisonment up to 2 years (s.65(8)(d)). Disqualification under s.65(9)/(10)",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "65(5)",
@@ -110,7 +112,8 @@
   "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
   "bailText": "Bailable (CPC default — max 6 months first / 12 months repeat, under 3 years)",
-  "punishment": "Fine not exceeding $1,500 or imprisonment not exceeding 6 months or both; repeat offender: fine not exceeding $3,000 or imprisonment not exceeding 12 months or both. Additional tiers if serious / serious-repeat offender"
+  "punishment": "Fine not exceeding $1,500 or imprisonment not exceeding 6 months or both (s.65(5)(a)); repeat offender: fine not exceeding $3,000 or imprisonment not exceeding 12 months or both (s.65(5)(b)). Serious offender: additional fine $2,000–$10,000 or imprisonment up to 12 months or both (s.65(5)(c)); serious repeat offender: additional fine $5,000–$20,000 and imprisonment up to 2 years (s.65(5)(d)). Disqualification under s.65(9)/(10)",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "65B",
@@ -130,27 +133,30 @@
   "process": "Warrant",
   "bail": "yes",
   "bailText": "Bailable (CPC default — max 12 months first / 2 years subsequent, under 3 years)",
-  "punishment": "Fine $2,000–$10,000 or imprisonment not exceeding 12 months or both; second or subsequent: fine $5,000–$20,000 and imprisonment not exceeding 2 years. Mandatory disqualification (first 2 years / repeat 5 years) unless special reasons; life DQ after 2 or more earlier s.67/68 convictions unless shorter period ordered"
+  "punishment": "Fine $2,000–$10,000 or imprisonment not exceeding 12 months or both; second or subsequent: fine $5,000–$20,000 and imprisonment not exceeding 2 years (s.67(1)). Mandatory disqualification unless special reasons (s.67(2)): first offender 2 years, repeat offender 5 years; life disqualification after 2 or more earlier convictions under s.67(1) or s.68 (s.67(2A))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "68",
   "offence": "Being in charge of a motor vehicle on a road or public place (but not driving) while unfit through drink/drug/psychoactive/intoxicating substance or over the prescribed limit",
-  "arrest": "conditional",
-  "arrestText": "No section-specific arrest clause found. RTA s.127 is a qualified power for a person in charge of a motor vehicle suspected of an offence under this Act. CPC term default: non-arrestable (max 3 months first / 6 months subsequent)",
-  "process": "Summons",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant any person committing an offence under this section (RTA s.68(5); overrides CPC term defaults)",
+  "process": "Warrant / Summons (context-dependent)",
   "bail": "yes",
-  "bailText": "Bailable (CPC default)",
-  "punishment": "Fine $500–$2,000 or imprisonment not exceeding 3 months; second or subsequent: fine $1,000–$5,000 and imprisonment not exceeding 6 months"
+  "bailText": "Bailable (CPC default — max 3 months first / 6 months subsequent). The Act's arrest power does not change bail",
+  "punishment": "Fine $500–$2,000 or imprisonment not exceeding 3 months; second or subsequent: fine $1,000–$5,000 and imprisonment not exceeding 6 months (s.68(1)). On a second or subsequent conviction, disqualification of at least 12 months from release (s.68(3)). A previous s.67 conviction counts (s.68(4))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "70",
   "offence": "Failure to provide specimen of breath or blood for analysis (when required under the Act)",
   "arrest": "conditional",
-  "arrestText": "May arrest without warrant if the person has committed or is committing an offence under this section (check Act-specific; otherwise qualified s.127). Overrides CPC where express",
+  "arrestText": "No arrest clause in s.70 itself (the s.67(3) and s.68(5) powers cover offences under those sections only). A person is already under arrest under s.69(5) when required to provide a specimen. See s.127 for the qualified power",
   "process": "Warrant",
   "bail": "yes",
-  "bailText": "Bailable (CPC default — typically max under 3 years)",
-  "punishment": "Confirm exact penalty on SSO s.70 (often aligned with drink-driving scales or specific). Open SSO for current text"
+  "bailText": "Bailable (CPC default — punished as under s.67 or s.68, max 2 years)",
+  "punishment": "Fail without reasonable excuse to provide a specimen when required (s.70(4)): punished as if the offence charged were an offence under s.67 if the person was driving or attempting to drive (fine $2,000–$10,000 or up to 12 months or both; second or subsequent: fine $5,000–$20,000 and up to 2 years), or under s.68 if in charge of the vehicle (fine $500–$2,000 or up to 3 months; second or subsequent: fine $1,000–$5,000 and up to 6 months)",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  },
  {
   "section": "84",

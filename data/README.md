@@ -50,6 +50,23 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **17 Dec 2026 (scheduled review)**: SSO was not tried again (it returned 403 on every earlier run); everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 369–428 (s.377BI(2) to s.428, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026): section, arrest, process, bail and maximum punishment. No differences found. Each row is marked `verified`. **Next run: start at row 429 (s.438).**
+  - **B. Row audit (16 rows)**:
+    - MRHA 2025 ss.7(1)(a), 7(1)(b)-(d), 7(1)(e)-(f), 10, 21, 26, 29, 30, 39, 40 against `Sources/Maintenance of Racial Harmony Act 2025.pdf` (in force from 15/9/2026). All correct; now marked `verified`. The 5 subsidiary-legislation rows (S 600/2026) are not in `Sources/` (please upload) and stay unverified.
+    - RTA 1961 against `Sources/Road Traffic Act 1961.pdf` (in force from 23/9/2026). Corrections:
+      - s.68: the Act has an arrest power (s.68(5)), which the row said was missing. Arrest is now `yes`. Bail is unchanged (bailable, max 3 months / 6 months).
+      - s.70: replaced "confirm on SSO" with the penalty. s.70(4) punishes failure to provide a specimen as if the offence were s.67 (driving) or s.68 (in charge).
+      - s.65(3), 65(4), 65(5): full s.65(5), (7), (8) penalty bands, including the serious offender and serious repeat offender tiers. "Confirm" text removed. s.65(3) bail is now `depends`: a repeat offender can get up to 4 years, which is not bailable under the CPC default.
+      - s.67: added the s.67(2) and (2A) disqualification rules. Status unchanged.
+  - **C. Added (15 rows)**:
+    - CYPA ss.54(19), 60(6), 68(5), 111(4), 112(5), from `Sources/Children and Young Persons Act 1993.pdf` (in force from 1/7/2026). No police arrest power: not arrestable, summons, bailable.
+    - Moneylenders Act ss.11(12), 11(13), 13(12), 14(12), 15(5), 16(5), 17(15), 20(1), 20(2), 25(2), from `Sources/Moneylenders Act 2008.pdf` (in force from 16/10/2026). Only s.19 and s.47 are arrestable (s.86); these carry fines or up to 12 months / 2 years, so they follow the CPC default (not arrestable, summons, bailable).
+    - Massage Establishments Act 2017: all its penalty provisions are already indexed, so nothing was added.
+  - **D. Charge templates (4)**: PC 414(1) (`dateRange` set: s.414 is in CPC s.124(3)(a)) and PC 504, wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026); PHA s.5 (`"act": "PHA2014"`, punishable under s.5(2)) and Moneylenders Act s.19 (`"act": "MA2008"`, punishable under s.19(1)), wording from the PDFs. There are now 50 templates. None is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of the older WC rows or the remaining RTA rows (35, 43, 63(4), 64, 65B, 65(2) not yet verified against the 23/9/2026 text). Please upload S 600/2026 (MRHA regulations) to verify those 5 rows.
+
 - **14 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 307–366 (s.367 to s.377BH(2), in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. Each row is marked `verified`. The Act 21 of 2025 (wef 17/8/2026) changes listed above for s.376E(4), s.376EA(4) and s.377BD(6)/(7) had not in fact been applied. Fixed, and confirmed in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026):
     - s.376E(4)(a): now 7 years, or fine, or both (was 4 years).

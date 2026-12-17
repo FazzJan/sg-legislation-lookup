@@ -163,5 +163,60 @@
   "bailText": "Bailable (CPC default: max 6 months)",
   "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (s.28(2))",
   "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "54(19)",
+  "offence": "Parent or guardian failing to enter into the bond ordered by the Youth Court under s.54(1)(a) within the time specified, or breaching a condition of the bond",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: fine only)",
+  "punishment": "Fine not exceeding $2,000 (s.54(19))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "60(6)",
+  "offence": "Parent or guardian failing to comply with an order of the Youth Court under s.60(1), (2) or (3), or with the requirement to enter into a bond under s.60(5)",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: fine only)",
+  "punishment": "Fine not exceeding $2,000 (s.60(6))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "68(5)",
+  "offence": "Refusing admittance to a member of the Review Board, or hindering or obstructing the member, after the member's identity is reasonably established",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: max 12 months)",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 12 months or both (s.68(5))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "111(4)",
+  "offence": "Publishing or broadcasting, without the Director-General's approval, information or a picture that identifies or is likely to lead to the identification of a child or young person who is or was the subject of an investigation, arrest, or taking into care or custody under the Act, or of a court order under the Act (s.111(1)). Liability falls jointly on the proprietor, editor, publisher or distributor, the person who publishes or distributes it, or the persons who transmit or provide the broadcast programme",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: fine only)",
+  "punishment": "Fine not exceeding $5,000 each; second or subsequent conviction: fine not exceeding $10,000 each (s.111(4)). The court may also order removal of the publication or an end to the broadcast (s.111(5))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
+ },
+ {
+  "section": "112(5)",
+  "offence": "Publishing or broadcasting information relating to court proceedings that reveals the name, address or school of, or is calculated to lead to the identification of, a child or young person concerned in the proceedings (as the person proceeded against or a witness), or a picture of that child or young person, including after the person turns 18 (s.112(1)). Liability falls jointly on the proprietor, editor, publisher or distributor, the person who publishes or distributes it, or the persons who transmit or provide the broadcast programme",
+  "arrest": "no",
+  "arrestText": "Shall not arrest without warrant (CPC First Schedule default for other laws: under 3 years). The Act gives police no arrest power; s.22 applies only to offences under ss.6, 8, 16 and 17.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (CPC default: fine only)",
+  "punishment": "Fine not exceeding $5,000 each; second or subsequent conviction: fine not exceeding $10,000 each (s.112(5)). The court may also order removal of the publication or an end to the broadcast (s.112(6))",
+  "verified": "Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026"
  }
 ]
