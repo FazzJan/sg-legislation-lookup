@@ -1930,6 +1930,111 @@
     "Arrestable without warrant and not bailable (MA s.86).",
     "Source: Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026."
    ]
+  },
+  {
+   "section": "352",
+   "title": "Assault or use of criminal force otherwise than on grave and sudden provocation",
+   "punishable": "section 352 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "slapping him on the face"
+    }
+   ],
+   "particulars": "did use criminal force on one {victim}, otherwise than on grave and sudden provocation given by that person, to wit, by {act}",
+   "notes": [
+    "Max: 3 months, or fine up to $1,500, or both. Criminal force is defined in s.350 and assault in s.351; if the act was an assault only (no force applied), change the wording to \"did assault\".",
+    "Where hurt is caused use s.323; where the victim is a public servant in the execution of duty use s.353.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "353",
+   "title": "Assault or use of criminal force to a public servant in the execution of his duty",
+   "punishable": "section 353 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Public servant (name, rank and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "duty",
+     "label": "Duty being executed",
+     "placeholder": "arresting the accused"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "pushing him on the chest"
+    }
+   ],
+   "particulars": "did use criminal force on one {victim}, a public servant, while he was in the execution of his duty as such public servant, namely {duty}, to wit, by {act}",
+   "notes": [
+    "Max: 4 years, or fine, or both. The section also covers force used to prevent or deter the public servant from discharging his duty, or in consequence of anything done or attempted to be done in the lawful discharge of his duty; amend the wording to fit.",
+    "Use \"did assault\" in place of \"did use criminal force on\" where no force was applied (s.351).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "341",
+   "title": "Wrongful restraint",
+   "punishable": "section 341 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "blocking the doorway so that he could not leave the room"
+    }
+   ],
+   "particulars": "did wrongfully restrain one {victim}, to wit, by {act}",
+   "notes": [
+    "Wrongful restraint is defined in s.339. Max: 1 month, or fine up to $1,500, or both. If the person was prevented from proceeding beyond limits (confinement, s.340), use s.342.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "342",
+   "title": "Wrongful confinement",
+   "punishable": "section 342 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "place",
+     "label": "Place of confinement",
+     "placeholder": "the bedroom of the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "locking the door from outside"
+    }
+   ],
+   "particulars": "did wrongfully confine one {victim} in {place}, to wit, by {act}",
+   "notes": [
+    "Wrongful confinement is defined in s.340. Max: 3 years, or fine, or both.",
+    "Where the confinement is in secret, s.346 may apply in addition.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
   }
  ]
 }
