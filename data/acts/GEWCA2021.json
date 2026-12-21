@@ -121,6 +121,72 @@
   "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
+  "section": "23(1)",
+  "offence": "Unauthorised manufacture or disposal (or taking part) of an explosive or explosive precursor",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "23(4)",
+  "offence": "Unauthorised repair (or taking part in the repair) of an explosive device",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "24(1)",
+  "offence": "Unauthorised import or export (or taking part) of an explosive or explosive precursor",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "25(1)",
+  "offence": "Unauthorised supply or conveyance (or taking part) of an explosive or explosive precursor",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "26(1)",
+  "offence": "Unauthorised acquisition (or taking part in the acquisition) of an explosive or explosive precursor",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for an explosive (36 months to 5 years). Bailable for an explosive precursor (24 months)",
+  "punishment": "s.27, individual: prohibited explosive: imprisonment not exceeding 5 years and fine not exceeding $100,000; other explosive: imprisonment not exceeding 36 months and fine not exceeding $50,000; explosive precursor: fine not exceeding $50,000 or imprisonment not exceeding 24 months or both. Non-individuals: fine only",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "28(1)",
+  "offence": "Breach of explosive, etc., licence conditions (regulated activity involving an explosive or explosive precursor)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Individual: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both; repeat offender: fine not exceeding $25,000 or imprisonment not exceeding 18 months or both (s.28(3)). Non-individuals: fine not exceeding $25,000; repeat offender $50,000. Strict liability applies to s.28(1)(b) (s.28(2))",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
   "section": "29",
   "offence": "Unauthorised possession of a weapon or noxious substance",
   "arrest": "yes",
@@ -140,6 +206,50 @@
   "bail": "depends",
   "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
   "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "31",
+  "offence": "Unauthorised import or export (or taking part) of a weapon or noxious substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
+  "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "32(1)",
+  "offence": "Unauthorised supply or conveyance of a weapon or noxious substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
+  "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "33(1)",
+  "offence": "Unauthorised acquisition (or taking part in the acquisition) of a weapon or noxious substance",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "depends",
+  "bailText": "Not bailable for a prohibited weapon (36 months). Bailable for a noxious substance or other weapon (24 months)",
+  "punishment": "s.34, individual: prohibited weapon: imprisonment not exceeding 36 months and fine not exceeding $40,000; noxious substance or other weapon: imprisonment not exceeding 24 months and fine not exceeding $20,000. Non-individuals: fine not exceeding $80,000 / $40,000",
+  "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
+ },
+ {
+  "section": "35(1)",
+  "offence": "Breach of weapon or noxious substance licence conditions (regulated activity involving a weapon or noxious substance)",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant (s.40: every offence under Part 2 is arrestable for the purposes of the CPC)",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Individual: fine not exceeding $5,000 or imprisonment not exceeding 6 months or both; repeat offender: fine not exceeding $10,000 or imprisonment not exceeding 12 months or both (s.35(3)). Non-individuals: fine not exceeding $10,000; repeat offender $20,000. Strict liability applies to s.35(1)(b) (s.35(2))",
   "verified": "Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025"
  },
  {
