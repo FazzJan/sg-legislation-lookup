@@ -21,7 +21,7 @@ A template may carry `examples`: worked charges shown under the sample, each wit
 | --- | --- |
 | `title`, `scenario` | Short name and one-line facts. |
 | `values` | A value for every field (`select` fields take the option's index or text). |
-| `accused`, `when` | Optional `{name, id, age}` and `{date, time, place}`; otherwise the standard sample is used. |
+| `accused`, `when` | Optional `{name, id, age}` (plus `co`, the co-accused's name and ID, for an `s34` example) and `{date, time, place}`; otherwise the standard sample is used. |
 | `s34`, `attempt` | `true` to read with s.34 / s.512 (Penal Code only). |
 | `amalgamated` | `{count, from, to, places}` for a CPC s.124(4) charge. |
 | `readWith` | Extra section(s) to read with, e.g. `"74C(2)"`, or `"16"` for a Liquor Control Zone. |
@@ -65,6 +65,13 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 `Sources/` holds PDF consolidations downloaded from SSO by the owner. SSO can't be reached from the cloud sessions, so these are the reference texts for verification. Extract text with `pdftotext -layout "Sources/<Act>.pdf" -`. Each PDF states its "version in force from" date on every page.
 
 ## Change log
+
+- **23 Dec 2026 (charge samples, rolling)**: wording checked against `Sources/Penal Code 1871.pdf` (in force from 15/9/2026), `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026, ss.22 and 424) and `Sources/Corrosive and Explosive Substances and Offensive W.pdf` (in force from 17/8/2026, s.8). Built on the unmerged `charge-revamp-3` branch.
+  - **New templates (6)**: PC 143 (member of an unlawful assembly), 147 (rioting), 148 (rioting armed with a deadly weapon), 171 (wearing garb or carrying token of a public servant), 176 (omitting to give notice or information, limbs (1)(a) and (2)(a); notes cover the CPC s.424 duty), 179 (refusing to answer a public servant; notes cover the CPC s.22(2) self-incrimination exception). 10 worked examples for them. There are now 113 templates.
+  - **Extra examples (7)**: PC 323A (vulnerable victim, read with s.74A(2)), 328 (knowing hurt was likely), 379A (read with s.34), 380 (amalgamated), 420(1) (read with s.34, delivery to a third person), 182 (false stolen-car report); CESOWA s.8(1) ('found in the company of'). There are now 154 worked examples.
+  - **Wording fix**: CESOWA s.8(1) no longer reads "did be found in the company of"; the choice is now "did consort with" / "were found in the company of".
+  - **Example field**: an `s34` example may give the co-accused in `accused.co`; the app already reads it (no code change).
+  - **Skipped**: PC 174A (on the wish list) does not appear in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026) or in `PC1871.json`, so there is no template.
 
 - **22 Dec 2026 (charge revamp part 3)**: wording checked against the PDFs in `Sources/`.
   - **New templates (27)**: PHA ss.6, 7 (stalking), 10 (breach of protection order); CESOWA ss.3, 4, 5; GEWCA ss.29, 32(1), 33(1) (weapons and noxious substances, punished under s.34); LCSCA ss.12, 14(1), 14(4), 21, 31; DPA ss.4, 16; PC ss.170, 201, 204A, 224, 268A, 279, 304A, 333, 376EB, 420A, 435. There are now 107 templates and 137 worked examples.
