@@ -356,7 +356,9 @@ function findTemplate(section, actId = 'PC1871') {
   const list = charges.templates.filter((t) => (t.act || 'PC1871') === actId);
   return list.find((t) => t.section === s)
     || list.find((t) => t.section.replace(/\(.*$/, '') === s)
-    || list.find((t) => t.section === `${s}(1)`) || null;
+    || list.find((t) => t.section === `${s}(1)`)
+    // Row keyed by its punishment subsection (e.g. 377BB(7), 336(a)) → template for the whole section.
+    || list.find((t) => t.section === s.replace(/\(.*$/, '')) || null;
 }
 const ORD = (n) => { const v = n % 100; return n + (['th', 'st', 'nd', 'rd'][(v - 20) % 10] || ['th', 'st', 'nd', 'rd'][v] || 'th'); };
 async function copyText(t, msg) { try { await navigator.clipboard.writeText(t); toast(msg); } catch (_) { toast('Copy failed'); } }
@@ -459,7 +461,18 @@ function buildCharge(r, sample, ex) {
     // In the sample, "the said {victim}" repeats just the name, not the name and ID.
     const val = (k) => (ex && ex.values && ex.values[k] != null ? ex.values[k] : null);
     const shortName = (k) => { if (val(k) != null) return esc(String(val(k)).split(',')[0]); const f = t.fields.find((x) => x.id === k); return f && f.placeholder ? esc(f.placeholder.split(',')[0]) : null; };
-    const fill = (str) => str.replace(/the said \{(\w+)\}/g, (m, k) => (sample && shortName(k) ? `the said ${shortName(k)}` : m)).replace(/\{(\w+)\}/g, (_, k) => {
+    // {field:under} → the subsection paired with the chosen option (field.under[i]), e.g. 377BB({limb:under}).
+    const under = (k) => {
+      const f = t.fields.find((x) => x.id === k);
+      if (!f || !f.under) return ph(k);
+      const v = val(k);
+      if (v != null) { const i = typeof v === 'number' ? v : f.options.indexOf(v); return esc(f.under[i] != null ? f.under[i] : '?'); }
+      if (sample) return esc(f.under[0]);
+      const long = f.options.some((o) => o.length > 60);
+      notes.push(`${f.label} sets the subsection: ${f.options.map((o, i) => (long ? `option (${i + 1}) → ${f.under[i]}` : `${f.under[i]} = ${o.replace(/\{\w+\}/g, '…')}`)).join('; ')}.`);
+      return ph([...new Set(f.under)].join(' or '));
+    };
+    const fill = (str) => str.replace(/\{(\w+):under\}/g, (_, k) => under(k)).replace(/the said \{(\w+)\}/g, (m, k) => (sample && shortName(k) ? `the said ${shortName(k)}` : m)).replace(/\{(\w+)\}/g, (_, k) => {
       const f = t.fields.find((x) => x.id === k);
       if (!f) return ph(k);
       if (val(k) != null) {
@@ -468,7 +481,8 @@ function buildCharge(r, sample, ex) {
       }
       if (f.type === 'select') {
         if (sample) return fill(esc(f.options[0]));
-        const opts = f.options.map((o) => o.replace(/the said \{\w+\}/g, 'the victim').replace(/\{\w+\}/g, 'the victim'));
+        const lab = (k) => { const g = t.fields.find((x) => x.id === k); return g ? `[${g.label.replace(/ \(.*\)$/, '').toLowerCase()}]` : `[${k}]`; };
+        const opts = f.options.map((o) => o.replace(/the said \{\w+\}/g, 'the victim').replace(/\{(\w+)\}/g, (_, k) => (k === 'victim' ? '[victim]' : lab(k))));
         if (opts.join(' / ').length <= 70) return ph(opts.join(' / '));
         notes.push(`${f.label}, choose one: ${opts.map((o, i) => `(${i + 1}) ${o}`).join('; ')}.`);
         return ph(`${f.label}: see options below`);
