@@ -3474,6 +3474,27 @@
       "time": "1.30 am",
       "place": "the void deck of Blk 155 Rivervale Crescent"
      }
+    },
+    {
+     "title": "Road-rage fight at a car park",
+     "scenario": "Two drivers got out after a near collision and punched each other in an open-air HDB car park.",
+     "values": {
+      "others": "Teo Chee Keong, NRIC No. S7534567B"
+     },
+     "changes": "An open car park is a public place. Charge the other driver the same way, naming the accused here.",
+     "tips": [
+      "Dashcam footage often shows who struck first; if one driver only defended himself, charge the other with hurt instead."
+     ],
+     "accused": {
+      "name": "Koh Boon Huat",
+      "id": "NRIC No. S6912345C",
+      "age": "57"
+     },
+     "when": {
+      "date": "11th July 2026",
+      "time": "6.20 pm",
+      "place": "the open-air car park at Blk 233 Hougang Street 21"
+     }
     }
    ]
   },
@@ -3653,6 +3674,28 @@
       "time": "1.05 am",
       "place": "the road block along Yio Chu Kang Road"
      }
+    },
+    {
+     "title": "Screwdriver kept for 'protection'",
+     "scenario": "Stopped at a void deck at night, the accused had a long screwdriver in his waist pouch and said it was for protection; he is not a tradesman.",
+     "values": {
+      "mode": 1,
+      "weapon": "a screwdriver of about 25 cm in length"
+     },
+     "changes": "An everyday tool becomes an offensive weapon when likely to cause hurt if used as a weapon. 'For protection' is not a lawful purpose.",
+     "tips": [
+      "The accused must prove a lawful purpose (s.6(2)). Record his explanation and check it (e.g. his job), since use at work is a lawful purpose (s.6(1B)(a))."
+     ],
+     "accused": {
+      "name": "Tay Jun Rong",
+      "id": "NRIC No. T0312345A",
+      "age": "19"
+     },
+     "when": {
+      "date": "17th November 2026",
+      "time": "2.40 am",
+      "place": "the void deck of Blk 155 Rivervale Crescent"
+     }
     }
    ]
   },
@@ -3689,7 +3732,8 @@
      "options": [
       "intending to injure, or endanger the safety of, another person",
       "intending to cause reasonable fear of the infliction of injury to another person",
-      "intending to destroy or damage any property"
+      "intending to destroy or damage any property",
+      "intending to facilitate another person to injure, or endanger the safety of, another person using the said weapon"
      ]
     }
    ],
@@ -3738,6 +3782,29 @@
       "date": "2nd July 2026",
       "time": "5.00 pm",
       "place": "Blk 610 Hougang Avenue 4 #10-220"
+     }
+    },
+    {
+     "title": "Handing a parang to a friend before a fight",
+     "scenario": "The accused passed his parang to a friend who told him he was going to attack a rival gang member.",
+     "values": {
+      "act": 6,
+      "weapon": "a parang with a blade of about 40 cm",
+      "intent": 3
+     },
+     "changes": "Giving to another person (s.7(1)(c)) with the intention of helping him injure someone (s.7(1A)(a)(iv)).",
+     "tips": [
+      "Prove what the friend told him (messages, statements). The friend who then carried it may face s.7(1) or s.6(1) himself."
+     ],
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "28th August 2026",
+      "time": "10.40 pm",
+      "place": "the staircase landing of Blk 101 Yishun Avenue 2"
      }
     }
    ]
@@ -3803,7 +3870,7 @@
       "other": "Daniel Lim Zhi Hao, NRIC No. T0298712F",
       "weapon": "a foldable knife with a blade of about 10 cm"
      },
-     "changes": "Choose 'be found in the company of' for a single encounter. Show why he knew: here the friend showed him the weapon before they set off.",
+     "changes": "Choose 'were found in the company of' for a single encounter. Show why he knew: here the friend showed him the weapon before they set off.",
      "accused": {
       "name": "Tay Jun Rong",
       "id": "NRIC No. T0312345A",
@@ -3894,6 +3961,26 @@
       "date": "12th November 2026",
       "time": "9.30 pm",
       "place": "the carpark of Blk 401 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Spare pistol barrel kept at home",
+     "scenario": "A search of the accused's flat found a pistol barrel wrapped in cloth in a drawer; no gun was found.",
+     "values": {
+      "pen": 3,
+      "item": "a major part of a gun, to wit, one pistol barrel",
+      "where": "in a drawer in your bedroom at the said place"
+     },
+     "changes": "A barrel is a major part of a gun (s.2(3) examples). If the expert classifies it as part of a prohibited gun, use limb (c)(i) instead of (d)(i).",
+     "accused": {
+      "name": "Koh Boon Huat",
+      "id": "NRIC No. S6912345C",
+      "age": "57"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "7.15 am",
+      "place": "Blk 727 Ang Mo Kio Avenue 6 #08-12"
      }
     }
    ]
@@ -4542,6 +4629,29 @@
       "time": "6.00 am",
       "place": "Blk 215 Ang Mo Kio Avenue 1 #09-845"
      }
+    },
+    {
+     "title": "Two men running a channel together",
+     "scenario": "Two friends jointly ran a paid Telegram channel and posted a toilet video that one of them had secretly recorded of a colleague.",
+     "values": {
+      "victim": "Priya d/o Ramasamy, NRIC No. S9234567L",
+      "limb": 0,
+      "item": "a video recording of the said Priya d/o Ramasamy using a toilet, which you posted in the Telegram channel \"HG Leaks\"",
+      "minor": 0
+     },
+     "s34": true,
+     "changes": "Read with s.34: both ran the channel and agreed to post the clip. The one who recorded it should also face a s.377BB charge.",
+     "accused": {
+      "name": "Ryan Teo Zhi Hao",
+      "id": "NRIC No. T0012345K",
+      "age": "26",
+      "co": "Kelvin Ong Wei Ming, NRIC No. S8823456J"
+     },
+     "when": {
+      "date": "15th July 2026",
+      "time": "11.30 pm",
+      "place": "Blk 233 Hougang Street 21 #08-15"
+     }
     }
    ]
   },
@@ -4652,6 +4762,27 @@
       "time": "11.45 pm",
       "place": "Blk 556 Ang Mo Kio Avenue 10 #04-2210"
      }
+    },
+    {
+     "title": "Ex-partner viewing photos in a cloud account",
+     "scenario": "After a break-up, the accused logged into his ex-girlfriend's cloud account with her old password and viewed her intimate photos.",
+     "values": {
+      "victim": "Siti Hajar binte Kamsani, NRIC No. S9534567M",
+      "limb": 3,
+      "item": "photographs of the said Siti Hajar binte Kamsani with her breasts bare, stored in her Google Photos account, which you viewed on your mobile phone",
+      "pun": 0
+     },
+     "changes": "Limb (1)(b), gaining access: viewing on a screen is gaining access (s.377BD(4)(b)). The unauthorised log-in may also be a Computer Misuse Act offence.",
+     "accused": {
+      "name": "Muhammad Haziq bin Roslan",
+      "id": "NRIC No. S9712345N",
+      "age": "28"
+     },
+     "when": {
+      "date": "4th September 2026",
+      "time": "2.10 am",
+      "place": "Blk 101 Yishun Avenue 2 #10-88"
+     }
     }
    ]
   },
@@ -4751,6 +4882,28 @@
       "date": "6th July 2026",
       "time": "1.05 am",
       "place": "Blk 978 Hougang Street 91 #12-104"
+     }
+    },
+    {
+     "title": "Repeatedly sending photos to her friends",
+     "scenario": "Over two weeks the accused sent the same intimate photos of his ex-wife to five of her friends on different days.",
+     "values": {
+      "victim": "Chua Li Ting, NRIC No. S9123456D",
+      "limb": 0,
+      "item": "photographs of the said Chua Li Ting in her underwear, which you sent to her friends via WhatsApp",
+      "minor": 0
+     },
+     "amalgamated": {
+      "count": "5",
+      "from": "1st October 2026",
+      "to": "14th October 2026",
+      "places": "Blk 642 Hougang Avenue 8 #05-321"
+     },
+     "changes": "Amalgamated (CPC s.124(4)): same victim, same method, within two weeks. List each recipient and date in the investigation papers.",
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
      }
     }
    ]
@@ -7936,6 +8089,573 @@
       "date": "12th April 2026",
       "time": "4.30 pm",
       "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
+     }
+    }
+   ]
+  },
+  {
+   "section": "187",
+   "title": "Omission to assist a public servant when bound by law to give assistance",
+   "punishable": "section 187({limb:under})(a) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "law",
+     "label": "Law that binds you to assist (to wit)",
+     "placeholder": "section 86(c) of the Criminal Procedure Code 2010"
+    },
+    {
+     "id": "servant",
+     "label": "Public servant (rank, name, unit)",
+     "placeholder": "Sergeant Lim Wei Ming of Ang Mo Kio Police Division"
+    },
+    {
+     "id": "limb",
+     "label": "Was the assistance demanded for a s.187(2) purpose?",
+     "type": "select",
+     "under": [
+      "1",
+      "2"
+     ],
+     "options": [
+      "did intentionally omit to give such assistance",
+      "such assistance having been demanded of you by the said public servant, being legally competent to make such demand, for the purpose of {purpose}, did intentionally omit to give such assistance"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose of the demand (s.187(2))",
+     "placeholder": "suppressing an affray"
+    },
+    {
+     "id": "how",
+     "label": "What you failed to do (to wit)",
+     "placeholder": "by refusing to help separate the persons who were fighting"
+    }
+   ],
+   "particulars": "being bound by law, to wit, under {law}, to render assistance to {servant}, a public servant, in the execution of the public duty of such public servant, {limb}, to wit, {how}",
+   "notes": [
+    "s.187(1)(a), individual: up to 1 month, or fine up to $1,500, or both. s.187(2)(a): up to 6 months, or fine up to $5,000, or both, where the assistance was demanded by a competent public servant to execute court process, prevent an offence, suppress a riot or affray, or apprehend a person charged with or guilty of an offence or escaped from custody. A company: fine up to $10,000 ((1)(b), (2)(b)).",
+    "Elements: a legal duty to assist (name the law); the public servant was executing a public duty; an intentional omission to assist.",
+    "The usual duty is CPC s.86: every person must help a police officer (or other person authorised to arrest) who reasonably demands aid (a) to arrest a person he may arrest, (b) to prevent a breach of the peace or damage to public property, or (c) to suppress a riot or an affray. Those purposes fall under s.187(2), so pick the second option.",
+    "Pick another section when: he actively got in the way (s.186, obstruction); he refused computer access help ordered under CPC s.39(2) (that is an offence under CPC s.39(3)); he refused to answer questions (s.179).",
+    "Evidence: the officer's account of the demand (words used, that he identified himself), why the help was reasonable to ask for, and the refusal.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026. CPC s.86: Sources/Criminal Procedure Code 2010.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Bystander refuses to help stop a fight",
+     "scenario": "A lone officer at a coffee shop fight told a coffee shop assistant to help pull one fighter away; the assistant refused and walked off.",
+     "values": {
+      "law": "section 86(c) of the Criminal Procedure Code 2010",
+      "servant": "Sergeant Lim Wei Ming of Ang Mo Kio Police Division",
+      "limb": 1,
+      "purpose": "suppressing an affray at the said place",
+      "how": "by refusing to help separate the persons who were fighting and walking away"
+     },
+     "tips": [
+      "Record what the officer said and that he was in uniform or showed his warrant card. The demand must be reasonable: a lone officer facing two fighters is a strong case."
+     ],
+     "accused": {
+      "name": "Koh Boon Huat",
+      "id": "NRIC No. S6912345C",
+      "age": "57"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "11.20 pm",
+      "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Refuses to help stop damage to a bus stop",
+     "scenario": "An officer demanded that the accused, standing beside a man smashing a bus stop's glass panel, help restrain the man; he refused.",
+     "values": {
+      "law": "section 86(b) of the Criminal Procedure Code 2010",
+      "servant": "Corporal Nur Aisyah binte Hamid of Woodlands Police Division",
+      "limb": 1,
+      "purpose": "preventing the commission of an offence, to wit, mischief by one Ng Ah Seng to the glass panels of the bus stop at the said place",
+      "how": "by refusing to help restrain the said Ng Ah Seng"
+     },
+     "changes": "Preventing damage to public property is preventing an offence (mischief), so s.187(2) applies.",
+     "accused": {
+      "name": "Teo Chee Keong",
+      "id": "NRIC No. S7534567B",
+      "age": "50"
+     },
+     "when": {
+      "date": "2nd August 2026",
+      "time": "1.15 am",
+      "place": "the bus stop along Yishun Avenue 2, opposite Blk 101"
+     }
+    }
+   ]
+  },
+  {
+   "section": "193",
+   "title": "Intentionally giving false evidence",
+   "punishable": "section 193 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "duty",
+     "label": "Bound to state the truth by",
+     "type": "select",
+     "options": [
+      "an oath",
+      "an express provision of law, to wit, {law},"
+     ]
+    },
+    {
+     "id": "law",
+     "label": "Provision of law (if not an oath)",
+     "placeholder": "section 22(2) of the Criminal Procedure Code 2010"
+    },
+    {
+     "id": "stage",
+     "label": "Where the evidence was given",
+     "type": "select",
+     "options": [
+      "in {proceeding}, a stage of a judicial proceeding",
+      "in {proceeding}, which was not a judicial proceeding"
+     ]
+    },
+    {
+     "id": "proceeding",
+     "label": "Proceeding or occasion",
+     "placeholder": "the trial of Public Prosecutor v Tan Ah Kow in DAC-901234-2026 in the State Courts"
+    },
+    {
+     "id": "statement",
+     "label": "False statement made (to wit)",
+     "placeholder": "that you saw the said Tan Ah Kow at your flat at the time of the robbery"
+    }
+   ],
+   "particulars": "being legally bound by {duty} to state the truth, did intentionally give false evidence {stage}, to wit, by stating {statement}, which statement you knew or believed to be false, or did not believe to be true",
+   "notes": [
+    "s.193: in a stage of a judicial proceeding, up to 7 years, and liable to fine; in any other case, up to 3 years, and liable to fine.",
+    "Giving false evidence (s.191): being legally bound by an oath, or by an express provision of law, to state the truth (or bound by law to make a declaration on a subject), making a false statement he knows or believes to be false, or does not believe to be true. 'Oath' includes an affirmation (s.51).",
+    "Explanation 2 to s.193: an investigation directed by law preliminary to a proceeding before a court is a stage of a judicial proceeding. Whether a police statement recorded under CPC s.22 falls in the 7-year limb is a question for the DPP; confirm the limb before charging.",
+    "This template covers giving false evidence. For fabricating false evidence (s.192: e.g. planting an item or making a false entry so that it appears in evidence), write the particulars by hand using the s.192 words.",
+    "Pick another section when: false information to a public servant without a duty to state the truth (s.182); false information where bound to furnish it, outside an oath or statement duty (s.177); false statement in a declaration receivable as evidence (s.199); intent to procure conviction of a capital offence (s.194) or an offence punishable with life or 7 years or more (s.195).",
+    "Evidence: the certified transcript or recorded statement showing the exact words, proof of the oath or duty, and the evidence that the statement was false and that he knew it.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "False alibi given on oath at trial",
+     "scenario": "Testifying for the defence at a robbery trial, the accused swore the defendant was with her at home; phone records and CCTV show she was at work.",
+     "values": {
+      "duty": 0,
+      "law": "",
+      "stage": 0,
+      "proceeding": "the trial of Public Prosecutor v Goh Kian Seng in DAC-903456-2026 in the State Courts",
+      "statement": "that the said Goh Kian Seng was with you at Blk 233 Hougang Street 21 #08-15 between 9 pm and 11 pm on 4th February 2026"
+     },
+     "tips": [
+      "Get the certified transcript of the evidence; the charge must quote the false statement closely."
+     ],
+     "accused": {
+      "name": "Chua Li Ting",
+      "id": "NRIC No. S9123456D",
+      "age": "34"
+     },
+     "when": {
+      "date": "18th August 2026",
+      "time": "10.30 am",
+      "place": "Court 21, State Courts, 1 Havelock Square"
+     }
+    },
+    {
+     "title": "Lies in a recorded witness statement",
+     "scenario": "Examined as a witness under CPC s.22, the accused said his friend had lent him the car on the night of a hit-and-run, though he had been driving it himself.",
+     "values": {
+      "duty": 1,
+      "law": "section 22(2) of the Criminal Procedure Code 2010",
+      "stage": 0,
+      "proceeding": "the police investigation into a case of causing grievous hurt by a rash act at Ang Mo Kio Avenue 6 on 3rd June 2026",
+      "statement": "that one Lim Wei Kang was driving the motor car SKA1234B at the time of the accident"
+     },
+     "changes": "Bound by an express provision of law (CPC s.22(2)), not an oath. The investigation is treated as a stage of a judicial proceeding under Explanation 2 to s.193.",
+     "tips": [
+      "Confirm with the DPP whether to use the 7-year limb (stage of a judicial proceeding) or the 3-year limb for a police statement.",
+      "CPC s.22(2) does not oblige him to say anything that might expose him to a criminal charge. Lying is different from staying silent: silence on that ground is not false evidence."
+     ],
+     "accused": {
+      "name": "Lim Wei Jie",
+      "id": "NRIC No. T0123456G",
+      "age": "25"
+     },
+     "when": {
+      "date": "8th June 2026",
+      "time": "3.00 pm",
+      "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
+     }
+    }
+   ]
+  },
+  {
+   "section": "199",
+   "title": "False statement in a declaration receivable as evidence",
+   "punishable": "section 199 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "decl",
+     "label": "Declaration (what, when, before whom)",
+     "placeholder": "a statutory declaration made before a Commissioner for Oaths on 3rd March 2026"
+    },
+    {
+     "id": "receiver",
+     "label": "Body bound or authorised by law to receive it as evidence",
+     "placeholder": "the Land Transport Authority"
+    },
+    {
+     "id": "statement",
+     "label": "False statement (to wit)",
+     "placeholder": "that you had sold the motor car SKA1234B on 1st February 2026"
+    },
+    {
+     "id": "object",
+     "label": "Object of the declaration",
+     "placeholder": "showing that you were not the owner of the said motor car on 10th February 2026"
+    }
+   ],
+   "particulars": "did, in a declaration made and subscribed by you, to wit, {decl}, which declaration {receiver} was authorised by law to receive as evidence of any fact, make a statement which was false, to wit, {statement}, which statement you knew or believed to be false, or did not believe to be true, touching a point material to the object for which the declaration was made, namely {object}",
+   "notes": [
+    "s.199: punished in the same manner as if he gave false evidence, i.e. under s.193 (up to 7 years in a stage of a judicial proceeding, otherwise up to 3 years; liable to fine). The CPC First Schedule lists it as 'the same as for giving false evidence'.",
+    "Elements: a declaration made or subscribed by the accused; a court, public servant or other person bound or authorised by law to receive it as evidence of a fact; a false statement he knew or believed to be false, or did not believe to be true; touching a point material to the object of the declaration.",
+    "Name the written law that lets the receiving body receive the declaration as evidence in the investigation papers. A declaration inadmissible only for an informality still counts (Explanation to s.200).",
+    "Pick another section when: the false statement was made on oath or under a duty to state the truth (s.193); he used a declaration he knew was false (s.200); there was no declaration, just false information to a public servant (s.182 or s.177).",
+    "Evidence: the original declaration, the Commissioner for Oaths or officer who took it, and proof the statement was false.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "False declaration to LTA about a car sale",
+     "scenario": "To avoid a speeding summons, the accused declared that he had sold his car before the offence date; the buyer named does not exist.",
+     "values": {
+      "decl": "a statutory declaration made before a Commissioner for Oaths on 3rd March 2026 and lodged with the Land Transport Authority",
+      "receiver": "the Land Transport Authority",
+      "statement": "that you had sold the motor car SKA1234B to one Ong Ah Lek on 1st February 2026",
+      "object": "showing that you were not the owner of the said motor car when it was detected speeding on 10th February 2026"
+     },
+     "tips": [
+      "Confirm with LTA which provision authorises it to receive the declaration as evidence, and record it in the investigation papers."
+     ],
+     "accused": {
+      "name": "Rajesh s/o Kumaran",
+      "id": "NRIC No. S8812345F",
+      "age": "37"
+     },
+     "when": {
+      "date": "3rd March 2026",
+      "time": "11.00 am",
+      "place": "Blk 727 Ang Mo Kio Avenue 6 #01-4246"
+     }
+    },
+    {
+     "title": "False declaration of household members to HDB",
+     "scenario": "In a declaration lodged with HDB, the accused stated that her flat had no other occupiers while she was renting out two rooms.",
+     "values": {
+      "decl": "a statutory declaration made before a Commissioner for Oaths on 12th May 2026 and lodged with the Housing and Development Board",
+      "receiver": "the Housing and Development Board",
+      "statement": "that no person other than yourself was residing at Blk 642 Hougang Avenue 8 #05-321",
+      "object": "showing that you were not subletting any part of the said flat"
+     },
+     "tips": [
+      "Check with HDB which written law lets it receive the declaration as evidence; if none, s.182 (false information to a public servant) may fit instead."
+     ],
+     "accused": {
+      "name": "Chua Li Ting",
+      "id": "NRIC No. S9123456D",
+      "age": "34"
+     },
+     "when": {
+      "date": "12th May 2026",
+      "time": "2.30 pm",
+      "place": "Blk 727 Ang Mo Kio Avenue 6 #01-4246"
+     }
+    }
+   ]
+  },
+  {
+   "section": "212",
+   "title": "Harbouring an offender",
+   "punishable": "section 212(1)({pun:under}) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Harbour or conceal",
+     "type": "select",
+     "options": [
+      "harbour",
+      "conceal"
+     ]
+    },
+    {
+     "id": "offender",
+     "label": "Offender (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "offence",
+     "label": "Offence committed (section, date, place)",
+     "placeholder": "robbery, an offence punishable under section 392 of the Penal Code 1871, committed on 1st March 2026 at Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "by letting the said offender stay at your flat and giving him money"
+    },
+    {
+     "id": "pun",
+     "label": "The offence committed is punishable with",
+     "type": "select",
+     "under": [
+      "a",
+      "b",
+      "c"
+     ],
+     "options": [
+      "death",
+      "imprisonment for life, or for up to 20 years",
+      "imprisonment of at least 1 year but less than 20 years (maximum)"
+     ]
+    }
+   ],
+   "particulars": "an offence having been committed, to wit, {offence}, did {mode} one {offender}, whom you knew or had reason to believe to be the offender, with the intention of screening the said {offender} from legal punishment, to wit, {how}",
+   "notes": [
+    "s.212(1): (a) offence punishable with death: up to 10 years, and liable to fine; (b) punishable with life or up to 20 years: up to 7 years, and liable to fine; (c) punishable with imprisonment which may extend to 1 year and not to 20 years: up to one quarter of the longest term for that offence, or fine, or both.",
+    "'Harbour' includes supplying shelter, food, drink, money, clothes, arms, ammunition or means of conveyance, or helping a person in any way to evade apprehension (s.216B). Offences committed overseas count for the sections listed in s.212(2) (e.g. 302, 304, 382, 392 to 397, 435, 436, 449, 450, 459, 460).",
+    "The intention to screen from punishment is the key element: a spouse who only gives food and shelter at home without that intention is not guilty (illustration (b)); helping him hide before he flees is (illustration (c)).",
+    "Read the punishment of the offence committed to pick the limb, e.g. robbery after 7 pm (s.392, up to 14 years) → (c), up to 3 years 6 months; s.326 (life) → (b).",
+    "Pick another section when: the person escaped from custody or an arrest was ordered (s.216); harbouring robbers or gang-robbers in general (s.216A); harbouring an immigration offender (Immigration Act 1959 s.57(1)(d)); taking a gift to screen an offender (s.213).",
+    "Evidence: proof the offence was committed by the person harboured, what the accused knew (messages, his statement), and what he did (CCTV, lift records, money transfers).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hiding a boyfriend wanted for slashing",
+     "scenario": "The accused let her boyfriend, who she knew had slashed a man with a knife, stay in her flat for a week and lied to officers at the door that he was not there.",
+     "values": {
+      "mode": 0,
+      "offender": "Muhammad Ali bin Osman, NRIC No. S9187654L",
+      "offence": "voluntarily causing grievous hurt by dangerous weapons, an offence punishable under section 326 of the Penal Code 1871, committed on 2nd April 2026 at Blk 563 Ang Mo Kio Avenue 3",
+      "how": "by letting the said Muhammad Ali bin Osman stay at your flat and telling police officers that he was not there",
+      "pun": 1
+     },
+     "tips": [
+      "s.326 is punishable with imprisonment for life, so limb (b) applies: up to 7 years."
+     ],
+     "accused": {
+      "name": "Nurul Huda binte Kassim",
+      "id": "NRIC No. S9612345J",
+      "age": "29"
+     },
+     "when": {
+      "date": "6th April 2026",
+      "time": "9.40 pm",
+      "place": "Blk 642 Hougang Avenue 8 #05-321"
+     }
+    },
+    {
+     "title": "Driving a robber out of the area",
+     "scenario": "Knowing his friend had just robbed a man at night, the accused drove him to a relative's house in Yishun so he could lie low.",
+     "values": {
+      "mode": 0,
+      "offender": "Daniel Lim Zhi Hao, NRIC No. T0298712F",
+      "offence": "robbery committed after 7 pm and before 7 am, an offence punishable under section 392 of the Penal Code 1871, committed on 20th June 2026 at Hougang Street 21",
+      "how": "by conveying the said Daniel Lim Zhi Hao in your motor car SKB5678C to Blk 101 Yishun Avenue 2 to help him evade apprehension",
+      "pun": 2
+     },
+     "changes": "Means of conveyance is harbouring (s.216B). Night robbery is punishable with up to 14 years, so limb (c): up to one quarter, 3 years 6 months.",
+     "accused": {
+      "name": "Tay Jun Rong",
+      "id": "NRIC No. T0312345A",
+      "age": "19"
+     },
+     "when": {
+      "date": "21st June 2026",
+      "time": "12.30 am",
+      "place": "Hougang Street 21"
+     }
+    }
+   ]
+  },
+  {
+   "section": "228",
+   "title": "Intentional insult or interruption to a public servant sitting in a judicial proceeding",
+   "punishable": "section 228 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Insult or interruption",
+     "type": "select",
+     "options": [
+      "offer an insult to",
+      "cause an interruption to"
+     ]
+    },
+    {
+     "id": "servant",
+     "label": "Public servant (title and name)",
+     "placeholder": "District Judge Wong Mei Fong"
+    },
+    {
+     "id": "sitting",
+     "label": "Sitting in",
+     "type": "select",
+     "options": [
+      "while the said public servant was sitting in a stage of a judicial proceeding, to wit, {proceeding}",
+      "while the said public servant was conducting a mediation or other alternative dispute resolution process under {proceeding}"
+     ]
+    },
+    {
+     "id": "proceeding",
+     "label": "Proceeding (or ADR process and its written law)",
+     "placeholder": "the trial of Public Prosecutor v Tan Ah Kow in DAC-901234-2026"
+    },
+    {
+     "id": "how",
+     "label": "What you did (by ...)",
+     "placeholder": "by repeatedly shouting at the said public servant and refusing to stop when told to"
+    }
+   ],
+   "particulars": "did intentionally {act} {servant}, a public servant, {sitting}, {how}",
+   "notes": [
+    "s.228: up to 1 year, or fine up to $5,000, or both. The mediation and ADR limb was added by Act 18 of 2023 (wef 31/1/2024).",
+    "Elements: intentional insult or interruption; to a public servant; while he is sitting in any stage of a judicial proceeding, or conducting mediation or other ADR under written law.",
+    "The court may deal with conduct in court itself as contempt; check with the court and the DPP before charging under s.228.",
+    "Pick another section when: threats or violence (s.506, s.353); obstruction of a public servant outside a proceeding (s.186); insulting words to a public servant generally (consider MOPONA or POHA provisions).",
+    "Evidence: court record or transcript, statements from the judge's clerk or court officers, courtroom audio where available.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Shouting down the judge during a trial",
+     "scenario": "Sitting in the public gallery, the accused kept shouting at the judge during a witness's evidence and the trial had to be stood down.",
+     "values": {
+      "act": 1,
+      "servant": "District Judge Wong Mei Fong",
+      "sitting": 0,
+      "proceeding": "the trial of Public Prosecutor v Goh Kian Seng in DAC-903456-2026",
+      "how": "by repeatedly shouting at the said public servant from the public gallery and refusing to stop when told to by the court officers, causing the trial to be stood down"
+     },
+     "accused": {
+      "name": "Goh Ah Lian",
+      "id": "NRIC No. S6234567H",
+      "age": "64"
+     },
+     "when": {
+      "date": "18th August 2026",
+      "time": "11.15 am",
+      "place": "Court 21, State Courts, 1 Havelock Square"
+     }
+    },
+    {
+     "title": "Insulting a Magistrate at a mention",
+     "scenario": "Told his bail would be raised, the accused made a rude hand gesture at the Magistrate and called her a vulgar name.",
+     "values": {
+      "act": 0,
+      "servant": "Magistrate Siti Rahmah binte Yusof",
+      "sitting": 0,
+      "proceeding": "the mention of Public Prosecutor v Kelvin Ong Wei Ming in MAC-904567-2026",
+      "how": "by making a rude hand gesture at the said public servant and uttering vulgar words at her"
+     },
+     "changes": "Insult instead of interruption. Quote the words in the investigation papers, not in the charge.",
+     "accused": {
+      "name": "Kelvin Ong Wei Ming",
+      "id": "NRIC No. S8823456J",
+      "age": "36"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "9.50 am",
+      "place": "Court 4A, State Courts, 1 Havelock Square"
+     }
+    }
+   ]
+  },
+  {
+   "section": "308",
+   "title": "Attempt to commit culpable homicide",
+   "punishable": "section 308 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "by swinging a chopper at the head of the said victim"
+    },
+    {
+     "id": "limb",
+     "label": "Was hurt caused?",
+     "type": "select",
+     "options": [
+      "you would have been guilty of culpable homicide not amounting to murder",
+      "you would have been guilty of culpable homicide not amounting to murder, and by such act you caused hurt to the said {victim}"
+     ]
+    }
+   ],
+   "particulars": "did an act with the intention of causing the death of one {victim}, to wit, {act}, under such circumstances that if you had by that act caused the death of the said {victim}, {limb}",
+   "notes": [
+    "s.308: up to 7 years, or fine, or both; if hurt is caused to any person by the act, up to 15 years, or fine, or caning, or any combination.",
+    "Elements: an act done with the intention to cause death, in circumstances where, had death followed, it would be culpable homicide not amounting to murder, i.e. one of the Exceptions to s.300 applies (e.g. Exception 1, grave and sudden provocation; Exception 4, sudden fight without premeditation, undue advantage or cruelty).",
+    "Intention to kill is needed; knowledge that death is likely is not enough under this section. Without that intention, look at the hurt offences (s.324, s.326).",
+    "Pick another section when: no Exception applies (attempted murder, s.307); death followed (s.304).",
+    "Do not use the attempt toggle: s.308 is itself the attempt offence.",
+    "Evidence: what was said before and during the attack, the weapon and where the blows landed (medical report), and the facts showing the Exception (CCTV of the quarrel, witnesses).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Stabbing in a sudden fight",
+     "scenario": "A drunken quarrel at a coffee shop became a fight; the accused grabbed a fruit knife and stabbed the victim in the chest, shouting that he would kill him.",
+     "values": {
+      "victim": "Goh Kian Seng, NRIC No. S7823456F",
+      "act": "by stabbing the said Goh Kian Seng in the chest with a fruit knife",
+      "limb": 1
+     },
+     "tips": [
+      "Hurt was caused, so the 15-year limb applies. The sudden fight (Exception 4) is why this is not attempted murder; record the build-up of the quarrel from CCTV and witnesses."
+     ],
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7023456J",
+      "age": "55"
+     },
+     "when": {
+      "date": "26th January 2026",
+      "time": "11.50 pm",
+      "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Swinging a chopper on provocation, missing",
+     "scenario": "On finding his wife with another man, the accused seized a chopper and swung it at the man's head, saying he would kill him; the man ducked and was not hurt.",
+     "values": {
+      "victim": "Ong Kah Wai, NRIC No. S8534567E",
+      "act": "by swinging a chopper at the head of the said Ong Kah Wai",
+      "limb": 0
+     },
+     "changes": "No hurt caused, so the 7-year limb applies. Grave and sudden provocation (Exception 1) is the circumstance relied on.",
+     "accused": {
+      "name": "Muhammad Ali bin Osman",
+      "id": "NRIC No. S9187654L",
+      "age": "34"
+     },
+     "when": {
+      "date": "9th October 2026",
+      "time": "10.05 pm",
+      "place": "Blk 642 Hougang Avenue 8 #05-321"
      }
     }
    ]
