@@ -356,7 +356,9 @@ function findTemplate(section, actId = 'PC1871') {
   const list = charges.templates.filter((t) => (t.act || 'PC1871') === actId);
   return list.find((t) => t.section === s)
     || list.find((t) => t.section.replace(/\(.*$/, '') === s)
-    || list.find((t) => t.section === `${s}(1)`) || null;
+    || list.find((t) => t.section === `${s}(1)`)
+    // Row keyed by its punishment subsection (e.g. 377BB(7), 336(a)) → template for the whole section.
+    || list.find((t) => t.section === s.replace(/\(.*$/, '')) || null;
 }
 const ORD = (n) => { const v = n % 100; return n + (['th', 'st', 'nd', 'rd'][(v - 20) % 10] || ['th', 'st', 'nd', 'rd'][v] || 'th'); };
 async function copyText(t, msg) { try { await navigator.clipboard.writeText(t); toast(msg); } catch (_) { toast('Copy failed'); } }
@@ -444,22 +446,43 @@ const SAMPLE = {
   place: 'Blk 123 Ang Mo Kio Avenue 3 #01-234', co: 'Lee Ah Huat, NRIC No. S2345678C',
   count: '5', from: '1st January 2026', to: '31st March 2026', places: 'various locations in Ang Mo Kio',
 };
-function buildCharge(r, sample) {
+function buildCharge(r, sample, ex) {
+  // ex: a worked example from the template ({values, accused, when, s34, attempt, amalgamated}); implies sample.
+  if (ex) sample = true;
+  const S = ex ? { ...SAMPLE, ...(ex.accused || {}), ...(ex.when || {}), ...(ex.amalgamated && typeof ex.amalgamated === 'object' ? ex.amalgamated : {}) } : SAMPLE;
   const ph = (label) => `<span class="fill">[${esc(label)}]</span>`;
-  const F = (label, ex) => (sample ? esc(ex) : ph(label));
+  const F = (label, v) => (sample ? esc(v) : ph(label));
+  const flag = (k, id) => (ex ? !!ex[k] : $(id).checked);
   const t = findTemplate(r.section, r.act.id);
   const notes = [];
   let particulars;
   let punishable;
   if (t) {
     // In the sample, "the said {victim}" repeats just the name, not the name and ID.
-    const shortName = (k) => { const f = t.fields.find((x) => x.id === k); return f && f.placeholder ? esc(f.placeholder.split(',')[0]) : null; };
-    const fill = (str) => str.replace(/the said \{(\w+)\}/g, (m, k) => (sample && shortName(k) ? `the said ${shortName(k)}` : m)).replace(/\{(\w+)\}/g, (_, k) => {
+    const val = (k) => (ex && ex.values && ex.values[k] != null ? ex.values[k] : null);
+    const shortName = (k) => { if (val(k) != null) return esc(String(val(k)).split(',')[0]); const f = t.fields.find((x) => x.id === k); return f && f.placeholder ? esc(f.placeholder.split(',')[0]) : null; };
+    // {field:under} → the subsection paired with the chosen option (field.under[i]), e.g. 377BB({limb:under}).
+    const under = (k) => {
+      const f = t.fields.find((x) => x.id === k);
+      if (!f || !f.under) return ph(k);
+      const v = val(k);
+      if (v != null) { const i = typeof v === 'number' ? v : f.options.indexOf(v); return esc(f.under[i] != null ? f.under[i] : '?'); }
+      if (sample) return esc(f.under[0]);
+      const long = f.options.some((o) => o.length > 60);
+      notes.push(`${f.label} sets the subsection: ${f.options.map((o, i) => (long ? `option (${i + 1}) → ${f.under[i]}` : `${f.under[i]} = ${o.replace(/\{\w+\}/g, '…')}`)).join('; ')}.`);
+      return ph([...new Set(f.under)].join(' or '));
+    };
+    const fill = (str) => str.replace(/\{(\w+):under\}/g, (_, k) => under(k)).replace(/the said \{(\w+)\}/g, (m, k) => (sample && shortName(k) ? `the said ${shortName(k)}` : m)).replace(/\{(\w+)\}/g, (_, k) => {
       const f = t.fields.find((x) => x.id === k);
       if (!f) return ph(k);
+      if (val(k) != null) {
+        const v = val(k);
+        return f.type === 'select' ? fill(esc(typeof v === 'number' ? f.options[v] : v)) : esc(v);
+      }
       if (f.type === 'select') {
         if (sample) return fill(esc(f.options[0]));
-        const opts = f.options.map((o) => o.replace(/the said \{\w+\}/g, 'the victim').replace(/\{\w+\}/g, 'the victim'));
+        const lab = (k) => { const g = t.fields.find((x) => x.id === k); return g ? `[${g.label.replace(/ \(.*\)$/, '').toLowerCase()}]` : `[${k}]`; };
+        const opts = f.options.map((o) => o.replace(/the said \{\w+\}/g, 'the victim').replace(/\{(\w+)\}/g, (_, k) => (k === 'victim' ? '[victim]' : lab(k))));
         if (opts.join(' / ').length <= 70) return ph(opts.join(' / '));
         notes.push(`${f.label}, choose one: ${opts.map((o, i) => `(${i + 1}) ${o}`).join('; ')}.`);
         return ph(`${f.label}: see options below`);
@@ -467,8 +490,9 @@ function buildCharge(r, sample) {
       return sample ? esc(f.placeholder || f.label) : ph(f.label);
     });
     particulars = fill(t.particulars);
-    punishable = esc(t.punishable);
-    notes.push(...t.notes);
+    punishable = fill(esc(t.punishable));
+    if (t.offenceUnder) t.__under = fill(esc(t.offenceUnder));
+    if (!ex) notes.push(...t.notes);
   } else {
     particulars = ph(`particulars: what the accused did that amounts to “${r.offence}”`);
     punishable = r.act.id === 'PC1871'
@@ -479,38 +503,41 @@ function buildCharge(r, sample) {
   }
   const reads = [];
   let together = '';
-  if (r.act.id === 'PC1871' && $('cAttempt').checked) {
+  if (r.act.id === 'PC1871' && flag('attempt', 'cAttempt')) {
     particulars = particulars.replace(/^did /, 'did attempt to ');
     if (!/^did attempt to /.test(particulars)) particulars = particulars.replace(/, did /, ', did attempt to ');
     const grave = t ? t.deathOrLife : /death|imprisonment for life/i.test(r.punishment || '');
     reads.push(grave ? '512(1)' : '512(2)');
   }
-  if (r.act.id === 'PC1871' && $('cS34').checked) {
-    together = `together with ${F('co-accused name and ID', SAMPLE.co)}, and in furtherance of the common intention of you both, `;
+  if (r.act.id === 'PC1871' && flag('s34', 'cS34')) {
+    together = `together with ${F('co-accused name and ID', S.co)}, and in furtherance of the common intention of you both, `;
     reads.unshift('34');
   }
+  if (ex && ex.readWith) reads.push(...[].concat(ex.readWith));
   if (reads.length && punishable) {
-    const rw = reads.length === 1 ? `section ${reads[0]}` : `sections ${reads.join(' and ')}`;
-    punishable = punishable.replace(' of the Penal Code 1871', ` read with ${rw} of the Penal Code 1871`);
+    const rw = reads.length === 1 ? `section ${reads[0]}` : `sections ${reads.slice(0, -1).join(', ')} and ${reads[reads.length - 1]}`;
+    punishable = punishable.replace(' of the ', ` read with ${rw} of the `);
   }
-  const ending = punishable
+  const ending = punishable && t && t.__under
+    ? `and you have thereby committed an offence under ${t.__under}, punishable under ${punishable}.`
+    : punishable
     ? `and you have thereby committed an offence punishable under ${punishable}.`
     : `and you have thereby committed an offence under section ${esc(r.section)} of the ${esc(r.act.name)}, punishable under ${ph('penalty section')} of the ${esc(r.act.name)}.`;
-  const accused = `You, ${F('name of accused', SAMPLE.name)}, ${F('NRIC / FIN / passport no.', SAMPLE.id)}, ${F('age', SAMPLE.age)} years old,`;
+  const accused = `You, ${F('name of accused', S.name)}, ${F('NRIC / FIN / passport no.', S.id)}, ${F('age', S.age)} years old,`;
   let html;
-  if ($('cAmalg').checked && !$('cAmalg').disabled) {
+  if (ex ? !!ex.amalgamated : ($('cAmalg').checked && !$('cAmalg').disabled)) {
     // CPC s.124(4)(a)(i): (A) say it is amalgamated, (B) the number of incidents (or the aggregate outcome),
     // (C) that they amount to a course of conduct, (D) the dates between which they happened.
     html = `${accused}
-are charged, in this amalgamated charge under section 124(4) of the Criminal Procedure Code 2010, that you, ${together}on not less than ${F('number of', SAMPLE.count)} occasions between ${F('start date', SAMPLE.from)} and ${F('end date', SAMPLE.to)}, at ${F('place or places', SAMPLE.places)}, Singapore, ${particulars}, which incidents taken together amount to a course of conduct, ${ending}`;
-    notes.unshift(
+are charged, in this amalgamated charge under section 124(4) of the Criminal Procedure Code 2010, that you, ${together}on not less than ${F('number of', S.count)} occasions between ${F('start date', S.from)} and ${F('end date', S.to)}, at ${F('place or places', S.places)}, Singapore, ${particulars}, which incidents taken together amount to a course of conduct, ${ending}`;
+    if (!ex) notes.unshift(
       'Amalgamated charge (CPC s.124(4)): every incident must be the same offence with the same maximum punishment, and the incidents together must amount to a course of conduct, e.g. same victim or class of victims, same or similar method, same or nearby places, or within 12 months (s.124(5)).',
       'State the number of incidents, or for an offence defined by its outcome (e.g. value stolen), the total outcome across all incidents. No need to give each date: the period between the first and last is enough.',
       'On conviction the court may impose up to twice the maximum for one incident (s.124(8)(a)(ii)); caning stays within s.328. Not available if the accused relies on a different defence for each incident (s.124(7)).',
     );
   } else {
     html = `${accused}
-are charged that you, ${together}on ${F('date', SAMPLE.date)}, at about ${F('time', SAMPLE.time)}, at ${F('place', SAMPLE.place)}, Singapore, ${particulars}, ${ending}`;
+are charged that you, ${together}on ${F('date', S.date)}, at about ${F('time', S.time)}, at ${F('place', S.place)}, Singapore, ${particulars}, ${ending}`;
   }
   return { html, notes };
 }
@@ -520,6 +547,25 @@ function renderCharge() {
   $('cOut').innerHTML = d.html;
   $('cSample').innerHTML = buildCharge(chargeRow, true).html;
   $('cNotes').innerHTML = d.notes.map((n) => `<li>${esc(n)}</li>`).join('');
+  renderExamples();
+}
+function renderExamples() {
+  const t = findTemplate(chargeRow.section, chargeRow.act.id);
+  const list = (t && t.examples) || [];
+  $('cExWrap').hidden = !list.length;
+  $('cExCount').textContent = list.length ? `${list.length}` : '';
+  $('cExamples').innerHTML = list.map((ex, i) => `
+    <details class="group disclosure ex">
+      <summary><span class="ex-title">${esc(ex.title)}</span></summary>
+      <div class="pad">
+        <p class="ex-scenario">${esc(ex.scenario)}</p>
+        <div class="charge-text sample" id="cEx${i}">${buildCharge(chargeRow, true, ex).html}</div>
+        ${ex.changes ? `<p class="ex-changes"><b>What changes:</b> ${esc(ex.changes)}</p>` : ''}
+        ${(ex.tips || []).length ? `<ul class="notes">${ex.tips.map((n) => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}
+        <div class="actions tight"><button type="button" class="btn tinted" data-ex="${i}">Copy this charge</button></div>
+      </div>
+    </details>`).join('');
+  $('cExamples').querySelectorAll('[data-ex]').forEach((b) => b.addEventListener('click', () => copyText(plainOf(`cEx${b.dataset.ex}`), 'Example copied')));
 }
 function plainOf(id) { return $(id).textContent.replace(/[ \t]+\n/g, '\n').trim(); }
 

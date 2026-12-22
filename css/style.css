@@ -450,3 +450,10 @@ body {
   .nav, .tabbar, .chip, .segmented, .sheet, .toast, #searchBox, #cSearch, .searchbar.with-btn input { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--card); }
 }
 .toggle:has(input:disabled) { opacity: 0.5; cursor: not-allowed; }
+
+/* worked charge examples */
+.ex { margin-bottom: 10px; }
+.ex .ex-title { font-weight: 600; }
+.ex-scenario { margin: 0 0 10px; font-size: 14px; color: var(--secondary); }
+.ex-changes { margin: 10px 0 0; font-size: 14px; }
+.ex .notes { margin: 8px 0 0; }

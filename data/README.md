@@ -13,6 +13,22 @@ All data is plain, human-readable JSON so every change shows up clearly in a dif
 | `meta.json` | `asOf` date shown in the footer; update it when the data is reviewed. |
 | `acts/<ID>.json` | The offence rows for that statute. `PC1871.json` is the Penal Code part of the CPC 2010 First Schedule (476 rows). |
 
+### Worked examples in charge templates
+
+A template may carry `examples`: worked charges shown under the sample, each with a copy button.
+
+| Field | Meaning |
+| --- | --- |
+| `title`, `scenario` | Short name and one-line facts. |
+| `values` | A value for every field (`select` fields take the option's index or text). |
+| `accused`, `when` | Optional `{name, id, age}` and `{date, time, place}`; otherwise the standard sample is used. |
+| `s34`, `attempt` | `true` to read with s.34 / s.512 (Penal Code only). |
+| `amalgamated` | `{count, from, to, places}` for a CPC s.124(4) charge. |
+| `readWith` | Extra section(s) to read with, e.g. `"74C(2)"`, or `"16"` for a Liquor Control Zone. |
+| `changes`, `tips` | What this example changes compared with the basic charge, and extra notes. |
+
+A template may also set `offenceUnder` when the offence and penalty sections differ (e.g. GEWCA s.11(1), punishable under s.17(1)); the ending then reads "an offence under …, punishable under …". `punishable` may use `{field}` placeholders, e.g. a select field for the penalty limb.
+
 ## Row fields
 
 | Field | Meaning |
@@ -49,6 +65,13 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 `Sources/` holds PDF consolidations downloaded from SSO by the owner. SSO can't be reached from the cloud sessions, so these are the reference texts for verification. Extract text with `pdftotext -layout "Sources/<Act>.pdf" -`. Each PDF states its "version in force from" date on every page.
 
 ## Change log
+
+- **22 Dec 2026 (charge revamp part 2)**: wording checked against `Sources/Penal Code 1871.pdf` (in force from 15/9/2026) and `Sources/Destitute Persons Act 1989.pdf` (in force from 1/7/2026).
+  - **New templates (16)**: PC 377BB, 377BC, 377BD (including production, s.377BD(5)), 377BE, 377BF, 377BK, 186, 332, 336, 337, 338, 294, 290, 507, 419; DPA s.17 (limbs (a), (b), (c)). PC 377BA rebuilt to cover all five ways (word, sound, gesture, object, intrusion upon privacy). There are now 80 templates.
+  - **Worked examples**: 108 in total. New examples for every new template and for PC 324, 354(1), 384, 392, 403, 406, 408(1) (amalgamated), 411(1), 414(1), 417, 427(1), 447, 448, 506, 352, 353, 341, 504, PHA s.3 and s.4, MOPONA s.20. All people and cases are made up.
+  - **Subsection per choice**: a select field can carry `under` (one entry per option). `{field:under}` in `particulars`, `punishable` or `offenceUnder` prints the subsection for the chosen option, e.g. `section 377BB({limb:under})` → `377BB(5)`, or the victim's age choice → `377BB(8)`. Rows keyed by their punishment subsection (e.g. `377BB(7)`, `336(a)`) now find the whole-section template.
+  - **Wording fixes**: comma after the victim's ID where the particulars ran straight on (324, 342, 384, 506 and others); 324 placeholder to-wit now matches a weapon.
+  - **Not done**: "Destitute Persons Act s.17B / 17C" do not exist; read as s.17(b) and (c). PC 377BB(6), 377BG–377BJ and 377BL have no template yet. Abetment (s.109) is not yet a toggle.
 
 - **21 Dec 2026 (scheduled review)**: SSO was not tried again (it returned 403 on every earlier run); everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 429–478 (s.438 to s.512(2), the last rows of the Penal Code part) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026): section, arrest, process, bail and maximum punishment. No differences found. Each row is marked `verified`. **This completes the first full pass of the Penal Code part. Next run: restart at row 1 only if the CPC changes; otherwise spot-check after any amendment.** The "offences against other laws" default rows are not rows in `PC1871.json`; they are applied as rule 2.

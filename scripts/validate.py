@@ -105,12 +105,37 @@ for t in tpls:
         errors.append(f"{where}: duplicate template")
     seen_tpl.add((act_id, t.get("section")))
     field_ids = {f.get("id") for f in t.get("fields", [])}
-    used = set(re.findall(r"\{(\w+)\}", t.get("particulars", "") + " ".join(o for f in t.get("fields", []) for o in f.get("options", []))))
+    text = " ".join([t.get("particulars", ""), t.get("punishable", ""), t.get("offenceUnder", "")] + [o for f in t.get("fields", []) for o in f.get("options", [])])
+    used = set(re.findall(r"\{(\w+)(?::under)?\}", text))
+    for u in set(re.findall(r"\{(\w+):under\}", text)):
+        f = next((f for f in t.get("fields", []) if f.get("id") == u), {})
+        if f.get("type") != "select" or len(f.get("under", [])) != len(f.get("options", [])):
+            errors.append(f"{where}: {{{u}:under}} needs a select field '{u}' with one 'under' entry per option")
     for u in used - field_ids:
         errors.append(f"{where}: particulars use {{{u}}} but no field has that id")
     for f in t.get("fields", []):
         if f.get("type") == "select" and not f.get("options"):
             errors.append(f"{where}: select field '{f.get('id')}' has no options")
+    # Worked examples: each fills every field and stays within the template's options.
+    fields = {f.get("id"): f for f in t.get("fields", [])}
+    for i, ex in enumerate(t.get("examples", [])):
+        w = f"{where} example {i + 1}"
+        for k in ("title", "scenario", "values"):
+            if not ex.get(k):
+                errors.append(f"{w}: missing '{k}'")
+        vals = ex.get("values", {})
+        for k in vals:
+            if k not in fields:
+                errors.append(f"{w}: value for unknown field '{k}'")
+        for k in field_ids:
+            if k not in vals:
+                errors.append(f"{w}: no value for field '{k}'")
+        for k, v in vals.items():
+            f = fields.get(k, {})
+            if f.get("type") == "select" and isinstance(v, int) and not 0 <= v < len(f.get("options", [])):
+                errors.append(f"{w}: option {v} out of range for '{k}'")
+            if isinstance(v, str) and re.search(r"[\[\]{}]", v):
+                errors.append(f"{w}: value for '{k}' still has a placeholder bracket")
 
 for f in (ROOT / "acts").glob("*.json"):
     if f.stem not in ids:
