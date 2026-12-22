@@ -66,6 +66,12 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **22 Dec 2026 (charge revamp part 3)**: wording checked against the PDFs in `Sources/`.
+  - **New templates (27)**: PHA ss.6, 7 (stalking), 10 (breach of protection order); CESOWA ss.3, 4, 5; GEWCA ss.29, 32(1), 33(1) (weapons and noxious substances, punished under s.34); LCSCA ss.12, 14(1), 14(4), 21, 31; DPA ss.4, 16; PC ss.170, 201, 204A, 224, 268A, 279, 304A, 333, 376EB, 420A, 435. There are now 107 templates and 137 worked examples.
+  - **Course-of-conduct charges**: a template with `"period": true` (PHA s.7) is worded "between [start date] and [end date], at [places]" instead of a single date and time. An example gives `from`, `to` and `places` in `when`.
+  - **Skipped**: GEWCA licensing, manufacture, import/export and explosives offences; LCSCA licensing offences and ss.19–20 (Liquor Control Zone banning notices; the PDF text did not extract cleanly). PC 454–458 are repealed (Act 15 of 2019).
+  - **Check before use**: whether a GEWCA First Schedule weapon is a 'prohibited weapon' depends on the Regulations, which are not in `Sources/`; the examples flag this.
+
 - **22 Dec 2026 (charge revamp part 2)**: wording checked against `Sources/Penal Code 1871.pdf` (in force from 15/9/2026) and `Sources/Destitute Persons Act 1989.pdf` (in force from 1/7/2026).
   - **New templates (16)**: PC 377BB, 377BC, 377BD (including production, s.377BD(5)), 377BE, 377BF, 377BK, 186, 332, 336, 337, 338, 294, 290, 507, 419; DPA s.17 (limbs (a), (b), (c)). PC 377BA rebuilt to cover all five ways (word, sound, gesture, object, intrusion upon privacy). There are now 80 templates.
   - **Worked examples**: 108 in total. New examples for every new template and for PC 324, 354(1), 384, 392, 403, 406, 408(1) (amalgamated), 411(1), 414(1), 417, 427(1), 447, 448, 506, 352, 353, 341, 504, PHA s.3 and s.4, MOPONA s.20. All people and cases are made up.

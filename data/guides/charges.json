@@ -5497,6 +5497,1802 @@
      }
     }
    ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "6",
+   "title": "Threatening, abusive or insulting words, behaviour or communication towards a public servant or public service worker",
+   "punishable": "section 6(3) of the Protection from Harassment Act 2014",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "Words, behaviour or communication",
+     "type": "select",
+     "options": [
+      "use threatening words",
+      "use abusive words",
+      "use insulting words",
+      "use sexual words",
+      "use indecent words",
+      "use threatening behaviour",
+      "use abusive behaviour",
+      "use insulting behaviour",
+      "use sexual behaviour",
+      "use indecent behaviour",
+      "make a threatening communication",
+      "make an abusive communication",
+      "make an insulting communication",
+      "make a sexual communication",
+      "make an indecent communication"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Officer (rank, name and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "capacity",
+     "label": "Capacity",
+     "type": "select",
+     "options": [
+      "public servant",
+      "public service worker"
+     ]
+    },
+    {
+     "id": "role",
+     "label": "Role",
+     "placeholder": "a police officer of the Singapore Police Force"
+    },
+    {
+     "id": "act",
+     "label": "What was said or done (to wit)",
+     "placeholder": "shouting \"...\" at him"
+    }
+   ],
+   "particulars": "did {means} towards one {victim}, a {capacity}, namely {role}, in relation to the execution of the duty of the said {victim} as such {capacity}, to wit, by {act}, in contravention of section 6(1) of the Protection from Harassment Act 2014",
+   "notes": [
+    "Max: fine up to $5,000, or 12 months, or both (s.6(3)). Repeat offender: enhanced under s.8.",
+    "The accused must know, or ought reasonably to know, that the victim was acting as a public servant or public service worker (s.6(2)). Note the uniform, warrant card or introduction in the statement.",
+    "'Public service worker' covers e.g. healthcare and public transport workers listed in s.6(5) and the Act's schedule. Check the definition before charging.",
+    "Defences (s.6(4)): no reason to believe the victim would perceive it, or the conduct was reasonable.",
+    "Publishing a public servant's identity information to harass or deter them is s.6(1A), not in this template.",
+    "Source: Sources/Protection from Harassment Act 2014.pdf (amended by Act 23 of 2025 wef 29/6/2026)."
+   ],
+   "examples": [
+    {
+     "title": "Vulgarities at an officer issuing a summons",
+     "scenario": "During a traffic stop, the accused shouted vulgarities at the officer and called him a 'useless dog'.",
+     "values": {
+      "means": 1,
+      "victim": "Sergeant Lim Ah Seng, NRIC No. S8712345W",
+      "capacity": 0,
+      "role": "a police officer of the Singapore Police Force",
+      "act": "shouting \"you useless dog, go and catch real criminals\" at him"
+     },
+     "accused": {
+      "name": "Kenneth Yeo Boon Hock",
+      "id": "NRIC No. S7434567E",
+      "age": "52"
+     },
+     "when": {
+      "date": "10th October 2026",
+      "time": "4.20 pm",
+      "place": "the junction of Ang Mo Kio Avenue 3 and Ang Mo Kio Avenue 5"
+     }
+    },
+    {
+     "title": "Abuse at a hospital nurse",
+     "scenario": "In the emergency department, the accused hurled insults at a nurse who told him to wait his turn.",
+     "values": {
+      "means": 2,
+      "victim": "Mary Joseph, NRIC No. S8834567F",
+      "capacity": 1,
+      "role": "a staff nurse at Khoo Teck Puat Hospital",
+      "act": "shouting \"you stupid nurse, you think you are so great\" at her"
+     },
+     "changes": "Healthcare workers are usually 'public service workers', not public servants. Confirm the hospital and role are covered by the Act's definition.",
+     "accused": {
+      "name": "Kenneth Yeo Boon Hock",
+      "id": "NRIC No. S7434567E",
+      "age": "52"
+     },
+     "when": {
+      "date": "11th October 2026",
+      "time": "2.10 am",
+      "place": "the Emergency Department of Khoo Teck Puat Hospital, 90 Yishun Central"
+     }
+    }
+   ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "7",
+   "title": "Unlawful stalking",
+   "punishable": "section 7(6) of the Protection from Harassment Act 2014",
+   "named": false,
+   "period": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, NRIC No. S1234567A"
+    },
+    {
+     "id": "acts",
+     "label": "Acts associated with stalking",
+     "placeholder": "following her home from work on at least 6 occasions and sending her more than 50 unwanted messages"
+    },
+    {
+     "id": "feeling",
+     "label": "Effect caused",
+     "type": "select",
+     "options": [
+      "harassment",
+      "alarm",
+      "distress",
+      "humiliation"
+     ]
+    },
+    {
+     "id": "mens",
+     "label": "State of mind",
+     "type": "select",
+     "options": [
+      "which you intended would cause harassment, alarm, distress or humiliation to the said {victim}",
+      "which you knew or ought reasonably to have known was likely to cause harassment, alarm, distress or humiliation to the said {victim}"
+     ]
+    }
+   ],
+   "particulars": "did unlawfully stalk one {victim}, by engaging in a course of conduct which involved acts associated with stalking, to wit, {acts}, which course of conduct caused {feeling} to the said {victim}, and {mens}, in contravention of section 7(1) of the Protection from Harassment Act 2014",
+   "notes": [
+    "Max: fine up to $5,000, or 12 months, or both (s.7(6)). Repeat offender: enhanced under s.8.",
+    "A course of conduct over a period: the charge gives the dates between which it happened, not a single date and time.",
+    "Examples of stalking acts (s.7(3)): following; communicating or trying to; loitering near home, work or other places the victim goes; online activity in places the victim visits; interfering with property; leaving or sending things; surveillance.",
+    "Court factors (s.7(5)): number, frequency and duration of acts, manner, effect on the victim's safety, health, reputation and freedom. List the key incidents with dates in the summary of facts.",
+    "Defences in s.7(7), e.g. reasonable conduct or lawful duty.",
+    "Source: Sources/Protection from Harassment Act 2014.pdf (amended by Act 23 of 2025 wef 29/6/2026)."
+   ],
+   "examples": [
+    {
+     "title": "Ex-boyfriend follows and messages",
+     "scenario": "After she ended the relationship, the accused waited outside her office and block, followed her home and sent dozens of messages despite being told to stop.",
+     "values": {
+      "victim": "Charmaine Yeo Li Ting, NRIC No. S9334567X",
+      "acts": "following her from her workplace to her home on at least 6 occasions, loitering at the void deck of her block, and sending her more than 50 WhatsApp messages after she had told you to stop contacting her",
+      "feeling": 1,
+      "mens": 1
+     },
+     "tips": [
+      "Ask the victim for screenshots with dates, and CCTV from her block and office lobby, to show the pattern."
+     ],
+     "accused": {
+      "name": "Marcus Chia Wei Liang",
+      "id": "NRIC No. S9034567Y",
+      "age": "34"
+     },
+     "when": {
+      "from": "1st March 2026",
+      "to": "30th April 2026",
+      "places": "various places in Ang Mo Kio, including Blk 607 Ang Mo Kio Avenue 5"
+     }
+    }
+   ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "10",
+   "title": "Breaching a protection order or expedited protection order",
+   "punishable": "section 10(1) of the Protection from Harassment Act 2014",
+   "named": false,
+   "fields": [
+    {
+     "id": "order",
+     "label": "Order",
+     "type": "select",
+     "options": [
+      "a protection order under section 12(2)",
+      "an expedited protection order under section 13(1)"
+     ]
+    },
+    {
+     "id": "court",
+     "label": "Court and case number",
+     "placeholder": "the Protection from Harassment Court in PHC 123/2026"
+    },
+    {
+     "id": "odate",
+     "label": "Date of order",
+     "placeholder": "1st June 2026"
+    },
+    {
+     "id": "term",
+     "label": "What the order prohibited",
+     "placeholder": "communicating with one Tan Mei Ling, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "How breached (to wit)",
+     "placeholder": "sending her 3 WhatsApp messages"
+    }
+   ],
+   "particulars": "did, without reasonable excuse, fail to comply with {order} of the Protection from Harassment Act 2014, made by {court} on {odate}, which prohibited you from {term}, to wit, by {act}",
+   "notes": [
+    "Max: fine up to $5,000, or 6 months, or both (s.10(1)). Repeat offender: enhanced under s.8.",
+    "The accused is presumed to know the order's terms once it takes effect (s.10(1A)). Get a certified copy of the order.",
+    "Breaches punished as contempt can't also be charged (s.10(4)).",
+    "Source: Sources/Protection from Harassment Act 2014.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Messages despite a protection order",
+     "scenario": "A protection order barred the accused from contacting his ex-girlfriend. He sent her three WhatsApp messages from a new number.",
+     "values": {
+      "order": 0,
+      "court": "the Protection from Harassment Court in PHC 214/2026",
+      "odate": "2nd June 2026",
+      "term": "communicating with one Charmaine Yeo Li Ting, NRIC No. S9334567X, by any means",
+      "act": "sending her 3 WhatsApp messages from the mobile number 9123 4567"
+     },
+     "accused": {
+      "name": "Marcus Chia Wei Liang",
+      "id": "NRIC No. S9034567Y",
+      "age": "34"
+     },
+     "when": {
+      "date": "15th July 2026",
+      "time": "11.20 pm",
+      "place": "Blk 520 Hougang Avenue 6 #07-15"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "3",
+   "title": "Carrying a corrosive or explosive substance with intent to cause hurt",
+   "punishable": "section 3 of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "carry",
+      "have in your possession",
+      "have under your control"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Substance",
+     "type": "select",
+     "options": [
+      "corrosive",
+      "explosive"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Substance (to wit)",
+     "placeholder": "one plastic bottle containing about 300 ml of hydrochloric acid"
+    },
+    {
+     "id": "intent",
+     "label": "Intended",
+     "type": "select",
+     "options": [
+      "use",
+      "enable some other person to use"
+     ]
+    },
+    {
+     "id": "circs",
+     "label": "Circumstances raising the presumption",
+     "placeholder": "waiting outside the home of one Tan Mei Ling, against whom you bore a grudge"
+    }
+   ],
+   "particulars": "did {mode} a {kind} substance, to wit, {item}, in circumstances which raise a reasonable presumption that you intended to {intent} the said substance for the purpose of causing hurt, namely {circs}",
+   "notes": [
+    "Max: 10 years, and liable to caning (as amended by Act 21 of 2025 wef 17/8/2026).",
+    "The circumstances must raise a reasonable presumption of intent to cause hurt. Record them: threats, grudge, location, how the substance was packed.",
+    "Get the HSA or lab report confirming the substance is corrosive or explosive.",
+    "Actually using or trying to use it: s.4.",
+    "Source: Sources/Corrosive and Explosive Substances and Offensive Weapons Act 1958.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Acid in a bag outside an ex-partner's flat",
+     "scenario": "The accused, who had threatened his ex-wife, was found at her corridor with a bottle of acid in his bag. HSA confirmed it was hydrochloric acid.",
+     "values": {
+      "mode": 1,
+      "kind": 0,
+      "item": "one plastic bottle containing about 300 ml of hydrochloric acid",
+      "intent": 0,
+      "circs": "loitering outside the home of one Nadia binte Hamzah, whom you had threatened to disfigure earlier that day"
+     },
+     "accused": {
+      "name": "Faisal bin Mohd Noor",
+      "id": "NRIC No. S8834567R",
+      "age": "38"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "10.40 pm",
+      "place": "the 9th-floor common corridor of Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "4",
+   "title": "Using a corrosive substance or offensive weapon to cause hurt",
+   "punishable": "section 4 of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "use a corrosive substance, to wit, {item}, for the purpose of causing hurt to one {victim}",
+      "attempt to use a corrosive substance, to wit, {item}, for the purpose of causing hurt to one {victim}",
+      "use an offensive weapon, to wit, {item}, for the purpose of causing hurt to one {victim}",
+      "attempt to use an offensive weapon, to wit, {item}, for the purpose of causing hurt to one {victim}"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Substance or weapon (to wit)",
+     "placeholder": "a parang"
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "What was done",
+     "placeholder": "swung the said parang at him"
+    }
+   ],
+   "particulars": "did unlawfully and maliciously {limb}, in that you {act}",
+   "notes": [
+    "Punishment: up to life imprisonment, and caning of at least 6 strokes (mandatory), whether or not hurt was caused.",
+    "This is a heavy charge. For many weapon assaults the Penal Code (s.324, s.326) fits better. Consult your supervisor or DPP on which to use.",
+    "Causing an explosion likely to cause hurt is the third limb of s.4. It is not in this template.",
+    "Source: Sources/Corrosive and Explosive Substances and Offensive Weapons Act 1958.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Acid thrown at a former partner",
+     "scenario": "The accused threw acid at his ex-partner's face. She turned away and it splashed her shoulder.",
+     "values": {
+      "limb": 0,
+      "item": "about 100 ml of sulphuric acid",
+      "victim": "Nadia binte Hamzah, NRIC No. S9034567Q",
+      "act": "threw the said sulphuric acid at her face"
+     },
+     "accused": {
+      "name": "Faisal bin Mohd Noor",
+      "id": "NRIC No. S8834567R",
+      "age": "38"
+     },
+     "when": {
+      "date": "20th August 2026",
+      "time": "7.15 am",
+      "place": "the void deck of Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CESOWA1958",
+   "section": "5",
+   "title": "Consorting with a person carrying a corrosive or explosive substance",
+   "punishable": "section 5 of the Corrosive and Explosive Substances and Offensive Weapons Act 1958",
+   "named": false,
+   "fields": [
+    {
+     "id": "how",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "did consort with",
+      "were found in the company of"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Other person (name and ID)",
+     "placeholder": "Lee Ah Huat, NRIC No. S2345678C"
+    },
+    {
+     "id": "mode",
+     "label": "Other person was",
+     "type": "select",
+     "options": [
+      "carrying",
+      "having in his possession",
+      "having under his control"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Substance",
+     "type": "select",
+     "options": [
+      "corrosive",
+      "explosive"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Substance (to wit)",
+     "placeholder": "one plastic bottle containing hydrochloric acid"
+    }
+   ],
+   "particulars": "{how} one {other}, who was {mode} a {kind} substance, to wit, {item}, in contravention of section 3 of the Corrosive and Explosive Substances and Offensive Weapons Act 1958, in circumstances which raise a reasonable presumption that you knew that the said {other} was {mode} the said substance",
+   "notes": [
+    "Punishment: the same as the other person's (s.3: up to 10 years and caning).",
+    "Defence: the accused proves reasonable grounds to believe the other person had it for a lawful purpose.",
+    "Source: Sources/Corrosive and Explosive Substances and Offensive Weapons Act 1958.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Accompanying the man with the acid",
+     "scenario": "The accused waited with his friend outside the victim's flat, knowing his friend had brought acid to throw at her.",
+     "values": {
+      "how": 0,
+      "other": "Faisal bin Mohd Noor, NRIC No. S8834567R",
+      "mode": 1,
+      "kind": 0,
+      "item": "one plastic bottle containing about 300 ml of hydrochloric acid"
+     },
+     "accused": {
+      "name": "Zulkifli bin Abdul Rahim",
+      "id": "NRIC No. S8934567S",
+      "age": "37"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "10.40 pm",
+      "place": "the 9th-floor common corridor of Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "29",
+   "title": "Unauthorised possession of a weapon or noxious substance",
+   "offenceUnder": "section 29(1) of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 34{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "a noxious substance, to wit, one canister of pepper spray"
+    },
+    {
+     "id": "where",
+     "label": "Where it was kept (exact spot)",
+     "placeholder": "in your sling bag"
+    },
+    {
+     "id": "pen",
+     "label": "Item type (sets s.34 limb)",
+     "type": "select",
+     "under": [
+      "(a)(i)",
+      "(b)(i)"
+     ],
+     "options": [
+      "a prohibited weapon",
+      "a noxious substance, or a weapon other than a prohibited weapon"
+     ]
+    }
+   ],
+   "particulars": "did possess, {where}, {item}, not being a person granted a licence, or a class licensee authorised under a class licence, to possess the same at that place, nor a person exempt under section 87, 88 or 89 of the Guns, Explosives and Weapons Control Act 2021",
+   "notes": [
+    "Penalty (s.34, individual): prohibited weapon: up to 36 months and fine up to $40,000; noxious substance or other weapon: up to 24 months and fine up to $20,000. Imprisonment is mandatory.",
+    "'Weapon' means an item in the First Schedule (e.g. swords and parangs, karambits, butterfly and flick knives, throwing stars, knuckledusters, nunchaku, axes, crossbows). Whether it is a 'prohibited weapon' depends on the Regulations. Confirm the classification before choosing the limb.",
+    "'Noxious substance' includes pepper spray and its canister (s.2).",
+    "Source: Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025.",
+    "In a public place, CESOWA s.6(1) or s.7(1) may also apply. Don't charge both for the same item without checking with your supervisor."
+   ],
+   "examples": [
+    {
+     "title": "Pepper spray in a handbag",
+     "scenario": "During a bag check, a pepper spray canister bought overseas was found in the accused's handbag.",
+     "values": {
+      "item": "a noxious substance, to wit, one canister of pepper spray",
+      "where": "in your handbag",
+      "pen": 1
+     },
+     "accused": {
+      "name": "Lau Shu Fen",
+      "id": "NRIC No. S9534567T",
+      "age": "29"
+     },
+     "when": {
+      "date": "3rd May 2026",
+      "time": "6.30 pm",
+      "place": "the entrance of Ang Mo Kio Public Library, 4300 Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Karambit kept at home",
+     "scenario": "A house search found a karambit in the accused's bedroom drawer.",
+     "values": {
+      "item": "a weapon, to wit, one karambit",
+      "where": "in the drawer of your bedside table at the said place",
+      "pen": 1
+     },
+     "changes": "A karambit is item 8 of the First Schedule. The (b)(i) limb is used here; switch to (a)(i) if the Regulations make it a prohibited weapon.",
+     "accused": {
+      "name": "Hafiz bin Jamaludin",
+      "id": "NRIC No. S9234567F",
+      "age": "33"
+     },
+     "when": {
+      "date": "21st April 2026",
+      "time": "6.00 am",
+      "place": "Blk 106 Ang Mo Kio Avenue 4 #05-321"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "32(1)",
+   "title": "Unauthorised supply or conveyance of a weapon or noxious substance",
+   "offenceUnder": "section 32(1) of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 34{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Supply or convey",
+     "type": "select",
+     "options": [
+      "supply",
+      "convey"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "a noxious substance, to wit, 10 canisters of pepper spray"
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "selling them to one Tan Ah Kow for S$150"
+    },
+    {
+     "id": "pen",
+     "label": "Item type (sets s.34 limb)",
+     "type": "select",
+     "under": [
+      "(a)(i)",
+      "(b)(i)"
+     ],
+     "options": [
+      "a prohibited weapon",
+      "a noxious substance, or a weapon other than a prohibited weapon"
+     ]
+    }
+   ],
+   "particulars": "did {mode} {item}, by {act}, not being a person granted a licence, or a class licensee authorised under a class licence, to supply or convey the same, nor a person exempt under section 87, 88 or 89 of the Guns, Explosives and Weapons Control Act 2021",
+   "notes": [
+    "Penalty (s.34, individual): prohibited weapon: up to 36 months and fine up to $40,000; noxious substance or other weapon: up to 24 months and fine up to $20,000. Imprisonment is mandatory.",
+    "'Weapon' means an item in the First Schedule (e.g. swords and parangs, karambits, butterfly and flick knives, throwing stars, knuckledusters, nunchaku, axes, crossbows). Whether it is a 'prohibited weapon' depends on the Regulations. Confirm the classification before choosing the limb.",
+    "'Noxious substance' includes pepper spray and its canister (s.2).",
+    "Source: Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025.",
+    "Applies even if not in the course of a business (s.32(2))."
+   ],
+   "examples": [
+    {
+     "title": "Selling pepper spray on Carousell",
+     "scenario": "The accused listed pepper spray on Carousell and handed 5 canisters to an undercover buyer.",
+     "values": {
+      "mode": 0,
+      "item": "a noxious substance, to wit, 5 canisters of pepper spray",
+      "act": "selling them to one Wong Kah Wai for S$100",
+      "pen": 1
+     },
+     "accused": {
+      "name": "Chong Wai Kit",
+      "id": "NRIC No. S9434567T",
+      "age": "32"
+     },
+     "when": {
+      "date": "9th July 2026",
+      "time": "8.15 pm",
+      "place": "the bus stop outside Blk 422 Ang Mo Kio Avenue 3"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "33(1)",
+   "title": "Unauthorised acquisition of a weapon or noxious substance",
+   "offenceUnder": "section 33(1)(a) of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 34{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "a weapon, to wit, one knuckleduster"
+    },
+    {
+     "id": "from",
+     "label": "Acquired from",
+     "placeholder": "an online seller on the Shopee platform"
+    },
+    {
+     "id": "pen",
+     "label": "Item type (sets s.34 limb)",
+     "type": "select",
+     "under": [
+      "(a)(i)",
+      "(b)(i)"
+     ],
+     "options": [
+      "a prohibited weapon",
+      "a noxious substance, or a weapon other than a prohibited weapon"
+     ]
+    }
+   ],
+   "particulars": "did acquire {item}, from {from}, not being a person granted a licence, or a class licensee authorised under a class licence, to possess the same, nor a person exempt under section 87, 88 or 89 of the Guns, Explosives and Weapons Control Act 2021",
+   "notes": [
+    "Penalty (s.34, individual): prohibited weapon: up to 36 months and fine up to $40,000; noxious substance or other weapon: up to 24 months and fine up to $20,000. Imprisonment is mandatory.",
+    "'Weapon' means an item in the First Schedule (e.g. swords and parangs, karambits, butterfly and flick knives, throwing stars, knuckledusters, nunchaku, axes, crossbows). Whether it is a 'prohibited weapon' depends on the Regulations. Confirm the classification before choosing the limb.",
+    "'Noxious substance' includes pepper spray and its canister (s.2).",
+    "Source: Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025.",
+    "Acquiring from an unlicensed supplier, knowing or reckless about it, is a separate limb (s.33(3)). Not in this template."
+   ],
+   "examples": [
+    {
+     "title": "Buying a knuckleduster online",
+     "scenario": "Customs intercepted a parcel addressed to the accused containing a knuckleduster he had ordered online.",
+     "values": {
+      "item": "a weapon, to wit, one knuckleduster",
+      "from": "an overseas online seller via the AliExpress platform",
+      "pen": 0
+     },
+     "changes": "The (a)(i) limb is used here on the basis that the knuckleduster is a prohibited weapon. Confirm against the Regulations and the expert report.",
+     "accused": {
+      "name": "Jayden Lim Kai Wen",
+      "id": "NRIC No. T0534567A",
+      "age": "21"
+     },
+     "when": {
+      "date": "14th September 2026",
+      "time": "3.00 pm",
+      "place": "Blk 230 Ang Mo Kio Avenue 3 #10-1290"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "12",
+   "title": "Drinking in a public place during the no-public-drinking period",
+   "punishable": "section 12(4){lim:under} of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "liquor",
+     "label": "Liquor (to wit)",
+     "placeholder": "one can of Tiger beer"
+    },
+    {
+     "id": "lim",
+     "label": "First or repeat offender",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "first offence",
+      "repeat offender"
+     ]
+    }
+   ],
+   "particulars": "did consume liquor, to wit, {liquor}, at a public place during a prescribed no-public drinking period applicable to that place, in contravention of section 12(1) of the Liquor Control (Supply and Consumption) Act 2015",
+   "notes": [
+    "First offence (s.12(4)(a)): fine up to $1,000. Repeat offender (s.12(4)(b)): fine up to $2,000, or 3 months, or both.",
+    "The usual no-public-drinking period is 10.30 pm to 7 am; Liquor Control Zones have longer periods. Check the Regulations for the place and time.",
+    "Exceptions (s.12(3)) include licensed premises during trading hours and events with a consumption permit.",
+    "Source: Sources/Liquor Control (Supply and Consumption) Act 2015.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Beer at a void deck after 10.30 pm",
+     "scenario": "The accused was seen drinking beer at a void deck table at 11.45 pm.",
+     "values": {
+      "liquor": "one can of Tiger beer",
+      "lim": 0
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "11.45 pm",
+      "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "14(1)",
+   "title": "Drunk and incapable in a public place",
+   "punishable": "section 14(1){lim:under} of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "signs",
+     "label": "Signs (to wit)",
+     "placeholder": "lying motionless on the pavement, unable to stand or respond coherently, and smelling strongly of alcohol"
+    },
+    {
+     "id": "lim",
+     "label": "First or repeat offender",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "first offence",
+      "repeat offender"
+     ]
+    }
+   ],
+   "particulars": "were found drunk and incapable of taking care of yourself in a public place, to wit, {signs}",
+   "notes": [
+    "First offence (s.14(1)(a)): fine up to $1,000, or 1 month, or both. Repeat offender (s.14(1)(b)): fine up to $2,000, or 3 months, or both.",
+    "Drunk means speech, balance, coordination or behaviour noticeably affected, reasonably believed to be from liquor (s.14(6)). In a Liquor Control Zone, s.16 allows up to 1.5 times the penalty: add 'read with section 16'.",
+    "Causing annoyance while drunk is s.14(2). Ignoring a direction to leave is s.14(4).",
+    "Source: Sources/Liquor Control (Supply and Consumption) Act 2015.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Collapsed on the pavement",
+     "scenario": "The accused was found slumped on the pavement, unable to stand, vomiting and smelling of alcohol.",
+     "values": {
+      "signs": "lying slumped on the pavement, unable to stand without help, vomiting, and smelling strongly of alcohol",
+      "lim": 0
+     },
+     "accused": {
+      "name": "Leong Kah Meng",
+      "id": "NRIC No. S7334567W",
+      "age": "53"
+     },
+     "when": {
+      "date": "6th December 2026",
+      "time": "2.30 am",
+      "place": "the pavement outside Blk 409 Ang Mo Kio Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "14(4)",
+   "title": "Failing to comply with a direction to leave a public place",
+   "punishable": "section 14(4){lim:under} of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Officer (rank, name and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "where",
+     "label": "Place he was told to leave",
+     "placeholder": "the void deck of Blk 331 Ang Mo Kio Avenue 1 and its vicinity"
+    },
+    {
+     "id": "act",
+     "label": "How he failed to comply (to wit)",
+     "placeholder": "remaining there and refusing to leave"
+    },
+    {
+     "id": "lim",
+     "label": "First or repeat offender",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "first offence",
+      "repeat offender"
+     ]
+    }
+   ],
+   "particulars": "did fail to comply with a direction given to you by {victim}, a police officer, under section 14(3)(a) of the Liquor Control (Supply and Consumption) Act 2015, to leave {where}, to wit, by {act}",
+   "notes": [
+    "First offence (s.14(4)(a)): fine up to $1,000, or 6 months, or both. Repeat offender (s.14(4)(b)): fine up to $2,000, or 6 months, or both.",
+    "The direction can only be given to a 'specified individual' (s.14(5)): someone reasonably suspected of s.14(1) or (2), or who has been drinking and is causing annoyance. Record why he was given the direction, and the exact words used.",
+    "If an approved person (not a police officer) gave the direction, change 'a police officer' to 'an approved person'.",
+    "Source: Sources/Liquor Control (Supply and Consumption) Act 2015.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Refusing to leave after warnings",
+     "scenario": "Drunk residents were disturbing others. The officer directed the accused to leave; he sat back down and kept drinking.",
+     "values": {
+      "victim": "Sergeant Lim Ah Seng, NRIC No. S8712345W",
+      "where": "the void deck of Blk 331 Ang Mo Kio Avenue 1 and its vicinity",
+      "act": "remaining at the said void deck and continuing to drink after being directed three times to leave",
+      "lim": 0
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "11.55 pm",
+      "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "21",
+   "title": "Failing to state name, residence, or where the liquor came from",
+   "punishable": "section 21(2) of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Officer (rank, name and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "req",
+     "label": "Request",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "to state your name and residence",
+      "to state how or where you acquired the liquor found in your possession"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How he failed (to wit)",
+     "placeholder": "refusing to give your name and address"
+    }
+   ],
+   "particulars": "did fail to comply with a request made by {victim}, a police officer, under section 21(1){req:under} of the Liquor Control (Supply and Consumption) Act 2015, {req}, to wit, by {act}",
+   "notes": [
+    "Max: fine up to $2,500, or 3 months, or both (s.21(2)).",
+    "The officer must reasonably suspect an offence under the Act. 'Residence' means where the person usually lives in Singapore (s.21(3)).",
+    "Source: Sources/Liquor Control (Supply and Consumption) Act 2015.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Refusing to give name and address",
+     "scenario": "Found drinking after 10.30 pm, the accused refused to give his name or address and walked off.",
+     "values": {
+      "victim": "Sergeant Lim Ah Seng, NRIC No. S8712345W",
+      "req": 0,
+      "act": "refusing to give your name and address and walking away"
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "11.50 pm",
+      "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "LCSCA2015",
+   "section": "31",
+   "title": "Hindering or obstructing an officer under the Liquor Control Act",
+   "punishable": "section 31 of the Liquor Control (Supply and Consumption) Act 2015",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Officer (rank, name and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "who",
+     "label": "Officer type",
+     "type": "select",
+     "options": [
+      "public officer",
+      "auxiliary police officer"
+     ]
+    },
+    {
+     "id": "pr",
+     "label": "His or her",
+     "type": "select",
+     "options": [
+      "his",
+      "her"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "snatching back the bottle of liquor he was disposing of"
+    }
+   ],
+   "particulars": "did hinder or obstruct {victim}, a {who}, acting in the discharge of {pr} duties under the Liquor Control (Supply and Consumption) Act 2015, to wit, by {act}",
+   "notes": [
+    "Max: fine up to $2,500, or 3 months, or both.",
+    "Police officers are public officers. For obstruction outside the Act's powers, use PC s.186.",
+    "Source: Sources/Liquor Control (Supply and Consumption) Act 2015.pdf."
+   ],
+   "examples": [
+    {
+     "title": "Snatching back liquor being disposed of",
+     "scenario": "While the officer was pouring away the accused's beer under s.14(3)(b), the accused grabbed the bottles back and pushed his hand away.",
+     "values": {
+      "victim": "Sergeant Lim Ah Seng, NRIC No. S8712345W",
+      "who": 0,
+      "pr": 0,
+      "act": "snatching back 2 bottles of beer which he was disposing of under section 14(3)(b) of the said Act"
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "11.58 pm",
+      "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "DPA1989",
+   "section": "4",
+   "title": "Begging by a habitual beggar",
+   "punishable": "section 4(1) of the Destitute Persons Act 1989",
+   "named": false,
+   "fields": [
+    {
+     "id": "how",
+     "label": "Effect",
+     "type": "select",
+     "options": [
+      "caused annoyance to persons frequenting the place",
+      "was likely to cause annoyance to persons frequenting the place",
+      "otherwise created a nuisance"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "approaching passers-by and repeatedly asking them for money"
+    }
+   ],
+   "particulars": "being a habitual beggar, were found begging in a public place in a way that {how}, to wit, by {act}",
+   "notes": [
+    "Max: fine up to $3,000, or 2 years. Not arrestable without warrant (CPC First Schedule).",
+    "'Habitual beggar' (s.4(2)): on at least 2 previous occasions found begging this way and, as a result, required to reside in a welfare home both times. Get the MSF records before charging.",
+    "First-time beggars are usually handled under s.3 (order to reside in a welfare home), not charged.",
+    "Source: Sources/Destitute Persons Act 1989.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Repeated begging at an MRT exit",
+     "scenario": "The accused, twice before placed in a welfare home for begging, was again found pestering commuters for money.",
+     "values": {
+      "how": 0,
+      "act": "approaching commuters, blocking their way and repeatedly asking them for money"
+     },
+     "accused": {
+      "name": "Ong Boon Kiat",
+      "id": "NRIC No. S5512345S",
+      "age": "66"
+     },
+     "when": {
+      "date": "16th November 2026",
+      "time": "8.10 am",
+      "place": "Exit A of Ang Mo Kio MRT Station, 2450 Ang Mo Kio Avenue 8"
+     }
+    }
+   ]
+  },
+  {
+   "act": "DPA1989",
+   "section": "16",
+   "title": "Escaping from police custody or leaving a welfare home without permission",
+   "offenceUnder": "section 16{limb:under} of the Destitute Persons Act 1989",
+   "punishable": "section 16 of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "home",
+     "label": "Welfare home",
+     "placeholder": "Sunshine Welfare Home, 10 Buangkok Green"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)",
+      "(c)"
+     ],
+     "options": [
+      "did escape from the police while committed to the charge of the police under the Destitute Persons Act 1989",
+      "did leave {home}, a welfare home in which you were required to reside in accordance with section 3 of the Destitute Persons Act 1989, without the permission of the person-in-charge of the said welfare home",
+      "did leave {home}, a welfare home to which you had been admitted on your own application under section 5 of the Destitute Persons Act 1989, without the permission of the person-in-charge of the said welfare home",
+      "having obtained the permission of the person-in-charge of {home}, a welfare home, to leave the said welfare home for a limited time, did fail to return at the end of that time"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Details (to wit)",
+     "placeholder": "climbing over the back fence at about 2 am"
+    }
+   ],
+   "particulars": "{limb}, to wit, {act}",
+   "notes": [
+    "Max: 6 months. Arrest without warrant only under s.18 (refuses or fails to go with a police officer to, or appear before, a Magistrate's Court when required).",
+    "s.16(b) and (c) were amended by Act 14 of 2025 wef 1/7/2026. For an offence before that date, check the old wording.",
+    "Source: Sources/Destitute Persons Act 1989.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Absconding from a welfare home",
+     "scenario": "The accused, ordered to reside in the home, climbed over the back fence at night and was found two days later.",
+     "values": {
+      "home": "Sunshine Welfare Home, 10 Buangkok Green",
+      "limb": 1,
+      "act": "by climbing over the rear fence of the said welfare home"
+     },
+     "accused": {
+      "name": "Chua Ah Seng",
+      "id": "NRIC No. S5234567T",
+      "age": "68"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "2.10 am",
+      "place": "Sunshine Welfare Home, 10 Buangkok Green"
+     }
+    }
+   ]
+  },
+  {
+   "section": "170",
+   "title": "Personating a public servant",
+   "punishable": "section 170 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "office",
+     "label": "Office pretended",
+     "placeholder": "a police officer"
+    },
+    {
+     "id": "act",
+     "label": "Act done under colour of office",
+     "placeholder": "demand to see the identity card of one Tan Ah Kow, NRIC No. S1234567A"
+    }
+   ],
+   "particulars": "did pretend to hold a particular office as a public servant, namely {office}, knowing that you did not hold such office, and in such assumed character did {act}, under colour of such office",
+   "notes": [
+    "Max: 2 years, or fine, or both.",
+    "The accused must do or attempt some act under colour of the office. Pretending alone is not enough.",
+    "Falsely personating a named person who holds the office is the second limb. Rewrite the first part if so.",
+    "If he obtained property by the pretence, add s.420 or s.419.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Fake police officer 'checks' a foreign worker",
+     "scenario": "The accused flashed a fake warrant card, said he was CID and demanded to inspect a foreign worker's phone and work permit.",
+     "values": {
+      "office": "a police officer of the Singapore Police Force",
+      "act": "demand to inspect the mobile phone and work permit of one Rahman Mia, FIN No. G2345678P"
+     },
+     "accused": {
+      "name": "Bryan Kwek Jun Jie",
+      "id": "NRIC No. S9134567D",
+      "age": "35"
+     },
+     "when": {
+      "date": "8th March 2026",
+      "time": "9.30 pm",
+      "place": "the dormitory gate at 2 Ang Mo Kio Street 62"
+     }
+    }
+   ]
+  },
+  {
+   "section": "201",
+   "title": "Causing disappearance of evidence, or giving false information, to screen an offender",
+   "punishable": "section 201{lim:under} of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "offence",
+     "label": "Offence committed",
+     "placeholder": "an offence of voluntarily causing hurt under section 323 of the Penal Code 1871"
+    },
+    {
+     "id": "how",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "did cause evidence of the commission of the said offence to disappear, to wit, by {act}",
+      "did give information respecting the said offence which you knew or believed to be false, to wit, by {act}"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "deleting the CCTV recording of the incident"
+    },
+    {
+     "id": "offender",
+     "label": "Offender screened",
+     "placeholder": "one Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "lim",
+     "label": "Offence screened is punishable with",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "options": [
+      "death",
+      "imprisonment for life or up to 20 years",
+      "imprisonment for less than 20 years"
+     ]
+    }
+   ],
+   "particulars": "knowing that {offence} had been committed, {how}, with the intention of screening {offender}, from legal punishment",
+   "notes": [
+    "Punishment depends on the offence screened (s.201): (a) death: up to 10 years and liable to fine; (b) life or up to 20 years: up to 7 years and liable to fine; (c) less than 20 years: up to a quarter of the longest term for that offence, or fine, or both.",
+    "Typical cases: deleting CCTV or chats, hiding a weapon, washing clothes, or giving a false account to police to protect someone.",
+    "Lying to police without screening an offender: consider s.182 or s.177.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Shop owner deletes the CCTV",
+     "scenario": "After his worker assaulted a customer, the shop owner deleted the CCTV clip before police arrived, to protect the worker.",
+     "values": {
+      "offence": "an offence of voluntarily causing hurt under section 323 of the Penal Code 1871",
+      "how": 0,
+      "act": "deleting the CCTV recording of the incident from the digital video recorder of the shop",
+      "offender": "one Ravi s/o Subramaniam, NRIC No. S8134567G",
+      "lim": 2
+     },
+     "changes": "s.323 has a 3-year maximum, so the (c) limb applies: up to 9 months, or fine, or both.",
+     "accused": {
+      "name": "Goh Kian Seng",
+      "id": "NRIC No. S6834567H",
+      "age": "58"
+     },
+     "when": {
+      "date": "12th April 2026",
+      "time": "10.30 pm",
+      "place": "the mobile phone shop at #01-35, Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "section": "204A",
+   "title": "Obstructing, preventing, perverting or defeating the course of justice",
+   "punishable": "section 204A of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Act (to wit)",
+     "placeholder": "asking one Tan Ah Kow to tell the police that he had been driving the car"
+    },
+    {
+     "id": "mens",
+     "label": "State of mind",
+     "type": "select",
+     "options": [
+      "intending to obstruct, prevent, pervert or defeat the course of justice",
+      "knowing that the said act was likely to obstruct, prevent, pervert or defeat the course of justice"
+     ]
+    }
+   ],
+   "particulars": "did an act which had a tendency to obstruct, prevent, pervert or defeat the course of justice, to wit, {act}, {mens}",
+   "notes": [
+    "Max: 7 years, or fine, or both.",
+    "Typical cases: getting someone to take the blame, telling a witness what to say, destroying evidence of one's own offence, or a false alibi. A mere warning to a witness that he may be prosecuted for false evidence is not enough (Explanation 1).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Getting a friend to take the blame",
+     "scenario": "After his car hit a pedestrian, the accused asked his friend to tell the police that the friend had been driving.",
+     "values": {
+      "act": "asking one Wong Kah Wai, NRIC No. S9134567J, to falsely tell the police that he had been driving motor car SKX1234B at the time of an accident",
+      "mens": 0
+     },
+     "accused": {
+      "name": "Kelvin Ong Wei Ming",
+      "id": "NRIC No. S8823456J",
+      "age": "36"
+     },
+     "when": {
+      "date": "25th September 2026",
+      "time": "9.00 am",
+      "place": "Blk 682 Hougang Avenue 4 #06-331"
+     }
+    }
+   ]
+  },
+  {
+   "section": "224",
+   "title": "Resistance or obstruction to lawful apprehension, or escape from custody",
+   "punishable": "section 224 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "did intentionally offer resistance to your lawful apprehension for an offence with which you were charged, namely {offence}",
+      "did escape from custody in which you were lawfully detained for an offence with which you were charged, namely {offence}",
+      "did attempt to escape from custody in which you were lawfully detained for an offence with which you were charged, namely {offence}"
+     ]
+    },
+    {
+     "id": "offence",
+     "label": "Offence",
+     "placeholder": "theft under section 379 of the Penal Code 1871"
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "struggling free from the arresting officer and running away"
+    }
+   ],
+   "particulars": "{limb}, to wit, by {act}",
+   "notes": [
+    "Max: 2 years, or fine, or both, on top of the punishment for the original offence.",
+    "The section refers to an offence 'with which he is charged, or of which he has been convicted'. Check how your office applies this to arrests on suspicion. Where force was used on the officer, s.353 or s.332 may be the better charge.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Breaking free and running from arrest",
+     "scenario": "After being told he was under arrest for theft, the accused pulled his arm free and ran off. He was caught 200 m away.",
+     "values": {
+      "limb": 0,
+      "offence": "theft under section 379 of the Penal Code 1871",
+      "act": "pulling your arm free from the grip of the arresting officer and running away"
+     },
+     "accused": {
+      "name": "Jayden Lim Kai Wen",
+      "id": "NRIC No. T0534567A",
+      "age": "21"
+     },
+     "when": {
+      "date": "18th June 2026",
+      "time": "5.40 pm",
+      "place": "the Watsons outlet at Hougang Mall, 90 Hougang Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "section": "268A",
+   "title": "Communicating false information of a harmful thing",
+   "punishable": "section 268A of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How",
+     "type": "select",
+     "options": [
+      "transmit",
+      "communicate",
+      "cause to be communicated"
+     ]
+    },
+    {
+     "id": "location",
+     "label": "Location referred to",
+     "placeholder": "AMK Hub, 53 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "info",
+     "label": "Information (to wit)",
+     "placeholder": "calling 999 and stating \"there is a bomb in AMK Hub\""
+    }
+   ],
+   "particulars": "did {mode} information which contained a reference to the presence in {location}, of a thing that is likely to cause hurt or damage to property by any means, to wit, {info}, knowing that such reference was false or fabricated",
+   "notes": [
+    "Max: 7 years, or fine up to $50,000, or both.",
+    "Bomb hoaxes by call, message or social media. Placing a fake device to cause fear is s.268B.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hoax bomb call",
+     "scenario": "Angry at the mall's security, the accused called 999 and said a bomb had been planted. Nothing was found.",
+     "values": {
+      "mode": 1,
+      "location": "AMK Hub, 53 Ang Mo Kio Avenue 3",
+      "info": "by calling the police emergency number 999 and stating \"I put a bomb in AMK Hub, it will explode at 3 pm\""
+     },
+     "accused": {
+      "name": "Raymond Goh Teck Soon",
+      "id": "NRIC No. S7712345C",
+      "age": "49"
+     },
+     "when": {
+      "date": "27th November 2026",
+      "time": "1.45 pm",
+      "place": "Blk 520 Hougang Avenue 6 #07-15"
+     }
+    }
+   ]
+  },
+  {
+   "section": "279",
+   "title": "Rash or negligent driving or riding on a public way",
+   "punishable": "section 279 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Drive or ride",
+     "type": "select",
+     "options": [
+      "ride",
+      "drive"
+     ]
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle",
+     "placeholder": "a power-assisted bicycle"
+    },
+    {
+     "id": "rn",
+     "label": "Rash or negligent",
+     "type": "select",
+     "options": [
+      "rash",
+      "negligent"
+     ]
+    },
+    {
+     "id": "danger",
+     "label": "Danger",
+     "type": "select",
+     "options": [
+      "endanger human life",
+      "be likely to cause hurt or injury to any other person"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Manner (to wit)",
+     "placeholder": "weaving between pedestrians at high speed along a crowded footpath"
+    }
+   ],
+   "particulars": "did {mode} {vehicle} on a public way in a manner so {rn} as to {danger}, to wit, by {act}",
+   "notes": [
+    "Max: 1 year, or fine up to $5,000, or both.",
+    "For motor vehicles, use the Road Traffic Act (s.64 dangerous or s.65 careless driving) instead. This section suits bicycles, PABs and similar.",
+    "If someone was hurt, consider s.337 or s.338.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "PAB weaving through a crowded footpath",
+     "scenario": "The accused rode a power-assisted bicycle at speed along a crowded footpath during the evening rush, nearly hitting several people.",
+     "values": {
+      "mode": 0,
+      "vehicle": "a power-assisted bicycle",
+      "rn": 0,
+      "danger": 1,
+      "act": "riding at high speed and weaving between pedestrians along a crowded footpath"
+     },
+     "accused": {
+      "name": "Jayden Lim Kai Wen",
+      "id": "NRIC No. T0534567A",
+      "age": "21"
+     },
+     "when": {
+      "date": "6th March 2026",
+      "time": "6.05 pm",
+      "place": "the footpath along Ang Mo Kio Avenue 3 near Blk 230"
+     }
+    }
+   ]
+  },
+  {
+   "section": "304A",
+   "title": "Causing death by a rash or negligent act",
+   "punishable": "section 304A{rn:under} of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, NRIC No. S1234567A"
+    },
+    {
+     "id": "rn",
+     "label": "Rash or negligent",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "rash",
+      "negligent"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act (to wit)",
+     "placeholder": "failing to secure the scaffolding, causing it to collapse on him"
+    }
+   ],
+   "particulars": "did cause the death of one {victim}, by doing a {rn} act not amounting to culpable homicide, to wit, by {act}",
+   "notes": [
+    "Rash (s.304A(a)): max 5 years, or fine, or both. Negligent (s.304A(b)): max 2 years, or fine, or both.",
+    "For deaths caused by driving a motor vehicle, the Road Traffic Act (s.66) usually applies.",
+    "Get the autopsy report and cause of death before charging.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Unsecured item falls and kills",
+     "scenario": "The accused placed a heavy pot on his window ledge without securing it. It fell and killed a passer-by.",
+     "values": {
+      "victim": "Ong Siew Hong, NRIC No. S4834567K",
+      "rn": 1,
+      "act": "placing a ceramic flower pot on the external parapet of your kitchen window without securing it, causing it to fall onto the walkway below and strike the said Ong Siew Hong on the head"
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "15th July 2026",
+      "time": "4.20 pm",
+      "place": "Blk 331 Ang Mo Kio Avenue 1 #08-1201"
+     }
+    }
+   ]
+  },
+  {
+   "section": "333",
+   "title": "Voluntarily causing grievous hurt to deter a public servant from his duty",
+   "punishable": "section 333 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Officer (rank, name and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "role",
+     "label": "Role",
+     "placeholder": "a police officer of the Singapore Police Force"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "in the discharge of {pr} duty as such public servant",
+      "with intent to prevent or deter the said {victim} from discharging {pr} duty as such public servant",
+      "in consequence of anything done or attempted to be done by the said {victim} in the lawful discharge of {pr} duty as such public servant"
+     ]
+    },
+    {
+     "id": "pr",
+     "label": "His or her",
+     "type": "select",
+     "options": [
+      "his",
+      "her"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "punching him on the face"
+    },
+    {
+     "id": "injury",
+     "label": "Grievous hurt caused",
+     "placeholder": "a fracture of his nasal bone"
+    }
+   ],
+   "particulars": "did voluntarily cause grievous hurt to one {victim}, being a public servant, namely {role}, {limb}, to wit, by {act}, thereby causing {injury}",
+   "notes": [
+    "Max: 15 years, and liable to fine or caning.",
+    "Grievous hurt must be one of the kinds in s.320. Get the medical report. Simple hurt: s.332.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Officer's nose broken during arrest",
+     "scenario": "Resisting arrest, the accused headbutted the officer, fracturing his nose.",
+     "values": {
+      "victim": "Sergeant Lim Ah Seng, NRIC No. S8712345W",
+      "role": "a police officer of the Singapore Police Force",
+      "limb": 0,
+      "pr": 0,
+      "act": "headbutting him on his face",
+      "injury": "a fracture of his nasal bone"
+     },
+     "accused": {
+      "name": "Andy Toh Kim Seng",
+      "id": "NRIC No. S8134567V",
+      "age": "45"
+     },
+     "when": {
+      "date": "30th August 2026",
+      "time": "12.55 am",
+      "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "section": "420A",
+   "title": "Obtaining services dishonestly or fraudulently",
+   "offenceUnder": "section 420A(1) of the Penal Code 1871",
+   "punishable": "section 420A(2) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "services",
+     "label": "Services (to wit)",
+     "placeholder": "a taxi ride from Changi Airport to Blk 123 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "who",
+     "label": "For",
+     "type": "select",
+     "options": [
+      "yourself",
+      "another person"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Payment",
+     "type": "select",
+     "options": [
+      "without any payment having been made for or in respect of them, and intending that payment would not be made",
+      "without payment having been made in full, and intending that payment would not be made in full"
+     ]
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "45"
+    }
+   ],
+   "particulars": "did dishonestly obtain services, to wit, {services}, valued at about S${value}, for {who}, which services were made available on the basis that payment would be made for or in respect of them, {limb}, knowing at that time that the said services were being made available on that basis",
+   "notes": [
+    "Max: 10 years, or fine, or both.",
+    "Typical cases: taxi or private-hire fare evasion, hotel stays, salon or spa services left unpaid. The intention not to pay must exist when the service is obtained.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Runs off without paying the taxi fare",
+     "scenario": "The accused took a taxi from the airport and ran off without paying when it arrived. He told police he never had money for the fare.",
+     "values": {
+      "services": "a taxi ride in taxi SHA1234X from Changi Airport Terminal 3 to Blk 422 Ang Mo Kio Avenue 3",
+      "who": 0,
+      "limb": 0,
+      "value": "38"
+     },
+     "accused": {
+      "name": "Chong Wai Kit",
+      "id": "NRIC No. S9434567T",
+      "age": "32"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "1.20 am",
+      "place": "the taxi stand at Blk 422 Ang Mo Kio Avenue 3"
+     }
+    }
+   ]
+  },
+  {
+   "section": "435",
+   "title": "Mischief by fire or explosive substance",
+   "punishable": "section 435 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "By",
+     "type": "select",
+     "options": [
+      "fire",
+      "an explosive substance"
+     ]
+    },
+    {
+     "id": "mens",
+     "label": "State of mind",
+     "type": "select",
+     "options": [
+      "intending to cause",
+      "knowing it to be likely that you would thereby cause"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "the bicycle belonging to one Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "setting fire to it with a lighter"
+    }
+   ],
+   "particulars": "did commit mischief by {means}, {mens} damage to {property}, to wit, by {act}",
+   "notes": [
+    "Max: 7 years, and liable to fine.",
+    "Fire aimed at destroying a building used as a dwelling, place of worship or for custody of property: s.436 (up to 20 years).",
+    "Get the SCDF fire investigation report and photos of the damage, with value.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Setting fire to a neighbour's shoe rack",
+     "scenario": "In a dispute, the accused poured kerosene on his neighbour's shoe rack along the corridor and set it alight.",
+     "values": {
+      "means": 0,
+      "mens": 0,
+      "property": "a shoe rack and shoes belonging to one Rahman bin Said, NRIC No. S6734567A, valued at about S$400",
+      "act": "pouring kerosene on them and setting them alight with a lighter"
+     },
+     "accused": {
+      "name": "Tay Boon Keng",
+      "id": "NRIC No. S7534567Y",
+      "age": "51"
+     },
+     "when": {
+      "date": "20th July 2026",
+      "time": "3.30 am",
+      "place": "the 12th-floor common corridor of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "section": "376EB",
+   "title": "Sexual communication with a minor below 16",
+   "offenceUnder": "section 376EB(1) of the Penal Code 1871",
+   "punishable": "section 376EB(3){age:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "obtaining sexual gratification",
+      "causing the said {victim} humiliation, alarm or distress"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, NRIC No. S1234567A"
+    },
+    {
+     "id": "age",
+     "label": "Victim's age",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "below 14 years of age",
+      "of or above 14 but below 16 years of age"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Communication (to wit)",
+     "placeholder": "sending her messages via Instagram asking her to describe her body in a sexual way"
+    }
+   ],
+   "particulars": "being a person of or above 18 years of age, did intentionally communicate with one {victim}, who was then {age}, for the purpose of {purpose}, which communication was sexual, to wit, by {act}, and you did not reasonably believe that the said {victim} was of or above 16 years of age",
+   "notes": [
+    "Below 14 (s.376EB(3)(a)): max 3 years, or fine, or both. 14 to below 16 (s.376EB(3)(b)): max 2 years, or fine, or both.",
+    "It doesn't matter whether the child replied, or where the messages started, as long as either person was in Singapore (s.376EB(2)). Not an offence with a consenting spouse (s.376EB(4)).",
+    "Describe the communication neutrally in the charge. Keep the explicit content for the summary of facts and exhibits.",
+    "Victim 16 or 17 in an exploitative relationship: s.376EC. Meeting or travelling to meet after grooming: s.376E.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Sexual messages to a 13-year-old",
+     "scenario": "The accused, 41, chatted with a 13-year-old girl on Instagram and sent her sexual messages, knowing she was in Secondary 1.",
+     "values": {
+      "purpose": 0,
+      "victim": "Tan Yu Xuan, Birth Cert. No. T1323456B",
+      "age": 0,
+      "act": "sending her messages via Instagram direct message asking her to describe her body and sexual acts"
+     },
+     "tips": [
+      "Record how he knew her age (profile, school uniform photos, her telling him). It rebuts any claim of reasonable belief she was 16 or above."
+     ],
+     "accused": {
+      "name": "Daniel Seah Kian Hock",
+      "id": "NRIC No. S8534567R",
+      "age": "41"
+     },
+     "when": {
+      "date": "4th September 2026",
+      "time": "11.30 pm",
+      "place": "Blk 627 Hougang Avenue 8 #10-77"
+     }
+    }
+   ]
   }
  ]
 }
