@@ -66,6 +66,33 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **21 Dec 2026 (scheduled review)**: SSO was not tried again (it returned 403 on every earlier run); everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 429–478 (s.438 to s.512(2), the last rows of the Penal Code part) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026): section, arrest, process, bail and maximum punishment. No differences found. Each row is marked `verified`. **This completes the first full pass of the Penal Code part. Next run: restart at row 1 only if the CPC changes; otherwise spot-check after any amendment.** The "offences against other laws" default rows are not rows in `PC1871.json`; they are applied as rule 2.
+  - **B. Row audit (12 rows, Women's Charter 1961)** against `Sources/Women’s Charter 1961.pdf` (in force from 17/8/2026):
+    - ss.140, 141, 142, 145, 146, 146A: each punishment now cites its penalty subsection (and repeat-offender subsection). Corrections: s.140 no longer mentions caning (s.140(2) was deleted by Act 21 of 2025 wef 17/8/2026); s.142 and s.146A had "confirm on SSO" text, replaced with the actual bands (s.142(2)/(3): 7 years and fine up to $100,000, repeat 10 years and $150,000; s.146A(1): fine up to $100,000 or 5 years or both, repeat $150,000 or 7 years). Arrest (s.174(1)) and bail unchanged.
+    - ss.60A(6), 60B(9), 60C(9), 61(11), 61A(10), 62(4): each is "a family violence offence punishable under s.63C"; s.63C punishment and s.63D (arrestable) match. Now marked `verified`. No change to status.
+  - **C. Added (10 rows, GEWCA 2021)** from `Sources/Guns, Explosives and Weapons Control Act 2021.pdf` (in force from 1/7/2025): ss.23(1), 23(4), 24(1), 25(1), 26(1) (explosives, punished under s.27), 28(1) (breach of explosive licence conditions), 31, 32(1), 33(1) (weapons and noxious substances, punished under s.34) and 35(1) (breach of weapon licence conditions). All arrestable (s.40). Bail follows the term: not bailable where a prohibited explosive/weapon or other explosive is involved, bailable for precursors, other weapons and noxious substances (`depends`); ss.28(1) and 35(1) are bailable. s.26(2) and s.33(3) were not read and are not indexed.
+  - **D. Charge templates (4)**: PC 352, 353, 341, 342, wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026). None is in CPC s.124(3) and none is punishable with death or life imprisonment. There are now 54 templates. (PC 509 was on the wish list but is repealed by Act 15 of 2019, so it was skipped.)
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: RTA rows 63(4), 64(2), 64(3), 64(5), 65(2), 65B and 5 MRHA subsidiary-legislation rows (S 600/2026, please upload) are not yet verified. All WC rows are now verified. GEWCA ss.26(2), 33(3) not yet indexed.
+
+- **17 Dec 2026 (scheduled review)**: SSO was not tried again (it returned 403 on every earlier run); everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule vs `PC1871.json`**: rows 369–428 (s.377BI(2) to s.428, in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026): section, arrest, process, bail and maximum punishment. No differences found. Each row is marked `verified`. **Next run: start at row 429 (s.438).**
+  - **B. Row audit (16 rows)**:
+    - MRHA 2025 ss.7(1)(a), 7(1)(b)-(d), 7(1)(e)-(f), 10, 21, 26, 29, 30, 39, 40 against `Sources/Maintenance of Racial Harmony Act 2025.pdf` (in force from 15/9/2026). All correct; now marked `verified`. The 5 subsidiary-legislation rows (S 600/2026) are not in `Sources/` (please upload) and stay unverified.
+    - RTA 1961 against `Sources/Road Traffic Act 1961.pdf` (in force from 23/9/2026). Corrections:
+      - s.68: the Act has an arrest power (s.68(5)), which the row said was missing. Arrest is now `yes`. Bail is unchanged (bailable, max 3 months / 6 months).
+      - s.70: replaced "confirm on SSO" with the penalty. s.70(4) punishes failure to provide a specimen as if the offence were s.67 (driving) or s.68 (in charge).
+      - s.65(3), 65(4), 65(5): full s.65(5), (7), (8) penalty bands, including the serious offender and serious repeat offender tiers. "Confirm" text removed. s.65(3) bail is now `depends`: a repeat offender can get up to 4 years, which is not bailable under the CPC default.
+      - s.67: added the s.67(2) and (2A) disqualification rules. Status unchanged.
+  - **C. Added (15 rows)**:
+    - CYPA ss.54(19), 60(6), 68(5), 111(4), 112(5), from `Sources/Children and Young Persons Act 1993.pdf` (in force from 1/7/2026). No police arrest power: not arrestable, summons, bailable.
+    - Moneylenders Act ss.11(12), 11(13), 13(12), 14(12), 15(5), 16(5), 17(15), 20(1), 20(2), 25(2), from `Sources/Moneylenders Act 2008.pdf` (in force from 16/10/2026). Only s.19 and s.47 are arrestable (s.86); these carry fines or up to 12 months / 2 years, so they follow the CPC default (not arrestable, summons, bailable).
+    - Massage Establishments Act 2017: all its penalty provisions are already indexed, so nothing was added.
+  - **D. Charge templates (4)**: PC 414(1) (`dateRange` set: s.414 is in CPC s.124(3)(a)) and PC 504, wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026); PHA s.5 (`"act": "PHA2014"`, punishable under s.5(2)) and Moneylenders Act s.19 (`"act": "MA2008"`, punishable under s.19(1)), wording from the PDFs. There are now 50 templates. None is punishable with death or life imprisonment.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged since the last build, so no action was needed.
+  - **Still open**: no row-by-row audit yet of the older WC rows or the remaining RTA rows (35, 43, 63(4), 64, 65B, 65(2) not yet verified against the 23/9/2026 text). Please upload S 600/2026 (MRHA regulations) to verify those 5 rows.
+
 - **14 Dec 2026 (scheduled review)**: SSO returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule vs `PC1871.json`**: rows 307–366 (s.367 to s.377BH(2), in file order) checked against `Sources/Criminal Procedure Code 2010.pdf` (in force from 15/9/2026), columns 2–6. Each row is marked `verified`. The Act 21 of 2025 (wef 17/8/2026) changes listed above for s.376E(4), s.376EA(4) and s.377BD(6)/(7) had not in fact been applied. Fixed, and confirmed in `Sources/Penal Code 1871.pdf` (in force from 15/9/2026):
     - s.376E(4)(a): now 7 years, or fine, or both (was 4 years).

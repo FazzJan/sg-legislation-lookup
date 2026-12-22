@@ -3206,6 +3206,282 @@
      }
     }
    ]
+  },
+  {
+   "section": "414(1)",
+   "title": "Assisting in concealment or disposal of stolen property",
+   "punishable": "section 414(1) of the Penal Code 1871",
+   "named": false,
+   "dateRange": true,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Assisted in",
+     "type": "select",
+     "options": [
+      "concealing",
+      "disposing of",
+      "making away with"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "origin",
+     "label": "Property obtained through",
+     "type": "select",
+     "options": [
+      "stolen property",
+      "property obtained in whole or in part through a criminal offence involving fraud or dishonesty"
+     ]
+    }
+   ],
+   "particulars": "did voluntarily assist in {mode} {property}, valued at about S${value}, which you knew or had reason to believe to be {origin}",
+   "notes": [
+    "Statutory words: \"voluntarily assists in concealing or disposing of or making away with property which he knows or has reason to believe to be stolen property or property obtained in whole or in part through any criminal offence involving fraud or dishonesty\". Max: 5 years, or fine, or both.",
+    "If the property is a motor vehicle or component part (s.379A(3)), s.414(2) applies: max 5 years, and liable to fine, with possible driving disqualification. Use s.414(2) as the punishment provision.",
+    "Gross sum and date range allowed (CPC s.124(3)(a)).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "504",
+   "title": "Intentional insult with intent to provoke a breach of the peace",
+   "punishable": "section 504 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person insulted (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "insult",
+     "label": "Insult (to wit)",
+     "placeholder": "calling him a \"useless idiot\" in front of customers and spitting at his feet"
+    },
+    {
+     "id": "result",
+     "label": "Provocation likely to cause",
+     "type": "select",
+     "options": [
+      "to break the public peace",
+      "to commit an offence"
+     ]
+    }
+   ],
+   "particulars": "did intentionally insult one {victim}, to wit, by {insult}, and thereby gave provocation to the said {victim}, intending or knowing it to be likely that such provocation would cause the said {victim} {result}",
+   "notes": [
+    "Statutory words: \"intentionally insults, and thereby gives provocation to any person, intending or knowing it to be likely that such provocation will cause him to break the public peace, or to commit any other offence\". Max: 2 years, or fine, or both.",
+    "Not arrestable without warrant (CPC First Schedule): the offender is summoned.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "act": "PHA2014",
+   "section": "5",
+   "title": "Threatening, abusive or insulting words, behaviour or communication, with intent or likelihood of unlawful violence",
+   "punishable": "section 5(2) of the Protection from Harassment Act 2014",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "Means (s.5(1))",
+     "type": "select",
+     "options": [
+      "use threatening words",
+      "use abusive words",
+      "use insulting words",
+      "use threatening behaviour",
+      "use abusive behaviour",
+      "use insulting behaviour",
+      "make a threatening communication",
+      "make an abusive communication",
+      "make an insulting communication"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "shouting \"I will beat you up\" at him"
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "limb",
+     "label": "Intent or likelihood (s.5(1)(a)/(b))",
+     "type": "select",
+     "options": [
+      "with the intent to cause the said {victim} to believe that unlawful violence would be used by any person against the said {victim} or any other person",
+      "with the intent to provoke the use of unlawful violence by the said {victim} or another person against any other person",
+      "whereby the said {victim} was likely to believe that unlawful violence would be used by any person against the said {victim} or any other person",
+      "whereby it was likely that the use of unlawful violence by the said {victim} or another person against any other person would be provoked"
+     ]
+    }
+   ],
+   "particulars": "did {means} towards one {victim}, to wit, by {act}, {limb}, in contravention of section 5(1) of the Protection from Harassment Act 2014",
+   "notes": [
+    "s.5(1): an individual or entity must not by any means use towards another person any threatening, abusive or insulting words or behaviour, or make any threatening, abusive or insulting communication to another person, either (a) with the intent (i) to cause the victim to believe unlawful violence will be used by any person against the victim or any other person, or (ii) to provoke the use of unlawful violence by the victim or another person against any other person; or (b) whereby the victim is likely to believe that violence will be used, or it is likely that violence will be provoked.",
+    "Max (s.5(2)): fine up to $5,000, or up to 12 months, or both. Subsequent conviction (s.8(1)(c)): fine up to $10,000, or up to 2 years, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
+    "Publishing identity information with the same intent or knowledge is s.5(1A): use a different particular. Defences (s.5(3)): no reason to believe the victim would perceive it (limb (b) only), or the conduct was reasonable.",
+    "Arrest without warrant only if committed in a police officer's view (s.18(1)).",
+    "Source: Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026."
+   ]
+  },
+  {
+   "act": "MA2008",
+   "section": "19",
+   "title": "Unlicensed moneylending",
+   "punishable": "section 19(1) of the Moneylenders Act 2008",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Conduct (s.5(1))",
+     "type": "select",
+     "options": [
+      "carry on",
+      "hold out that you were carrying on"
+     ]
+    },
+    {
+     "id": "capacity",
+     "label": "As",
+     "type": "select",
+     "options": [
+      "principal",
+      "agent"
+     ]
+    },
+    {
+     "id": "details",
+     "label": "Details (to wit)",
+     "placeholder": "lending $2,000 to one Tan Ah Kow, NRIC No. S1234567A, at an interest of 20% per month"
+    }
+   ],
+   "particulars": "did {mode} the business of moneylending in Singapore as {capacity}, to wit, by {details}, without being authorised to do so by a licence, and without being an excluded moneylender or an exempt moneylender, in contravention of section 5(1) of the Moneylenders Act 2008",
+   "notes": [
+    "s.19(1): any person who contravenes, or assists in the contravention of, s.5(1). Assisting is defined in s.19(5); use a different particular for it.",
+    "Max, individual (s.19(1)(b)): fine of $30,000 to $300,000 and imprisonment up to 4 years; second or subsequent offence: fine of $30,000 to $300,000 and imprisonment up to 7 years. Body corporate: fine of $50,000 to $500,000. Liable to caning up to 6 strokes (12 for a second or subsequent offence) under s.19(2), subject to CPC ss.325(1) and 330(1).",
+    "Arrestable without warrant and not bailable (MA s.86).",
+    "Source: Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026."
+   ]
+  },
+  {
+   "section": "352",
+   "title": "Assault or use of criminal force otherwise than on grave and sudden provocation",
+   "punishable": "section 352 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "slapping him on the face"
+    }
+   ],
+   "particulars": "did use criminal force on one {victim}, otherwise than on grave and sudden provocation given by that person, to wit, by {act}",
+   "notes": [
+    "Max: 3 months, or fine up to $1,500, or both. Criminal force is defined in s.350 and assault in s.351; if the act was an assault only (no force applied), change the wording to \"did assault\".",
+    "Where hurt is caused use s.323; where the victim is a public servant in the execution of duty use s.353.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "353",
+   "title": "Assault or use of criminal force to a public servant in the execution of his duty",
+   "punishable": "section 353 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Public servant (name, rank and ID)",
+     "placeholder": "Sergeant Lim Ah Seng, NRIC No. S1234567A"
+    },
+    {
+     "id": "duty",
+     "label": "Duty being executed",
+     "placeholder": "arresting the accused"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "pushing him on the chest"
+    }
+   ],
+   "particulars": "did use criminal force on one {victim}, a public servant, while he was in the execution of his duty as such public servant, namely {duty}, to wit, by {act}",
+   "notes": [
+    "Max: 4 years, or fine, or both. The section also covers force used to prevent or deter the public servant from discharging his duty, or in consequence of anything done or attempted to be done in the lawful discharge of his duty; amend the wording to fit.",
+    "Use \"did assault\" in place of \"did use criminal force on\" where no force was applied (s.351).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "341",
+   "title": "Wrongful restraint",
+   "punishable": "section 341 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "blocking the doorway so that he could not leave the room"
+    }
+   ],
+   "particulars": "did wrongfully restrain one {victim}, to wit, by {act}",
+   "notes": [
+    "Wrongful restraint is defined in s.339. Max: 1 month, or fine up to $1,500, or both. If the person was prevented from proceeding beyond limits (confinement, s.340), use s.342.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "342",
+   "title": "Wrongful confinement",
+   "punishable": "section 342 of the Penal Code 1871",
+   "named": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "place",
+     "label": "Place of confinement",
+     "placeholder": "the bedroom of the residential unit at Blk 123 #01-234"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "locking the door from outside"
+    }
+   ],
+   "particulars": "did wrongfully confine one {victim} in {place}, to wit, by {act}",
+   "notes": [
+    "Wrongful confinement is defined in s.340. Max: 3 years, or fine, or both.",
+    "Where the confinement is in secret, s.346 may apply in addition.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
   }
  ]
 }
