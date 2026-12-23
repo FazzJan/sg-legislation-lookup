@@ -1498,35 +1498,80 @@
    "fields": [
     {
      "id": "capacity",
-     "label": "Capacity",
+     "label": "Capacity (s.409(1)(a)–(h))",
      "type": "select",
      "options": [
-      "in your capacity as a public servant, to wit, a [designation] of [agency]",
-      "in the way of your business as an agent",
-      "in your capacity as a director of [company]",
-      "in your capacity as an officer of [association]"
+      "in your capacity as a public servant, to wit, {role}",
+      "in the way of your business as {role}",
+      "in your professional capacity as {role}",
+      "in your capacity as a director of {org}",
+      "in your capacity as an officer of {org}",
+      "in your capacity as a partner in {org}",
+      "in your capacity as a key executive of {org}",
+      "in your capacity as a fiduciary, to wit, {role}"
      ]
+    },
+    {
+     "id": "role",
+     "label": "Role (public servant, business, profession or fiduciary)",
+     "placeholder": "an agent"
+    },
+    {
+     "id": "org",
+     "label": "Company, association or partnership",
+     "placeholder": "ABC Pte. Ltd. (UEN 201912345K)"
     },
     {
      "id": "property",
      "label": "Property",
-     "placeholder": "one black iPhone 15 mobile phone"
+     "placeholder": "monies in the bank account of ABC Pte. Ltd."
     },
     {
      "id": "value",
      "label": "Value (S$)",
-     "placeholder": "1,200"
+     "placeholder": "85,000"
     },
     {
      "id": "mode",
      "label": "How (dishonestly ...)",
-     "placeholder": "misappropriated the said sum"
+     "placeholder": "misappropriating the said sum"
     }
    ],
    "particulars": "being entrusted with {property}, valued at about S${value}, {capacity}, did commit criminal breach of trust in respect of the said property, to wit, by dishonestly {mode}",
    "notes": [
-    "Capacities listed in s.409(1)(a)–(e): public servant; banker, merchant, factor, broker, attorney or agent; professional capacity; director of a corporation; officer of an unincorporated association. Check the current text for the punishment.",
-    "Gross sum and date range allowed (CPC s.124(3)(a))."
+    "Max: 20 years, and liable to fine (s.409(1)).",
+    "Capacities (s.409(1)): (a) public servant; (b) in the way of trade, profession or business as a banker, merchant, factor, broker, attorney or agent; (c) professional capacity; (d) director of a corporation; (e) officer of an unincorporated association; (f) partner in a partnership; (g) key executive of a corporation, association or partnership; (h) fiduciary. 'Director' and 'fiduciary' are defined in s.409(2).",
+    "Fill 'Role' for options (a), (b), (c) and (h), and 'Company' for (d) to (g); the other field is not used. 'Agent' in limb (b) means a professional agent acting in the way of business, not anyone acting for another.",
+    "Criminal breach of trust is defined in s.405. Employee who is not in one of these capacities: s.408. Others: s.406.",
+    "Gross sum and date range allowed (CPC s.124(3)(a)).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Director transfers company funds to himself",
+     "scenario": "The sole director of a renovation company, who controlled its bank account, transferred S$85,000 of company money to his personal account to pay his gambling debts.",
+     "values": {
+      "capacity": 3,
+      "role": "not applicable",
+      "org": "Brightway Renovation Pte. Ltd. (UEN 201634512M)",
+      "property": "monies in the DBS bank account of Brightway Renovation Pte. Ltd.",
+      "value": "85,000",
+      "mode": "transferring S$85,000 of the said monies to your personal bank account and using it to pay your personal debts"
+     },
+     "tips": [
+      "Get the bank statements, the company's ACRA profile showing his directorship, and board or shareholder evidence that the transfer was not authorised."
+     ],
+     "accused": {
+      "name": "Raymond Chia Boon Hwee",
+      "id": "NRIC No. S7234561F",
+      "age": "54"
+     },
+     "when": {
+      "date": "4th August 2026",
+      "time": "2.15 pm",
+      "place": "the office of Brightway Renovation Pte. Ltd. at 5 Ang Mo Kio Industrial Park 2A #03-12"
+     }
+    }
    ]
   },
   {
@@ -2129,7 +2174,35 @@
    "notes": [
     "Punishment: imprisonment of not less than 5 and not more than 20 years, and caning of not less than 12 strokes.",
     "s.394 already covers hurt caused in attempting to commit robbery, so choose \"in attempting to commit robbery\" rather than ticking attempt (s.512).",
-    "The same punishment applies to any other person jointly concerned in committing or attempting the robbery. For gang-robbery (5 or more persons), see s.395; armed robbery or grievous hurt, s.397."
+    "The same punishment applies to any other person jointly concerned in committing or attempting the robbery. For gang-robbery (5 or more persons), see s.395; armed robbery or grievous hurt, s.397.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Punch to make the victim let go of his bag",
+     "scenario": "The accused grabbed a man's sling bag at a bus stop. When the man held on, the accused punched him in the face and ran off with the bag.",
+     "values": {
+      "victim": "Goh Chee Meng, NRIC No. S6834512B",
+      "act": "punching him on the face",
+      "stage": 0,
+      "property": "one black sling bag containing S$420 in cash and a Samsung mobile phone",
+      "value": "1,320",
+      "owner": "the said Goh Chee Meng"
+     },
+     "tips": [
+      "Get the medical report to prove hurt (s.319). If a co-accused shared in the robbery, he is liable too under s.394 ('jointly concerned')."
+     ],
+     "accused": {
+      "name": "Muhammad Hafiz bin Kamal",
+      "id": "NRIC No. S9823456A",
+      "age": "28"
+     },
+     "when": {
+      "date": "9th August 2026",
+      "time": "10.45 pm",
+      "place": "the bus stop outside Blk 645 Hougang Avenue 8"
+     }
+    }
    ]
   },
   {
@@ -2167,7 +2240,34 @@
    "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, in order to commit an offence punishable with imprisonment, namely {intent}",
    "notes": [
     "House-breaking is defined in s.442 (criminal trespass by entering into or remaining in a building, tent, container or vessel used as a human dwelling, or a building used for worship or the custody of property). Max: 10 years, and liable to fine.",
-    "Where the offence intended is punishable with death or imprisonment for life, see ss.449–450. Plain house-breaking: s.448. After preparation for hurt, assault or wrongful restraint: s.452."
+    "Where the offence intended is punishable with death or imprisonment for life, see ss.449–450. Plain house-breaking: s.448. After preparation for hurt, assault or wrongful restraint: s.452.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Climbing in through a kitchen window to steal",
+     "scenario": "The accused climbed into a ground-floor flat through an open kitchen window at night intending to steal, and was caught by the occupant.",
+     "values": {
+      "premises": "the residential unit at Blk 237 Yishun Ring Road #01-1045",
+      "use": 0,
+      "victim": "Wong Mei Fong, NRIC No. S6512345C",
+      "intent": "theft"
+     },
+     "changes": "Nothing was stolen, so charge s.451 (house-breaking to commit theft) rather than s.380.",
+     "tips": [
+      "If property was taken, consider s.451 together with s.380, or s.380 alone, depending on the facts. A previous conviction under ss.449–452 makes him liable to caning (s.458A)."
+     ],
+     "accused": {
+      "name": "Lee Kok Hua",
+      "id": "NRIC No. S7612345D",
+      "age": "49"
+     },
+     "when": {
+      "date": "22nd August 2026",
+      "time": "3.40 am",
+      "place": "Blk 237 Yishun Ring Road #01-1045"
+     }
+    }
    ]
   },
   {
@@ -2264,7 +2364,33 @@
    "notes": [
     "Gang-robbery (s.391): 5 or more persons conjointly commit or attempt robbery, or the persons committing or attempting it and those present and aiding together number 5 or more. Every person so committing, attempting or aiding commits gang-robbery. Robbery is defined in s.390.",
     "Punishment (s.395): imprisonment of not less than 5 and not more than 20 years, and caning of not less than 12 strokes.",
-    "Murder in committing gang-robbery: s.396 (death or life). Armed or causing grievous hurt: s.397. Preparation: s.399. Belonging to a gang of robbers: s.400."
+    "Murder in committing gang-robbery: s.396 (death or life). Armed or causing grievous hurt: s.397. Preparation: s.399. Belonging to a gang of robbers: s.400.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Five youths surround a man in a park",
+     "scenario": "The accused and four friends surrounded a man in a park at night, threatened to beat him up and took his phone and wallet.",
+     "values": {
+      "others": "Lim Jun Wei, Ong Kai Xiang, Rajesh s/o Muthu and Irfan bin Hassan",
+      "property": "one iPhone 16 mobile phone and one wallet containing S$150 in cash",
+      "value": "1,650",
+      "victim": "Daniel Ng Teck Soon, NRIC No. S0134562E"
+     },
+     "tips": [
+      "Charge each of the five with the same gang-robbery charge, naming the other four. Establish each person's presence and part from CCTV and statements."
+     ],
+     "accused": {
+      "name": "Javier Koh Zhen Yu",
+      "id": "NRIC No. S0423456C",
+      "age": "19"
+     },
+     "when": {
+      "date": "5th September 2026",
+      "time": "1.30 am",
+      "place": "Ang Mo Kio Town Garden West, Ang Mo Kio Avenue 6"
+     }
+    }
    ]
   },
   {
@@ -2495,7 +2621,35 @@
    "notes": [
     "s.354A(1): whoever, in order to commit or to facilitate the commission of an offence under s.354 against any person, voluntarily causes or attempts to cause to that person death, or hurt, or wrongful restraint, or fear of instant death, instant hurt or instant wrongful restraint. Choose \"to facilitate the commission of\" in the wording if the s.354 offence was not itself committed.",
     "Punishment: imprisonment of not less than 2 years and not more than 10 years, and caning (mandatory). In a lift in any building, or against a person below 14 years of age: s.354A(2), 3 to 10 years and caning.",
-    "CPC First Schedule: arrestable, warrant, not bailable; District Court. Listed in the CPC Seventh Schedule (sentences for enhanced public protection)."
+    "CPC First Schedule: arrestable, warrant, not bailable; District Court. Listed in the CPC Seventh Schedule (sentences for enhanced public protection).",
+    "Row 354A(2) (in a lift, or victim below 14) has no template yet: adapt this one and charge under s.354A(2).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Pinned against a staircase wall",
+     "scenario": "The accused followed a woman into a staircase landing, pinned her arms against the wall and touched her breast while she struggled.",
+     "values": {
+      "victim": "Michelle Ho Li Ting, NRIC No. S9534126H",
+      "caused": 0,
+      "harm": 1,
+      "means": "pinning her arms against the wall with your hands so that she could not leave",
+      "act": "touching her breast with your hand"
+     },
+     "tips": [
+      "Wrongful restraint: show she was prevented from moving away (her account, CCTV of the staircase entrance, marks on her wrists)."
+     ],
+     "accused": {
+      "name": "Tan Wee Kiat",
+      "id": "NRIC No. S8023456J",
+      "age": "45"
+     },
+     "when": {
+      "date": "18th July 2026",
+      "time": "11.20 pm",
+      "place": "the staircase landing between the 3rd and 4th floors of Blk 528 Ang Mo Kio Avenue 10"
+     }
+    }
    ]
   },
   {
@@ -2547,7 +2701,34 @@
    "notes": [
     "s.452: whoever commits house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault, or of wrongful restraint. House-breaking: s.442.",
     "Max: 10 years, and liable to fine or to caning.",
-    "CPC First Schedule: arrestable, warrant, not bailable; Magistrate's Court or District Court."
+    "CPC First Schedule: arrestable, warrant, not bailable; Magistrate's Court or District Court.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Entering an ex-partner's flat armed with a knife",
+     "scenario": "The accused entered his former girlfriend's flat through the unlocked gate carrying a kitchen knife, intending to confront and hurt her new partner. He was restrained before anyone was injured.",
+     "values": {
+      "premises": "the residential unit at Blk 309 Hougang Avenue 5 #06-412",
+      "use": 0,
+      "victim": "Chong Pei Shan, NRIC No. S9123456F",
+      "prep": 0,
+      "how": "arming yourself with a kitchen knife"
+     },
+     "tips": [
+      "Seize the knife and record where he got it from. Messages before the visit help show the preparation was for causing hurt."
+     ],
+     "accused": {
+      "name": "Kenneth Low Wei Ming",
+      "id": "NRIC No. S8934512H",
+      "age": "37"
+     },
+     "when": {
+      "date": "1st October 2026",
+      "time": "9.50 pm",
+      "place": "Blk 309 Hougang Avenue 5 #06-412"
+     }
+    }
    ]
   },
   {
@@ -4538,14 +4719,16 @@
       "2",
       "3",
       "4",
-      "5"
+      "5",
+      "6"
      ],
      "options": [
       "intentionally observe one {victim}, doing a private act, without the consent of the said {victim}, knowing or having reason to believe that the said {victim} did not consent to being observed",
       "operate equipment with the intention of enabling yourself or another person to observe one {victim}, doing a private act, without the consent of the said {victim}, knowing or having reason to believe that the said {victim} did not consent to you operating equipment with that intention",
       "intentionally record one {victim}, doing a private act, without the consent of the said {victim}, knowing or having reason to believe that the said {victim} did not consent to you recording the act",
       "operate equipment without the consent of one {victim}, with the intention of enabling yourself or another person to observe the {region} of the said {victim}, in circumstances where the {region} or underwear of the said {victim} would not otherwise be visible, knowing or having reason to believe that the said {victim} did not consent to you operating the equipment with that intention",
-      "intentionally record, without the consent of one {victim}, an image of the {region} of the said {victim}, in circumstances where the {region} or underwear of the said {victim} would not otherwise be visible, knowing or having reason to believe that the said {victim} did not consent to you recording the image"
+      "intentionally record, without the consent of one {victim}, an image of the {region} of the said {victim}, in circumstances where the {region} or underwear of the said {victim} would not otherwise be visible, knowing or having reason to believe that the said {victim} did not consent to you recording the image",
+      "{fixture} with the intention of enabling {aim}"
      ]
     },
     {
@@ -4557,6 +4740,22 @@
       "genital region",
       "breasts"
      ]
+    },
+    {
+     "id": "fixture",
+     "label": "Limb 6: what was done",
+     "type": "select",
+     "options": [
+      "install equipment",
+      "construct a structure",
+      "adapt a structure",
+      "adapt part of a structure"
+     ]
+    },
+    {
+     "id": "aim",
+     "label": "Limb 6: offence enabled",
+     "placeholder": "yourself to commit an offence under section 377BB(3) of the Penal Code 1871, namely, recording persons doing a private act in the toilet"
     },
     {
      "id": "act",
@@ -4583,7 +4782,7 @@
     "Limbs: (1) watching a private act; (2) using equipment so someone can watch a private act; (3) recording a private act; (4) using equipment to see under clothing (upskirt, downblouse) without recording; (5) recording under clothing. A 'private act' (s.377C) covers e.g. showering, using the toilet, undressing, or a sexual act, in a place where one would expect privacy.",
     "Limbs 4 and 5 cover buttocks 'whether exposed or covered', so covered by underwear is enough. Breasts only if the victim is female.",
     "Recording raises a presumption that the victim did not consent (s.377BB(9)).",
-    "s.377BB(6) (installing equipment or adapting a structure to enable voyeurism) is not in this template. Write it by hand if needed.",
+    "Limb 6 (s.377BB(6)): installing equipment, or constructing or adapting a structure or part of one, with the intention of enabling the accused or another person to commit an offence under s.377BB(1)–(5). No victim needs to have been observed or recorded; the victim and body-region fields are not used. Name the subsection enabled in 'offence enabled'.",
     "Several victims or occasions: one charge per victim. Consider TIC for the rest, or an amalgamated charge (CPC s.124(4)) for the same victim over a period.",
     "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
@@ -4596,7 +4795,9 @@
       "limb": 4,
       "region": 0,
       "act": "holding your mobile phone under her skirt and recording a video",
-      "minor": 0
+      "minor": 0,
+      "fixture": 0,
+      "aim": "not applicable"
      },
      "tips": [
       "Seize the phone and note the file name, date and time of the video in the exhibit list.",
@@ -4621,7 +4822,9 @@
       "limb": 2,
       "region": 0,
       "act": "placing your mobile phone under the partition of the shower cubicle she was using and recording a video of her while she was showering",
-      "minor": 0
+      "minor": 0,
+      "fixture": 0,
+      "aim": "not applicable"
      },
      "changes": "Showering is a private act, so limb (3) applies: 'record ... doing a private act'. The ending reads 'an offence under section 377BB(3)'.",
      "accused": {
@@ -4643,7 +4846,9 @@
       "limb": 0,
       "region": 0,
       "act": "peeping through the gap in the curtains of her bedroom window while she was undressing",
-      "minor": 0
+      "minor": 0,
+      "fixture": 0,
+      "aim": "not applicable"
      },
      "changes": "No equipment and no recording: limb (1), 'intentionally observe'.",
      "accused": {
@@ -4665,7 +4870,9 @@
       "limb": 4,
       "region": 0,
       "act": "holding your mobile phone under her skirt and recording a video",
-      "minor": 1
+      "minor": 1,
+      "fixture": 0,
+      "aim": "not applicable"
      },
      "changes": "Only the punishment provision changes: 'punishable under section 377BB(8)'. Imprisonment becomes mandatory. State the victim's age in the summary of facts.",
      "accused": {
@@ -4677,6 +4884,33 @@
       "date": "9th February 2026",
       "time": "3.40 pm",
       "place": "the escalator at Exit B of Ang Mo Kio MRT Station, 2450 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "Hidden camera installed in a shop toilet (limb 6)",
+     "scenario": "The owner of a café fixed a pinhole camera inside the ceiling vent of the staff and customer toilet, pointing at the toilet bowl. It was found by a customer before any recording was retrieved.",
+     "values": {
+      "victim": "not applicable",
+      "limb": 5,
+      "region": 0,
+      "fixture": 0,
+      "aim": "yourself to commit an offence under section 377BB(3) of the Penal Code 1871, namely, recording persons doing a private act in the toilet of the said café",
+      "act": "fixing a pinhole camera inside the ceiling vent of that toilet, pointing at the toilet bowl",
+      "minor": 0
+     },
+     "changes": "Limb 6: the offence is installing the camera with intent; it does not depend on any recording being made. If recordings are recovered, charge s.377BB(3) for each identified victim as well.",
+     "tips": [
+      "Seize the camera, its memory card and any linked phone app or cloud account; check purchase records for when it was bought."
+     ],
+     "accused": {
+      "name": "Andy Lau Kok Leong",
+      "id": "NRIC No. S7845123J",
+      "age": "51"
+     },
+     "when": {
+      "date": "17th November 2026",
+      "time": "9.00 am",
+      "place": "Kopi Corner Café, Blk 707 Ang Mo Kio Avenue 8 #01-2511"
      }
     }
    ]
@@ -9318,6 +9552,561 @@
       "date": "5th December 2026",
       "time": "5.10 pm",
       "place": "the playground at Blk 310 Yishun Central"
+     }
+    }
+   ]
+  },
+  {
+   "section": "376E",
+   "title": "Sexual grooming of minor below 16",
+   "offenceUnder": "section 376E(1) of the Penal Code 1871",
+   "punishable": "section 376E(4){age:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "prior",
+     "label": "Previous contact",
+     "type": "select",
+     "options": [
+      "communicated with",
+      "met"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, Birth Cert. No. T1234567A"
+    },
+    {
+     "id": "before",
+     "label": "Previous occasion (to wit)",
+     "placeholder": "by chatting with her on Instagram between 1st and 18th September 2026"
+    },
+    {
+     "id": "meeting",
+     "label": "Meeting or travel (s.376E(1)(a))",
+     "type": "select",
+     "options": [
+      "did intentionally meet the said {victim} in Singapore",
+      "did travel in Singapore with the intention of meeting the said {victim} in Singapore",
+      "did travel from a location in Singapore with the intention of meeting the said {victim} outside Singapore",
+      "the said {victim} did travel in Singapore to attend a meeting with you in Singapore which you had initiated or agreed to",
+      "the said {victim} did travel from a location in Singapore to attend a meeting with you outside Singapore which you had initiated or agreed to"
+     ]
+    },
+    {
+     "id": "intent",
+     "label": "Intention (s.376E(1)(b)(i))",
+     "type": "select",
+     "options": [
+      "to do in Singapore anything to or in respect of the said {victim} which would involve the commission by you of a relevant offence, namely, {rel}",
+      "to do outside Singapore anything to or in respect of the said {victim} which would, if done in Singapore, involve the commission by you of a relevant offence, namely, {rel}"
+     ]
+    },
+    {
+     "id": "rel",
+     "label": "Relevant offence intended (s.376E(2))",
+     "placeholder": "an offence under section 376A(1)(a) of the Penal Code 1871"
+    },
+    {
+     "id": "age",
+     "label": "Victim's age",
+     "type": "select",
+     "under": [
+      "(a)",
+      "(b)"
+     ],
+     "options": [
+      "below 14 years of age, and you did not reasonably believe that the said {victim} was of or above 14 years of age",
+      "of or above 14 but below 16 years of age, and you did not reasonably believe that the said {victim} was of or above 16 years of age"
+     ]
+    }
+   ],
+   "particulars": "being a person of or above 18 years of age, and having {prior} one {victim}, on at least one previous occasion, to wit, {before}, {meeting}, and at that time you intended, during or after the meeting, {intent}, and the said {victim} was then {age}",
+   "notes": [
+    "Victim below 14 and the accused did not reasonably believe the victim was 14 or above: max 7 years, or fine, or both (s.376E(4)(a)). Any other case: max 5 years, or fine, or both (s.376E(4)(b)). The ending changes with the victim's age.",
+    "Elements: accused 18 or above; met or communicated with the victim at least once before (in or outside Singapore, s.376E(3)); then one of the five acts in s.376E(1)(a): he meets the victim in Singapore, travels in Singapore to meet, travels from Singapore to meet abroad, or the victim travels in or from Singapore to a meeting he initiated or agreed to; at that time he intends to do something during or after the meeting that is a relevant offence; victim below 16; no reasonable belief the victim was 16 or above.",
+    "Relevant offences (s.376E(2)): ss.354, 354A, 355, 372, 373, 373A, 375, 376, 376A, 376B, 376C, 376EB, 376ED, 376F, 376H, 377(1)(e)–(h), 377B(3), 377BA, 377BB, 377BF, 377BG, 377BH; CYPA s.8; Women's Charter s.140(1). Name the one intended in the charge.",
+    "The meeting need not happen: travelling with that intention is enough (limbs (ii), (iii)). The intent is usually proved by the chat messages before the trip and items carried. Describe them neutrally in the charge; keep the detail for the statement of facts.",
+    "Pick another section when: victim 16 or 17 in an exploitative relationship → s.376EA; messages only, no meeting or travel → s.376EB; the relevant offence was in fact committed → charge that offence (grooming may be an additional charge).",
+    "Act 21 of 2025 (in force 17/8/2026) added the overseas limbs and the higher 7-year limb. For offences before that date check the earlier text.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Met a 13-year-old after chatting online",
+     "scenario": "The accused, 34, chatted with a 13-year-old girl on Instagram for two weeks, then arranged to meet her at a void deck. Messages showed he planned sexual activity with her after the meeting.",
+     "values": {
+      "prior": 0,
+      "victim": "Nur Aisyah binte Rahman, Birth Cert. No. T1334512E",
+      "before": "by chatting with her on Instagram between 1st and 18th September 2026",
+      "meeting": 0,
+      "intent": 0,
+      "rel": "an offence under section 376A(1)(a) of the Penal Code 1871",
+      "age": 0
+     },
+     "tips": [
+      "Extract the full chat history (exhibit the phone and an Instagram data request). The planning messages prove the intent at the time of the meeting.",
+      "Record how he knew her age (her profile, school uniform, her telling him)."
+     ],
+     "accused": {
+      "name": "Ryan Koh Wei Liang",
+      "id": "NRIC No. S9234561C",
+      "age": "34"
+     },
+     "when": {
+      "date": "20th September 2026",
+      "time": "3.00 pm",
+      "place": "the void deck of Blk 562 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Arrested on the way to meet a 15-year-old",
+     "scenario": "After chatting on Telegram, the accused took a taxi from his home to Yishun to meet a 15-year-old boy. The boy's mother had seen the messages and called the police, who stopped the accused at the meeting point before the boy arrived.",
+     "values": {
+      "prior": 0,
+      "victim": "Jayden Lim Kai Wen, Birth Cert. No. T1145623H",
+      "before": "by exchanging messages with him on Telegram between 2nd and 25th October 2026",
+      "meeting": 1,
+      "intent": 0,
+      "rel": "an offence under section 376A(1)(b) of the Penal Code 1871",
+      "age": 1
+     },
+     "changes": "Travel limb (s.376E(1)(a)(ii)): no meeting took place. Victim 14 to below 16, so the ending is s.376E(4)(b).",
+     "tips": [
+      "Taxi or ride-hailing records and the accused's location data prove the journey and its timing."
+     ],
+     "accused": {
+      "name": "Benjamin Tay Hock Seng",
+      "id": "NRIC No. S8845617B",
+      "age": "38"
+     },
+     "when": {
+      "date": "26th October 2026",
+      "time": "7.45 pm",
+      "place": "the taxi stand at Yishun MRT Station, 301 Yishun Central 1"
+     }
+    }
+   ]
+  },
+  {
+   "section": "376EC",
+   "title": "Exploitative sexual communication with minor of or above 16 but below 18",
+   "offenceUnder": "section 376EC(1) of the Penal Code 1871",
+   "punishable": "section 376EC(3) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "obtaining sexual gratification",
+      "causing the said {victim} humiliation, alarm or distress"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Mei Ling, NRIC No. T0912345A"
+    },
+    {
+     "id": "act",
+     "label": "Communication (to wit)",
+     "placeholder": "sending her messages via WhatsApp asking her to describe her body in a sexual way"
+    },
+    {
+     "id": "rel",
+     "label": "Exploitative relationship (namely)",
+     "placeholder": "you were a teacher at Yishun Secondary School, where the said Tan Mei Ling was a student"
+    }
+   ],
+   "particulars": "being a person of or above 18 years of age, did intentionally communicate with one {victim}, who was then of or above 16 but below 18 years of age, for the purpose of {purpose}, which communication was sexual, to wit, by {act}, the said {victim} then being in a relationship with you that was exploitative of the said {victim}, namely, {rel}, and you did not reasonably believe that the said {victim} was of or above 18 years of age",
+   "notes": [
+    "Max: 2 years, or fine, or both (s.376EC(3)).",
+    "Elements: accused 18 or above; intentional sexual communication with the victim for sexual gratification or to cause humiliation, alarm or distress; victim 16 or 17; no reasonable belief the victim was 18 or above; and the victim is in a relationship with the accused that is exploitative of the victim. A reply is not needed, and either person being in Singapore is enough (s.376EC(2)).",
+    "Exploitative relationship (s.377CA): the court looks at the victim's age, the age gap, the nature of the relationship and the accused's control or influence. It is presumed for a parent, step-parent, guardian or foster parent (or their de facto partner), school teaching or management staff, a religious, sports, music or other instructor with an established relationship, a custodial officer, a doctor, TCM practitioner or psychologist with a patient, and a lawyer or counsellor with a client. The presumption does not apply to a spouse (s.377CA(3)).",
+    "State the relationship in the charge and gather proof of it (school or club records, employment records).",
+    "Pick another section when: victim below 16 → s.376EB (no exploitative relationship needed); a meeting or travel to meet followed → s.376EA; sexual activity or images shown in the victim's presence → s.376EE.",
+    "Describe the communication neutrally in the charge. Keep the explicit content for the statement of facts and exhibits.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Teacher's messages to a 17-year-old student",
+     "scenario": "A secondary school teacher sent his 17-year-old student sexual messages on WhatsApp late at night over a week.",
+     "values": {
+      "purpose": 0,
+      "victim": "Chua Hui Min, NRIC No. T0923456D",
+      "act": "sending her messages via WhatsApp describing sexual acts and asking her to describe her body",
+      "rel": "you were a teacher at Yishun Town Secondary School, where the said Chua Hui Min was a student"
+     },
+     "changes": "Presumed exploitative: member of the teaching staff of the victim's school (s.377CA(2)(c)).",
+     "tips": [
+      "One charge per occasion or a course of conduct: consider an amalgamated charge (CPC s.124(4)) for messages over a period to the same victim."
+     ],
+     "accused": {
+      "name": "Gerald Ong Teck Meng",
+      "id": "NRIC No. S8312456F",
+      "age": "42"
+     },
+     "when": {
+      "date": "12th October 2026",
+      "time": "11.50 pm",
+      "place": "Blk 345 Yishun Ring Road #08-112"
+     }
+    },
+    {
+     "title": "Coach humiliates a 16-year-old athlete",
+     "scenario": "A swimming coach who had trained a 16-year-old for three years sent her sexual remarks about her body on Instagram after she said she wanted to leave the club, to distress her.",
+     "values": {
+      "purpose": 1,
+      "victim": "Lim Shi Ting, NRIC No. T1023567B",
+      "act": "sending her messages via Instagram direct message making sexual remarks about her body",
+      "rel": "you were her swimming coach and had an established personal relationship with her in connection with the provision of sporting instruction to her"
+     },
+     "changes": "Purpose limb: humiliation, alarm or distress. Presumed exploitative under s.377CA(2)(d).",
+     "accused": {
+      "name": "Marcus Yeo Jun Kiat",
+      "id": "NRIC No. S8734512G",
+      "age": "39"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "9.15 pm",
+      "place": "Blk 456 Hougang Avenue 10 #05-321"
+     }
+    }
+   ]
+  },
+  {
+   "section": "377BG",
+   "title": "Using or involving child in production of child abuse material",
+   "offenceUnder": "section 377BG(1)({limb:under}) of the Penal Code 1871",
+   "punishable": "section 377BG(2) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child (name and ID)",
+     "placeholder": "Tan Mei Ling, Birth Cert. No. T1234567A"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "under": [
+      "a",
+      "b",
+      "b",
+      "c",
+      "c"
+     ],
+     "options": [
+      "did use one {victim}, a person below 16 years of age, for the production of material which you knew or had reason to believe was child abuse material",
+      "did cause one {victim}, a person below 16 years of age, to be used for the production of material which you knew or had reason to believe was child abuse material",
+      "did procure one {victim}, a person below 16 years of age, to be used for the production of material which you knew or had reason to believe was child abuse material",
+      "having the care of one {victim}, a person below 16 years of age, did consent to the said {victim} being used for the production of material which you knew or had reason to believe was child abuse material",
+      "having the care of one {victim}, a person below 16 years of age, did allow the said {victim} to be used for the production of material which you knew or had reason to believe was child abuse material"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "asking her over Snapchat to take photographs of herself in sexual poses and send them to you"
+    }
+   ],
+   "particulars": "{limb}, to wit, by {act}",
+   "notes": [
+    "Max: 10 years, and liable to fine or caning (s.377BG(2)). Imprisonment is mandatory.",
+    "Limbs: (a) using a child below 16 to produce the material; (b) causing or procuring the child to be so used; (c) a person with care or custody consenting to or allowing it. Care need not be lawful custody (s.377BG(3)(a)): a babysitter or relative looking after the child counts. If the person had legal custody rather than care, change 'care' to 'custody' in the wording.",
+    "'Use' includes inviting or encouraging the child to be involved, or offering the child for it (s.377BG(3)(c)), so persuading a child online to take and send images of herself is using her. Producing includes filming, photographing, recording, drawing, altering or copying (s.377BG(3)(b)).",
+    "'Child abuse material' (s.377C(1)) is material depicting a person who is, appears to a reasonable observer to be, or is implied to be below 16 as a victim of torture, cruelty, physical or sexual abuse, or in a sexual pose or sexual activity, or that person's genital region or buttocks in an offensive way, whether or not any child was involved in producing it. Describe it neutrally in the charge.",
+    "Pick another section when: no child was used (e.g. altering existing images, copying files) → s.377BH; sharing or selling → s.377BI; only possessing or viewing → s.377BK; victim 16 or 17 in an exploitative relationship → s.377BL. Sexual communication with the child is often a further charge (s.376EB).",
+    "One charge per child. Have the forensic examiner count and date the files and confirm who made them.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Persuading a 14-year-old to send images",
+     "scenario": "The accused, 30, befriended a 14-year-old girl on Snapchat and repeatedly asked her to take photographs of herself in sexual poses and send them to him, which she did.",
+     "values": {
+      "victim": "Siti Nurhaliza binte Osman, Birth Cert. No. T1245631J",
+      "limb": 0,
+      "act": "asking her via Snapchat to take photographs of herself in sexual poses and send them to you, which she did"
+     },
+     "tips": [
+      "Inviting or encouraging the child is 'use' (s.377BG(3)(c)). The images she sent are the material; seize both phones.",
+      "Consider additional charges under s.376EB (sexual communication) and s.377BK (possession) for the same messages and files."
+     ],
+     "accused": {
+      "name": "Alvin Chng Wei Jie",
+      "id": "NRIC No. S9612378K",
+      "age": "30"
+     },
+     "when": {
+      "date": "8th October 2026",
+      "time": "10.20 pm",
+      "place": "Blk 228 Ang Mo Kio Avenue 1 #07-45"
+     }
+    },
+    {
+     "title": "Carer allows a child to be photographed",
+     "scenario": "The accused was looking after her 12-year-old niece. She let a man photograph the girl in sexual poses in her flat in exchange for money.",
+     "values": {
+      "victim": "Tan Xin Hui, Birth Cert. No. T1456723C",
+      "limb": 4,
+      "act": "permitting one Henry Low Chee Keong, NRIC No. S7834562D, to photograph the said Tan Xin Hui in sexual poses in your flat in exchange for a payment of S$300"
+     },
+     "changes": "Limb (c): she had the care of the child (no custody order needed, s.377BG(3)(a)) and allowed the use. The man who took the photographs is charged under limb (a).",
+     "accused": {
+      "name": "Rosalind Tan Siew Lan",
+      "id": "NRIC No. S7923456E",
+      "age": "47"
+     },
+     "when": {
+      "date": "15th November 2026",
+      "time": "4.00 pm",
+      "place": "Blk 612 Hougang Avenue 4 #03-210"
+     }
+    }
+   ]
+  },
+  {
+   "section": "377BH",
+   "title": "Producing child abuse material",
+   "offenceUnder": "section 377BH(1) of the Penal Code 1871",
+   "punishable": "section 377BH(2) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Material produced",
+     "placeholder": "6 image files stored in your laptop computer (exhibit A1)"
+    },
+    {
+     "id": "how",
+     "label": "How produced (to wit)",
+     "placeholder": "copying them from a Telegram channel onto the said laptop computer"
+    }
+   ],
+   "particulars": "did intentionally produce child abuse material, to wit, {item}, by {how}, knowing or having reason to believe that the material was child abuse material",
+   "notes": [
+    "Max: 10 years, and liable to fine or caning (s.377BH(2)). Imprisonment is mandatory.",
+    "Producing includes filming, printing, photographing, recording, writing, drawing or otherwise generating material; altering or manipulating material; and reproducing or copying material (s.377BH(3)). Name the method in the charge.",
+    "'Child abuse material' (s.377C(1)) is material depicting a person who is, appears to a reasonable observer to be, or is implied to be below 16 as a victim of torture, cruelty, physical or sexual abuse, or in a sexual pose or sexual activity, or that person's genital region or buttocks in an offensive way, whether or not any child was involved in producing it. Describe it neutrally in the charge. Material made by altering photographs of a real child (e.g. with an editing or AI app) is covered.",
+    "Pick another section when: a child below 16 was used to make it → s.377BG (child named in the charge); sharing or selling → s.377BI; possession or viewing only, with no copying or making → s.377BK.",
+    "Have the forensic examiner confirm when the files were created and from what source (editing app history, download logs).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Altering a child's photos with an editing app",
+     "scenario": "The accused took photographs of a 13-year-old girl from her public Instagram account and used an AI editing app on his phone to change them so that they showed her in sexual poses.",
+     "values": {
+      "item": "4 image files stored in your Samsung mobile phone (exhibit B1), depicting one Lee Jia Xin, a person below 16 years of age, in sexual poses",
+      "how": "altering photographs of the said Lee Jia Xin taken from her Instagram account using an image editing application"
+     },
+     "changes": "Altering or manipulating material (s.377BH(3)(b)). No child was used in the production, so this is s.377BH, not s.377BG.",
+     "tips": [
+      "Keep the original photographs and the app's history as exhibits; they show the alteration.",
+      "If he shared the altered images, add a s.377BI charge."
+     ],
+     "accused": {
+      "name": "Eugene Poh Zhi Wei",
+      "id": "NRIC No. S0034512H",
+      "age": "26"
+     },
+     "when": {
+      "date": "2nd December 2026",
+      "time": "1.30 am",
+      "place": "Blk 709 Yishun Avenue 5 #11-08"
+     }
+    },
+    {
+     "title": "Copying files onto a hard disk",
+     "scenario": "The accused downloaded video files from a Telegram channel and copied them onto an external hard disk, where they were found during a search of his flat.",
+     "values": {
+      "item": "52 video files stored in a WD external hard disk (exhibit C1), depicting persons below 16 years of age in sexual activity",
+      "how": "copying them from a Telegram channel onto the said external hard disk"
+     },
+     "changes": "Reproducing or copying material (s.377BH(3)(c)).",
+     "tips": [
+      "Possession (s.377BK) is the usual alternative charge. Copying makes it production, which carries the higher 10-year maximum."
+     ],
+     "accused": {
+      "name": "Shaun Teo Kok Wah",
+      "id": "NRIC No. S8645127A",
+      "age": "40"
+     },
+     "when": {
+      "date": "19th October 2026",
+      "time": "6.30 am",
+      "place": "Blk 133 Ang Mo Kio Avenue 3 #04-562"
+     }
+    }
+   ]
+  },
+  {
+   "section": "377BI",
+   "title": "Distributing or selling child abuse material",
+   "offenceUnder": "section 377BI(1) of the Penal Code 1871",
+   "punishable": "section 377BI(2) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "What was done",
+     "type": "select",
+     "options": [
+      "distribute",
+      "sell",
+      "offer for sale",
+      "have in your possession, for the purpose of distribution,",
+      "have in your possession, for the purpose of sale,",
+      "have in your possession, for the purpose of offering for sale,"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Material and how (to wit)",
+     "placeholder": "3 video files, by sending them to a Telegram group chat named \"XYZ\""
+    }
+   ],
+   "particulars": "did {mode} child abuse material, to wit, {item}, knowing or having reason to believe that the material was child abuse material",
+   "notes": [
+    "Max: 7 years, and liable to fine or caning (s.377BI(2)). Imprisonment is mandatory.",
+    "Covers distributing, selling or offering for sale, and possessing for any of those purposes (s.377BI(1)(a)). Sending files to a chat group or to another person is distribution.",
+    "'Child abuse material' (s.377C(1)) is material depicting a person who is, appears to a reasonable observer to be, or is implied to be below 16 as a victim of torture, cruelty, physical or sexual abuse, or in a sexual pose or sexual activity, or that person's genital region or buttocks in an offensive way, whether or not any child was involved in producing it. Describe it neutrally in the charge.",
+    "Pick another section when: advertising it or asking to buy it → s.377BJ; possession without a purpose of distribution or sale → s.377BK; making or copying it → s.377BH.",
+    "Prove the sending with chat extracts from the device and, where possible, the recipient's device. Record the group name, member count and message dates.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Sharing videos in a Telegram group",
+     "scenario": "The accused posted video files of children in a Telegram group chat with about 200 members.",
+     "values": {
+      "mode": 0,
+      "item": "5 video files depicting persons below 16 years of age in sexual activity, by sending them to a Telegram group chat named \"SG Night Share\""
+     },
+     "tips": [
+      "One charge per occasion of sending, or an amalgamated charge (CPC s.124(4)) for repeated posts to the same group over a period."
+     ],
+     "accused": {
+      "name": "Darren Goh Yong Sheng",
+      "id": "NRIC No. S9134562B",
+      "age": "35"
+     },
+     "when": {
+      "date": "6th September 2026",
+      "time": "2.10 am",
+      "place": "Blk 410 Hougang Avenue 10 #09-87"
+     }
+    },
+    {
+     "title": "Selling cloud links for payment",
+     "scenario": "The accused sold a link to a cloud folder of child abuse images to another user for S$50, paid by PayNow.",
+     "values": {
+      "mode": 1,
+      "item": "a link to a Mega cloud storage folder containing 120 image files depicting persons below 16 years of age in sexual poses, by sending the link to one Telegram user \"kz_buyer\" for a payment of S$50"
+     },
+     "changes": "Selling limb. Payment records (PayNow, bank statements) prove the sale.",
+     "accused": {
+      "name": "Leon Wee Jia Hao",
+      "id": "NRIC No. S0145623D",
+      "age": "25"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "11.40 pm",
+      "place": "Blk 820 Yishun Street 81 #06-33"
+     }
+    }
+   ]
+  },
+  {
+   "section": "377BJ",
+   "title": "Advertising or seeking child abuse material",
+   "offenceUnder": "section 377BJ({limb:under}) of the Penal Code 1871",
+   "punishable": "section 377BJ(3) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "under": [
+      "1",
+      "1",
+      "1",
+      "2",
+      "2",
+      "2"
+     ],
+     "options": [
+      "for the purpose of distributing child abuse material, did advertise the material",
+      "for the purpose of selling child abuse material, did advertise the material",
+      "for the purpose of offering for sale child abuse material, did advertise the material",
+      "did make known an offer to acquire child abuse material",
+      "did make known an offer to buy child abuse material",
+      "did make known an offer to gain access to child abuse material"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "posting a message in the Telegram channel \"XYZ\" offering folders of such material for sale"
+    }
+   ],
+   "particulars": "{limb}, to wit, by {act}, knowing or having reason to believe that the material was child abuse material",
+   "notes": [
+    "Max: 5 years, and liable to fine or caning (s.377BJ(3)). Imprisonment is mandatory.",
+    "s.377BJ(1): advertising the material for the purpose of distributing, selling or offering it for sale. 'Advertise' includes displaying or supplying advertising material, announcing an offer to sell or distribute, and circulating an advertisement (s.377BJ(4)).",
+    "s.377BJ(2): announcing or otherwise making known by any means an offer or purported offer to acquire, buy or gain access to the material. A purported offer (no real intention to pay) is enough.",
+    "'Child abuse material' (s.377C(1)) is material depicting a person who is, appears to a reasonable observer to be, or is implied to be below 16 as a victim of torture, cruelty, physical or sexual abuse, or in a sexual pose or sexual activity, or that person's genital region or buttocks in an offensive way, whether or not any child was involved in producing it. Describe it neutrally in the charge.",
+    "Pick another section when: the material was actually sent or sold → s.377BI; obtained or viewed → s.377BK.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Advertising folders for sale",
+     "scenario": "The accused posted a message in a Telegram channel offering folders of child abuse videos for sale, with a price list.",
+     "values": {
+      "limb": 1,
+      "act": "posting a message with a price list in the Telegram channel \"Hot Deals SG\" offering folders of videos depicting persons below 16 years of age in sexual activity for sale"
+     },
+     "tips": [
+      "Screenshot the channel and record its member count. If any sale followed, add a s.377BI charge."
+     ],
+     "accused": {
+      "name": "Leon Wee Jia Hao",
+      "id": "NRIC No. S0145623D",
+      "age": "25"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "10.05 pm",
+      "place": "Blk 820 Yishun Street 81 #06-33"
+     }
+    },
+    {
+     "title": "Asking to buy videos in an online group",
+     "scenario": "The accused posted in a Telegram group asking anyone with videos of children to sell them to him, offering to pay by PayNow.",
+     "values": {
+      "limb": 4,
+      "act": "posting a message in the Telegram group \"SG Trade Chat\" asking for videos depicting persons below 16 years of age in sexual activity and offering to pay for them by PayNow"
+     },
+     "changes": "Seeking limb (s.377BJ(2)): the ending reads 'an offence under section 377BJ(2)'.",
+     "accused": {
+      "name": "Victor Seow Boon Keng",
+      "id": "NRIC No. S8234516G",
+      "age": "44"
+     },
+     "when": {
+      "date": "28th September 2026",
+      "time": "12.30 am",
+      "place": "Blk 154 Ang Mo Kio Avenue 5 #10-1530"
      }
     }
    ]
