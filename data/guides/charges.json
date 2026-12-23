@@ -1361,6 +1361,30 @@
       "time": "9.30 am",
       "place": "SBS Transit bus service 72 at the bus interchange, 6 Ang Mo Kio Street 31"
      }
+    },
+    {
+     "title": "Spending money transferred by mistake",
+     "scenario": "A stranger mistyped a PayNow number and sent $2,500 to the accused. He was told of the mistake by the bank but spent the money on online shopping.",
+     "values": {
+      "property": "monies which had been mistakenly transferred into your POSB savings account ending 4821",
+      "value": "2,500",
+      "victim": "Chan Siew Ping, NRIC No. S7034819J"
+     },
+     "changes": "Money credited by mistake: he did not take it, so not theft; keeping and spending it after learning of the mistake is dishonest misappropriation.",
+     "tips": [
+      "Get the bank's letter or messages showing when he was told of the mistake, and his account statement showing how the money was spent after that.",
+      "If the spending was over several days, use the date-range form (CPC s.124(2)) with the gross sum."
+     ],
+     "accused": {
+      "name": "Eric Yap Kian Hong",
+      "id": "NRIC No. S9231748C",
+      "age": "31"
+     },
+     "when": {
+      "date": "19th March 2026",
+      "time": "9.00 pm",
+      "place": "Blk 133 Ang Mo Kio Avenue 3 #07-1655"
+     }
     }
    ]
   },
@@ -1416,6 +1440,31 @@
       "date": "11th April 2026",
       "time": "2.00 pm",
       "place": "Blk 712 Ang Mo Kio Avenue 6 #01-4056"
+     }
+    },
+    {
+     "title": "Flatmates' utilities money spent",
+     "scenario": "Three flatmates gave the accused $1,800 to pay the flat's utilities and conservancy bills. He spent it at the casino and the bills went unpaid.",
+     "values": {
+      "property": "a sum of cash",
+      "value": "1,800",
+      "entrustedBy": "Arjun Mehta, FIN No. G6315927P",
+      "mode": "using the said sum for your own purposes instead of paying the utilities and conservancy charges of the flat as directed"
+     },
+     "changes": "Misuse in breach of the direction given with the money: 'dishonestly uses ... in violation of any ... legal contract, express or implied' (s.405).",
+     "tips": [
+      "Name in the charge the person who handed the money over; list the other flatmates in the summary of facts.",
+      "Get the overdue bills and his bank or casino records. Entrusted as an employee or agent would be s.408 or s.409, not s.406."
+     ],
+     "accused": {
+      "name": "Patrick Lee Boon Kiat",
+      "id": "NRIC No. S8619237E",
+      "age": "40"
+     },
+     "when": {
+      "date": "3rd May 2026",
+      "time": "8.00 pm",
+      "place": "Blk 517 Hougang Avenue 10 #03-118"
      }
     }
    ]
@@ -1690,6 +1739,30 @@
       "date": "16th June 2026",
       "time": "3.20 pm",
       "place": "Blk 649 Hougang Avenue 8 #05-268"
+     }
+    },
+    {
+     "title": "Fake job offer to collect NRIC photos and Singpass details",
+     "scenario": "Posing as a recruiter for a logistics firm, the accused persuaded a job seeker to send photos of her NRIC and her Singpass ID and password 'for the employment contract'. They were later used to open accounts in her name.",
+     "values": {
+      "victim": "Siti Hajar binte Osman, NRIC No. T0312857A",
+      "deception": "you were a recruiter hiring her for a job at a logistics company and needed her identity details for her employment contract",
+      "inducement": "send to you photographs of the front and back of her NRIC and her Singpass ID and password"
+     },
+     "changes": "No property was delivered, so s.417: she was induced to do an act likely to cause her harm (s.415).",
+     "tips": [
+      "Show the likely harm: what the details were used for, or could be used for (accounts opened in her name). Accounts opened with them may also be CMA or s.420 offences.",
+      "Preserve the recruitment messages and the phone number or profile used, and trace it to the accused."
+     ],
+     "accused": {
+      "name": "Wong Jia Wei",
+      "id": "NRIC No. T0123846G",
+      "age": "25"
+     },
+     "when": {
+      "date": "28th July 2026",
+      "time": "2.15 pm",
+      "place": "Blk 868 Yishun Street 81 #05-90"
      }
     }
    ]
@@ -4576,15 +4649,15 @@
      "label": "Means (s.5(1))",
      "type": "select",
      "options": [
-      "use threatening words",
-      "use abusive words",
-      "use insulting words",
-      "use threatening behaviour",
-      "use abusive behaviour",
-      "use insulting behaviour",
-      "make a threatening communication",
-      "make an abusive communication",
-      "make an insulting communication"
+      "use threatening words towards",
+      "use abusive words towards",
+      "use insulting words towards",
+      "use threatening behaviour towards",
+      "use abusive behaviour towards",
+      "use insulting behaviour towards",
+      "make a threatening communication to",
+      "make an abusive communication to",
+      "make an insulting communication to"
      ]
     },
     {
@@ -4609,13 +4682,64 @@
      ]
     }
    ],
-   "particulars": "did {means} towards one {victim}, to wit, by {act}, {limb}, in contravention of section 5(1) of the Protection from Harassment Act 2014",
+   "particulars": "did {means} one {victim}, to wit, by {act}, {limb}, in contravention of section 5(1) of the Protection from Harassment Act 2014",
    "notes": [
     "s.5(1): an individual or entity must not by any means use towards another person any threatening, abusive or insulting words or behaviour, or make any threatening, abusive or insulting communication to another person, either (a) with the intent (i) to cause the victim to believe unlawful violence will be used by any person against the victim or any other person, or (ii) to provoke the use of unlawful violence by the victim or another person against any other person; or (b) whereby the victim is likely to believe that violence will be used, or it is likely that violence will be provoked.",
     "Max (s.5(2)): fine up to $5,000, or up to 12 months, or both. Subsequent conviction (s.8(1)(c)): fine up to $10,000, or up to 2 years, or both. Vulnerable person or intimate partner: up to twice the maximum (ss.8A, 8B).",
     "Publishing identity information with the same intent or knowledge is s.5(1A): use a different particular. Defences (s.5(3)): no reason to believe the victim would perceive it (limb (b) only), or the conduct was reasonable.",
     "Arrest without warrant only if committed in a police officer's view (s.18(1)).",
     "Source: Sources/Protection from Harassment Act 2014.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Threatening a neighbour in the corridor",
+     "scenario": "During a quarrel over shoes left in the common corridor, the accused shouted at his neighbour that he would 'slash' him if he touched the shoes again.",
+     "values": {
+      "means": 0,
+      "act": "shouting at him \"if you touch my shoes again I will slash you\"",
+      "victim": "Goh Kim Seng, NRIC No. S6715832C",
+      "limb": 0
+     },
+     "tips": [
+      "Intent (limb (a)(i)): record what was said word for word, his tone and gestures, and any history between them. If there is doubt about intent, use limb (b)(i) (likely to believe).",
+      "Arrest without warrant only if in a police officer's view (s.18(1)); otherwise refer for summons or a Magistrate's complaint."
+     ],
+     "accused": {
+      "name": "Teo Chin Huat",
+      "id": "NRIC No. S6328174Z",
+      "age": "61"
+     },
+     "when": {
+      "date": "5th April 2026",
+      "time": "8.45 pm",
+      "place": "the common corridor outside Blk 641 Hougang Avenue 8 #06-245"
+     }
+    },
+    {
+     "title": "Threatening WhatsApp messages to a former business partner",
+     "scenario": "After a dispute over money, the accused sent his former business partner WhatsApp messages saying people would come to his house 'to settle him'.",
+     "values": {
+      "means": 6,
+      "act": "sending him WhatsApp messages stating \"my people will come to your house to settle you\"",
+      "victim": "Hendra Wijaya, FIN No. F7123846N",
+      "limb": 2
+     },
+     "changes": "Communication limb, and limb (b)(i): the victim was likely to believe violence would be used, so intent need not be proved.",
+     "tips": [
+      "Screenshot the messages on the victim's phone with the sender's number visible, and link the number to the accused (subscriber check, his own phone).",
+      "Under limb (b), the defence in s.5(3)(a) (no reason to believe the words would be seen) may be raised: note how he knew the victim would read them."
+     ],
+     "accused": {
+      "name": "Leong Wai Mun",
+      "id": "NRIC No. S7629145B",
+      "age": "47"
+     },
+     "when": {
+      "date": "16th August 2026",
+      "time": "11.20 pm",
+      "place": "Blk 266 Yishun Street 22 #10-31"
+     }
+    }
    ]
   },
   {
@@ -4655,6 +4779,31 @@
     "Max, individual (s.19(1)(b)): fine of $30,000 to $300,000 and imprisonment up to 4 years; second or subsequent offence: fine of $30,000 to $300,000 and imprisonment up to 7 years. Body corporate: fine of $50,000 to $500,000. Liable to caning up to 6 strokes (12 for a second or subsequent offence) under s.19(2), subject to CPC ss.325(1) and 330(1).",
     "Arrestable without warrant and not bailable (MA s.86).",
     "Source: Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026."
+   ],
+   "examples": [
+    {
+     "title": "Lending through WhatsApp adverts",
+     "scenario": "The accused advertised 'fast cash loans' on WhatsApp and lent money to at least three people, including $2,000 to the victim repayable at $300 a week for 10 weeks.",
+     "values": {
+      "mode": 0,
+      "capacity": 0,
+      "details": "lending S$2,000 to one Ramesh s/o Krishnan, NRIC No. S7823164H, repayable at S$300 a week for 10 weeks"
+     },
+     "tips": [
+      "One loan can show the business when combined with the adverts and the other borrowers; get statements from as many borrowers as possible and the bank or PayNow records of repayments.",
+      "Check with the Registry of Moneylenders that he holds no licence and is not an excluded or exempt moneylender."
+     ],
+     "accused": {
+      "name": "Benjamin Goh Teck Soon",
+      "id": "NRIC No. S8135927D",
+      "age": "35"
+     },
+     "when": {
+      "date": "10th February 2026",
+      "time": "4.00 pm",
+      "place": "the coffee shop at Blk 702 Ang Mo Kio Avenue 8"
+     }
+    }
    ]
   },
   {
@@ -10887,6 +11036,658 @@
       "date": "20th April 2026",
       "time": "9.30 pm",
       "place": "Blk 316 Yishun Ring Road #04-1123"
+     }
+    }
+   ]
+  },
+  {
+   "section": "474",
+   "title": "Possession of a forged document or electronic record, intending to use it as genuine",
+   "punishable": "section 474 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "kind",
+     "label": "Document or electronic record",
+     "type": "select",
+     "options": [
+      "document",
+      "electronic record"
+     ]
+    },
+    {
+     "id": "document",
+     "label": "Forged item (what it is)",
+     "placeholder": "a Singapore identity card bearing NRIC No. S1234567A, the name of Tan Ah Kow and your photograph"
+    },
+    {
+     "id": "manner",
+     "label": "Fraudulently / dishonestly",
+     "type": "select",
+     "options": [
+      "fraudulently",
+      "dishonestly"
+     ]
+    },
+    {
+     "id": "desc",
+     "label": "Description (s.466 or s.467)",
+     "type": "select",
+     "options": [
+      "a record or proceeding of or before a court of justice",
+      "a register of birth, baptism, marriage or burial",
+      "a register kept by a public servant as such",
+      "a certificate or document purporting to be made by a public servant in his official capacity",
+      "an authority to institute or defend a suit, or to take any proceedings therein, or to confess judgment",
+      "a power of attorney",
+      "a valuable security",
+      "a will",
+      "an authority to adopt a child",
+      "a document purporting to give authority to any person to make or transfer any valuable security, or to receive the principal, interest or dividends thereon",
+      "a document purporting to give authority to any person to receive or deliver any money, movable property or valuable security",
+      "a document purporting to be an acquittance or a receipt acknowledging the payment of money, or for the delivery of any movable property or valuable security"
+     ],
+     "under": [
+      "466",
+      "466",
+      "466",
+      "466",
+      "466",
+      "466",
+      "467",
+      "467",
+      "467",
+      "467",
+      "467",
+      "467"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession a {kind}, namely {document}, knowing the same to be forged, and intending that the same shall {manner} be used as genuine, which {kind} is of a description mentioned in section {desc:under} of the Penal Code 1871, namely, {desc}",
+   "notes": [
+    "s.474: whoever has in his possession any document or electronic record, knowing the same to be forged, and intending that the same shall fraudulently or dishonestly be used as genuine.",
+    "Max: if of a description in s.466, up to 10 years, and liable to fine; if of a description in s.467, up to 15 years, and liable to fine. The s.467 limb names a 'document' only, so a forged electronic record falls under the s.466 limb or not at all.",
+    "s.474 covers only s.466 and s.467 documents. Possession of an ordinary forged document (e.g. a fake MC or tenancy agreement) is not an offence under s.474; look at s.471 (use), s.465 or s.468 (making) instead.",
+    "Elements: (1) possession; (2) knowledge that it is forged (s.470: made by forgery, s.463/464); (3) intent that it be used as genuine fraudulently or dishonestly. Evidence of intent: where it was kept, what it was made for, attempts to use it, messages arranging its purchase.",
+    "'Public servant' is defined in s.21. For a forged identity card or passport, also consider the identity card or passport laws (not in Sources/).",
+    "CPC First Schedule: arrestable, warrant, not bailable (both limbs).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Forged identity card kept to rent a room",
+     "scenario": "Officers searching the accused's bag found a Singapore identity card with his photograph and another person's name and NRIC number. He said he bought it online to rent a room without using his own name.",
+     "values": {
+      "kind": 0,
+      "document": "a Singapore identity card bearing NRIC No. S7712408C, the name 'Goh Wee Liang' and your photograph",
+      "manner": 1,
+      "desc": 3
+     },
+     "tips": [
+      "A Singapore identity card is issued by an ICA officer, so it is a document purporting to be made by a public servant in his official capacity (s.466 limb, 10 years). Get ICA to confirm that the card is not genuine and whose particulars it carries.",
+      "Seize the phone: messages buying the card and arranging the room show knowledge and intent."
+     ],
+     "accused": {
+      "name": "Ong Jia Hao",
+      "id": "NRIC No. S9524817F",
+      "age": "30"
+     },
+     "when": {
+      "date": "3rd August 2026",
+      "time": "11.15 pm",
+      "place": "the void deck of Blk 628 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Forged cashier's order to pay for a car",
+     "scenario": "The accused was arrested at a used-car dealer's office in Yishun holding a forged cashier's order for $38,000, which he was about to hand over as payment for a car.",
+     "values": {
+      "kind": 0,
+      "document": "a cashier's order no. 778215 for S$38,000 purportedly issued by United Overseas Bank Limited in favour of Northline Motors Pte Ltd",
+      "manner": 0,
+      "desc": 6
+     },
+     "changes": "s.467 limb: a cashier's order is a valuable security (s.30), so the maximum is 15 years.",
+     "tips": [
+      "If he had handed it over and the car was released, charge cheating under s.420 and using a forged document under s.471 read with s.467 instead of, or as well as, s.474.",
+      "Ask the bank for a letter confirming that no such cashier's order was issued."
+     ],
+     "accused": {
+      "name": "Rizal bin Hashim",
+      "id": "NRIC No. S8317604K",
+      "age": "43"
+     },
+     "when": {
+      "date": "21st October 2026",
+      "time": "2.40 pm",
+      "place": "Northline Motors Pte Ltd, 8 Yishun Industrial Street 1 #01-12"
+     }
+    }
+   ]
+  },
+  {
+   "section": "477A",
+   "title": "Falsification of accounts by a clerk or servant",
+   "punishable": "section 477A of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "capacity",
+     "label": "Capacity",
+     "type": "select",
+     "options": [
+      "clerk",
+      "officer",
+      "servant",
+      "person employed in the capacity of a clerk, officer or servant",
+      "person acting in the capacity of a clerk, officer or servant"
+     ]
+    },
+    {
+     "id": "employer",
+     "label": "Employer",
+     "placeholder": "Lim Hardware Pte Ltd"
+    },
+    {
+     "id": "role",
+     "label": "Job (to wit)",
+     "placeholder": "an accounts assistant"
+    },
+    {
+     "id": "act",
+     "label": "What was done",
+     "type": "select",
+     "options": [
+      "falsify",
+      "alter",
+      "destroy",
+      "conceal",
+      "mutilate",
+      "make a false entry in",
+      "abet the making of a false entry in",
+      "omit a material particular from",
+      "alter a material particular in"
+     ]
+    },
+    {
+     "id": "record",
+     "label": "Book, record or account",
+     "placeholder": "the cash sales record of the said company for 4th March 2026"
+    },
+    {
+     "id": "belongs",
+     "label": "Relation to employer",
+     "type": "select",
+     "options": [
+      "which belonged to your employer",
+      "which was in the possession of your employer",
+      "which had been received by you for or on behalf of your employer"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit, by ...)",
+     "placeholder": "recording a cash sale of S$1,200 as S$200"
+    }
+   ],
+   "particulars": "being a {capacity} of {employer}, to wit, {role}, did intentionally and with intent to defraud {act} {record}, {belongs}, to wit, by {how}",
+   "notes": [
+    "s.477A: whoever, being a clerk, officer or servant, or employed or acting in the capacity of one, intentionally and with intent to defraud destroys, alters, conceals, mutilates or falsifies any book, electronic record, paper, writing, valuable security or account (or a set thereof) which belongs to or is in the possession of his employer, or has been received by him for or on behalf of his employer, or makes or abets the making of a false entry in, or omits or alters (or abets the omission or alteration of) a material particular from or in, any of them.",
+    "Max: 10 years, or fine, or both.",
+    "Explanation 1: the charge may allege a general intent to defraud, without naming the person to be defrauded, the sum, or the day of the offence. Explanation 2: records serving the same function or purpose form a 'set'.",
+    "s.477A is not in CPC s.124(3), so there is no gross-sum charge; for repeated entries over a period, use an amalgamated charge (CPC s.124(4)) or one charge per entry.",
+    "The money taken is usually a separate charge: s.408 (CBT by servant) or s.381 (theft by servant). The false entry hides it; charge both where the evidence supports both.",
+    "Evidence: the original and altered records (system audit trail, login IDs, timestamps), the till or bank records showing the true figure, and the employer's account of the accused's duties and access.",
+    "CPC First Schedule: arrestable, warrant, not bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Under-recording a cash sale",
+     "scenario": "A cashier at a hardware shop keyed a $1,280 cash sale into the shop's point-of-sale system as $280 and kept the difference.",
+     "values": {
+      "capacity": 2,
+      "employer": "Soon Huat Hardware Trading Pte Ltd",
+      "role": "a cashier",
+      "act": 5,
+      "record": "the point-of-sale sales record of the said company for 4th March 2026",
+      "belongs": 0,
+      "how": "recording a cash sale of S$1,280 to a customer as a sale of S$280"
+     },
+     "tips": [
+      "Charge the S$1,000 kept under s.408 or s.381 as well. The POS audit log and the customer's receipt show the true sale."
+     ],
+     "accused": {
+      "name": "Tay Mei Ling",
+      "id": "NRIC No. S8926471B",
+      "age": "36"
+     },
+     "when": {
+      "date": "4th March 2026",
+      "time": "5.20 pm",
+      "place": "Soon Huat Hardware Trading Pte Ltd, Blk 3 Ang Mo Kio Industrial Park 2A #01-18"
+     }
+    },
+    {
+     "title": "Fake refunds over three months (amalgamated)",
+     "scenario": "An accounts assistant entered 14 refunds to made-up customers in her company's accounting system between January and March 2026, so that the refunds hid cash she had taken.",
+     "values": {
+      "capacity": 2,
+      "employer": "Brightway Electrical Pte Ltd",
+      "role": "an accounts assistant",
+      "act": 5,
+      "record": "the accounts receivable ledger of the said company kept in its accounting system",
+      "belongs": 0,
+      "how": "entering refunds to customers who did not exist, totalling S$9,860"
+     },
+     "amalgamated": {
+      "count": "14",
+      "from": "5th January 2026",
+      "to": "27th March 2026",
+      "places": "the office of Brightway Electrical Pte Ltd at 51 Hougang Street 92"
+     },
+     "changes": "Amalgamated (CPC s.124(4)): the 14 false entries are the same offence by the same method against the same employer within 12 months, so they form a course of conduct.",
+     "tips": [
+      "List the 14 entries in a schedule to the summary of facts, with their dates and amounts, and tie each one to her login ID."
+     ],
+     "accused": {
+      "name": "Nurul Ain binte Rahmat",
+      "id": "NRIC No. S9116384H",
+      "age": "33"
+     }
+    }
+   ]
+  },
+  {
+   "section": "489C",
+   "title": "Possession of forged or counterfeit currency or bank notes",
+   "punishable": "section 489C of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Notes or coins (number, value, serial no.)",
+     "placeholder": "10 pieces of S$50 currency notes, all bearing serial no. 4AB123456"
+    },
+    {
+     "id": "fc",
+     "label": "Forged / counterfeit",
+     "type": "select",
+     "options": [
+      "forged",
+      "counterfeit"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Currency or bank note",
+     "type": "select",
+     "options": [
+      "currency",
+      "bank notes"
+     ]
+    },
+    {
+     "id": "knowledge",
+     "label": "Knowing / reason to believe",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reason to believe"
+     ]
+    },
+    {
+     "id": "intent",
+     "label": "Intent",
+     "type": "select",
+     "options": [
+      "intending to use the same as genuine",
+      "intending that the same may be used as genuine"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession {item}, which were {fc} {kind}, {knowledge} the same to be {fc}, and {intent}",
+   "notes": [
+    "s.489C: whoever has in his possession any forged or counterfeit currency or bank note, knowing or having reason to believe the same to be forged or counterfeit and intending to use the same as genuine or that it may be used as genuine.",
+    "Max: 15 years, and liable to fine.",
+    "Definitions (s.489A(2)): 'currency' includes any currency note or coin which is legal tender in the country where it is issued; 'bank note' is a promissory note or engagement for payment to bearer on demand issued by a bank or by or under the authority of a government, intended to be used as money. Foreign notes count.",
+    "Near misses: using as genuine, delivering, selling, buying or receiving the notes is s.489B (20 years, and liable to fine); making them is s.489A (20 years); possessing instruments or materials for making them is s.489D (20 years). Possession with no intent to use them as genuine (e.g. clearly marked prop money kept as a souvenir) is not s.489C.",
+    "Evidence: seize every note, record the serial numbers, and send them to the issuing authority (for Singapore notes, MAS) for a report that they are not genuine. Knowledge and intent: identical serial numbers, where they were kept, messages buying them, attempts to spend them.",
+    "CPC First Schedule: arrestable, warrant, not bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Fake $50 notes in a wallet",
+     "scenario": "After a hawker reported a fake $50 note, officers found 9 more $50 notes with the same serial number in the accused's wallet. He admitted buying them online to spend at hawker stalls.",
+     "values": {
+      "item": "9 pieces of S$50 currency notes, all bearing serial no. 3KW507219",
+      "fc": 1,
+      "kind": 0,
+      "knowledge": 0,
+      "intent": 0
+     },
+     "tips": [
+      "Spending the first note is a separate s.489B charge (using as genuine). Get the hawker's statement and the note he received.",
+      "The same serial number on every note goes to knowledge."
+     ],
+     "accused": {
+      "name": "Darren Kwek Zhi Yong",
+      "id": "NRIC No. T0051738J",
+      "age": "26"
+     },
+     "when": {
+      "date": "12th June 2026",
+      "time": "1.10 pm",
+      "place": "Blk 724 Ang Mo Kio Avenue 6 Market and Food Centre"
+     }
+    },
+    {
+     "title": "Counterfeit US dollar notes kept for a buyer",
+     "scenario": "The accused was found with 40 counterfeit US$100 notes at home. Messages on his phone showed he was holding them for a contact who would pass them off at money changers.",
+     "values": {
+      "item": "40 pieces of US$100 currency notes",
+      "fc": 1,
+      "kind": 0,
+      "knowledge": 1,
+      "intent": 1
+     },
+     "changes": "Foreign currency counts, and the second intent ('that the same may be used as genuine') covers notes he meant someone else to spend.",
+     "tips": [
+      "Ask the issuing authority (through the bank or MAS) for a report on the US notes, and preserve the messages about the planned use."
+     ],
+     "accused": {
+      "name": "Lau Chee Keong",
+      "id": "NRIC No. S7408125D",
+      "age": "52"
+     },
+     "when": {
+      "date": "8th September 2026",
+      "time": "7.30 am",
+      "place": "Blk 315 Hougang Avenue 5 #07-432"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MDA1973",
+   "section": "8(a)",
+   "title": "Possession of a controlled drug",
+   "offenceUnder": "section 8(a) of the Misuse of Drugs Act 1973",
+   "punishable": "section {record:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "cls",
+     "label": "Class (First Schedule)",
+     "type": "select",
+     "options": [
+      "Class A",
+      "Class B",
+      "Class C"
+     ]
+    },
+    {
+     "id": "drug",
+     "label": "Drug (to wit, as in the HSA report)",
+     "placeholder": "one packet containing not less than 0.82 grammes of crystalline substance, which was analysed and found to contain methamphetamine"
+    },
+    {
+     "id": "record",
+     "label": "Previous conviction under s.8(a) or 11I(1)(a)?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes, and the Second Schedule entry is subject to section 33(3B)"
+     ],
+     "under": [
+      "33(1)",
+      "33(3B)"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession a controlled drug specified in {cls} of the First Schedule to the Misuse of Drugs Act 1973, to wit, {drug}, without authorisation under the said Act or the regulations made thereunder",
+   "notes": [
+    "s.8: except as authorised by this Act, it shall be an offence for a person to (a) have in his or her possession a controlled drug.",
+    "Punishment is set by the Second Schedule through s.33(1). General (any controlled drug not otherwise provided, Second Schedule s.8(a)(9)): max 10 years or $20,000 or both, subject to s.33(3B). Higher bands apply to specified quantities of opium, morphine, diamorphine, cannabis, cannabis mixture, cannabis resin, cocaine and methamphetamine: check the Second Schedule against the HSA weight before charging.",
+    "s.33(3B): with a previous conviction under s.8(a) or 11I(1)(a), and where the Second Schedule entry says 'subject to section 33(3B)': 2 to 10 years, and liable to fine up to $20,000. The 'previous conviction' choice sets the punishment section.",
+    "Presumptions (s.18): a person with anything containing the drug, or its keys, or the keys of the place where it is found, is presumed to possess it (s.18(1)); a person proved or presumed to possess a drug is presumed to know its nature (s.18(2)). Joint possession: s.18(4).",
+    "Near misses: above the s.17 quantities (e.g. more than 25 g of methamphetamine, 15 g of cannabis, 2 g of diamorphine), possession is presumed to be for trafficking: consider s.5(1)(a) read with s.5(2). Psychoactive substances (not controlled drugs) are s.11I(1)(a).",
+    "Arrest: MDA s.25. Evidence: HSA analysis certificate (class and weight), seizure and exhibit chain, where the drug was found, DNA/fingerprints on the packaging.",
+    "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ],
+   "examples": [
+    {
+     "title": "Small packet of methamphetamine in a pocket",
+     "scenario": "During a spot check, officers found a small packet of crystalline substance in the accused's trouser pocket. HSA found it contained methamphetamine. He has no previous drug record.",
+     "values": {
+      "cls": 0,
+      "drug": "one packet containing not less than 0.41 grammes of crystalline substance, which was analysed and found to contain methamphetamine",
+      "record": 0
+     },
+     "tips": [
+      "Methamphetamine is a Class A drug (First Schedule, Part 1). 0.41 grammes is far below the s.17(h) 25-gramme figure, so possession, not trafficking.",
+      "If his urine is also positive, add a separate s.8(b) consumption charge."
+     ],
+     "accused": {
+      "name": "Muhammad Hafiz bin Zulkifli",
+      "id": "NRIC No. S9638271E",
+      "age": "29"
+     },
+     "when": {
+      "date": "17th July 2026",
+      "time": "12.45 am",
+      "place": "the multi-storey car park at Blk 873 Yishun Street 81"
+     }
+    },
+    {
+     "title": "Repeat offender with cannabis at home",
+     "scenario": "A search of the accused's bedroom found a sealed bag of vegetable matter that HSA found to be 4.6 grammes of cannabis. He was convicted under s.8(a) in 2021.",
+     "values": {
+      "cls": 0,
+      "drug": "one ziplock bag containing not less than 4.6 grammes of vegetable matter, which was analysed and found to be cannabis",
+      "record": 1
+     },
+     "changes": "Previous s.8(a) conviction: the Second Schedule entry for under 330 grammes of cannabis is 'subject to section 33(3B)', so the charge is punishable under s.33(3B) (2 to 10 years).",
+     "tips": [
+      "Attach the previous conviction to the charge sheet and check the exact Second Schedule line against the HSA weight.",
+      "The bag was in his bedroom: rely on s.18(1)(c) (keys of the place) only if others had no access; otherwise prove possession directly."
+     ],
+     "accused": {
+      "name": "Tan Wei Ming",
+      "id": "NRIC No. S8829405J",
+      "age": "37"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "6.30 am",
+      "place": "Blk 456 Hougang Avenue 10 #09-312"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MDA1973",
+   "section": "9",
+   "title": "Possession of a pipe, utensil or other article for consuming a controlled drug",
+   "offenceUnder": "section 9 of the Misuse of Drugs Act 1973",
+   "punishable": "section 33(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "article",
+     "label": "Article(s)",
+     "placeholder": "one improvised glass smoking utensil"
+    },
+    {
+     "id": "use",
+     "label": "Intended for",
+     "type": "select",
+     "options": [
+      "the smoking",
+      "the administration",
+      "the consumption"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession {article}, intended for {use} of a controlled drug, without authorisation under the Misuse of Drugs Act 1973 or the regulations made thereunder",
+   "notes": [
+    "s.9: except as authorised by this Act, it shall be an offence for a person to have in his or her possession any pipe, syringe, utensil, apparatus or other article intended for the smoking, administration or consumption of a controlled drug.",
+    "Max (Second Schedule, through s.33(1)): 3 years or $10,000 or both.",
+    "The article must be intended for drug use: drug traces on it (HSA report), how it was made or adapted (e.g. a glass tube with burn marks, a straw cut into a scoop), and where it was found help prove intent.",
+    "Near misses: the same article for a psychoactive substance is s.11K(1). If drug traces are enough to weigh, consider s.8(a) for the drug as well.",
+    "Arrest: MDA s.25.",
+    "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ],
+   "examples": [
+    {
+     "title": "Glass utensil in a sling bag",
+     "scenario": "Officers found an improvised glass smoking utensil with burnt residue in the accused's sling bag. HSA found methamphetamine traces on it.",
+     "values": {
+      "article": "one improvised glass smoking utensil stained with methamphetamine",
+      "use": 0
+     },
+     "tips": [
+      "Send the utensil to HSA for trace analysis before charging, and photograph it before it is packed."
+     ],
+     "accused": {
+      "name": "Chua Boon Seng",
+      "id": "NRIC No. S7216839A",
+      "age": "54"
+     },
+     "when": {
+      "date": "25th August 2026",
+      "time": "9.50 pm",
+      "place": "the staircase landing of Blk 162 Yishun Street 11"
+     }
+    },
+    {
+     "title": "Syringes kept at home",
+     "scenario": "A search of the accused's flat found three used syringes in a drawer, with diamorphine traces, beside a lighter and a spoon.",
+     "values": {
+      "article": "three syringes",
+      "use": 1
+     },
+     "changes": "Administration limb: syringes for injecting the drug.",
+     "tips": [
+      "Charge one s.9 offence for all articles found together, describing each item. The spoon and lighter may be listed too if HSA found traces on them."
+     ],
+     "accused": {
+      "name": "Sivakumar s/o Ramasamy",
+      "id": "NRIC No. S6927350G",
+      "age": "58"
+     },
+     "when": {
+      "date": "14th October 2026",
+      "time": "7.05 am",
+      "place": "Blk 211 Ang Mo Kio Avenue 3 #04-1438"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "3(1)",
+   "title": "Unauthorised access to computer material",
+   "offenceUnder": "section 3(1) of the Computer Misuse Act 1993",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "computer",
+     "label": "Computer used",
+     "placeholder": "your mobile phone, an iPhone 15"
+    },
+    {
+     "id": "function",
+     "label": "Function (to wit)",
+     "placeholder": "logging in to the Instagram account 'tan.ahkow' with its password"
+    },
+    {
+     "id": "target",
+     "label": "Program or data accessed",
+     "placeholder": "the data of the Instagram account 'tan.ahkow' belonging to one Tan Ah Kow, NRIC No. S1234567A,"
+    },
+    {
+     "id": "where",
+     "label": "Computer holding the data",
+     "placeholder": "the servers of Meta Platforms, Inc."
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction",
+      "damage was caused as a result"
+     ],
+     "under": [
+      "3(1)(a)",
+      "3(1)(b)",
+      "3(2)"
+     ]
+    }
+   ],
+   "particulars": "did knowingly cause a computer, namely {computer}, to perform a function, to wit, {function}, for the purpose of securing access without authority to {target} held in a computer, namely {where}",
+   "notes": [
+    "s.3(1): any person who knowingly causes a computer to perform any function for the purpose of securing access without authority to any program or data held in any computer.",
+    "Max: s.3(1)(a): fine up to $5,000, or up to 2 years, or both; s.3(1)(b) second or subsequent conviction: fine up to $10,000, or up to 3 years, or both; s.3(2) if any damage is caused: fine up to $50,000, or up to 7 years, or both. The 'Punishment' choice sets the subsection; for s.3(2), say what the damage was in the to-wit.",
+    "'Without authority' (s.2(5)): the accused was not entitled to control that kind of access and did not have the consent of someone who was. Knowing a password is not consent. It does not matter which program, data or computer was targeted (s.3(3)).",
+    "Near misses: access with intent to commit an offence involving property, fraud, dishonesty or bodily harm punishable with 2 years or more is s.4 (10 years). Changing or deleting data is s.5. A protected computer (e.g. government, banking, infrastructure) raises the punishment under s.11.",
+    "Evidence: the platform's login records (IP address, device, times), the account owner's statement that no consent was given, and the accused's device (forensic extraction).",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Logging in to an ex-partner's Instagram",
+     "scenario": "After a break-up, the accused used a password he had seen his ex-girlfriend type to log in to her Instagram account from his phone and read her messages.",
+     "values": {
+      "computer": "your mobile phone, a Samsung Galaxy S24",
+      "function": "logging in to the Instagram account 'mei.lin.chua' using its password",
+      "target": "the data of the Instagram account 'mei.lin.chua' belonging to one Chua Mei Lin, NRIC No. S0128463F,",
+      "where": "the servers of Meta Platforms, Inc.",
+      "pen": 0
+     },
+     "tips": [
+      "Ask Meta (through the proper channel) for the login records, and get the victim's statement that she never gave him the password or consent to log in.",
+      "If he then posted or changed anything, consider s.5 (unauthorised modification) for that act."
+     ],
+     "accused": {
+      "name": "Kenneth Lim Jun Hao",
+      "id": "NRIC No. T0236817D",
+      "age": "24"
+     },
+     "when": {
+      "date": "9th May 2026",
+      "time": "1.30 am",
+      "place": "Blk 851 Yishun Street 81 #08-205"
+     }
+    },
+    {
+     "title": "Former employee uses an old login (repeat offender)",
+     "scenario": "Two weeks after he left the company, the accused used his old staff login on his laptop to access the company's customer database. He was convicted under s.3(1) in 2023.",
+     "values": {
+      "computer": "your laptop computer, a Lenovo ThinkPad",
+      "function": "logging in to the customer relationship management system of Hillview Renovation Pte Ltd with your former staff user ID and password",
+      "target": "the customer records of Hillview Renovation Pte Ltd",
+      "where": "the cloud server used by Hillview Renovation Pte Ltd",
+      "pen": 1
+     },
+     "changes": "Second or subsequent conviction: punishable under s.3(1)(b) (fine up to $10,000, or up to 3 years, or both).",
+     "tips": [
+      "Get the company's letter showing the date his access was withdrawn (or should have ended), and the system's audit log for the login.",
+      "If he took customer data to use for a rival business, consider s.4 if the intended offence qualifies."
+     ],
+     "accused": {
+      "name": "Jason Ng Kok Wah",
+      "id": "NRIC No. S8521736B",
+      "age": "41"
+     },
+     "when": {
+      "date": "19th November 2026",
+      "time": "10.10 pm",
+      "place": "Blk 987 Hougang Street 91 #12-56"
      }
     }
    ]
