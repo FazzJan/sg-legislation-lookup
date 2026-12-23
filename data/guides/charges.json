@@ -2426,7 +2426,8 @@
    "particulars": "did commit theft of {property}, valued at about S${value}, in the possession of one {victim}, having made preparation for causing {harm} to any person in order to {purpose}, to wit, by {prep}",
    "notes": [
     "Max: 10 years, and liable to caning (s.382 as amended by Act 21 of 2025 wef 17/8/2026).",
-    "The preparation may be for causing death, hurt or restraint, or fear of death, hurt or restraint, to any person, in order to commit the theft, escape after it, or retain the property (see illustrations (a) and (b))."
+    "The preparation may be for causing death, hurt or restraint, or fear of death, hurt or restraint, to any person, in order to commit the theft, escape after it, or retain the property (see illustrations (a) and (b)).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2452,6 +2453,32 @@
       "date": "3rd December 2026",
       "time": "10.50 pm",
       "place": "the minimart at Blk 215 Ang Mo Kio Avenue 1 #01-877"
+     }
+    },
+    {
+     "title": "Pickpocket with a companion posted to hold the victim back",
+     "scenario": "At a market, the accused took a wallet from a man's back pocket while a companion (not yet identified) stood beside the man, ready to hold him back if he noticed and tried to stop the accused.",
+     "values": {
+      "property": "one brown leather wallet containing S$230 in cash",
+      "value": "290",
+      "victim": "Chua Boon Keng, NRIC No. S6234157F",
+      "harm": 2,
+      "purpose": 1,
+      "prep": "arranging for an unknown companion to stand beside the said Chua Boon Keng to restrain him should he try to stop you"
+     },
+     "changes": "Illustration (b) to s.382: the preparation is for restraint, made through a companion, in order to escape after the theft. When the companion is identified, consider charging both, read with s.34.",
+     "tips": [
+      "CCTV showing the companion positioning himself before the theft is the key evidence of 'preparation'."
+     ],
+     "accused": {
+      "name": "Wong Kar Leong",
+      "id": "NRIC No. S7134286C",
+      "age": "48"
+     },
+     "when": {
+      "date": "11th October 2026",
+      "time": "8.20 am",
+      "place": "Ang Mo Kio Avenue 6 Market, Blk 724 Ang Mo Kio Avenue 6"
      }
     }
    ]
@@ -2529,6 +2556,32 @@
       "time": "10.45 pm",
       "place": "the bus stop outside Blk 645 Hougang Avenue 8"
      }
+    },
+    {
+     "title": "Hurt caused in a failed handbag snatch",
+     "scenario": "The accused tried to snatch a woman's handbag. When she held on, he shoved her to the ground, grazing her knees, and ran off without the bag.",
+     "values": {
+      "victim": "Siti Mariam binte Yusof, NRIC No. S6823415J",
+      "act": "pushing her to the ground",
+      "stage": 1,
+      "property": "one black handbag containing a wallet and a mobile phone",
+      "value": "850",
+      "owner": "the said Siti Mariam binte Yusof"
+     },
+     "changes": "Attempt limb ('in attempting to commit robbery'): s.394 itself covers it, so do not tick attempt (s.512). Same punishment: 5 to 20 years and at least 12 strokes.",
+     "tips": [
+      "Get the medical report for the grazes (hurt, s.319) and the bag's contents and value from the victim."
+     ],
+     "accused": {
+      "name": "Ryan Lee Jun Yi",
+      "id": "NRIC No. T0034672H",
+      "age": "26"
+     },
+     "when": {
+      "date": "4th December 2026",
+      "time": "10.10 pm",
+      "place": "the walkway beside Blk 301 Yishun Central 1"
+     }
     }
    ]
   },
@@ -2593,6 +2646,31 @@
       "date": "22nd August 2026",
       "time": "3.40 am",
       "place": "Blk 237 Yishun Ring Road #01-1045"
+     }
+    },
+    {
+     "title": "Breaking into a coffee shop storeroom to steal",
+     "scenario": "After closing, the accused forced open the back door of a coffee shop's storeroom intending to steal cartons of cigarettes. A staff member returning for her phone found him inside.",
+     "values": {
+      "premises": "the storeroom of the coffee shop at Blk 352 Hougang Avenue 7 #01-1210",
+      "use": 1,
+      "victim": "Heng Ah Choon, NRIC No. S6512874D",
+      "intent": "theft"
+     },
+     "changes": "A building used as a place for the custody of property (s.442), not a dwelling. 'In the possession of' is the coffee shop operator who has the storeroom.",
+     "tips": [
+      "Photograph the forced door and seize any tools he used; if he was carrying house-breaking implements, consider s.453 too.",
+      "Night-time house-breaking (old ss.456–458) is repealed: charge s.451 whatever the hour."
+     ],
+     "accused": {
+      "name": "Suresh s/o Arumugam",
+      "id": "NRIC No. S7845123B",
+      "age": "43"
+     },
+     "when": {
+      "date": "30th September 2026",
+      "time": "1.40 am",
+      "place": "Blk 352 Hougang Avenue 7 #01-1210"
      }
     }
    ]
@@ -2717,6 +2795,31 @@
       "time": "1.30 am",
       "place": "Ang Mo Kio Town Garden West, Ang Mo Kio Avenue 6"
      }
+    },
+    {
+     "title": "Five men rob a food delivery rider",
+     "scenario": "The accused and four others stopped a food delivery rider at a car park, surrounded him and threatened to beat him up, and took his mobile phone and e-bike.",
+     "values": {
+      "others": "Tan Kai Wen, Mohamed Rizal bin Osman, Lim Zheng Hong and Vikram s/o Selvam",
+      "property": "one Samsung Galaxy S25 mobile phone and one green e-bike",
+      "value": "2,400",
+      "victim": "Ahmad Danial bin Zulkifli, NRIC No. T0312478B"
+     },
+     "changes": "Different victim and property. Everyone who took part, including any who were only present and aiding, commits gang-robbery (s.391). For a person who only kept lookout, re-word the 'to wit' by hand, e.g. 'were present and aiding the said persons in conjointly committing robbery'.",
+     "tips": [
+      "Track the e-bike and phone for recovery; check second-hand listings and pawnshops.",
+      "Each accused gets his own charge naming the other four."
+     ],
+     "accused": {
+      "name": "Brandon Chia Wei Lun",
+      "id": "NRIC No. T0423617C",
+      "age": "18"
+     },
+     "when": {
+      "date": "13th November 2026",
+      "time": "11.35 pm",
+      "place": "the open car park at Blk 980 Hougang Street 91"
+     }
     }
    ]
   },
@@ -2754,7 +2857,8 @@
    "particulars": "did commit forgery by making a false document or electronic record, namely {document}, to wit, by {act}, with intent {intent}",
    "notes": [
     "Forgery (s.463): making any false document or electronic record, or part of one, with intent to cause damage or injury to the public or any person, to support any claim or title, to cause any person to part with property or enter into a contract, or to commit fraud or that fraud may be committed. Making a false document is defined in s.464.",
-    "Max (s.465): 4 years, or fine, or both. Forgery of court records or public registers: s.466. Valuable security or will: s.467. For the purpose of cheating: s.468."
+    "Max (s.465): 4 years, or fine, or both. Forgery of court records or public registers: s.466. Valuable security or will: s.467. For the purpose of cheating: s.468.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2777,6 +2881,30 @@
       "date": "3rd February 2026",
       "time": "8.00 pm",
       "place": "Blk 503 Ang Mo Kio Avenue 5 #07-2210"
+     }
+    },
+    {
+     "title": "Fake employment letter to rent a room",
+     "scenario": "The accused made a letter on a company's letterhead, signed in the HR manager's name, stating that she was employed there on a monthly salary of $5,000, to show a landlord she could pay rent. She had never worked there.",
+     "values": {
+      "document": "a letter dated 2nd November 2026 purportedly issued by Brightway Logistics Pte Ltd confirming your employment",
+      "act": "preparing the said letter on the said company's letterhead and signing it in the name of its human resource manager without authority",
+      "intent": 5
+     },
+     "changes": "Intent to commit fraud (to deceive the landlord into letting the room to her). If the landlord was cheated into handing over property (e.g. keys and the room under a lease), consider s.468 (forgery for the purpose of cheating) instead.",
+     "tips": [
+      "Get the company to confirm in writing that she was never employed and the HR manager did not sign.",
+      "Showing the letter to the landlord is a separate s.471 charge."
+     ],
+     "accused": {
+      "name": "Joanne Lim Pei Shan",
+      "id": "NRIC No. S9234561F",
+      "age": "33"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "9.00 pm",
+      "place": "Blk 156 Yishun Street 11 #05-88"
      }
     }
    ]
@@ -2921,7 +3049,8 @@
    "notes": [
     "s.471: whoever fraudulently or dishonestly uses as genuine any document or electronic record which he knows or has reason to believe to be forged is punished in the same manner as if he had forged it. Forged document: s.470.",
     "The punishment follows the forgery provision that would apply (e.g. s.465: 4 years, or fine, or both; s.468: 10 years and liable to fine). Cite that section with s.471 in the charge (e.g. \"punishable under section 471 read with section 465\").",
-    "CPC First Schedule: arrestable, bailable; triable by the court that tries the forgery offence."
+    "CPC First Schedule: arrestable, bailable; triable by the court that tries the forgery offence.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2948,6 +3077,32 @@
       "date": "9th March 2026",
       "time": "9.05 am",
       "place": "Blk 455 Hougang Avenue 10 #11-210"
+     }
+    },
+    {
+     "title": "Handing a forged tenancy agreement to a school",
+     "scenario": "The accused gave a school's general office a tenancy agreement he knew was forged, to show he lived near the school for his son's registration.",
+     "values": {
+      "manner": 0,
+      "document": "a tenancy agreement dated 1st June 2026 purportedly between Goh Siew Lan as landlord and yourself as tenant for the flat at Blk 418 Ang Mo Kio Avenue 10 #04-1101",
+      "kind": 0,
+      "knowledge": 0,
+      "act": "handing it to the said school's staff as proof of your residential address"
+     },
+     "readWith": "465",
+     "changes": "A paper document handed over in person, and the forgery is plain forgery (s.465), so read with s.465: punished as if for forgery (4 years, or fine, or both).",
+     "tips": [
+      "Get the flat owner's statement that she never signed the agreement, and the school's record of what was submitted."
+     ],
+     "accused": {
+      "name": "Benjamin Soh Kian Hwee",
+      "id": "NRIC No. S8312476G",
+      "age": "42"
+     },
+     "when": {
+      "date": "8th July 2026",
+      "time": "10.30 am",
+      "place": "the general office of the primary school at 100 Ang Mo Kio Avenue 10"
      }
     }
    ]
@@ -13384,6 +13539,761 @@
       "date": "4th October 2026",
       "time": "6.20 am",
       "place": "the shop units at Blk 846 Yishun Street 81"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "14A(1)",
+   "title": "Harassing telephone call to an emergency telephone number",
+   "punishable": "section {phone:under} of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "number",
+     "label": "Emergency number called",
+     "placeholder": "999"
+    },
+    {
+     "id": "phone",
+     "label": "Telephone used",
+     "type": "select",
+     "options": [
+      "using the mobile telephone number {from}",
+      "using a public telephone located at {payphone}"
+     ],
+     "under": [
+      "14A(1)",
+      "14A(1) read with section 14A(3)(a)"
+     ]
+    },
+    {
+     "id": "from",
+     "label": "Mobile number used",
+     "placeholder": "8123 4567"
+    },
+    {
+     "id": "payphone",
+     "label": "Public telephone location",
+     "placeholder": "the void deck of Blk 123 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "intent",
+     "label": "Intent",
+     "type": "select",
+     "options": [
+      "annoy",
+      "abuse",
+      "threaten",
+      "harass"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person who answered (name and ID or rank)",
+     "placeholder": "Sergeant Tan Wei Ming of the Police Operations Command Centre"
+    },
+    {
+     "id": "act",
+     "label": "What was said or done (to wit)",
+     "placeholder": "repeatedly shouting vulgarities at him"
+    }
+   ],
+   "particulars": "did make a telephone call to an emergency telephone number, namely '{number}', {phone}, with intent to {intent} the person who answered the said telephone call, one {victim}, to wit, by {act}",
+   "notes": [
+    "s.14A(1): any person who makes a telephone call to an emergency telephone number with intent to annoy, abuse, threaten or harass any person who answers the call.",
+    "Max (s.14A(1)): fine up to $5,000, or up to 1 year, or both. Using a public telephone (s.14A(3)(a)): fine up to $10,000, or up to 2 years, or both. The 'telephone used' choice sets the punishment.",
+    "Presumption (s.14A(4)(b)): a caller who, once the call is answered, refuses to speak or immediately hangs up is presumed, until the contrary is proved, to have intent to annoy. For silent calls, describe them in the 'to wit' and rely on the presumption.",
+    "'Emergency telephone number' is one declared by the Minister by order in the Gazette (s.14A(4)(a)); the order is not in Sources/, so confirm the number is declared before charging.",
+    "Near misses: obscene, lewd or indecent comments or sounds on the call is s.14A(2) (fine up to $10,000, or up to 3 years, or both). False reports to the police: PC s.182 or s.177. The subscriber whose line was used: s.14B(1) (unless due diligence).",
+    "Arrest: only if committed in a police officer's view (s.40). Evidence: the call log and recording from the call centre, telco subscriber records (s.14C notice), and the call-taker's statement.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Repeated abusive calls to 999 from a mobile phone",
+     "scenario": "Over half an hour the accused, drunk at home, called 999 six times and shouted vulgarities at the police call-taker each time, with no emergency to report.",
+     "values": {
+      "number": "999",
+      "phone": 0,
+      "from": "9123 4876",
+      "payphone": "not applicable",
+      "intent": 1,
+      "victim": "Sergeant Nur Aisyah binte Rahman of the Police Operations Command Centre",
+      "act": "shouting vulgarities at her, without reporting any emergency"
+     },
+     "changes": "One charge for one call. He made six calls that night: charge each call answered by a different call-taker separately, or consider an amalgamated charge (CPC s.124(4)) for calls to the same call-taker.",
+     "tips": [
+      "Get the call recordings and the call log showing all six calls and their times.",
+      "Note whether he was drunk: intoxication does not help him unless it meets PC s.85."
+     ],
+     "accused": {
+      "name": "Koh Boon Leong",
+      "id": "NRIC No. S7423185J",
+      "age": "52"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "2.10 am",
+      "place": "Blk 642 Hougang Avenue 8 #06-120"
+     }
+    },
+    {
+     "title": "Silent calls to 995 from a public telephone",
+     "scenario": "The accused made repeated calls to 995 from a public telephone at a void deck and hung up as soon as each call was answered. CCTV shows him using the phone.",
+     "values": {
+      "number": "995",
+      "phone": 1,
+      "from": "not applicable",
+      "payphone": "the void deck of Blk 721 Yishun Street 71",
+      "intent": 0,
+      "victim": "Corporal Lim Jia Hui of the SCDF Operations Centre",
+      "act": "hanging up immediately when the said telephone call was answered"
+     },
+     "changes": "Public telephone: punishable under s.14A(1) read with s.14A(3)(a) (fine up to $10,000, or up to 2 years, or both). Hanging up at once raises the s.14A(4)(b) presumption of intent to annoy.",
+     "tips": [
+      "Seize the CCTV for the void deck and match the times of the calls in the call centre log.",
+      "The s.14B subscriber offence does not apply to a public telephone service (s.14B(2)).",
+      "He made eight such calls: charge the ones each call-taker answered, or consider an amalgamated charge (CPC s.124(4))."
+     ],
+     "accused": {
+      "name": "Ong Kah Wai",
+      "id": "NRIC No. S6812347B",
+      "age": "58"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "4.45 pm",
+      "place": "the void deck of Blk 721 Yishun Street 71"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "14D",
+   "title": "Communicating a false message",
+   "offenceUnder": "section 14D(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section 14D(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Transmitted or caused",
+     "type": "select",
+     "options": [
+      "transmit",
+      "cause to be transmitted"
+     ]
+    },
+    {
+     "id": "means",
+     "label": "By (means)",
+     "placeholder": "WhatsApp"
+    },
+    {
+     "id": "recipient",
+     "label": "To",
+     "placeholder": "the members of the 'Blk 123 Residents' WhatsApp group"
+    },
+    {
+     "id": "falsity",
+     "label": "False or fabricated",
+     "type": "select",
+     "options": [
+      "false",
+      "fabricated"
+     ]
+    },
+    {
+     "id": "msg",
+     "label": "The message (to wit)",
+     "placeholder": "a message stating that a bomb had been placed at Ang Mo Kio Hub"
+    }
+   ],
+   "particulars": "did {verb}, by {means}, to {recipient}, a message which you knew to be {falsity}, to wit, {msg}",
+   "notes": [
+    "s.14D(1): any person who transmits or causes to be transmitted a message which the person knows to be false or fabricated.",
+    "'Message' means any sign, signal, writing, image, sound, intelligence or information of any nature transmitted by telecommunications (s.14D(2)): SMS, calls, messaging apps, email and online posts. A false statement made in person is not covered.",
+    "Max (s.14D(1)): fine up to $10,000, or up to 3 years, or both.",
+    "Defence (s.14D(1A)): the accused proves, on a balance of probabilities, a legitimate purpose related to public order, public safety or national security, or the prevention, investigation or prosecution of offences (e.g. a government anti-phishing exercise).",
+    "Knowledge of falsity is the key element: get his statement and anything showing he knew (e.g. he made it up, or was told it was untrue before sending).",
+    "Near misses: false information given to a public servant to make him act or not act is PC s.182; false information that he is bound to give, s.177. Harassing calls to 999/995: s.14A. A false statement of fact that a public servant did something, with his identity information: s.14E.",
+    "Arrest: the max term is 3 years, so arrestable under the CPC default; also s.40 if in view. Evidence: screenshots, the device, subscriber and account records, and who received or forwarded the message.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hoax bomb message in a residents' chat group",
+     "scenario": "The accused, angry with the town council, posted in a residents' WhatsApp group that a bomb had been left at the void deck. He admitted he made it up. Police and SCDF attended and found nothing.",
+     "values": {
+      "verb": 0,
+      "means": "WhatsApp",
+      "recipient": "the members of the 'Hougang Ave 8 Neighbours' WhatsApp group",
+      "falsity": 1,
+      "msg": "a message stating that a bomb had been placed at the void deck of Blk 642 Hougang Avenue 8"
+     },
+     "tips": [
+      "Record the cost and manpower of the police and SCDF response for sentencing.",
+      "Seize his phone; get the group admin to export the chat with timestamps."
+     ],
+     "accused": {
+      "name": "Tay Jun Hao",
+      "id": "NRIC No. T0034518C",
+      "age": "26"
+     },
+     "when": {
+      "date": "8th October 2026",
+      "time": "9.20 pm",
+      "place": "Blk 642 Hougang Avenue 8 #11-118"
+     }
+    },
+    {
+     "title": "Getting a friend to post a fake robbery report online",
+     "scenario": "The accused asked a friend to post on a neighbourhood Facebook page that a man had robbed a woman at knifepoint at a coffee shop. Both knew it was untrue; it was meant to scare away the coffee shop's customers.",
+     "values": {
+      "verb": 1,
+      "means": "a post on the 'Yishun Community' Facebook page",
+      "recipient": "the members of the said Facebook page",
+      "falsity": 0,
+      "msg": "a message stating that a man had robbed a woman at knifepoint at the coffee shop at Blk 846 Yishun Ring Road on 1st December 2026"
+     },
+     "changes": "'Cause to be transmitted': the accused did not post it himself but got his friend to. The friend, who also knew it was false, can be charged with 'transmit'.",
+     "tips": [
+      "Get the request in their chat (e.g. 'post this for me') to prove he caused the transmission.",
+      "If the post named a real person as the robber, consider defamation and PHA as well."
+     ],
+     "accused": {
+      "name": "Ng Wei Kiat",
+      "id": "NRIC No. S8734512H",
+      "age": "39"
+     },
+     "when": {
+      "date": "2nd December 2026",
+      "time": "11.40 am",
+      "place": "Blk 846 Yishun Ring Road #01-3651"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "35",
+   "title": "Fraudulent possession of property",
+   "offenceUnder": "section 35(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section {record:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "poss",
+     "label": "Possessed or conveyed",
+     "type": "select",
+     "options": [
+      "have in your possession",
+      "convey"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Property (to wit)",
+     "placeholder": "one Brompton foldable bicycle"
+    },
+    {
+     "id": "sf",
+     "label": "Suspected of being",
+     "type": "select",
+     "options": [
+      "stolen",
+      "fraudulently obtained",
+      "stolen or fraudulently obtained"
+     ]
+    },
+    {
+     "id": "record",
+     "label": "Previous conviction (s.35(5))?",
+     "type": "select",
+     "options": [
+      "no",
+      "yes, under s.35 or Chapter 12 or 17 of the Penal Code (or similar in Malaysia or Brunei)"
+     ],
+     "under": [
+      "35(1)",
+      "35(5)"
+     ]
+    }
+   ],
+   "particulars": "did {poss} {item}, which may be reasonably suspected of being {sf}, and did fail to account satisfactorily how you came by the same",
+   "notes": [
+    "s.35(1): any person who has in his or her possession or conveys in any manner anything which may be reasonably suspected of being stolen or fraudulently obtained, and fails to account satisfactorily how he or she came by it.",
+    "Max (s.35(1)): fine up to $3,000, or up to 1 year, or both. With a previous conviction under s.35 or Chapter 12 or 17 of the Penal Code (or a similar offence in Malaysia or Brunei): fine up to $5,000, or up to 2 years, or both (s.35(5)). The 'previous conviction' choice sets the punishment.",
+    "'Possession' includes possession in a house, building, ship, vessel, boat or other place, as well as in a public road or place (s.35(4)).",
+    "Elements: (1) possession or conveying, (2) facts making it reasonable to suspect the property was stolen or fraudulently obtained (time, place, price, condition, tools found with it), and (3) his failure to account satisfactorily, usually from his statement when asked. Record the question put to him and his answer.",
+    "Near misses: if you can prove he knew or had reason to believe it was stolen, charge dishonestly receiving or retaining stolen property (PC s.411(1)). Where the owner is traced and he took it, charge theft (s.379). A person named by him as the source may be dealt with under s.35(2)–(3).",
+    "Arrest: CPC s.64(1)(d) (possession of property reasonably suspected to be stolen); also s.40 if in view. Search warrant for a place: s.35(6).",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Late-night stop with a bag of new power tools",
+     "scenario": "At 3 am officers stopped the accused carrying a bag of new power tools with the price tags still on. He said he 'found them' and could not say where.",
+     "values": {
+      "poss": 0,
+      "item": "one bag containing three Makita power drills and one Bosch angle grinder, all with price tags attached",
+      "sf": 2,
+      "record": 0
+     },
+     "changes": "Owner not yet traced: s.35 is the holding charge. If the owner (e.g. a hardware shop) is later traced, consider theft or s.411 instead.",
+     "tips": [
+      "Write down the exact question you asked and his answer in your field notes; that is the 'failure to account'.",
+      "Photograph the price tags and check nearby shops and recent reports for the items."
+     ],
+     "accused": {
+      "name": "Chandran s/o Ravi",
+      "id": "NRIC No. S7834126E",
+      "age": "46"
+     },
+     "when": {
+      "date": "19th November 2026",
+      "time": "3.05 am",
+      "place": "the footpath along Ang Mo Kio Avenue 10, near Blk 445"
+     }
+    },
+    {
+     "title": "Repeat offender conveying a bicycle on a lorry",
+     "scenario": "The accused was seen loading a foldable bicycle with a cut lock still on it onto his lorry. He could not explain where it came from. He has a previous theft conviction.",
+     "values": {
+      "poss": 1,
+      "item": "one black Brompton foldable bicycle with a cut cable lock attached",
+      "sf": 0,
+      "record": 1
+     },
+     "changes": "Conveying limb, and a previous conviction under Penal Code Chapter 17 (theft): punishable under s.35(5) (fine up to $5,000, or up to 2 years, or both).",
+     "tips": [
+      "Attach the previous conviction to the charge sheet.",
+      "Seize the lorry's dashcam and check the bicycle's serial number against stolen-bicycle reports."
+     ],
+     "accused": {
+      "name": "Ho Kim Chuan",
+      "id": "NRIC No. S6923415G",
+      "age": "57"
+     },
+     "when": {
+      "date": "27th October 2026",
+      "time": "5.50 am",
+      "place": "the bicycle bay at Blk 314 Yishun Avenue 9"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39B(1)",
+   "title": "Providing a SIM card registered with one's own personal information for crime",
+   "offenceUnder": "section 39B(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section 39B(4)(a) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Provided or offered",
+     "type": "select",
+     "options": [
+      "provide",
+      "offer to provide"
+     ]
+    },
+    {
+     "id": "sim",
+     "label": "SIM card (to wit)",
+     "placeholder": "one SIM card for the mobile number 8123 4567"
+    },
+    {
+     "id": "n",
+     "label": "One or more SIM cards",
+     "type": "select",
+     "options": [
+      "a SIM card",
+      "SIM cards"
+     ]
+    },
+    {
+     "id": "recipient",
+     "label": "To",
+     "placeholder": "an unknown person using the Telegram handle '@simbuyer'"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reasonable grounds to believe"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose (s.39B(1)(b))",
+     "type": "select",
+     "options": [
+      "to commit, or to facilitate the commission by any person of, an offence under any written law",
+      "to cause, or to facilitate the causing by any person of, wrongful gain or wrongful loss to any person"
+     ]
+    }
+   ],
+   "particulars": "did {verb} {sim}, being {n} registered using your personal information, to {recipient}, {know} that such provision was for any person {purpose}",
+   "notes": [
+    "s.39B(1): a person (a) provides, or offers to provide, a SIM card registered using the person's personal information to another person; and (b) does so knowing, or having reasonable grounds to believe, that the provision is for any person (i) to commit, or facilitate the commission of, any offence under any written law, or (ii) to cause, or facilitate the causing of, wrongful gain or wrongful loss to any person.",
+    "Presumption (s.39B(2), limb (b)(i) only): reasonable grounds to believe are presumed if he did it for any gain, or failed to take reasonable steps to find out the identity and physical location of the person given the SIM card, or why that person wanted it. The prosecution need not prove a specific offence (s.39B(3)).",
+    "Max (s.39B(4)(a), individual): fine up to $10,000, or up to 3 years, or both; other cases (e.g. a company), fine up to $20,000 (s.39B(4)(b)). Caning up to 12 strokes in addition (limb (b)(i) only, s.39B(5)): if he knew the SIM card was for a scam offence, or it was used for a scam offence and he cannot prove reasonable steps. A 'scam offence' is PC s.420(2) and its abetment, conspiracy or attempt (Schedule). Where caning applies, read with s.39B(5) (use the example's 'read with').",
+    "A SIM card includes a physical or digital (eSIM) card with a Singapore number, but not an expired or terminated one (s.39A(1)). Giving a phone containing the SIM card, or a QR code or link to download an eSIM, counts as providing the SIM card (s.39A(3)).",
+    "Near misses: letting another person use one's personal information to register a SIM card is s.39C(1). Buying or receiving someone else's SIM card is s.39D(1); selling someone else's is s.39D(2); possessing one is s.39F(1).",
+    "Arrestable (s.39I). Evidence: telco registration record for the number, chats arranging the hand-over, payment received, and how the number was later used (scam reports).",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Selling own prepaid SIM cards on Telegram",
+     "scenario": "The accused registered three prepaid SIM cards in his own name and sold them for $50 each to a Telegram contact he never met, who sent a delivery rider to collect them. One number was later used in a scam call.",
+     "values": {
+      "verb": 0,
+      "sim": "three SIM cards for the mobile numbers 8912 3456, 8912 3457 and 8912 3460",
+      "recipient": "an unknown person using the Telegram handle '@sgsimcollect'",
+      "know": 1,
+      "purpose": 0,
+      "n": 1
+     },
+     "readWith": "39B(5)",
+     "changes": "Sold for gain and to a stranger: reasonable grounds to believe are presumed (s.39B(2)). One number was used in a s.420(2) scam, so read with s.39B(5)(b): liable to caning unless he proves reasonable steps.",
+     "tips": [
+      "Get the scam victim's report linking the number, and the telco record showing the SIM cards were registered in the accused's name.",
+      "Take his PayNow records for the $150 he was paid."
+     ],
+     "accused": {
+      "name": "Darren Lim Kok Wei",
+      "id": "NRIC No. T0123864B",
+      "age": "25"
+     },
+     "when": {
+      "date": "10th September 2026",
+      "time": "7.30 pm",
+      "place": "the void deck of Blk 562 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Offering an eSIM QR code for wrongful gain",
+     "scenario": "The accused posted an offer to give the QR code for an eSIM registered in her name to anyone who paid her, to be used to sign up for new-user promotions under false names.",
+     "values": {
+      "verb": 1,
+      "sim": "one eSIM for the mobile number 8765 4321, by way of its download QR code",
+      "recipient": "the members of the 'SG Promo Hunters' Telegram channel",
+      "know": 0,
+      "purpose": 1,
+      "n": 0
+     },
+     "changes": "Offer limb, and the wrongful gain or loss limb (s.39B(1)(b)(ii)): no s.39B(2) presumption and no caning (both apply only to limb (b)(i)).",
+     "tips": [
+      "The QR code counts as the SIM card (s.39A(3)(b)).",
+      "Show the wrongful gain: e.g. the promotions the eSIM would let buyers claim under false names."
+     ],
+     "accused": {
+      "name": "Chloe Tan Hui Ying",
+      "id": "NRIC No. T0345721D",
+      "age": "22"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "10.15 pm",
+      "place": "Blk 228 Hougang Street 21 #08-140"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39D(1)",
+   "title": "Buying, renting, borrowing or receiving another person's SIM card for crime",
+   "offenceUnder": "section 39D(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "buy",
+      "rent",
+      "borrow",
+      "receive",
+      "offer to buy",
+      "offer to rent",
+      "offer to borrow",
+      "offer to receive"
+     ]
+    },
+    {
+     "id": "sim",
+     "label": "SIM card (to wit)",
+     "placeholder": "one SIM card for the mobile number 8123 4567"
+    },
+    {
+     "id": "kind",
+     "label": "Kind of SIM card",
+     "type": "select",
+     "options": [
+      "a SIM card registered using another person's personal information, namely the personal information of one {owner}",
+      "SIM cards registered using another person's personal information, namely the personal information of one {owner}",
+      "SIM cards registered using other persons' personal information",
+      "an unregistered SIM card",
+      "unregistered SIM cards"
+     ]
+    },
+    {
+     "id": "owner",
+     "label": "Registered in the name of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "from",
+     "label": "From",
+     "placeholder": "an unknown person using the Telegram handle '@simseller'"
+    },
+    {
+     "id": "use",
+     "label": "Intending to",
+     "type": "select",
+     "options": [
+      "use the said SIM card",
+      "supply the said SIM card to another person",
+      "use the said SIM cards",
+      "supply the said SIM cards to another person"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose (s.39D(1)(b))",
+     "type": "select",
+     "options": [
+      "to commit, or to facilitate the commission by any person of, an offence under any written law",
+      "to cause, or to facilitate the causing by any person of, wrongful gain or wrongful loss to any person"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "39D(9)(a)(i)",
+      "39D(9)(a)(ii)"
+     ]
+    }
+   ],
+   "particulars": "did {verb} {sim}, being {kind}, from {from}, intending to {use} {purpose}",
+   "notes": [
+    "s.39D(1): a person (a) buys, rents, borrows or otherwise receives, or offers to do so, (i) a SIM card registered using another person's personal information, or (ii) an unregistered SIM card; and (b) does so intending to use the SIM card, or to supply it to any other person, (i) to commit, or facilitate the commission of, any offence under any written law, or (ii) to cause, or facilitate the causing of, wrongful gain or wrongful loss to any person.",
+    "Presumptions (limb (b)(i)): intent is presumed if, for a SIM card registered with another's information, he did it for any gain, or the SIM card is proved to be a compromised SIM card (one used for an offence or wrongful gain or loss) (s.39D(4)); and, in an amalgamated charge or one involving more than one SIM card, if more than 10 such SIM cards are involved (s.39D(6)). No specific offence need be proved (s.39D(8)).",
+    "Defence (s.39D(3)): for a SIM card registered with another's information, he did not know and had no reason to believe it was so registered.",
+    "Max (individual, s.39D(9)(a)): fine up to $10,000, or up to 3 years, or both; second or subsequent conviction, fine up to $20,000, or up to 5 years, or both. Other cases: fine up to $20,000 ($40,000 repeat) (s.39D(9)(b)). Caning up to 12 strokes in addition (limb (b)(i) only, s.39D(10)): if he intended the SIM card for a scam offence (PC s.420(2) and its abetment, conspiracy or attempt), or it was used or supplied for one and he cannot prove reasonable steps. Where caning applies, read with s.39D(10).",
+    "Receiving a phone with the SIM card in it, or a QR code or link for an eSIM, counts as receiving the SIM card (s.39A(3)(a)).",
+    "Near misses: selling or supplying another person's SIM card is s.39D(2). Buying or renting another's SIM card for consideration, without proof of criminal purpose, is s.39E(1)(a). Simply possessing one with the criminal intent: s.39F(1).",
+    "Arrestable (s.39I). Evidence: the SIM cards and phones seized, telco registration records (whose name), chats and payments for the purchase, and scam reports linked to the numbers.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Buying another person's SIM cards to pass to a scam syndicate",
+     "scenario": "The accused bought two SIM cards registered in a foreign worker's name from a contact for $80, to hand them to a syndicate member for use in scam calls, as he admitted.",
+     "values": {
+      "verb": 0,
+      "sim": "two SIM cards for the mobile numbers 8456 1234 and 8456 1290",
+      "kind": 1,
+      "owner": "Rahman Mohammad Abul, FIN No. G5123468P",
+      "from": "one Lee Jun Kai, NRIC No. T0278134F",
+      "use": 3,
+      "purpose": 0,
+      "pen": 0
+     },
+     "readWith": "39D(10)",
+     "changes": "Intended to supply the SIM cards for a scam offence (s.420(2)): read with s.39D(10)(a), liable to caning of up to 12 strokes. The scam need not have been carried out (s.39D(12)).",
+     "tips": [
+      "Record the worker's statement that he did not authorise anyone to use the SIM cards, and the telco registration records.",
+      "The seller can be charged under s.39D(2)."
+     ],
+     "accused": {
+      "name": "Muhammad Iqbal bin Rosli",
+      "id": "NRIC No. T0156237A",
+      "age": "23"
+     },
+     "when": {
+      "date": "6th November 2026",
+      "time": "8.40 pm",
+      "place": "the multi-storey car park at Blk 588 Ang Mo Kio Street 52"
+     }
+    },
+    {
+     "title": "Repeat offender receiving unregistered SIM cards",
+     "scenario": "The accused received a pack of unregistered SIM cards from a courier sent by an online contact, meaning to use them to register fake accounts on a shopping platform. He was convicted under s.39D(1) in 2025.",
+     "values": {
+      "verb": 3,
+      "sim": "five SIM cards bearing the serial numbers ending 4410 to 4414",
+      "kind": 4,
+      "owner": "not applicable",
+      "from": "an unknown person using the WhatsApp number +60 12-345 6789",
+      "use": 2,
+      "purpose": 1,
+      "pen": 1
+     },
+     "changes": "Unregistered SIM cards, the wrongful gain or loss limb (s.39D(1)(b)(ii)), and a previous s.39D conviction: punishable under s.39D(9)(a)(ii) (fine up to $20,000, or up to 5 years, or both). No caning, which applies only to limb (b)(i).",
+     "tips": [
+      "Attach the previous conviction.",
+      "Get the platform's records of the accounts he set up or tried to set up."
+     ],
+     "accused": {
+      "name": "Gary Teo Chee Keong",
+      "id": "NRIC No. S8412736C",
+      "age": "41"
+     },
+     "when": {
+      "date": "15th December 2026",
+      "time": "1.20 pm",
+      "place": "Blk 102 Yishun Avenue 5 #03-215"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39F(1)",
+   "title": "Possessing another person's SIM card, or an unregistered SIM card, for crime",
+   "offenceUnder": "section 39F(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "sim",
+     "label": "SIM card(s) (to wit)",
+     "placeholder": "one SIM card for the mobile number 8123 4567"
+    },
+    {
+     "id": "kind",
+     "label": "Kind of SIM card",
+     "type": "select",
+     "options": [
+      "a SIM card registered using another person's personal information, namely the personal information of one {owner}",
+      "SIM cards registered using other persons' personal information",
+      "an unregistered SIM card",
+      "unregistered SIM cards"
+     ]
+    },
+    {
+     "id": "owner",
+     "label": "Registered in the name of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "use",
+     "label": "Intending to",
+     "type": "select",
+     "options": [
+      "use the said SIM card",
+      "supply the said SIM card to another person",
+      "use the said SIM cards",
+      "supply the said SIM cards to another person"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose (s.39F(1)(b))",
+     "type": "select",
+     "options": [
+      "to commit, or to facilitate the commission by any person of, an offence under any written law",
+      "to cause, or to facilitate the causing by any person of, wrongful gain or wrongful loss to any person"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "39F(6)(a)(i)",
+      "39F(6)(a)(ii)"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession {sim}, being {kind}, intending to {use} {purpose}",
+   "notes": [
+    "s.39F(1): a person (a) possesses (i) a SIM card registered using another person's personal information, or (ii) an unregistered SIM card; and (b) intends to use the SIM card, or to supply it to any other person, (i) to commit, or facilitate the commission of, any offence under any written law, or (ii) to cause, or facilitate the causing of, wrongful gain or wrongful loss to any person.",
+    "Presumptions (limb (b)(i)): intent is presumed if the SIM card is proved to be a compromised SIM card (s.39F(3)); and, in an amalgamated charge or one involving more than one SIM card, if he possesses more than a total of 10 such SIM cards (s.39F(4)). No specific offence need be proved (s.39F(5)).",
+    "Defence (s.39F(2)): for a SIM card registered with another's information, he did not know and had no reason to believe it was so registered.",
+    "Max (individual, s.39F(6)(a)): fine up to $10,000, or up to 3 years, or both; second or subsequent conviction, fine up to $20,000, or up to 5 years, or both. Other cases: fine up to $20,000 ($40,000 repeat) (s.39F(6)(b)). Caning up to 12 strokes in addition (limb (b)(i) only, s.39F(7)): if he intended the SIM card for a scam offence (PC s.420(2) and its abetment, conspiracy or attempt), or it was used or supplied for one and he cannot prove reasonable steps. Where caning applies, read with s.39F(7).",
+    "Several SIM cards: list them in the 'to wit' and choose the plural options so the charge reads correctly; more than 10 triggers the s.39F(4) presumption.",
+    "Near misses: if you can prove he bought, rented, borrowed or received them, s.39D(1) may fit better; if he sold or supplied them, s.39D(2). One's own SIM card given to another: s.39B(1).",
+    "Arrestable (s.39I). Evidence: the SIM cards (serial numbers), telco registration records, where they were found, chats about their use, and any scam reports linked to the numbers.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Twelve SIM cards in other people's names found in a bag",
+     "scenario": "A search of the accused's bag found 12 SIM cards registered in other people's names, wrapped with notes of which bank app each was for. He admitted he was holding them for a scam syndicate.",
+     "values": {
+      "sim": "twelve SIM cards for the mobile numbers listed in Annex A",
+      "kind": 1,
+      "owner": "not applicable",
+      "use": 3,
+      "purpose": 0,
+      "pen": 0
+     },
+     "readWith": "39F(7)",
+     "changes": "More than 10 SIM cards in one charge: intent presumed (s.39F(4)). He admitted they were for a scam syndicate, so read with s.39F(7)(a): liable to caning of up to 12 strokes.",
+     "tips": [
+      "Attach an annex listing each number, its serial number and the registered owner from the telco records.",
+      "Contact a sample of the registered owners: their statements help show whether they sold or lost their details (they may face s.39B or s.39C charges)."
+     ],
+     "accused": {
+      "name": "Alvin Seah Teck Huat",
+      "id": "NRIC No. S9123578D",
+      "age": "34"
+     },
+     "when": {
+      "date": "28th November 2026",
+      "time": "6.15 pm",
+      "place": "Ang Mo Kio MRT Station, 2450 Ang Mo Kio Avenue 8"
+     }
+    },
+    {
+     "title": "One SIM card in a friend's name used for a scam",
+     "scenario": "The accused kept a SIM card registered in his friend's name in a spare phone and used the number to run fake concert ticket sales online.",
+     "values": {
+      "sim": "one SIM card for the mobile number 8234 5671",
+      "kind": 0,
+      "owner": "Lau Wei Jie, NRIC No. T0187452G",
+      "use": 0,
+      "purpose": 0,
+      "pen": 0
+     },
+     "changes": "Single SIM card in a named person's information. The number was already used to cheat buyers, so it is a compromised SIM card: intent presumed (s.39F(3)).",
+     "tips": [
+      "The cheating itself is a separate charge (PC s.420(1) or s.420(2) for remote communication). If s.420(2), consider reading this charge with s.39F(7)(b).",
+      "Get the friend's statement on how the accused came to have the SIM card."
+     ],
+     "accused": {
+      "name": "Kenneth Yap Zhi Hao",
+      "id": "NRIC No. T0234186E",
+      "age": "24"
+     },
+     "when": {
+      "date": "17th October 2026",
+      "time": "11.00 pm",
+      "place": "Blk 683 Hougang Avenue 8 #07-301"
      }
     }
    ]
