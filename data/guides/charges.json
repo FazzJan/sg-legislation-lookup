@@ -23,9 +23,34 @@
    "particulars": "did commit murder by causing the death of one {victim}, to wit, by {act}, with the intention of causing death",
    "notes": [
     "s.302(1) is for murder within s.300(a) (intention to cause death) and carries the mandatory death penalty. For s.300(b)–(d), use s.302(2).",
-    "Murder is a named offence, so it may be charged by that name (CPC s.123(2), illustration (c))."
+    "Murder is a named offence, so it may be charged by that name (CPC s.123(2), illustration (c)).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
-   "deathOrLife": true
+   "deathOrLife": true,
+   "examples": [
+    {
+     "title": "Stabbing a business partner, intending to kill",
+     "scenario": "After a dispute over money, the accused went to his business partner's flat with a knife and stabbed him repeatedly in the chest. He told a neighbour he wanted the partner dead. The partner died at the scene.",
+     "values": {
+      "victim": "Chua Kim Seng, NRIC No. S6823415A",
+      "act": "stabbing him in the chest multiple times with a knife"
+     },
+     "tips": [
+      "s.302(1) needs proof of s.300(a) intention to cause death: words before and after the act, the weapon, the number and site of wounds. If intention to kill may not be proved, consider s.302(2) with a s.300(c) limb, or s.304.",
+      "Get the autopsy report early and keep the knife for DNA."
+     ],
+     "accused": {
+      "name": "Lau Chee Keong",
+      "id": "NRIC No. S7134628G",
+      "age": "55"
+     },
+     "when": {
+      "date": "18th January 2026",
+      "time": "9.50 pm",
+      "place": "Blk 562 Ang Mo Kio Avenue 3 #06-2311"
+     }
+    }
+   ]
   },
   {
    "section": "302(2)",
@@ -48,17 +73,44 @@
      "label": "Limb of s.300",
      "type": "select",
      "options": [
-      "with the intention of causing such bodily injury as you knew to be likely to cause death (s.300(b))",
-      "with the intention of causing bodily injury which was sufficient in the ordinary course of nature to cause death (s.300(c))",
-      "with knowledge that the act was so imminently dangerous that it must in all probability cause death or such bodily injury as is likely to cause death (s.300(d))"
+      "with the intention of causing such bodily injury as you knew to be likely to cause death",
+      "with the intention of causing bodily injury which was sufficient in the ordinary course of nature to cause death",
+      "with knowledge that the act was so imminently dangerous that it must in all probability cause death or such bodily injury as is likely to cause death"
      ]
     }
    ],
    "particulars": "did commit murder by causing the death of one {victim}, to wit, by {act}, {limb}",
    "notes": [
-    "Punishment: death or imprisonment for life, and if not punished with death, also liable to caning."
+    "Punishment: death or imprisonment for life, and if not punished with death, also liable to caning.",
+    "The 'Limb of s.300' options are, in order, s.300(b), (c) and (d). The charge states the limb's words; the subsection letter is not printed.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
-   "deathOrLife": true
+   "deathOrLife": true,
+   "examples": [
+    {
+     "title": "Fatal blows to the head with a metal pipe",
+     "scenario": "During a fight at a coffee shop, the accused struck the victim's head several times with a metal pipe. The pathologist found the skull fractures sufficient in the ordinary course of nature to cause death.",
+     "values": {
+      "victim": "Ramesh s/o Pillai, NRIC No. S7523186E",
+      "act": "striking his head several times with a metal pipe",
+      "limb": 1
+     },
+     "tips": [
+      "For s.300(c), prove the injury intended was the one inflicted, and the pathologist's opinion that it was sufficient in the ordinary course of nature to cause death.",
+      "Check the exceptions in s.300 (e.g. sudden fight, grave and sudden provocation) which would reduce it to culpable homicide (s.304)."
+     ],
+     "accused": {
+      "name": "Soh Beng Choon",
+      "id": "NRIC No. S7645213B",
+      "age": "50"
+     },
+     "when": {
+      "date": "27th June 2026",
+      "time": "11.40 pm",
+      "place": "the coffee shop at Blk 925 Yishun Central 1 #01-249"
+     }
+    }
+   ]
   },
   {
    "section": "323",
@@ -588,7 +640,8 @@
    "particulars": "did {force} one {victim}, a person below 14 years of age (then {age} years old), to wit, by {act}, intending to outrage the modesty of the said {victim}",
    "notes": [
     "s.354(2) applies where the s.354(1) offence is committed against a person below 14 years of age. Max: 5 years, or fine, or caning, or any combination.",
-    "Statutory mental element: \"intending to outrage or knowing it to be likely that he will thereby outrage the modesty\". Pick the limb that fits the evidence."
+    "Statutory mental element: \"intending to outrage or knowing it to be likely that he will thereby outrage the modesty\". Pick the limb that fits the evidence.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -612,6 +665,31 @@
       "date": "11th June 2026",
       "time": "4.15 pm",
       "place": "Yishun Avenue 2, on board public bus service 72"
+     }
+    },
+    {
+     "title": "Touching a 13-year-old on an MRT escalator",
+     "scenario": "Standing behind a 13-year-old schoolgirl on an MRT station escalator, the accused touched her buttocks over her skirt. CCTV showed the act.",
+     "values": {
+      "victim": "Tan Hui Xin, Birth Certificate No. T1365742C",
+      "age": "13",
+      "act": "touching her buttocks over her skirt with your hand",
+      "force": 0
+     },
+     "changes": "Different place and victim; the charge reads the same. Below 14 at the time: s.354(2), up to 5 years, or fine, or caning, or any combination.",
+     "tips": [
+      "Get the station CCTV quickly before it is overwritten, and the victim's birth certificate for her age.",
+      "Use her initials in anything released to the public."
+     ],
+     "accused": {
+      "name": "Kwek Soon Huat",
+      "id": "NRIC No. S6723845D",
+      "age": "59"
+     },
+     "when": {
+      "date": "2nd March 2026",
+      "time": "7.25 am",
+      "place": "Yishun MRT Station, 301 Yishun Central 2"
      }
     }
    ]
@@ -1992,7 +2070,8 @@
    "particulars": "did commit mischief by {act}, the said property belonging to one {victim}, and thereby caused damage amounting to about S${value}",
    "notes": [
     "Mischief is defined in s.425. Max: 2 years, or fine, or both.",
-    "For mischief disrupting a key service or Government function, check s.427."
+    "For mischief disrupting a key service or Government function, check s.427.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2015,6 +2094,30 @@
       "date": "19th July 2026",
       "time": "6.20 am",
       "place": "the open car park at Blk 563 Hougang Street 51"
+     }
+    },
+    {
+     "title": "Smashing a girlfriend's phone in a quarrel",
+     "scenario": "During a quarrel, the accused grabbed his girlfriend's mobile phone and threw it onto the floor, cracking the screen and damaging the phone. Replacement cost was about S$1,180.",
+     "values": {
+      "act": "throwing a mobile phone onto the floor and cracking its screen",
+      "victim": "Siti Nurhaliza binte Hamzah, NRIC No. T0145273J",
+      "value": "1,180"
+     },
+     "changes": "Damage to a phone (movable property) rather than a vehicle.",
+     "tips": [
+      "Exhibit the damaged phone and get a repair or replacement quotation.",
+      "If he also hit her, add s.323; consider the Women's Charter family violence provisions if they are married."
+     ],
+     "accused": {
+      "name": "Hafiz bin Mohamed Noor",
+      "id": "NRIC No. S9812364A",
+      "age": "28"
+     },
+     "when": {
+      "date": "9th May 2026",
+      "time": "1.40 am",
+      "place": "Blk 672 Hougang Avenue 8 #04-519"
      }
     }
    ]
@@ -2043,7 +2146,8 @@
    ],
    "particulars": "did commit criminal trespass by entering into {premises}, in the possession of one {victim}, with intent to {intent}",
    "notes": [
-    "Criminal trespass is defined in s.441. Max: 3 months, or fine up to $1,500, or both."
+    "Criminal trespass is defined in s.441. Max: 3 months, or fine up to $1,500, or both.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2063,6 +2167,30 @@
       "date": "29th March 2026",
       "time": "1.15 am",
       "place": "Blk 607 Ang Mo Kio Avenue 5 #11-2867"
+     }
+    },
+    {
+     "title": "Climbing into a landed house compound to steal fruit",
+     "scenario": "At night, the accused climbed over the gate into the front compound of a landed house to pluck mangoes from a tree. The owner saw him on CCTV.",
+     "values": {
+      "premises": "the front compound of the landed house at 15 Jalan Kechubong",
+      "victim": "Ong Siew Lan, NRIC No. S5423867B",
+      "intent": "commit theft therein"
+     },
+     "changes": "Intent to commit an offence (theft) rather than to annoy. An open compound is not a building, so this is s.447, not s.448.",
+     "tips": [
+      "If he took fruit, charge s.379 for the fruit as well.",
+      "Get the CCTV and photographs of the gate he climbed."
+     ],
+     "accused": {
+      "name": "Tay Ah Kiat",
+      "id": "NRIC No. S6534127E",
+      "age": "62"
+     },
+     "when": {
+      "date": "23rd July 2026",
+      "time": "3.15 am",
+      "place": "15 Jalan Kechubong"
      }
     }
    ]
@@ -2101,7 +2229,8 @@
    "particulars": "did commit house-breaking by entering into {premises}, a building used as {use}, in the possession of one {victim}, with intent to {intent}",
    "notes": [
     "House-breaking is defined in s.442 (criminal trespass into a building, tent, container or vessel used as a human dwelling, or a building used for worship or the custody of property). Max: 3 years, or fine, or both.",
-    "For house-breaking to commit an offence punishable with death or imprisonment, see ss.449–451."
+    "For house-breaking to commit an offence punishable with death or imprisonment, see ss.449–451.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
    "examples": [
     {
@@ -2125,6 +2254,31 @@
       "date": "14th August 2026",
       "time": "10.10 am",
       "place": "Blk 218 Ang Mo Kio Avenue 1 #02-887"
+     }
+    },
+    {
+     "title": "Breaking into a provision shop's storeroom",
+     "scenario": "After closing time, the accused forced open the back door of a provision shop's storeroom to steal cartons of cigarettes. Police arrived before he left.",
+     "values": {
+      "premises": "the storeroom of the provision shop at Blk 726 Yishun Street 71 #01-118",
+      "use": 1,
+      "victim": "Heng Ah Choo, NRIC No. S6234718F",
+      "intent": "commit theft therein"
+     },
+     "changes": "A building used as a place for the custody of property (not a dwelling).",
+     "tips": [
+      "If he took anything, add s.380 (theft in a building used for the custody of property).",
+      "Photograph the forced door and recover the tool used; s.448 needs no breaking, but it shows intent."
+     ],
+     "accused": {
+      "name": "Lim Boon Kiat",
+      "id": "NRIC No. S7923456H",
+      "age": "46"
+     },
+     "when": {
+      "date": "11th November 2026",
+      "time": "1.30 am",
+      "place": "Blk 726 Yishun Street 71 #01-118"
      }
     }
    ]
@@ -12507,6 +12661,729 @@
       "date": "17th November 2026",
       "time": "1.15 am",
       "place": "Blk 465 Hougang Avenue 10 #04-226"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "7",
+   "title": "Unauthorised obstruction of use of computer",
+   "offenceUnder": "section 7(1)({limb:under}) of the Computer Misuse Act 1993",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "interfere with, interrupt or obstruct the lawful use of a computer, namely {where}, to wit, by {act}",
+      "impede or prevent access to, or impair the usefulness or effectiveness of, a program or data stored in a computer, namely {data}, stored in {where}, to wit, by {act}"
+     ],
+     "under": [
+      "a",
+      "b"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Computer",
+     "placeholder": "the web server hosting the online store of Tan Trading Pte Ltd"
+    },
+    {
+     "id": "data",
+     "label": "Program or data (for (b))",
+     "placeholder": "the email account 'tanahkow@example.com' of one Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "sending a flood of requests to the said server through an online 'stresser' service"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction",
+      "damage was caused as a result"
+     ],
+     "under": [
+      "7(1)(c)",
+      "7(1)(d)",
+      "7(2)"
+     ]
+    }
+   ],
+   "particulars": "did knowingly and without authority or lawful excuse {limb}",
+   "notes": [
+    "s.7(1): any person who, knowingly and without authority or lawful excuse, (a) interferes with, or interrupts or obstructs the lawful use of, a computer; or (b) impedes or prevents access to, or impairs the usefulness or effectiveness of, any program or data stored in a computer.",
+    "Max: s.7(1)(c): fine up to $10,000, or up to 3 years, or both; s.7(1)(d) second or subsequent conviction: fine up to $20,000, or up to 5 years, or both; s.7(2) if any damage is caused: fine up to $50,000, or up to 7 years, or both. The 'Punishment' choice sets the subsection.",
+    "'Damage' (s.2(1)) includes impairment causing loss of at least $10,000 (losses more than a year after the offence are not counted), impairment of medical care, physical injury or death, or a threat to public health or safety. Prove the loss figure before choosing s.7(2).",
+    "Fill only the fields the chosen limb uses: (a) computer and act; (b) program or data, computer and act. Write 'not applicable' in the other.",
+    "Near misses: if the accused changed or deleted data, charge s.5 (modification); access alone is s.3(1). A protected computer (e.g. banking, public transport, emergency services) raises the punishment to a fine up to $100,000, or up to 20 years, or both (s.11(1)); read with s.11(1) where it applies.",
+    "Evidence: server or service logs showing the traffic or lockouts and their source, the owner's statement that there was no consent, payment records for any 'stresser' or 'booter' service, and the cost of downtime and recovery (for damage).",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Paid 'stresser' attack takes an online store offline",
+     "scenario": "After being refused a refund, the accused paid an online 'stresser' service to flood a company's web server with traffic. The online store was down for two days and the company lost about $14,000 in sales and recovery costs.",
+     "values": {
+      "limb": 0,
+      "where": "the web server hosting the online store of Lumina Home Living Pte Ltd",
+      "data": "not applicable",
+      "act": "causing a flood of network traffic to be sent to the said server through a paid online 'stresser' service, so that customers could not use the online store",
+      "pen": 2
+     },
+     "changes": "Damage was caused (loss of at least $10,000 within a year): punishable under s.7(2), fine up to $50,000, or up to 7 years, or both.",
+     "tips": [
+      "Get the hosting provider's traffic logs and the 'stresser' service payment trail (card or crypto) linked to the accused.",
+      "Prove the loss with sales figures for the downtime and invoices for the recovery work."
+     ],
+     "accused": {
+      "name": "Darren Ong Jun Hao",
+      "id": "NRIC No. T0156284C",
+      "age": "25"
+     },
+     "when": {
+      "date": "6th March 2026",
+      "time": "8.40 pm",
+      "place": "Blk 455 Ang Mo Kio Avenue 10 #09-1532"
+     }
+    },
+    {
+     "title": "Repeatedly locking an ex-partner out of her email",
+     "scenario": "Over an evening, the accused ran a script that kept entering wrong passwords for his ex-girlfriend's email account, so the provider kept locking it and she could not get into her mailbox.",
+     "values": {
+      "limb": 1,
+      "where": "the servers of the email service provider",
+      "data": "the email account 'serene.koh.wl@example.com' of one Koh Wei Ling, NRIC No. S9467213F",
+      "act": "repeatedly entering wrong passwords for the said account by means of a script, causing the said account to be locked",
+      "pen": 0
+     },
+     "changes": "Limb (b): he did not get in or change anything, but stopped the owner from reaching her own data.",
+     "tips": [
+      "Ask the provider through the proper channel for the failed-login log and the IP addresses used; link them to the accused's devices.",
+      "Consider the Protection from Harassment Act as well if this was part of a course of conduct."
+     ],
+     "accused": {
+      "name": "Jonathan Lee Kah Wai",
+      "id": "NRIC No. S9123548J",
+      "age": "33"
+     },
+     "when": {
+      "date": "21st July 2026",
+      "time": "10.15 pm",
+      "place": "Blk 328 Yishun Ring Road #05-412"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "8(1)",
+   "title": "Unauthorised disclosure of access code",
+   "offenceUnder": "section 8(1)({purpose:under}) of the Computer Misuse Act 1993",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "code",
+     "label": "Password or access code disclosed (to wit)",
+     "placeholder": "the user ID and password of the administrator account"
+    },
+    {
+     "id": "target",
+     "label": "Program or data it gives access to",
+     "placeholder": "the customer database of Tan Trading Pte Ltd"
+    },
+    {
+     "id": "where",
+     "label": "Computer holding it",
+     "placeholder": "the servers of Tan Trading Pte Ltd"
+    },
+    {
+     "id": "recipient",
+     "label": "Disclosed to",
+     "placeholder": "one Lim Ah Seng, NRIC No. S7654321B"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose or knowledge",
+     "type": "select",
+     "options": [
+      "for a wrongful gain, to wit, {detail}",
+      "for an unlawful purpose, to wit, {detail}",
+      "knowing that it was likely to cause wrongful loss to {detail}"
+     ],
+     "under": [
+      "a",
+      "b",
+      "c"
+     ]
+    },
+    {
+     "id": "detail",
+     "label": "Gain, purpose or person who would suffer loss",
+     "placeholder": "a payment of $500 to you"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "8(2)(a)",
+      "8(2)(b)"
+     ]
+    }
+   ],
+   "particulars": "did knowingly and without authority disclose {code}, being a means of gaining access to a program or data held in a computer, namely {target} held in {where}, to {recipient}, {purpose}",
+   "notes": [
+    "s.8(1): any person who, knowingly and without authority, discloses any password, access code or any other means of gaining access to any program or data held in any computer, if the person did so (a) for any wrongful gain; (b) for any unlawful purpose; or (c) knowing that it is likely to cause wrongful loss to any person.",
+    "Max (s.8(2)): (a) fine up to $10,000, or up to 3 years, or both; (b) second or subsequent conviction: fine up to $20,000, or up to 5 years, or both.",
+    "'Wrongful gain' and 'wrongful loss' are as defined in Penal Code s.23. Choose the purpose that the evidence shows best; the 'Purpose or knowledge' choice sets the limb.",
+    "Near misses: the accused's own Singpass password or access is s.8A; another person's Singpass credential is s.8B; using the code to get in is s.3(1); obtaining or supplying passwords to commit a CMA offence is s.10(1).",
+    "Evidence: the message or post disclosing the code, the system owner's statement that the accused had no authority to disclose it, payment records (gain), and logs of who used the code afterwards.",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Selling an employer's CRM login to a competitor",
+     "scenario": "A sales executive sold the login of his company's customer management system to a salesman at a rival company for $800, so the rival could see the company's client list.",
+     "values": {
+      "code": "the user ID and password of your user account",
+      "target": "the customer relationship management system of Orchid Aircon Services Pte Ltd",
+      "where": "the cloud servers used by Orchid Aircon Services Pte Ltd",
+      "recipient": "one Kelvin Toh Wee Kiat, NRIC No. S8834176B",
+      "purpose": 0,
+      "detail": "a payment of $800 to you",
+      "pen": 0
+     },
+     "tips": [
+      "Charge the person who used the login under s.3(1) (or abetment of s.8(1)).",
+      "Get the PayNow or bank transfer record of the $800 and the chat where the login was sent."
+     ],
+     "accused": {
+      "name": "Raymond Goh Choon Kiat",
+      "id": "NRIC No. S8645327H",
+      "age": "38"
+     },
+     "when": {
+      "date": "12th February 2026",
+      "time": "7.30 pm",
+      "place": "Blk 210 Hougang Street 21 #04-195"
+     }
+    },
+    {
+     "title": "Posting a company's subscription login in a public chat group",
+     "scenario": "Angry after being sacked, the accused posted the login of her former employer's paid data subscription in a public Telegram group with 5,000 members, knowing the company would be billed for the extra use.",
+     "values": {
+      "code": "the user ID and password of the corporate subscription account",
+      "target": "the market data service subscribed to by Brightway Research Pte Ltd",
+      "where": "the servers of the said service provider",
+      "recipient": "the members of a public Telegram group named 'SG Free Stuff'",
+      "purpose": 2,
+      "detail": "Brightway Research Pte Ltd",
+      "pen": 0
+     },
+     "changes": "Limb (c): she gained nothing herself, but knew the disclosure was likely to cause wrongful loss to the company.",
+     "tips": [
+      "Screenshot the post with the group details and get the company's invoice for the extra usage to show the loss.",
+      "Check whether her authority to use the login ended with her employment."
+     ],
+     "accused": {
+      "name": "Cheryl Ng Pei Shan",
+      "id": "NRIC No. T0034518E",
+      "age": "26"
+     },
+     "when": {
+      "date": "3rd September 2026",
+      "time": "11.50 pm",
+      "place": "Blk 657 Yishun Avenue 4 #10-61"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "8A(1)",
+   "title": "Disclosing one's own Singpass password or access (national digital identity service)",
+   "punishable": "section 8A(1) of the Computer Misuse Act 1993",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "disclose your password or access code in relation to the national digital identity service, to wit, {cred}, to {recipient}",
+      "provide to {recipient} a means of securing access in your identity to a program or data held in a computer by way of the national digital identity service, to wit, {cred}"
+     ]
+    },
+    {
+     "id": "cred",
+     "label": "Password, access code or means of access (to wit)",
+     "placeholder": "your Singpass ID and password"
+    },
+    {
+     "id": "recipient",
+     "label": "Disclosed or provided to",
+     "placeholder": "an unknown person using the Telegram handle '@fastcash88'"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reasonable grounds to believe"
+     ]
+    }
+   ],
+   "particulars": "being a user of the national digital identity service, did {limb}, {know} that the purpose of doing so was for a person to commit, or to facilitate the commission by a person of, an offence under any written law",
+   "notes": [
+    "s.8A(1): any user of the national digital identity service who (a) discloses any password or access code of the user in relation to that service, or provides any other means of securing access in the identity of the user to any program or data by way of that service; and (b) does so knowing, or having reasonable grounds to believe, that the purpose is for any person to commit, or to facilitate the commission of, any offence under any written law.",
+    "Max (s.8A(1)): fine up to $10,000, or up to 3 years, or both. Caning up to 12 strokes in addition (s.8A(5)) if the accused knew the purpose was a scam offence, or it is proved the access was used for a scam offence and the accused cannot prove reasonable steps to prevent that. A 'scam offence' is listed in the Second Schedule (s.420(2) and its abetment, conspiracy or attempt). Where caning applies, read with s.8A(5) (use the example's 'read with').",
+    "Presumption (s.8A(3)): the user is presumed to have reasonable grounds to believe the purpose was an offence if he did it for any gain (wrongful or not, realised or not, to himself or another), knowing it likely to cause wrongful loss, or without taking reasonable steps to find out the identity and physical location of the person given access. Not needed: proof that an offence was carried out, which offence, or to whom (s.8A(2)).",
+    "Defence (s.8A(4)): reasonable grounds to believe the access was to carry out a transaction in the user's own identity for a lawful purpose (e.g. a family member helping file a form).",
+    "Near misses: someone else's Singpass credential is s.8B(1); other (non-Singpass) passwords are s.8(1). If the accused also let his bank account be used, consider the Penal Code and CDSA money mule offences.",
+    "Evidence: chats arranging the handover, payment received, Singpass login and device-registration history (GovTech, through the proper channel), and what the access was used for.",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Selling Singpass login on Telegram for cash",
+     "scenario": "The accused answered a Telegram post offering $1,000 for 'renting' a Singpass account, sent his Singpass ID and password and approved the login on his phone. The account was then used to open bank accounts.",
+     "values": {
+      "limb": 0,
+      "cred": "your Singpass ID and password",
+      "recipient": "an unknown person using the Telegram handle '@easyloan_sg'",
+      "know": 1
+     },
+     "tips": [
+      "He did it for gain, so the s.8A(3)(a) presumption applies: he must prove he had no reasonable grounds to believe the purpose was an offence.",
+      "If the bank accounts opened were used for scam proceeds, consider reading with s.8A(5) (caning) and charging the money mule offences."
+     ],
+     "accused": {
+      "name": "Muhammad Irfan bin Rosli",
+      "id": "NRIC No. T0284517D",
+      "age": "21"
+     },
+     "when": {
+      "date": "17th April 2026",
+      "time": "3.10 pm",
+      "place": "Blk 506 Ang Mo Kio Avenue 8 #02-2716"
+     }
+    },
+    {
+     "title": "Face verification for a 'job' that he knew was for scams",
+     "scenario": "Told by a stranger that it was 'for scam accounts, easy money', the accused did Singpass face verification on his own phone whenever the stranger asked, so the stranger could log in as him.",
+     "values": {
+      "limb": 1,
+      "cred": "completing face verification on the Singpass application on your mobile phone on request",
+      "recipient": "an unknown person using the WhatsApp number +60 12-345 6789",
+      "know": 0
+     },
+     "readWith": "8A(5)",
+     "changes": "Providing other means of access (not a password); he knew the purpose was a scam offence, so read with s.8A(5): liable to caning of up to 12 strokes in addition.",
+     "tips": [
+      "Prove his knowledge from the chat ('for scam accounts'). Under s.8A(6) the scam need not have been carried out.",
+      "Get the Singpass transaction log showing each face verification and the services accessed."
+     ],
+     "accused": {
+      "name": "Teo Kai Xiang",
+      "id": "NRIC No. T0362154A",
+      "age": "19"
+     },
+     "when": {
+      "date": "8th August 2026",
+      "time": "1.25 pm",
+      "place": "Blk 852 Yishun Street 81 #07-130"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "9(1)",
+   "title": "Obtaining, retaining or supplying personal information obtained by a CMA offence",
+   "offenceUnder": "section {limb:under} of the Computer Misuse Act 1993",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "info",
+     "label": "Personal information (to wit)",
+     "placeholder": "a list of names, NRIC numbers and mobile numbers"
+    },
+    {
+     "id": "whose",
+     "label": "Individuals it is about",
+     "placeholder": "1,200 customers of Tan Trading Pte Ltd"
+    },
+    {
+     "id": "sec",
+     "label": "Section contravened (3, 4, 5 or 6)",
+     "placeholder": "3"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reason to believe"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "obtain the said personal information for use in committing, or in facilitating the commission of, an offence, namely {offence}",
+      "retain the said personal information for use in committing, or in facilitating the commission of, an offence, namely {offence}",
+      "supply the said personal information to {recipient}, knowing or having reason to believe that it would be or was likely to be used to commit, or facilitate the commission of, an offence, namely {offence}",
+      "make the said personal information available to {recipient}, knowing or having reason to believe that it would be or was likely to be used to commit, or facilitate the commission of, an offence, namely {offence}"
+     ],
+     "under": [
+      "9(1)(a)",
+      "9(1)(a)",
+      "9(1)(b)",
+      "9(1)(b)"
+     ]
+    },
+    {
+     "id": "recipient",
+     "label": "Supplied or made available to (for (b))",
+     "placeholder": "an unknown person using the Telegram handle '@datamart'"
+    },
+    {
+     "id": "offence",
+     "label": "Offence (namely ...)",
+     "placeholder": "cheating by remote communication, an offence punishable under section 420(2) of the Penal Code 1871"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "9(5)(a)",
+      "9(5)(b)"
+     ]
+    }
+   ],
+   "particulars": "{know} that {info}, being personal information about {whose}, was obtained by an act done in contravention of section {sec} of the Computer Misuse Act 1993, did {limb}",
+   "notes": [
+    "s.9(1): a person who, knowing or having reason to believe that any personal information about another person (being an individual) was obtained by an act done in contravention of s.3, 4, 5 or 6, (a) obtains or retains the personal information; or (b) supplies, offers to supply, transmits or makes available, by any means, the personal information. For 'offer to supply' or 'transmit', change the verb in limb (b) by hand.",
+    "Not an offence: under (a), if obtained or retained for a purpose other than use in committing or facilitating an offence, or supplying it for that use (s.9(2)); under (b), if done for another purpose and without knowing or having reason to believe it would likely be used for an offence (s.9(3)). The template states the purpose or knowledge so the charge excludes these. Merely providing network access or data routing is not 'transmitting' (s.9(4)).",
+    "Max (s.9(5)): (a) fine up to $10,000, or up to 3 years, or both; (b) second or subsequent conviction: fine up to $20,000, or up to 5 years, or both.",
+    "'Personal information' (s.9(7)): any information, true or not, of a type commonly used to identify an individual, e.g. biometric data, name, address, date of birth, NRIC or passport number, signature, user authentication code, credit or debit card number and password. The prosecution need not prove who did the hack or when (s.9(6)).",
+    "Near misses: the hacker himself is charged under s.3, 4, 5 or 6; another person's Singpass credential is s.8B; passwords obtained to commit a CMA offence (not personal information about an individual) is s.10(1).",
+    "Evidence: the data file and where it came from (forum post, chat), messages showing he knew it was hacked (e.g. 'leaked database'), the company's confirmation of the breach, and what he did or planned with it.",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Keeping a leaked customer database to send phishing SMSes",
+     "scenario": "The accused bought a 'leaked' customer list of a retailer on a Telegram channel and kept it on his laptop, planning to send phishing messages to the customers. The retailer confirmed its server had been hacked.",
+     "values": {
+      "info": "a list of names, mobile numbers and email addresses",
+      "whose": "3,400 customers of Lumina Home Living Pte Ltd",
+      "sec": "3",
+      "know": 0,
+      "limb": 1,
+      "recipient": "not applicable",
+      "offence": "cheating, an offence punishable under section 420(1) of the Penal Code 1871",
+      "pen": 0
+     },
+     "tips": [
+      "The channel post advertising a 'leaked DB' helps prove he knew it came from a hack.",
+      "Forensic report on the laptop: the file, when it was saved, and drafts of the phishing messages."
+     ],
+     "accused": {
+      "name": "Shawn Lim Yi Jie",
+      "id": "NRIC No. T0145826G",
+      "age": "24"
+     },
+     "when": {
+      "date": "26th May 2026",
+      "time": "2.00 am",
+      "place": "Blk 119 Hougang Avenue 1 #08-1440"
+     }
+    },
+    {
+     "title": "Selling hacked account details to a buyer",
+     "scenario": "The accused sold to a Telegram buyer a file of names, NRIC numbers and passwords taken from a hacked tuition centre's student portal, knowing the buyer wanted it to take over accounts.",
+     "values": {
+      "info": "a file of names, NRIC numbers, user IDs and passwords",
+      "whose": "600 users of the student portal of Bright Minds Learning Centre",
+      "sec": "3",
+      "know": 1,
+      "limb": 2,
+      "recipient": "an unknown person using the Telegram handle '@db_buyer'",
+      "offence": "unauthorised access to computer material, an offence punishable under section 3(1) of the Computer Misuse Act 1993",
+      "pen": 0
+     },
+     "changes": "Supplying limb (s.9(1)(b)): state that he knew or had reason to believe it would be used for an offence.",
+     "tips": [
+      "Payment records for the sale and the chat with the buyer.",
+      "Each sale to a different buyer can be a separate charge."
+     ],
+     "accused": {
+      "name": "Benjamin Tay Wei Ren",
+      "id": "NRIC No. T0076341B",
+      "age": "27"
+     },
+     "when": {
+      "date": "14th October 2026",
+      "time": "9.45 pm",
+      "place": "Blk 765 Yishun Street 72 #06-311"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CMA1993",
+   "section": "10(1)",
+   "title": "Obtaining, making or supplying hacking tools or passwords for CMA offences",
+   "offenceUnder": "section {limb:under} of the Computer Misuse Act 1993",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Item (to wit)",
+     "placeholder": "a phishing kit, being a computer program that imitates the login page of a bank"
+    },
+    {
+     "id": "kind",
+     "label": "Kind of item (s.10(2))",
+     "type": "select",
+     "options": [
+      "a device, including a computer program, capable of being used for the purpose of committing an offence under section 3, 4, 5, 6 or 7 of the Computer Misuse Act 1993",
+      "a password, an access code or similar data by which the whole or any part of a computer is capable of being accessed"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "obtain {item}, being {kind}, intending to use it to commit, or facilitate the commission of, an offence under section {sec} of the Computer Misuse Act 1993",
+      "retain {item}, being {kind}, intending to use it to commit, or facilitate the commission of, an offence under section {sec} of the Computer Misuse Act 1993",
+      "retain {item}, being {kind}, with a view to it being supplied or made available for use in committing, or in facilitating the commission of, an offence under section {sec} of the Computer Misuse Act 1993",
+      "make {item}, being {kind}, intending it to be used to commit, or facilitate the commission of, an offence under section {sec} of the Computer Misuse Act 1993",
+      "supply {item}, being {kind}, to {recipient}, intending it to be used to commit, or facilitate the commission of, an offence under section {sec} of the Computer Misuse Act 1993"
+     ],
+     "under": [
+      "10(1)(a)(i)",
+      "10(1)(a)(i)",
+      "10(1)(a)(ii)",
+      "10(1)(b)",
+      "10(1)(b)"
+     ]
+    },
+    {
+     "id": "sec",
+     "label": "Intended CMA offence (3, 4, 5, 6 or 7)",
+     "placeholder": "3(1)"
+    },
+    {
+     "id": "recipient",
+     "label": "Supplied to (for supply)",
+     "placeholder": "an unknown person using the Telegram handle '@toolshop'"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "10(3)(a)",
+      "10(3)(b)"
+     ]
+    }
+   ],
+   "particulars": "did {limb}",
+   "notes": [
+    "s.10(1): a person who (a) obtains or retains any item to which the section applies (i) intending to use it to commit, or facilitate the commission of, an offence under s.3, 4, 5, 6 or 7, or (ii) with a view to it being supplied or made available for use in committing or facilitating any of those offences; or (b) makes, supplies, offers to supply or makes available any such item, intending it to be used to commit or facilitate any of those offences. For 'offer to supply' or 'make available', change the verb by hand.",
+    "Items (s.10(2)): (a) any device, including a computer program, designed or adapted primarily, or capable of being used, for committing an offence under s.3, 4, 5, 6 or 7; (b) a password, access code or similar data by which the whole or any part of a computer can be accessed.",
+    "Max (s.10(3)): (a) fine up to $10,000, or up to 3 years, or both; (b) second or subsequent conviction: fine up to $20,000, or up to 5 years, or both.",
+    "Near misses: if the tool was actually used, charge the offence committed (s.3, 4, 5, 6 or 7), with s.10(1) as an additional charge if needed. Disclosing a code for wrongful gain without an intended CMA offence is s.8(1); personal information obtained by a hack is s.9(1); another person's Singpass credential is s.8B.",
+    "Evidence: forensic report on the device (the tool, when downloaded, configuration aimed at a target), purchase or chat records, and anything showing the intended target.",
+    "Source: Sources/Computer Misuse Act 1993.pdf, in force from 30/12/2025."
+   ],
+   "examples": [
+    {
+     "title": "Buying spyware to get into an ex-partner's phone",
+     "scenario": "The accused bought a remote-access spyware app online and kept the installer and licence on his laptop, telling a friend by chat he would use it to read his ex-wife's messages. He had not installed it yet.",
+     "values": {
+      "item": "a remote-access spyware application named 'PhoneWatch Pro'",
+      "kind": 0,
+      "limb": 0,
+      "sec": "6(1)(b)",
+      "recipient": "not applicable",
+      "pen": 0
+     },
+     "tips": [
+      "Intent is the key element: the chat saying what it was for, and the target phone details saved in the app account.",
+      "If he later installed it, charge s.6(1)(b) (interception) for that act."
+     ],
+     "accused": {
+      "name": "Victor Chng Boon Huat",
+      "id": "NRIC No. S7823164D",
+      "age": "48"
+     },
+     "when": {
+      "date": "2nd June 2026",
+      "time": "11.30 pm",
+      "place": "Blk 423 Ang Mo Kio Avenue 3 #12-2150"
+     }
+    },
+    {
+     "title": "Selling a list of stolen streaming and gaming logins",
+     "scenario": "The accused sold a file of 2,000 usernames and passwords for gaming and streaming accounts to a Telegram buyer, so the buyer could log in to the accounts and sell them.",
+     "values": {
+      "item": "a file containing 2,000 usernames and passwords for online gaming and video streaming accounts",
+      "kind": 1,
+      "limb": 4,
+      "sec": "3(1)",
+      "recipient": "an unknown person using the Telegram handle '@acc_market'",
+      "pen": 0
+     },
+     "changes": "Supplying limb (s.10(1)(b)) with a password list (s.10(2)(b)).",
+     "tips": [
+      "If the list also holds personal information about individuals obtained by a hack, s.9(1)(b) may fit better.",
+      "Get the payment record and the chat where the buyer said what the logins were for."
+     ],
+     "accused": {
+      "name": "Ryan Koh Jia Le",
+      "id": "NRIC No. T0391275H",
+      "age": "20"
+     },
+     "when": {
+      "date": "19th November 2026",
+      "time": "4.05 pm",
+      "place": "Blk 621 Hougang Avenue 8 #03-226"
+     }
+    }
+   ]
+  },
+  {
+   "act": "VA1966",
+   "section": "4(2)",
+   "title": "Failing to produce written authority or consent on demand",
+   "punishable": "section 4(2) of the Vandalism Act 1966",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Failed, refused or neglected",
+     "type": "select",
+     "options": [
+      "fail",
+      "refuse",
+      "neglect"
+     ]
+    },
+    {
+     "id": "doc",
+     "label": "Document",
+     "type": "select",
+     "options": [
+      "written authority of an authorised officer or representative of {owner}",
+      "written consent of the owner or occupier, namely {owner}"
+     ]
+    },
+    {
+     "id": "owner",
+     "label": "Authority, owner or occupier",
+     "placeholder": "the Housing and Development Board"
+    },
+    {
+     "id": "act",
+     "label": "Act for which it was required",
+     "placeholder": "affixing posters on the lift lobby notice board of Blk 123 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "officer",
+     "label": "Demanded by",
+     "placeholder": "Sergeant Tan Ah Kow, a member of the Singapore Police Force"
+    }
+   ],
+   "particulars": "did {verb} to produce, on demand by {officer}, the {doc}, required under paragraph (a) of the definition of “act of vandalism” in section 2 of the Vandalism Act 1966 for {act}",
+   "notes": [
+    "s.4(1): the written authority (public property) or written consent of the owner or occupier (private property) required under para (a) of the definition of 'act of vandalism' in s.2 must be produced on demand to a member of the Singapore Police Force, the Special Constabulary, the Auxiliary Police Force, or the naval, military or air force police of the SAF or of any armed force lawfully present in Singapore. s.4(2): failing, refusing or neglecting to produce it is an offence.",
+    "Max (s.4(2)): fine up to $500.",
+    "Para (a) covers writing, drawing, painting, marking or inscribing; affixing, posting up or displaying posters, placards, notices and the like; and hanging or displaying flags, banners and the like, on public or private property. 'Public property' belongs to the Government, a foreign or Commonwealth government, a statutory body or authority, or an armed force lawfully present in Singapore (s.2).",
+    "Near misses: if there was in fact no authority or consent, charge s.3 (act of vandalism; fine up to $2,000 or up to 3 years, and caning of 3 to 8 strokes, subject to the first-conviction exceptions in s.3). s.4(2) suits a person who may have had permission but did not produce it when asked. Stealing, destroying or damaging public property is s.3 under para (b).",
+    "Evidence: the officer's statement of the demand and the reply (body-worn camera footage helps), photographs of the work, and the owner's or authority's confirmation of whether permission had been given.",
+    "Source: Sources/Vandalism Act 1966.pdf, in force from 31/12/2021."
+   ],
+   "examples": [
+    {
+     "title": "Painting a void deck pillar, cannot show the HDB letter",
+     "scenario": "Patrol officers found the accused spray-painting a design on a void deck pillar at night. He said HDB had approved it but did not produce any written authority when asked.",
+     "values": {
+      "verb": 0,
+      "doc": 0,
+      "owner": "the Housing and Development Board",
+      "act": "painting a design on a pillar at the void deck of Blk 315 Ang Mo Kio Avenue 3",
+      "officer": "Sergeant Nurul Huda binte Ahmad, a member of the Singapore Police Force"
+     },
+     "tips": [
+      "Check with HDB or the Town Council at once. If no authority was given, charge s.3 (vandalism) instead.",
+      "Seize the spray cans and photograph the pillar under s.5 and the CPC."
+     ],
+     "accused": {
+      "name": "Jerome Tan Wei Kang",
+      "id": "NRIC No. T0218734F",
+      "age": "24"
+     },
+     "when": {
+      "date": "15th March 2026",
+      "time": "2.40 am",
+      "place": "the void deck of Blk 315 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Posters on shop shutters, refuses to show the owner's consent",
+     "scenario": "The accused was putting up advertising posters on the shutters of a row of shops. Asked by an Auxiliary Police officer for the owners' written consent, he refused and walked off.",
+     "values": {
+      "verb": 1,
+      "doc": 1,
+      "owner": "Lim Brothers Trading Pte Ltd",
+      "act": "affixing advertising posters on the shutters of the shop unit at Blk 846 Yishun Street 81 #01-204",
+      "officer": "Corporal Rajesh s/o Kumar, a member of the Auxiliary Police Force"
+     },
+     "changes": "Private property (written consent of the owner or occupier); refused rather than failed.",
+     "tips": [
+      "Ask the shop owner for a statement on whether consent was given; if not, s.3 applies.",
+      "Auxiliary Police officers can make the demand under s.4(1)."
+     ],
+     "accused": {
+      "name": "Wong Kok Seng",
+      "id": "NRIC No. S6934215C",
+      "age": "57"
+     },
+     "when": {
+      "date": "4th October 2026",
+      "time": "6.20 am",
+      "place": "the shop units at Blk 846 Yishun Street 81"
      }
     }
    ]
