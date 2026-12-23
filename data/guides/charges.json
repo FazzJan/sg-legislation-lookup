@@ -2735,6 +2735,31 @@
       "time": "1.00 am",
       "place": "Blk 547 Ang Mo Kio Avenue 10 #03-2440"
      }
+    },
+    {
+     "title": "Following and threatening a neighbour in the lift lobby",
+     "scenario": "After a dispute over noise, the accused waited at the lift lobby, raised a hammer at his neighbour and said she would 'regret it', meaning to frighten her. She was alarmed and went back into her flat.",
+     "values": {
+      "feeling": 1,
+      "victim": "Chong Siew Ling, NRIC No. S7845123E",
+      "means": "use threatening behaviour",
+      "act": "raising a hammer at her and saying \"you will regret it\""
+     },
+     "changes": "Limb (a), threatening behaviour, intending and causing alarm. If he meant her to believe he would use violence, PHA s.5 (fear or provocation of violence) may fit better; possessing the hammer in public may be a CESOWA s.6 offence.",
+     "tips": [
+      "Seize the hammer and get CCTV from the lift lobby.",
+      "Record why she was alarmed (what she believed he would do)."
+     ],
+     "accused": {
+      "name": "Koh Seng Huat",
+      "id": "NRIC No. S7123948H",
+      "age": "54"
+     },
+     "when": {
+      "date": "13th June 2026",
+      "time": "8.20 pm",
+      "place": "the 7th-floor lift lobby of Blk 525 Hougang Avenue 6"
+     }
     }
    ]
   },
@@ -3331,6 +3356,30 @@
       "time": "12.30 am",
       "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
      }
+    },
+    {
+     "title": "Shouting and banging at a temple gate",
+     "scenario": "Drunk, the accused shouted vulgarities and repeatedly banged on the closed gate of a temple late at night, waking residents nearby.",
+     "values": {
+      "kind": 1,
+      "where": 9,
+      "act": "shouting vulgarities and repeatedly banging on the closed gate of the temple"
+     },
+     "changes": "In the immediate vicinity of a place of worship. A second or subsequent s.20 conviction raises the maximum to a fine of $5,000, or 12 months, or both: attach any previous conviction.",
+     "tips": [
+      "Name the temple in the place of offence.",
+      "Record residents' statements on the noise and time."
+     ],
+     "accused": {
+      "name": "Sim Kok Keong",
+      "id": "NRIC No. S7423158I",
+      "age": "52"
+     },
+     "when": {
+      "date": "19th September 2026",
+      "time": "1.15 am",
+      "place": "the main gate of the temple at Yishun Avenue 2"
+     }
     }
    ]
   },
@@ -3410,6 +3459,30 @@
       "date": "2nd May 2026",
       "time": "12.40 pm",
       "place": "the hawker centre at Blk 628 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Insulting note left on a car windscreen",
+     "scenario": "Angry that a car was parked in front of his house, the accused left a note on the windscreen calling the owner insulting names. The owner found and read it and was distressed.",
+     "values": {
+      "means": 12,
+      "act": "leaving a handwritten note on the windscreen of her car calling her \"a selfish idiot who should not be driving\"",
+      "victim": "Priya d/o Ramasamy, NRIC No. S8634512C",
+      "feeling": 2
+     },
+     "changes": "Communication limb (s.4(1)(b)). No intent need be proved, only that she was a person likely to be caused distress who perceived it. If he meant to distress her, s.3 is the graver charge.",
+     "tips": [
+      "Exhibit the note, and check it for fingerprints or handwriting if he denies writing it."
+     ],
+     "accused": {
+      "name": "Ong Teck Chye",
+      "id": "NRIC No. S6823415J",
+      "age": "62"
+     },
+     "when": {
+      "date": "22nd February 2026",
+      "time": "7.00 am",
+      "place": "the road outside No. 8 Yishun Close"
      }
     }
    ]
@@ -5311,6 +5384,28 @@
       "time": "12.30 pm",
       "place": "the hawker centre at Blk 628 Ang Mo Kio Avenue 4"
      }
+    },
+    {
+     "title": "Shoving a commuter on a bus",
+     "scenario": "In a dispute over a seat on a bus, the accused shoved another passenger with both hands, making her stumble. She was not hurt.",
+     "values": {
+      "victim": "Chua Li Ting, NRIC No. S9523148A",
+      "act": "shoving her in the chest with both hands"
+     },
+     "changes": "Criminal force (s.350): force used intentionally, without consent, knowing it was likely to cause fear or annoyance. No hurt.",
+     "tips": [
+      "If she was a bus captain or other public servant on duty, consider s.353; if she reports pain, s.323."
+     ],
+     "accused": {
+      "name": "Wee Chong Meng",
+      "id": "NRIC No. S7034215B",
+      "age": "57"
+     },
+     "when": {
+      "date": "1st August 2026",
+      "time": "6.10 pm",
+      "place": "Ang Mo Kio Avenue 3, on board bus service 72"
+     }
     }
    ]
   },
@@ -5404,6 +5499,28 @@
       "date": "3rd May 2026",
       "time": "11.50 pm",
       "place": "Blk 625 Hougang Avenue 8 #08-112"
+     }
+    },
+    {
+     "title": "Blocking a neighbour's path to the lift",
+     "scenario": "After an argument about shoes left in the corridor, the accused stood in the narrow common corridor with his arms outstretched and stopped his neighbour from walking to the lift for about 5 minutes.",
+     "values": {
+      "victim": "Hamid bin Yusof, NRIC No. S7612349G",
+      "act": "standing in the common corridor with his arms outstretched and preventing him from walking to the lift"
+     },
+     "changes": "The neighbour had a right to walk along the common corridor (s.339). Not wrongful confinement (s.340), as he could go back the other way.",
+     "tips": [
+      "Get the corridor CCTV and the time he was held up."
+     ],
+     "accused": {
+      "name": "Leong Kah Wai",
+      "id": "NRIC No. S6934128D",
+      "age": "58"
+     },
+     "when": {
+      "date": "25th July 2026",
+      "time": "7.40 am",
+      "place": "the 10th-floor common corridor of Blk 406 Hougang Avenue 10"
      }
     }
    ]
@@ -6572,6 +6689,28 @@
       "date": "12th July 2026",
       "time": "8.30 pm",
       "place": "the 12th-floor common corridor of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Heavy flower pot left on a high-rise ledge",
+     "scenario": "The accused placed a large clay flower pot on the outer ledge of her 9th-floor corridor parapet, over a footpath. It fell in a strong wind and broke on the footpath beside a passer-by. No one was hurt.",
+     "values": {
+      "rn": 1,
+      "act": "placing a large clay flower pot on the outer ledge of the 9th-floor corridor parapet above a public footpath, from which it fell onto the footpath"
+     },
+     "changes": "Negligent act: punishable under s.336(b) (up to 3 months, or fine up to $1,500, or both). If someone had been hurt, s.337(b).",
+     "tips": [
+      "Get Town Council notices or earlier warnings about items on parapets, which help show she should have known of the danger."
+     ],
+     "accused": {
+      "name": "Yeo Ah Lian",
+      "id": "NRIC No. S5823416F",
+      "age": "68"
+     },
+     "when": {
+      "date": "30th November 2026",
+      "time": "4.30 pm",
+      "place": "the 9th-floor common corridor of Blk 108 Yishun Ring Road"
      }
     }
    ]
@@ -14294,6 +14433,736 @@
       "date": "17th October 2026",
       "time": "11.00 pm",
       "place": "Blk 683 Hougang Avenue 8 #07-301"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39C(1)",
+   "title": "Providing or consenting to the use of one's personal information to register a SIM card for crime",
+   "offenceUnder": "section 39C(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section 39C(4)(a) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Act (s.39C(1)(a))",
+     "type": "select",
+     "options": [
+      "provide your personal information, to wit, {info}, to {to}, to be used by another person",
+      "offer to provide your personal information, to wit, {info}, to {to}, to be used by another person",
+      "consent to your personal information, to wit, {info}, being used by {to}",
+      "offer to consent to your personal information, to wit, {info}, being used by {to}"
+     ]
+    },
+    {
+     "id": "info",
+     "label": "Personal information (to wit)",
+     "placeholder": "your name, NRIC number and a photograph of your NRIC"
+    },
+    {
+     "id": "to",
+     "label": "Given to / used by",
+     "placeholder": "an unknown person using the Telegram handle '@fastcash88'"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reasonable grounds to believe"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "SIM card to be used (s.39C(1)(b)(ii))",
+     "type": "select",
+     "options": [
+      "to commit, or to facilitate the commission by any person of, an offence under any written law",
+      "to cause, or to facilitate the causing by any person of, wrongful gain or wrongful loss to any person"
+     ]
+    }
+   ],
+   "particulars": "did {verb}, {know} that your personal information would be used to register a SIM card and that the SIM card would be used {purpose}",
+   "notes": [
+    "s.39C(1): a person (a)(i) provides, or offers to provide, the person's personal information to be used by another person, or (ii) consents to, or offers to consent to, it being used by another person; and (b) does so knowing, or having reasonable grounds to believe, (i) that it will be used to register a SIM card, and (ii) that the SIM card will be used (A) to commit, or facilitate the commission by any person of, any offence under any written law, or (B) to cause, or facilitate the causing by any person of, wrongful gain or wrongful loss to any person.",
+    "Max (s.39C(4)): individual, fine up to $10,000, or up to 3 years, or both (s.39C(4)(a)); any other case, fine up to $20,000 (s.39C(4)(b)). No higher repeat-offender limb. Caning up to 12 strokes in addition (limb (b)(ii)(A) only, s.39C(5)): if he knew the SIM card would be used for a scam offence (PC s.420(2), or its abetment, conspiracy or attempt, MOA Schedule), or a SIM card registered with his information was used for one and he cannot prove reasonable steps to prevent it. Where caning applies, read with s.39C(5).",
+    "Presumption (limb (b)(ii)(A), s.39C(2)): he is presumed to have reasonable grounds to believe the SIM card will be used for an offence if he did the act for any gain (whether or not wrongful or realised, s.39A(2)), or failed to take reasonable steps to find out the identity and physical location of the person who uses his information, or the purpose for which it is used. No specific offence need be proved (s.39C(3)), and the scam need not have been carried out for caning under s.39C(5)(a) (s.39C(6)).",
+    "'Personal information' includes name, address, date of birth, NRIC or passport number, signature, Singpass or other user authentication code, card numbers and passwords, whether true or not (s.39A(1)).",
+    "Near misses: if he registered the SIM card himself and then handed it over, that is s.39B(1) (providing a SIM card registered using his own information). Selling another person's SIM card is s.39D(2). Giving away a Singpass credential is CMA s.8A.",
+    "Arrestable (s.39I). Evidence: telco registration records showing SIM cards registered in his name that he says he did not register himself, chats with the recruiter, payment received, and scam reports linked to those numbers.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Selling NRIC details for SIM card registration",
+     "scenario": "The accused answered a Telegram 'easy cash' post and sent his NRIC photos and personal details for $200, told that they would be used to register 'company lines'. Three SIM cards were registered in his name; one was used in a government-official impersonation scam.",
+     "values": {
+      "verb": 0,
+      "info": "your name, NRIC number, date of birth and photographs of both sides of your NRIC",
+      "to": "an unknown person using the Telegram handle '@easycash_sg'",
+      "know": 1,
+      "purpose": 0
+     },
+     "readWith": "39C(5)",
+     "changes": "Did it for $200, so he is presumed to have reasonable grounds to believe (s.39C(2)(a)). One SIM card registered with his information was used in a s.420(2) scam: read with s.39C(5)(b), liable to caning unless he proves reasonable steps.",
+     "tips": [
+      "Get the telco's registration records for all SIM cards in his name and the dates they were registered.",
+      "Trace the scam reports linked to the numbers; no one need be convicted of the scam (s.39C(7))."
+     ],
+     "accused": {
+      "name": "Darren Ong Wei Ming",
+      "id": "NRIC No. T0234518H",
+      "age": "24"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "3.15 pm",
+      "place": "Blk 316 Hougang Avenue 7 #06-142"
+     }
+    },
+    {
+     "title": "Consenting to a friend registering SIM cards under her name",
+     "scenario": "The accused let a friend use her Singpass and NRIC details to register prepaid SIM cards, knowing he used the lines to cheat online buyers with fake listings.",
+     "values": {
+      "verb": 2,
+      "info": "your name, NRIC number and Singpass login",
+      "to": "one Koh Jun Hao, NRIC No. T0167234B",
+      "know": 0,
+      "purpose": 1
+     },
+     "changes": "Consent limb (s.39C(1)(a)(ii)) and the wrongful gain or loss limb (s.39C(1)(b)(ii)(B)). No caning: s.39C(5) applies only to limb (b)(ii)(A). Lending her Singpass may also be a CMA s.8A offence.",
+     "tips": [
+      "Record what she knew about the friend's online selling, e.g. chats showing she knew buyers were cheated.",
+      "Consider charging the friend under PC s.420 for the cheating."
+     ],
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. T0045612J",
+      "age": "26"
+     },
+     "when": {
+      "date": "20th October 2026",
+      "time": "7.30 pm",
+      "place": "Blk 846 Yishun Ring Road #09-3361"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39D(2)",
+   "title": "Selling, renting, lending or supplying another person's SIM card for crime",
+   "offenceUnder": "section 39D(2) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "sell",
+      "rent",
+      "lend",
+      "supply",
+      "offer to sell",
+      "offer to rent",
+      "offer to lend",
+      "offer to supply"
+     ]
+    },
+    {
+     "id": "sim",
+     "label": "SIM card (to wit)",
+     "placeholder": "one SIM card for the mobile number 8123 4567"
+    },
+    {
+     "id": "kind",
+     "label": "Kind of SIM card",
+     "type": "select",
+     "options": [
+      "a SIM card registered using another person's personal information, namely the personal information of one {owner}",
+      "SIM cards registered using another person's personal information, namely the personal information of one {owner}",
+      "SIM cards registered using other persons' personal information",
+      "an unregistered SIM card",
+      "unregistered SIM cards"
+     ]
+    },
+    {
+     "id": "owner",
+     "label": "Registered in the name of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "to",
+     "label": "To",
+     "placeholder": "one Lim Boon Huat, NRIC No. S7812345D"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knowing",
+      "having reasonable grounds to believe"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Would be used (s.39D(2)(b))",
+     "type": "select",
+     "options": [
+      "to commit, or to facilitate the commission by any person of, an offence under any written law",
+      "to cause, or to facilitate the causing by any person of, wrongful gain or wrongful loss to any person"
+     ]
+    },
+    {
+     "id": "num",
+     "label": "One or more SIM cards",
+     "type": "select",
+     "options": [
+      "the said SIM card",
+      "the said SIM cards"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "39D(9)(a)(i)",
+      "39D(9)(a)(ii)"
+     ]
+    }
+   ],
+   "particulars": "did {verb} to {to}, {sim}, being {kind}, {know} that {num} would be used {purpose}",
+   "notes": [
+    "s.39D(2): a person (a) sells, rents, lends or otherwise supplies, or offers to do so, to another person (i) a SIM card registered using any other person's personal information, or (ii) an unregistered SIM card; and (b) does so knowing, or having reasonable grounds to believe, that the SIM card will be used (i) to commit, or facilitate the commission by any person of, any offence under any written law, or (ii) to cause, or facilitate the causing by any person of, wrongful gain or wrongful loss to any person.",
+    "Max (individual, s.39D(9)(a)): fine up to $10,000, or up to 3 years, or both; second or subsequent conviction, fine up to $20,000, or up to 5 years, or both. Other cases: fine up to $20,000 ($40,000 repeat) (s.39D(9)(b)). Caning up to 12 strokes in addition (limb (b)(i) only, s.39D(11)): if he knew the SIM card would be used for a scam offence (PC s.420(2) and its abetment, conspiracy or attempt), or it was used for one and he cannot prove reasonable steps. Where caning applies, read with s.39D(11).",
+    "Presumptions (limb (b)(i)): he is presumed to have reasonable grounds to believe the SIM card will be used for an offence if, for a SIM card registered with another's information, he did it for any gain, or failed to take reasonable steps to find out the identity and physical location of the person supplied or the purpose; or if the SIM card is proved to be a compromised SIM card (s.39D(5)); and, in an amalgamated charge or one involving more than one SIM card, if more than 10 such SIM cards are involved (s.39D(7)). No specific offence need be proved (s.39D(8)).",
+    "Defence (s.39D(3)): for a SIM card registered with another's information, he did not know and had no reason to believe it was so registered.",
+    "Supplying a phone with the SIM card in it, or a QR code or link to download an eSIM, counts as supplying the SIM card (s.39A(3)(b)).",
+    "Near misses: supplying a SIM card registered with his own information is s.39B(1). Buying or receiving another's SIM card for crime is s.39D(1). Selling or renting another's SIM card for consideration, where criminal use cannot be shown, is s.39E(1)(b).",
+    "Arrestable (s.39I). Evidence: the SIM cards and phones seized, telco registration records (whose name), chats and payments for the sale, and scam reports linked to the numbers.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Selling a worker's SIM cards to a scam recruiter",
+     "scenario": "The accused collected SIM cards that foreign workers had registered and sold four of them, in their original card holders, to a man who said they were for 'calling Singapore victims', for $50 each.",
+     "values": {
+      "verb": 0,
+      "sim": "four SIM cards for the mobile numbers 8790 2201, 8790 2245, 8790 2261 and 8790 2288",
+      "kind": 2,
+      "owner": "not applicable",
+      "to": "one Alvin Chua Kok Leong, NRIC No. S8723415G",
+      "know": 0,
+      "purpose": 0,
+      "pen": 0,
+      "num": 1
+     },
+     "readWith": "39D(11)",
+     "changes": "He knew the SIM cards were for scam calls (a s.420(2) scam offence): read with s.39D(11)(a), liable to caning of up to 12 strokes. The scam need not have been carried out (s.39D(12)).",
+     "tips": [
+      "Get statements from each worker whose information was used, and the telco registration records.",
+      "The buyer can be charged under s.39D(1)."
+     ],
+     "accused": {
+      "name": "Low Chin Hock",
+      "id": "NRIC No. S7923461E",
+      "age": "47"
+     },
+     "when": {
+      "date": "14th August 2026",
+      "time": "9.10 pm",
+      "place": "the void deck of Blk 213 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Lending unregistered SIM cards to a friend",
+     "scenario": "The accused lent a friend a phone containing an unregistered SIM card, having reasonable grounds to believe the friend would use it to post fake rental listings and collect deposits.",
+     "values": {
+      "verb": 2,
+      "sim": "one mobile phone containing a SIM card for the mobile number 9012 4478",
+      "kind": 3,
+      "owner": "not applicable",
+      "to": "one Tan Wei Jie, NRIC No. T0312457C",
+      "know": 1,
+      "purpose": 1,
+      "pen": 0,
+      "num": 0
+     },
+     "changes": "Lending a phone with the SIM card in it counts as lending the SIM card (s.39A(3)(b)). Wrongful gain or loss limb (s.39D(2)(b)(ii)): no caning.",
+     "tips": [
+      "Seize the phone and get the telco record that the number was not registered.",
+      "Get the rental victims' reports linking the number."
+     ],
+     "accused": {
+      "name": "Shawn Lim Jia Hao",
+      "id": "NRIC No. T0298734D",
+      "age": "25"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "5.45 pm",
+      "place": "the coffee shop at Blk 727 Yishun Street 71"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "39E(1)",
+   "title": "Buying, renting or selling another person's SIM card for consideration",
+   "offenceUnder": "section 39E(1){limb:under} of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "buy",
+      "rent",
+      "offer to buy",
+      "offer to rent",
+      "sell to {party},",
+      "rent to {party},",
+      "offer to sell to {party},",
+      "offer to rent to {party},"
+     ],
+     "under": [
+      "(a)",
+      "(a)",
+      "(a)",
+      "(a)",
+      "(b)",
+      "(b)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "sim",
+     "label": "SIM card (to wit)",
+     "placeholder": "one SIM card for the mobile number 8123 4567"
+    },
+    {
+     "id": "owner",
+     "label": "Registered in the name of",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "party",
+     "label": "From / to (other party)",
+     "placeholder": "one Lim Boon Huat, NRIC No. S7812345D"
+    },
+    {
+     "id": "cons",
+     "label": "Consideration (to wit)",
+     "placeholder": "$100 in cash"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first conviction",
+      "second or subsequent conviction"
+     ],
+     "under": [
+      "39E(3)(a)(i)",
+      "39E(3)(a)(ii)"
+     ]
+    }
+   ],
+   "particulars": "did, in exchange for consideration, to wit, {cons}, {limb} {sim}, being a SIM card registered using another person's personal information, namely the personal information of one {owner}",
+   "notes": [
+    "s.39E(1): a person, in exchange for any consideration, (a) buys or rents, or offers to buy or rent, a SIM card registered using another person's personal information; or (b) sells or rents, or offers to sell or rent, such a SIM card to any other person. No criminal purpose needs to be proved.",
+    "Defences (s.39E(2), on a balance of probabilities): (a) he did not know and had no reason to believe the SIM card was registered using another person's personal information; (b) for limb (a), he bought or rented it for a lawful purpose; (c) for limb (b), he did not know and had no reason to believe it would be used to commit, or facilitate the commission of, any offence.",
+    "Max (individual, s.39E(3)(a)): fine up to $10,000, or up to 3 years, or both; second or subsequent conviction, fine up to $20,000, or up to 5 years, or both. Other cases: fine up to $20,000 ($40,000 repeat) (s.39E(3)(b)). No caning under this section.",
+    "For a buy or rent (limb (a)) the 'from' party is not stated in the section; add 'from one ...' by hand after the SIM card if known. The other-party field is used only for the sell and rent options.",
+    "Not for unregistered SIM cards (s.39E covers only SIM cards registered using another person's information): use s.39D or s.39F with the criminal-purpose element instead. Where criminal purpose can be proved, prefer s.39D(1) (buying) or s.39D(2) (selling), which carry caning for scam use.",
+    "Arrestable (s.39I). Evidence: the SIM card, telco registration records, the registered owner's statement that he or she did not authorise the transaction, and proof of payment.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Buying a SIM card registered to someone else",
+     "scenario": "The accused paid $60 to an online seller for a prepaid SIM card registered in another person's name, saying he wanted a 'spare number'. No criminal use could be shown.",
+     "values": {
+      "limb": 0,
+      "sim": "one SIM card for the mobile number 8834 1902",
+      "owner": "Wong Kai Xiang, NRIC No. T0189345A",
+      "party": "not applicable",
+      "cons": "$60 transferred by PayNow",
+      "pen": 0
+     },
+     "changes": "Limb (a): the charge reads 'an offence under section 39E(1)(a)'. He can rely on the lawful-purpose defence (s.39E(2)(b)), so record what he wanted the number for.",
+     "tips": [
+      "Get the seller's listing and chats, and the PayNow transfer record.",
+      "Record the registered owner's statement on how the SIM card left his or her hands."
+     ],
+     "accused": {
+      "name": "Kenneth Yeo Boon Kiat",
+      "id": "NRIC No. S8834127J",
+      "age": "38"
+     },
+     "when": {
+      "date": "11th November 2026",
+      "time": "2.20 pm",
+      "place": "Blk 465 Ang Mo Kio Avenue 10 #04-1034"
+     }
+    },
+    {
+     "title": "Selling a cousin's SIM card on a marketplace",
+     "scenario": "The accused sold a SIM card that his cousin had registered and left with him, to a buyer he met on an online marketplace, for $80. He is a repeat s.39E offender.",
+     "values": {
+      "limb": 4,
+      "sim": "one SIM card for the mobile number 9123 6640",
+      "owner": "Ng Chee Wai, NRIC No. S8512376H",
+      "party": "one Ravi s/o Selvam, NRIC No. S9023841B",
+      "cons": "$80 in cash",
+      "pen": 1
+     },
+     "changes": "Limb (b) and a previous s.39E conviction: an offence under s.39E(1)(b), punishable under s.39E(3)(a)(ii) (fine up to $20,000, or up to 5 years, or both).",
+     "tips": [
+      "Attach the previous conviction.",
+      "If he knew the buyer would use it for crime, s.39D(2) fits better."
+     ],
+     "accused": {
+      "name": "Ng Kok Leong",
+      "id": "NRIC No. S8023647F",
+      "age": "46"
+     },
+     "when": {
+      "date": "28th November 2026",
+      "time": "6.30 pm",
+      "place": "the bus stop outside Blk 931 Yishun Central 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "21",
+   "title": "Wilful trespass on property",
+   "punishable": "section 21(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Property (s.21(1))",
+     "type": "select",
+     "options": [
+      "on ground belonging to the Government, namely {desc}",
+      "on ground appropriated to public purposes, namely {desc}",
+      "in a dwelling house, namely {desc}",
+      "on premises, namely {desc}",
+      "on land or ground attached to a dwelling house or premises, namely {desc}",
+      "on a boat, namely {desc}",
+      "on a vessel, namely {desc}"
+     ]
+    },
+    {
+     "id": "desc",
+     "label": "Description of the property",
+     "placeholder": "the fenced-off construction site at Ang Mo Kio Avenue 6"
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "climbing over the hoarding and walking around the site"
+    }
+   ],
+   "particulars": "did, without satisfactory excuse, wilfully trespass {where}, to wit, by {act}, not thereby causing any actual damage",
+   "notes": [
+    "s.21(1): any person who without satisfactory excuse wilfully trespasses on any ground belonging to the Government or appropriated to public purposes, or in or on any dwelling house or premises or any land or ground attached thereto, or on any boat or vessel, not thereby causing any actual damage, or not causing in the opinion of the Magistrate's Court more than nominal damage.",
+    "Max: fine up to $1,000 (s.21(1)). Fine only.",
+    "If there was some damage, change the ending to 'not thereby causing more than nominal damage'. If more than nominal damage was caused, consider mischief (PC s.426/427) instead.",
+    "Near misses: entering or remaining with intent to commit an offence or to intimidate, insult or annoy the occupier is criminal trespass (PC s.441/447); into a building used as a dwelling, place of worship or for custody of property, house-trespass (PC s.442/448). Prefer the Penal Code where that intent can be proved; s.21 is for trespass without such intent.",
+    "Arrest without warrant only if committed in a police officer's view (s.40(1)). SAF officers and non-commissioned officers may also arrest a person offending in their view (s.21(2)). Evidence: proof of who owns or controls the place and that the accused had no permission (e.g. statement of the site manager or occupier), signs or fencing, CCTV.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Climbing into a fenced construction site at night",
+     "scenario": "The accused climbed over the hoarding of a Government construction site at night to take photographs from a crane base. Nothing was damaged.",
+     "values": {
+      "where": 0,
+      "desc": "the fenced-off construction site at Ang Mo Kio Avenue 9",
+      "act": "climbing over the site hoarding and walking around the site"
+     },
+     "tips": [
+      "Get the site manager's statement that no one was allowed in after work hours, and photographs of the hoarding and signs.",
+      "If he intended to steal from the site, charge PC s.447 instead."
+     ],
+     "accused": {
+      "name": "Jonathan Seah Wei Lun",
+      "id": "NRIC No. T0378124E",
+      "age": "20"
+     },
+     "when": {
+      "date": "7th June 2026",
+      "time": "1.40 am",
+      "place": "Ang Mo Kio Avenue 9"
+     }
+    },
+    {
+     "title": "Sleeping in the garden of a landed house",
+     "scenario": "The accused entered the garden of a landed house through an unlocked gate and slept on a bench there overnight. The owners found him in the morning. No damage was caused and no other intent was shown.",
+     "values": {
+      "where": 4,
+      "desc": "the garden of No. 12 Hougang Street 92",
+      "act": "entering through the side gate and sleeping on a bench in the garden"
+     },
+     "changes": "Land attached to a dwelling house. Without intent to commit an offence or to intimidate, insult or annoy, PC s.447 does not fit.",
+     "tips": [
+      "Record the owner's statement that he had no permission, and whether he gave any excuse (e.g. lost or unwell)."
+     ],
+     "accused": {
+      "name": "Goh Ah Seng",
+      "id": "NRIC No. S6512398C",
+      "age": "61"
+     },
+     "when": {
+      "date": "16th March 2026",
+      "time": "6.30 am",
+      "place": "No. 12 Hougang Street 92"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "27A",
+   "title": "Appearing nude in a public place or exposed to public view",
+   "offenceUnder": "section 27A(1){where:under} of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section 27A(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Place (s.27A(1))",
+     "type": "select",
+     "options": [
+      "in a public place, namely {place2}",
+      "in a private place, namely {place2}, and were exposed to public view"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "place2",
+     "label": "Description of the place",
+     "placeholder": "the open-air car park of Blk 123 Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "walking around the car park without any clothes on"
+    }
+   ],
+   "particulars": "did appear nude {where}, to wit, by {how}",
+   "notes": [
+    "s.27A(1): any person who appears nude (a) in a public place, or (b) in a private place and is exposed to public view. Appearing nude includes being clad in such a manner as to offend against public decency or order (s.27A(2)).",
+    "'Public place' means any place or premises to which at the material time the public or any section of the public has access, on payment or otherwise, as of right or by express or implied permission (s.2). 'Private place' is not defined in the Act.",
+    "Max: fine up to $2,000, or imprisonment up to 3 months, or both (s.27A(1)).",
+    "Near misses: exposing the genitals intending that another person sees them, for sexual gratification or to cause humiliation, distress or alarm, is sexual exposure (PC s.377BF); a sexual act in public may be indecent behaviour (MOA s.20) or obscene act (PC s.294). s.27A needs no intent.",
+    "Police may enter a private place without the owner's or occupier's authority, using such force as is necessary, to arrest the offender (s.27A(3)–(4)). Any person may arrest an offender against Part 4 and hand him or her to a police officer (s.28). Evidence: witness statements, photographs or video showing the view from the public area, and where the accused was standing.",
+    "Keep the description neutral; the charge need only state that the accused appeared nude and where.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Walking nude along a park connector",
+     "scenario": "The accused, after drinking, took off all his clothes and walked along a park connector in the evening, where joggers saw him.",
+     "values": {
+      "where": 0,
+      "place2": "the park connector along Ang Mo Kio Avenue 1",
+      "how": "walking along the park connector without any clothes on"
+     },
+     "tips": [
+      "Check whether he exposed himself to a particular person for sexual gratification or to alarm them; if so, consider PC s.377BF."
+     ],
+     "accused": {
+      "name": "Lim Teck Soon",
+      "id": "NRIC No. S7612348B",
+      "age": "49"
+     },
+     "when": {
+      "date": "21st April 2026",
+      "time": "7.50 pm",
+      "place": "the park connector along Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Standing nude at a flat window facing a school",
+     "scenario": "On several mornings, residents reported a man standing nude at his open bedroom window, in full view of the footpath to a nearby school. Officers saw him there.",
+     "values": {
+      "where": 1,
+      "place2": "the bedroom of Blk 278 Yishun Street 22 #05-210",
+      "how": "standing without any clothes on at the open bedroom window, in view of the public footpath below"
+     },
+     "changes": "Private place exposed to public view: an offence under s.27A(1)(b). Officers who saw it may enter the flat to arrest him (s.27A(3)).",
+     "tips": [
+      "Take photographs from the footpath showing the window is in public view.",
+      "For several mornings, consider an amalgamated charge, or charge the occasion officers saw."
+     ],
+     "accused": {
+      "name": "Tan Kok Wah",
+      "id": "NRIC No. S7034816D",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd October 2026",
+      "time": "7.15 am",
+      "place": "Blk 278 Yishun Street 22 #05-210"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "14E(1)",
+   "title": "Publishing a public servant's identity information with a false statement of fact",
+   "offenceUnder": "section 14E(1){why:under} of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "punishable": "section 14E(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "Means of publication",
+     "placeholder": "posting on the Facebook page 'AMK Residents Talk'"
+    },
+    {
+     "id": "info",
+     "label": "Identity information (to wit)",
+     "placeholder": "a photograph and the full name of the officer"
+    },
+    {
+     "id": "whose",
+     "label": "Whose information",
+     "type": "select",
+     "options": [
+      "of one {ps}, a public servant",
+      "of one {rel}, a related person of one {ps}, a public servant"
+     ]
+    },
+    {
+     "id": "ps",
+     "label": "Public servant (name, ID, role)",
+     "placeholder": "Sergeant Lee Wei Jie, a police officer of the Singapore Police Force"
+    },
+    {
+     "id": "rel",
+     "label": "Related person (if any)",
+     "placeholder": "Lee Mei Hua, the wife of the said officer"
+    },
+    {
+     "id": "stmt",
+     "label": "False statement (to wit)",
+     "placeholder": "that the officer had taken a bribe to let a driver off"
+    },
+    {
+     "id": "know",
+     "label": "Knowledge",
+     "type": "select",
+     "options": [
+      "knew",
+      "had reason to believe"
+     ]
+    },
+    {
+     "id": "why",
+     "label": "Purpose (s.14E(1)(a)/(b))",
+     "type": "select",
+     "options": [
+      "with intent to prevent or deter the said public servant from discharging his or her duty",
+      "in consequence of anything done or attempted to be done by the said public servant in the lawful discharge of his or her duty"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did, by {means}, publish identity information, to wit, {info}, {whose}, accompanied by a false statement of fact relating to the said public servant, to wit, {stmt}, which you {know} was false, {why}",
+   "notes": [
+    "s.14E(1): any person who, by any means, publishes any identity information of a public servant or a related person of a public servant, accompanied by a false statement of fact relating to the public servant that the person knows or has reason to believe is false, (a) with intent to prevent or deter the public servant from discharging his or her duty, or (b) in consequence of anything done or attempted to be done by the public servant in the lawful discharge of his or her duty. In force from 17/8/2026 (Act 21 of 2025): use only for conduct on or after that date.",
+    "Max: fine up to $10,000, or imprisonment up to 3 years, or both (s.14E(1)).",
+    "'Identity information' (PHA s.2(1)): any information that identifies or purports to identify an individual, including name, address, email, phone number, date of birth, NRIC or passport number, signature, password, any photograph or video recording of the individual, and information about the individual's family, employment or education. 'Public servant' is as in PC s.21, including persons deemed public servants by other laws. 'Publish' means making it available so that the public or a member of the public in Singapore can perceive it, and includes causing it to be published. 'Related person' is someone about whose safety or wellbeing the public servant would reasonably be seriously concerned (s.14E(3)).",
+    "A statement of fact is one a reasonable person would consider a representation of fact; it is false if false or misleading, wholly or in part, on its own or in context (s.14E(2)). Opinion or abuse without a false fact does not fit: consider PHA s.6 (harassment of a public servant in relation to duty) or PHA s.3(1)(c) (doxxing to cause harassment) instead.",
+    "Arrestable (punishable with 3 years; CPC First Schedule rule for other written laws). Evidence: screenshots with URL and time, platform records tying the account to the accused, the public servant's statement on the duty done and that the statement is false, and any evidence that the accused knew it was false.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Posting a traffic officer's photo with a false bribery claim",
+     "scenario": "After receiving a summons, the accused posted the officer's photograph and name on a residents' Facebook page, falsely saying the officer took bribes from other drivers. He admitted he made it up because he was angry about the summons.",
+     "values": {
+      "means": "posting on the Facebook page 'Hougang Residents Network'",
+      "info": "a photograph of the officer's face and his full name",
+      "whose": 0,
+      "ps": "Staff Sergeant Muhammad Firdaus bin Roslan, a police officer of the Singapore Police Force",
+      "rel": "not applicable",
+      "stmt": "that the said officer regularly took bribes from drivers in exchange for not issuing summonses",
+      "know": 0,
+      "why": 1
+     },
+     "changes": "Limb (b): in consequence of the summons the officer issued in the lawful discharge of his duty.",
+     "tips": [
+      "Exhibit the summons to show the duty done.",
+      "Get the officer's statement that the claim is false and the Facebook account records."
+     ],
+     "accused": {
+      "name": "Chew Boon Hwa",
+      "id": "NRIC No. S7523486F",
+      "age": "50"
+     },
+     "when": {
+      "date": "5th September 2026",
+      "time": "10.20 pm",
+      "place": "Blk 683 Hougang Avenue 8 #11-301"
+     }
+    },
+    {
+     "title": "Posting an enforcement officer's family details to stop an inspection",
+     "scenario": "Before a planned inspection of his shop, the accused posted on TikTok the name and school of an enforcement officer's daughter, falsely saying the officer was being investigated for extortion, to stop the officer from carrying out the inspection.",
+     "values": {
+      "means": "posting a video on the TikTok account '@yishunbiz_owner'",
+      "info": "the name and school of the officer's daughter",
+      "whose": 1,
+      "ps": "Toh Kai Ming, an enforcement officer of a statutory board",
+      "rel": "Toh Hui Min, the daughter of the said officer",
+      "stmt": "that the said officer was under investigation for extorting money from shop owners",
+      "know": 1,
+      "why": 0
+     },
+     "changes": "Related person's identity information (the officer's daughter) and limb (a): intent to deter the officer from his duty.",
+     "tips": [
+      "Confirm the officer is a public servant (PC s.21, or deemed by the statutory board's Act).",
+      "The daughter is a related person if the officer would reasonably be seriously concerned about her safety or wellbeing (s.14E(3))."
+     ],
+     "accused": {
+      "name": "Seow Kian Huat",
+      "id": "NRIC No. S7134892A",
+      "age": "55"
+     },
+     "when": {
+      "date": "18th November 2026",
+      "time": "11.05 pm",
+      "place": "Blk 101 Yishun Avenue 5 #01-38"
      }
     }
    ]
