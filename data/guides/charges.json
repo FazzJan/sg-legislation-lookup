@@ -2428,6 +2428,30 @@
    "notes": [
     "Forgery (s.463): making any false document or electronic record, or part of one, with intent to cause damage or injury to the public or any person, to support any claim or title, to cause any person to part with property or enter into a contract, or to commit fraud or that fraud may be committed. Making a false document is defined in s.464.",
     "Max (s.465): 4 years, or fine, or both. Forgery of court records or public registers: s.466. Valuable security or will: s.467. For the purpose of cheating: s.468."
+   ],
+   "examples": [
+    {
+     "title": "Fake tenancy agreement to register an address",
+     "scenario": "The accused made a tenancy agreement in a flat owner's name, signing it as the owner, to show he lived there.",
+     "values": {
+      "document": "a tenancy agreement dated 1st February 2026 purportedly between Lim Ah Lian as landlord and yourself as tenant for the flat at Blk 503 Ang Mo Kio Avenue 5 #07-2210",
+      "act": "preparing the said agreement and signing the name of Lim Ah Lian as landlord without her authority",
+      "intent": 2
+     },
+     "tips": [
+      "If the document was made to cheat someone into giving property or a benefit, s.468 fits better. Using it is a separate s.471 charge read with s.465."
+     ],
+     "accused": {
+      "name": "Eric Pang Wee Kiat",
+      "id": "NRIC No. S8456312A",
+      "age": "41"
+     },
+     "when": {
+      "date": "3rd February 2026",
+      "time": "8.00 pm",
+      "place": "Blk 503 Ang Mo Kio Avenue 5 #07-2210"
+     }
+    }
    ]
   },
   {
@@ -2571,6 +2595,34 @@
     "s.471: whoever fraudulently or dishonestly uses as genuine any document or electronic record which he knows or has reason to believe to be forged is punished in the same manner as if he had forged it. Forged document: s.470.",
     "The punishment follows the forgery provision that would apply (e.g. s.465: 4 years, or fine, or both; s.468: 10 years and liable to fine). Cite that section with s.471 in the charge (e.g. \"punishable under section 471 read with section 465\").",
     "CPC First Schedule: arrestable, bailable; triable by the court that tries the forgery offence."
+   ],
+   "examples": [
+    {
+     "title": "Submitting an edited MC to the employer",
+     "scenario": "The accused emailed his employer a medical certificate he had edited to add two days of leave.",
+     "values": {
+      "manner": 1,
+      "document": "a medical certificate purportedly issued by Hougang Family Clinic for the period 4th to 7th March 2026",
+      "kind": 1,
+      "knowledge": 0,
+      "act": "emailing it to the human resource department of Sunrise Logistics Pte Ltd to account for your absence from work"
+     },
+     "readWith": "468",
+     "changes": "Read with s.468: the edited MC was made for the purpose of cheating the employer, so the accused is punished as if for s.468 (10 years and liable to fine).",
+     "tips": [
+      "Charge the making of the MC separately under s.468, and get the clinic to confirm the dates it actually issued."
+     ],
+     "accused": {
+      "name": "Nicholas Yeo Han Wen",
+      "id": "NRIC No. T0198735D",
+      "age": "27"
+     },
+     "when": {
+      "date": "9th March 2026",
+      "time": "9.05 am",
+      "place": "Blk 455 Hougang Avenue 10 #11-210"
+     }
+    }
    ]
   },
   {
@@ -2917,6 +2969,32 @@
     "Max (from 17/8/2026, Act 21 of 2025): imprisonment of not less than 2 and not more than 5 years, and liable to caning.",
     "If the fear is of death or grievous hurt, check s.387. If extortion was completed, use s.384.",
     "CPC First Schedule: arrestable, warrant, not bailable."
+   ],
+   "examples": [
+    {
+     "title": "Threatening to post private photos unless paid",
+     "scenario": "The accused messaged his former girlfriend that he would post private photos of her online unless she paid him $3,000. She made a police report and paid nothing.",
+     "values": {
+      "victim": "Chloe Ng Hui Min, NRIC No. T0234561E",
+      "puts": 0,
+      "harm": "harm to her reputation",
+      "how": "sending her WhatsApp messages stating that you would post private photographs of her online unless she paid you S$3,000"
+     },
+     "tips": [
+      "No property was delivered, so this is s.385, not s.384 extortion. If any money is paid, charge s.384.",
+      "Seize the accused's phone and preserve the messages; check whether the photos exist (an intimate image offence under s.377BE may also apply)."
+     ],
+     "accused": {
+      "name": "Bryan Seah Wei Ming",
+      "id": "NRIC No. S9712356G",
+      "age": "29"
+     },
+     "when": {
+      "date": "12th October 2026",
+      "time": "11.20 pm",
+      "place": "Blk 207 Hougang Street 21 #06-67"
+     }
+    }
    ]
   },
   {
@@ -3132,6 +3210,32 @@
     "Max (s.3): fine up to $2,000 or up to 3 years, and caning of 3 to 8 strokes (subject to CPC ss.325(1) and 330(1)). No caning on a first conviction for delible marking (pencil, crayon, chalk) under (a)(i), or for (a)(ii) or (a)(iii) acts.",
     "s.3 also covers attempting or causing an act of vandalism. Arrestable and not bailable (VA s.6).",
     "Source: Sources/Vandalism Act 1966.pdf, 2020 Revised Edition (amendments up to 1/12/2021)."
+   ],
+   "examples": [
+    {
+     "title": "Spray-painting a shop shutter",
+     "scenario": "The accused spray-painted a crew tag in black paint on the roller shutter of a shop at night.",
+     "values": {
+      "act": "spray-painting the word \"KRYPT\" with black paint",
+      "property": "the roller shutter of the shop at #01-23, Blk 721 Ang Mo Kio Avenue 8, belonging to Sin Hock Trading Pte Ltd",
+      "ptype": 1,
+      "authority": 1
+     },
+     "tips": [
+      "Paint is indelible, so caning applies even on a first conviction (s.3). Get the owner's statement that no written consent was given.",
+      "Arrestable and not bailable (VA s.6)."
+     ],
+     "accused": {
+      "name": "Jayden Koh Yi Xuan",
+      "id": "NRIC No. T0612345C",
+      "age": "20"
+     },
+     "when": {
+      "date": "25th October 2026",
+      "time": "2.40 am",
+      "place": "Blk 721 Ang Mo Kio Avenue 8"
+     }
+    }
    ]
   },
   {
@@ -3177,6 +3281,32 @@
     "Defence: reasonable excuse to receive or retain, and reasonable care as soon as practicable after the knowledge or reason to believe (s.411(3)).",
     "Gross sum and date range allowed (CPC s.124(3)(a)).",
     "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Keeping a stolen motorcycle",
+     "scenario": "The accused bought a motorcycle for $600 from a stranger, with no log card, and fitted it with a false plate; it had been reported stolen.",
+     "values": {
+      "mode": 1,
+      "property": "one Yamaha motorcycle bearing registration number FBN3821L (chassis no. ME1RG0710L0123456)",
+      "kind": 0,
+      "value": "4,500"
+     },
+     "tips": [
+      "Identify the vehicle by chassis and engine numbers, not the plate it carried. The false plate may be a separate Road Traffic Act charge.",
+      "The court may also order disqualification from driving (s.411(2)(b)); note the accused's licence details."
+     ],
+     "accused": {
+      "name": "Muhammad Irfan bin Zulkifli",
+      "id": "NRIC No. T0123478B",
+      "age": "24"
+     },
+     "when": {
+      "date": "27th June 2026",
+      "time": "5.30 pm",
+      "place": "the motorcycle lot at the multi-storey car park of Blk 846 Yishun Ring Road"
+     }
+    }
    ]
   },
   {
@@ -3298,6 +3428,31 @@
     "With a previous conviction under s.11I(1)(b) or 31A(2), a previous DRC admission under s.34(2), or a previous SAF Act s.34 consumption conviction: minimum 3 years (s.33(4AA)), and check s.33(4) and s.33A (long-term imprisonment) before charging. Change \"punishable\" to the subsection that applies.",
     "Consumed outside Singapore by a citizen or PR: s.8A.",
     "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ],
+   "examples": [
+    {
+     "title": "Methamphetamine found in urine",
+     "scenario": "The accused, with no previous drug record, tested positive for methamphetamine in urine tests after his arrest, and admitted smoking it the day before.",
+     "values": {
+      "mode": 2,
+      "kind": 1,
+      "drug": "methamphetamine"
+     },
+     "tips": [
+      "Methamphetamine is in the Fourth Schedule, so it is a specified drug (s.8(b)(ii)).",
+      "The date, time and place are those of the consumption if known; if not, charge the period before the urine sample, as HSA's report allows, and check the record for previous convictions or DRC admissions (s.33(4AA)) before choosing s.33(3A)."
+     ],
+     "accused": {
+      "name": "Tan Kok Leong",
+      "id": "NRIC No. S7934521H",
+      "age": "46"
+     },
+     "when": {
+      "date": "14th September 2026",
+      "time": "10.00 pm",
+      "place": "Blk 155 Yishun Street 11 #05-123"
+     }
+    }
    ]
   },
   {
@@ -7888,7 +8043,7 @@
    "particulars": "did commit mischief by {means}, {mens} damage to {property}, to wit, by {act}",
    "notes": [
     "Max: 7 years, and liable to fine.",
-    "Fire aimed at destroying a building used as a dwelling, place of worship or for custody of property: s.436 (up to 20 years).",
+    "Fire aimed at destroying a building used as a dwelling, place of worship or for custody of property: s.436 (imprisonment for life, or up to 10 years, and liable to fine).",
     "Get the SCDF fire investigation report and photos of the damage, with value.",
     "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
    ],
@@ -10107,6 +10262,631 @@
       "date": "28th September 2026",
       "time": "12.30 am",
       "place": "Blk 154 Ang Mo Kio Avenue 5 #10-1530"
+     }
+    }
+   ]
+  },
+  {
+   "section": "412",
+   "title": "Receiving property stolen in the commission of a gang-robbery",
+   "punishable": "section 412(1) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "{mode} stolen property, to wit, {property}, valued at about S${value}, knowing or having reason to believe that the possession thereof had been transferred by the commission of gang-robbery",
+      "receive from one {source}, whom you knew or had reason to believe to belong or to have belonged to gang-robbers, {property}, valued at about S${value}, knowing or having reason to believe the same to have been stolen"
+     ]
+    },
+    {
+     "id": "mode",
+     "label": "Receive or retain (first limb)",
+     "type": "select",
+     "options": [
+      "receive",
+      "retain"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "two gold necklaces"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "6,000"
+    },
+    {
+     "id": "source",
+     "label": "Received from (second limb)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    }
+   ],
+   "particulars": "did {limb}",
+   "notes": [
+    "s.412(1): whoever receives or retains any stolen property, the possession whereof he knows or has reason to believe to have been transferred by the commission of gang-robbery, or receives from a person whom he knows or has reason to believe to belong or to have belonged to gang-robbers, property which he knows or has reason to believe to have been stolen.",
+    "Max (s.412(1)): 20 years, and liable to fine.",
+    "Gang-robbery (s.391): five or more persons conjointly committing or attempting robbery. If you cannot show the knowledge or reason to believe that the property came from a gang-robbery (or from gang-robbers), charge s.411(1) instead (5 years, or fine, or both). Stolen property: s.410.",
+    "First limb: pick receive or retain; the 'Received from' field is not used. Second limb: name the person it was received from; the receive/retain field is not used.",
+    "Defence (s.412(2)): reasonable excuse to receive or retain, and reasonable care as soon as practicable after the knowledge or reason to believe.",
+    "Evidence: the robbery report and arrests, how the accused came to know of the robbery (news, what the seller said), the price paid against value, and any resale or melting down.",
+    "CPC First Schedule: arrestable, warrant, not bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Buying gold from a robbery he read about",
+     "scenario": "Two days after a widely reported robbery of a goldsmith by six men, the accused bought two of the stolen gold chains for $800 from one of the robbers, who told him where they came from.",
+     "values": {
+      "limb": 0,
+      "mode": 0,
+      "property": "two 916 gold chains",
+      "value": "7,400",
+      "source": "not applicable"
+     },
+     "tips": [
+      "Note what the seller told the accused and the news coverage he saw: that is the reason to believe the property came from a gang-robbery.",
+      "Seize and photograph the chains; get the goldsmith's stock list to identify them."
+     ],
+     "accused": {
+      "name": "Ong Kah Seng",
+      "id": "NRIC No. S7845123D",
+      "age": "47"
+     },
+     "when": {
+      "date": "14th October 2026",
+      "time": "9.15 pm",
+      "place": "the coffee shop at Blk 253 Hougang Street 21"
+     }
+    },
+    {
+     "title": "Receiving phones from a known gang member",
+     "scenario": "The accused, who knew the seller was one of a group of five who robbed a phone shop, took three of the shop's phones from him to sell on.",
+     "values": {
+      "limb": 1,
+      "mode": 0,
+      "property": "three Samsung Galaxy S26 mobile phones",
+      "value": "4,200",
+      "source": "Muhammad Haziq bin Rosli, NRIC No. T0512378F"
+     },
+     "changes": "Second limb: the charge names the person the property came from and the accused's knowledge that he was (or had been) one of the gang-robbers.",
+     "accused": {
+      "name": "Kelvin Toh Jun Hao",
+      "id": "NRIC No. S9823461B",
+      "age": "28"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "11.50 pm",
+      "place": "the multi-storey car park at Blk 720 Yishun Street 71"
+     }
+    }
+   ]
+  },
+  {
+   "section": "421",
+   "title": "Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors",
+   "punishable": "section 421 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "manner",
+     "label": "Dishonestly / fraudulently",
+     "type": "select",
+     "options": [
+      "dishonestly",
+      "fraudulently"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act",
+     "type": "select",
+     "options": [
+      "remove",
+      "conceal",
+      "deliver to one {recipient}, without adequate consideration,",
+      "transfer to one {recipient}, without adequate consideration,",
+      "cause to be transferred to one {recipient}, without adequate consideration,"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one Toyota Hiace van bearing registration number GBC1234X"
+    },
+    {
+     "id": "recipient",
+     "label": "Delivered / transferred to",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "mens",
+     "label": "Intending / knowing",
+     "type": "select",
+     "options": [
+      "intending thereby to prevent",
+      "knowing it to be likely that you would thereby prevent"
+     ]
+    },
+    {
+     "id": "creditors",
+     "label": "Creditors of",
+     "type": "select",
+     "options": [
+      "your creditors",
+      "the creditors of {debtor}"
+     ]
+    },
+    {
+     "id": "debtor",
+     "label": "Debtor (if not the accused)",
+     "placeholder": "ABC Renovation Pte Ltd (UEN 201912345K)"
+    }
+   ],
+   "particulars": "did {manner} {act} {property}, {mens} the distribution of that property according to law among {creditors}",
+   "notes": [
+    "s.421: whoever dishonestly or fraudulently removes, conceals, or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person.",
+    "Max: 3 years, or fine, or both.",
+    "'Without adequate consideration' is placed with the deliver/transfer limbs; state the price actually paid (if any) and the true value in the summary of facts.",
+    "Near misses: preventing a debt due to the offender from being made available to creditors: s.422. False statement of consideration in a deed of transfer: s.423. Concealing or removing property where no creditors' distribution is in issue: s.424. Bankruptcy and winding-up offences may also fall under the Insolvency, Restructuring and Dissolution Act 2018 (not in Sources/).",
+    "Evidence: the winding-up or bankruptcy papers and their dates, the liquidator's or creditors' statements, the transfer documents (e.g. LTA ownership transfer), and the value at the time.",
+    "CPC First Schedule: not arrestable without warrant, warrant, bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Director transfers company van to his brother for $1",
+     "scenario": "After a creditor filed to wind up his company, the director transferred the company's van to his brother for $1, so it would not be available to the liquidator.",
+     "values": {
+      "manner": 1,
+      "act": 3,
+      "property": "one Toyota Hiace van bearing registration number GBK4821M, valued at about S$38,000",
+      "recipient": "Lee Chee Meng, NRIC No. S7612458H",
+      "mens": 0,
+      "creditors": 1,
+      "debtor": "LCK Renovation Pte Ltd (UEN 201812345W)"
+     },
+     "tips": [
+      "The creditors are the company's, so choose 'the creditors of' and name the company with its UEN.",
+      "Get the LTA transfer record, the winding-up application date and the liquidator's report."
+     ],
+     "accused": {
+      "name": "Lee Chee Keong",
+      "id": "NRIC No. S7023154J",
+      "age": "56"
+     },
+     "when": {
+      "date": "9th June 2026",
+      "time": "2.30 pm",
+      "place": "the office of LCK Renovation Pte Ltd at 5 Ang Mo Kio Industrial Park 2"
+     }
+    },
+    {
+     "title": "Hiding stock before a creditor's seizure",
+     "scenario": "Knowing a writ of seizure and sale was about to be executed by his creditors, the sole proprietor moved the shop's stock of handphones to a friend's flat.",
+     "values": {
+      "manner": 0,
+      "act": 0,
+      "property": "forty-two mobile phones and accessories, the stock-in-trade of your business, valued at about S$21,000",
+      "recipient": "not applicable",
+      "mens": 1,
+      "creditors": 0,
+      "debtor": "not applicable"
+     },
+     "changes": "'Remove' limb: no recipient or consideration is stated, and the creditors are the accused's own.",
+     "accused": {
+      "name": "Faisal bin Abdul Karim",
+      "id": "NRIC No. S8156732E",
+      "age": "44"
+     },
+     "when": {
+      "date": "21st August 2026",
+      "time": "11.00 pm",
+      "place": "the shop at #01-45, Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "section": "424",
+   "title": "Dishonest or fraudulent removal or concealment of property or release of claim",
+   "punishable": "section 424 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "{manner} conceal {property}",
+      "{manner} remove {property}",
+      "{manner} assist in the concealment of {property}",
+      "{manner} assist in the removal of {property}",
+      "dishonestly release {claim}, being a demand or claim to which you were entitled"
+     ]
+    },
+    {
+     "id": "manner",
+     "label": "Dishonestly / fraudulently",
+     "type": "select",
+     "options": [
+      "dishonestly",
+      "fraudulently"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property (and whose)",
+     "placeholder": "one Honda Vezel motor car bearing registration number SMA1234B, belonging to XYZ Finance Pte Ltd"
+    },
+    {
+     "id": "claim",
+     "label": "Demand or claim released (last limb)",
+     "placeholder": "your claim against Tan Ah Kow for S$20,000 under a loan agreement dated 1st March 2026"
+    }
+   ],
+   "particulars": "did {limb}",
+   "notes": [
+    "s.424: whoever dishonestly or fraudulently conceals or removes any property of himself or any other person, or dishonestly or fraudulently assists in the concealment or removal thereof, or dishonestly releases any demand or claim to which he is entitled.",
+    "Max: 3 years, or fine, or both.",
+    "Dishonestly (s.24): intending wrongful gain or wrongful loss. Fraudulently (s.25): intent to defraud. The release-of-claim limb can only be 'dishonestly'; the manner field is not used for it.",
+    "Near misses: where the aim is to defeat a distribution among creditors, use s.421. Where the property is taken from someone's possession without consent, consider theft (s.379) or criminal breach of trust (s.406).",
+    "Evidence: the hire-purchase or other agreement showing who owns the property, the owner's demand or repossession attempt, ICA or LTA records of the vehicle leaving Singapore, and where it was found.",
+    "CPC First Schedule: not arrestable without warrant, warrant, bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Driving a hire-purchase car to Johor to avoid repossession",
+     "scenario": "After falling behind on instalments and receiving a repossession notice, the hirer drove the car, still owned by the finance company, from his estate car park into Malaysia and left it there.",
+     "values": {
+      "limb": 1,
+      "manner": 1,
+      "property": "one Honda Vezel motor car bearing registration number SNC4127K, belonging to Ang Mo Kio Credit Pte Ltd",
+      "claim": "not applicable"
+     },
+     "tips": [
+      "Under hire-purchase the finance company owns the car: state it as the owner.",
+      "Get the ICA checkpoint record of the car leaving Singapore, the car park CCTV and the repossession notice."
+     ],
+     "accused": {
+      "name": "Chua Boon Huat",
+      "id": "NRIC No. S8534217C",
+      "age": "40"
+     },
+     "when": {
+      "date": "18th July 2026",
+      "time": "6.40 am",
+      "place": "the multi-storey car park at Blk 588 Ang Mo Kio Street 52"
+     }
+    },
+    {
+     "title": "Friend hides the car in his landed-house garage",
+     "scenario": "The hirer's friend kept the same kind of car in his garage under a cover so the finance company's agents could not find it.",
+     "values": {
+      "limb": 2,
+      "manner": 0,
+      "property": "one Mazda 3 motor car bearing registration number SLD6721P, belonging to Yishun Auto Finance Pte Ltd",
+      "claim": "not applicable"
+     },
+     "changes": "Assisting limb: for the person who helps conceal property, not the owner or hirer.",
+     "accused": {
+      "name": "Goh Wei Lun",
+      "id": "NRIC No. S8812394A",
+      "age": "37"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "8.00 pm",
+      "place": "14 Hougang Street 92"
+     }
+    }
+   ]
+  },
+  {
+   "section": "428",
+   "title": "Mischief by killing or maiming any animal",
+   "punishable": "section 428 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "By",
+     "type": "select",
+     "options": [
+      "killing",
+      "poisoning",
+      "maiming",
+      "rendering useless"
+     ]
+    },
+    {
+     "id": "animal",
+     "label": "Animal",
+     "placeholder": "one brown Shih Tzu dog named \"Coco\""
+    },
+    {
+     "id": "owner",
+     "label": "Belonging to",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "feeding it meat laced with rat poison"
+    }
+   ],
+   "particulars": "did commit mischief by {mode} {animal}, belonging to one {owner}, to wit, by {how}",
+   "notes": [
+    "s.428: whoever commits mischief by killing, poisoning, maiming or rendering useless, any animal. Mischief (s.425): with intent to cause, or knowing that he is likely to cause, wrongful loss or damage to the public or any person. 'Animal' (s.47): any living creature other than a human being.",
+    "Max: 5 years, or fine, or both.",
+    "The charge is built on loss or damage to a person, so name the owner. For a community or stray animal with no owner, check with AVS (NParks): animal cruelty offences under the Animals and Birds Act are not in Sources/.",
+    "For damage to other property use s.426; mischief by fire use s.435.",
+    "Evidence: vet report and necropsy (cause of death or injury), toxicology for poisoning, CCTV, and the owner's statement on value and ownership.",
+    "CPC First Schedule: arrestable, warrant, bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Poisoning a neighbour's dog",
+     "scenario": "Annoyed by barking, the accused threw meat laced with rat poison into his neighbour's garden; the dog ate it and died.",
+     "values": {
+      "mode": 1,
+      "animal": "one brown Shih Tzu dog named \"Coco\"",
+      "owner": "Wong Siew Lan, NRIC No. S6823415G",
+      "how": "throwing meat laced with rat poison into her garden, which the said dog ate"
+     },
+     "tips": [
+      "Get the necropsy and toxicology results to prove the poison, and seize any remaining bait and poison from the accused."
+     ],
+     "accused": {
+      "name": "Yap Kok Wah",
+      "id": "NRIC No. S6134528F",
+      "age": "63"
+     },
+     "when": {
+      "date": "5th May 2026",
+      "time": "7.30 am",
+      "place": "the front gate of 24 Lorong Ah Soo"
+     }
+    },
+    {
+     "title": "Injuring a pet cat with a chair",
+     "scenario": "In a dispute with his flatmate, the accused hit the flatmate's cat with a chair, breaking its leg.",
+     "values": {
+      "mode": 2,
+      "animal": "one grey British Shorthair cat named \"Mochi\"",
+      "owner": "Siti Nurhaliza binte Osman, NRIC No. T0123987D",
+      "how": "striking it with a plastic chair, fracturing its right hind leg"
+     },
+     "changes": "'Maiming' limb: the animal survived but was permanently injured. Get the vet's report on the injury.",
+     "accused": {
+      "name": "Daniel Lim Zhi Hao",
+      "id": "NRIC No. T0034519J",
+      "age": "26"
+     },
+     "when": {
+      "date": "30th September 2026",
+      "time": "10.45 pm",
+      "place": "Blk 331 Ang Mo Kio Avenue 1 #08-321"
+     }
+    }
+   ]
+  },
+  {
+   "section": "436",
+   "title": "Mischief by fire or explosive substance with intent to destroy a house, etc.",
+   "punishable": "section 436 of the Penal Code 1871",
+   "named": false,
+   "deathOrLife": true,
+   "fields": [
+    {
+     "id": "means",
+     "label": "By",
+     "type": "select",
+     "options": [
+      "fire",
+      "an explosive substance"
+     ]
+    },
+    {
+     "id": "mens",
+     "label": "State of mind",
+     "type": "select",
+     "options": [
+      "intending to cause",
+      "knowing it to be likely that you would thereby cause"
+     ]
+    },
+    {
+     "id": "building",
+     "label": "Building",
+     "placeholder": "the flat at Blk 123 Ang Mo Kio Avenue 3 #05-12"
+    },
+    {
+     "id": "use",
+     "label": "Ordinarily used",
+     "type": "select",
+     "options": [
+      "as a place for worship",
+      "for the administration of justice",
+      "for the transaction of public affairs",
+      "for education",
+      "for art",
+      "for public use or ornament",
+      "as a human dwelling",
+      "as a place for the custody of property"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "pouring petrol on the main door and setting it alight with a lighter"
+    }
+   ],
+   "particulars": "did commit mischief by {means}, {mens} the destruction of {building}, being a building ordinarily used {use}, to wit, by {act}",
+   "notes": [
+    "s.436: whoever commits mischief by fire or any explosive substance, intending to cause, or knowing it to be likely that he will thereby cause, the destruction of any building which is ordinarily used as a place for worship, or for the administration of justice, or for the transaction of public affairs, or for education, or art, or for public use or ornament, or as a human dwelling, or as a place for the custody of property.",
+    "Max: imprisonment for life, or up to 10 years, and liable to fine. Punishable with life, so an attempt is read with s.512(1).",
+    "The intent or knowledge is of destroying the building, not just damaging things in it. Where the aim was only damage to property (e.g. a door, a shoe rack, a vehicle), charge s.435 (7 years and liable to fine).",
+    "Evidence: SCDF fire investigation report (seat of fire, accelerant), HSA or forensic tests for accelerant, CCTV, purchase of fuel, threats made, and who was in the building.",
+    "CPC First Schedule: arrestable, warrant, not bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Setting fire to an ex-partner's flat",
+     "scenario": "After a breakup, the accused poured petrol through the gap under his ex-partner's door and into the living room, and set it alight; the living room was gutted.",
+     "values": {
+      "means": 0,
+      "mens": 0,
+      "building": "the flat at Blk 642 Hougang Avenue 8 #09-118",
+      "use": 6,
+      "act": "pouring petrol under the main door into the living room and setting it alight with a lighter"
+     },
+     "tips": [
+      "Show the intent to destroy the flat: the quantity of petrol, pouring it into the unit rather than on the door, and any messages or threats beforehand."
+     ],
+     "accused": {
+      "name": "Marcus Tan Jun Wei",
+      "id": "NRIC No. S9134576H",
+      "age": "35"
+     },
+     "when": {
+      "date": "16th August 2026",
+      "time": "3.20 am",
+      "place": "Blk 642 Hougang Avenue 8 #09-118"
+     }
+    },
+    {
+     "title": "Fire in a storage warehouse",
+     "scenario": "A dismissed storeman lit a pile of cardboard cartons stacked against the racking inside his former employer's warehouse; the fire spread to the stock.",
+     "values": {
+      "means": 0,
+      "mens": 1,
+      "building": "the warehouse of Northpoint Logistics Pte Ltd at 33 Yishun Industrial Street 1",
+      "use": 7,
+      "act": "setting fire to cardboard cartons stacked against the storage racks with a lighter"
+     },
+     "changes": "'Knowing it to be likely' and 'custody of property': a warehouse is a building ordinarily used as a place for the custody of property.",
+     "accused": {
+      "name": "Ravi s/o Suppiah",
+      "id": "NRIC No. S7423891C",
+      "age": "49"
+     },
+     "when": {
+      "date": "11th November 2026",
+      "time": "1.10 am",
+      "place": "33 Yishun Industrial Street 1"
+     }
+    }
+   ]
+  },
+  {
+   "section": "467",
+   "title": "Forgery of a valuable security or will",
+   "punishable": "section 467 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "document",
+     "label": "Forged document",
+     "placeholder": "a DBS Bank cheque no. 123456 for S$5,000 drawn on the account of Tan Ah Kow"
+    },
+    {
+     "id": "kind",
+     "label": "Purports",
+     "type": "select",
+     "options": [
+      "to be a valuable security",
+      "to be a will",
+      "to be an authority to adopt a child",
+      "to give authority to a person to make or transfer a valuable security",
+      "to give authority to a person to receive the principal, interest or dividends on a valuable security",
+      "to give authority to a person to receive or deliver money, movable property or a valuable security",
+      "to be an acquittance or a receipt acknowledging the payment of money",
+      "to be an acquittance or a receipt for the delivery of movable property or a valuable security"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "signing the name of Tan Ah Kow as drawer on the said cheque"
+    },
+    {
+     "id": "intent",
+     "label": "Intent (s.463)",
+     "type": "select",
+     "options": [
+      "to cause damage or injury to the public",
+      "to cause damage or injury to any person",
+      "to support any claim or title",
+      "to cause any person to part with property",
+      "to cause any person to enter into any express or implied contract",
+      "to commit fraud",
+      "that fraud may be committed"
+     ]
+    }
+   ],
+   "particulars": "did forge a document, namely {document}, which purports {kind}, to wit, by {act}, with intent {intent}",
+   "notes": [
+    "s.467: whoever forges a document which purports to be a valuable security or a will, or an authority to adopt a child, or which purports to give authority to any person to make or transfer any valuable security, or to receive the principal, interest, or dividends thereon, or to receive or deliver any money, movable property, or valuable security, or any document purporting to be an acquittance or a receipt acknowledging the payment of money, or for the delivery of any movable property or valuable security.",
+    "Max: 15 years, and liable to fine.",
+    "Forgery (s.463) needs one of the listed intents; making a false document is defined in s.464. 'Valuable security' (s.30): a document by which a legal right is created, extended, transferred, restricted, extinguished or released, or by which a person acknowledges a legal liability, e.g. a cheque or a promissory note.",
+    "s.467 covers documents only, not electronic records. For an ordinary document use s.465 (4 years); for forgery for the purpose of cheating where the document is not of this kind, s.468 (10 years). Using the forged document: s.471 read with s.467. Possessing it to use as genuine: s.474.",
+    "Evidence: the original document, specimen signatures and a handwriting (HSA) report, the bank's records, and the person whose name was used.",
+    "CPC First Schedule: arrestable, warrant, not bailable.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Forging the drawer's signature on a cheque",
+     "scenario": "The accused took a blank cheque from her employer's chequebook, filled it in for $4,800 payable to herself, and signed her employer's name as drawer.",
+     "values": {
+      "document": "an OCBC Bank cheque no. 004517 for S$4,800 drawn on the account of Heng Siew Choo and payable to yourself",
+      "kind": 0,
+      "act": "signing the name of Heng Siew Choo as drawer on the said cheque without her authority",
+      "intent": 3
+     },
+     "tips": [
+      "Presenting the cheque to the bank is a separate s.471 charge (read with s.467), and taking the cheque leaf may be theft by a servant (s.381).",
+      "Get specimen signatures from the account holder for the HSA handwriting comparison."
+     ],
+     "accused": {
+      "name": "Lina Susanti",
+      "id": "FIN No. G5123478N",
+      "age": "34"
+     },
+     "when": {
+      "date": "6th July 2026",
+      "time": "4.00 pm",
+      "place": "Blk 456 Ang Mo Kio Avenue 10 #12-1650"
+     }
+    },
+    {
+     "title": "Fake receipt for a rental deposit",
+     "scenario": "To support his claim that he had paid a $2,400 deposit, a tenant made a receipt in his landlord's name and signed it as her.",
+     "values": {
+      "document": "a receipt dated 1st March 2026 purportedly signed by Koh Bee Hoon acknowledging the receipt of S$2,400 as a rental deposit",
+      "kind": 6,
+      "act": "writing out the said receipt and signing the name of Koh Bee Hoon on it",
+      "intent": 2
+     },
+     "changes": "Receipt limb: a receipt acknowledging payment of money is within s.467. The intent here is to support a claim.",
+     "accused": {
+      "name": "Joseph Teo Kian Meng",
+      "id": "NRIC No. S8823167J",
+      "age": "39"
+     },
+     "when": {
+      "date": "20th April 2026",
+      "time": "9.30 pm",
+      "place": "Blk 316 Yishun Ring Road #04-1123"
      }
     }
    ]
