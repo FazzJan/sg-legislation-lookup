@@ -589,6 +589,31 @@
    "notes": [
     "s.354(2) applies where the s.354(1) offence is committed against a person below 14 years of age. Max: 5 years, or fine, or caning, or any combination.",
     "Statutory mental element: \"intending to outrage or knowing it to be likely that he will thereby outrage the modesty\". Pick the limb that fits the evidence."
+   ],
+   "examples": [
+    {
+     "title": "Touching a 12-year-old on a bus",
+     "scenario": "Seated beside a 12-year-old girl on a public bus, the accused placed his hand on her thigh; she moved away and told her mother.",
+     "values": {
+      "victim": "Nur Aisyah binte Rahman, Birth Certificate No. T1412345B",
+      "age": "12",
+      "act": "placing your hand on her thigh",
+      "force": 0
+     },
+     "tips": [
+      "The age at the time decides s.354(2), so exhibit the birth certificate. Protect the victim's identity in anything released to the public."
+     ],
+     "accused": {
+      "name": "Pang Ah Seng",
+      "id": "NRIC No. S6512349C",
+      "age": "61"
+     },
+     "when": {
+      "date": "11th June 2026",
+      "time": "4.15 pm",
+      "place": "Yishun Avenue 2, on board public bus service 72"
+     }
+    }
    ]
   },
   {
@@ -1750,6 +1775,30 @@
    "notes": [
     "Mischief is defined in s.425. Max: 2 years, or fine, or both.",
     "For mischief disrupting a key service or Government function, check s.427."
+   ],
+   "examples": [
+    {
+     "title": "Scratching a neighbour's car",
+     "scenario": "After a parking dispute, the accused ran a key along the side of his neighbour's car; repair was quoted at S$1,350.",
+     "values": {
+      "act": "scratching the left side panels of motor car SKP4567T with a key",
+      "victim": "Tan Boon Leong, NRIC No. S7834521D",
+      "value": "1,350"
+     },
+     "tips": [
+      "Get the workshop quotation and CCTV. For damage to public property, consider the Vandalism Act 1966."
+     ],
+     "accused": {
+      "name": "Ho Chee Wai",
+      "id": "NRIC No. S7023465H",
+      "age": "56"
+     },
+     "when": {
+      "date": "19th July 2026",
+      "time": "6.20 am",
+      "place": "the open car park at Blk 563 Hougang Street 51"
+     }
+    }
    ]
   },
   {
@@ -2006,6 +2055,33 @@
    "notes": [
     "Max: 10 years, and liable to caning (s.382 as amended by Act 21 of 2025 wef 17/8/2026).",
     "The preparation may be for causing death, hurt or restraint, or fear of death, hurt or restraint, to any person, in order to commit the theft, escape after it, or retain the property (see illustrations (a) and (b))."
+   ],
+   "examples": [
+    {
+     "title": "Shop theft with a knife carried in case of resistance",
+     "scenario": "The accused took cash from a minimart till while carrying a knife in his waistband, which he admitted he had brought in case the cashier tried to stop him.",
+     "values": {
+      "property": "cash from the shop's till",
+      "value": "640",
+      "victim": "Lim Siew Hoon, NRIC No. S7612354G",
+      "harm": 1,
+      "purpose": 0,
+      "prep": "carrying a knife with a blade of about 12 cm concealed in your waistband"
+     },
+     "tips": [
+      "This s.382 wording applies to offences from 17/8/2026. If the knife was shown or used to make her give up the cash, consider robbery (s.392) instead."
+     ],
+     "accused": {
+      "name": "Faizal bin Hamid",
+      "id": "NRIC No. S8912346K",
+      "age": "36"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "10.50 pm",
+      "place": "the minimart at Blk 215 Ang Mo Kio Avenue 1 #01-877"
+     }
+    }
    ]
   },
   {
@@ -3324,6 +3400,30 @@
       "time": "3.00 pm",
       "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
      }
+    },
+    {
+     "title": "Vehicle owner names a false driver (RTA s.81 duty)",
+     "scenario": "Asked under RTA s.81 who was driving his car when it was caught speeding, the owner named a friend who was overseas at the time.",
+     "values": {
+      "limb": 1,
+      "subject": "the identity and address of the person driving motor car SMX2345K at about 11.20 pm on 2nd August 2026",
+      "servant": "Staff Sergeant Muhd Hafiz bin Rahmat of Traffic Police",
+      "info": "that the said motor car was then driven by one Chan Wai Keong of Blk 225 Ang Mo Kio Avenue 1 #06-301"
+     },
+     "changes": "The legal duty comes from RTA s.81(1) (owner must identify the driver when required by a police officer). The information respects the commission of a traffic offence, so limb (2)(a).",
+     "tips": [
+      "Prove the friend was elsewhere (ICA travel records) and serve the s.81 notice as an exhibit. Consider whether the owner was himself the driver."
+     ],
+     "accused": {
+      "name": "Seah Boon Kiat",
+      "id": "NRIC No. S8412356F",
+      "age": "42"
+     },
+     "when": {
+      "date": "20th August 2026",
+      "time": "3.00 pm",
+      "place": "Traffic Police Headquarters, 10 Ubi Avenue 3"
+     }
     }
    ]
   },
@@ -3881,6 +3981,28 @@
       "time": "1.05 am",
       "place": "Yishun Avenue 2, near Blk 101"
      }
+    },
+    {
+     "title": "Group gathering with a member carrying a parang",
+     "scenario": "The accused waited at a void deck with three friends, one of whom held a parang wrapped in newspaper, before a planned fight.",
+     "values": {
+      "mode": 0,
+      "other": "Muhammad Hakim bin Ismail, NRIC No. T0412398B",
+      "weapon": "a parang with a blade of about 40 cm"
+     },
+     "tips": [
+      "Statements of the others and messages planning the fight show the accused knew of the weapon. Charge the carrier under s.6(1) first."
+     ],
+     "accused": {
+      "name": "Ryan Tan Kai Wen",
+      "id": "NRIC No. T0423561E",
+      "age": "21"
+     },
+     "when": {
+      "date": "8th November 2026",
+      "time": "1.30 am",
+      "place": "the void deck of Blk 974 Hougang Street 91"
+     }
     }
    ]
   },
@@ -4367,6 +4489,32 @@
     "Wrongful confinement is defined in s.340. Max: 3 years, or fine, or both.",
     "Where the confinement is in secret, s.346 may apply in addition.",
     "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Locking a domestic worker in her room",
+     "scenario": "After an argument, the employer locked her domestic worker in the worker's room for about six hours and kept the key.",
+     "values": {
+      "victim": "Maria Santos Reyes, FIN No. G1234567P",
+      "place": "the helper's room of Blk 456 Ang Mo Kio Avenue 10 #11-1234",
+      "act": "locking the door of the said room from outside and keeping the key for about six hours"
+     },
+     "readWith": "73(1)",
+     "changes": "Read with s.73(1): where an employer commits a Penal Code offence (other than ss.304B, 304C, 335A) against her domestic worker, the court may impose twice the maximum. The employer may rebut under s.73(2).",
+     "tips": [
+      "s.73 applies to a female house servant required to live in the employer's home (s.73(4)); record her work permit and living arrangement."
+     ],
+     "accused": {
+      "name": "Chong Mei Fong",
+      "id": "NRIC No. S7712346B",
+      "age": "49"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "9.00 pm",
+      "place": "Blk 456 Ang Mo Kio Avenue 10 #11-1234"
+     }
+    }
    ]
   },
   {
@@ -8656,6 +8804,520 @@
       "date": "9th October 2026",
       "time": "10.05 pm",
       "place": "Blk 642 Hougang Avenue 8 #05-321"
+     }
+    }
+   ]
+  },
+  {
+   "section": "292(1)",
+   "title": "Sale, distribution or possession for sale of obscene objects",
+   "offenceUnder": "section 292(1)({mode:under}) of the Penal Code 1871",
+   "punishable": "section 292(1) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "What the accused did",
+     "type": "select",
+     "under": [
+      "a",
+      "a",
+      "a",
+      "a",
+      "b",
+      "b"
+     ],
+     "options": [
+      "did sell obscene objects",
+      "did distribute obscene objects",
+      "did publicly exhibit obscene objects",
+      "did put into circulation obscene objects",
+      "did have in your possession obscene objects for the purpose of sale",
+      "did have in your possession obscene objects for the purpose of distribution"
+     ]
+    },
+    {
+     "id": "objects",
+     "label": "Obscene objects (to wit)",
+     "placeholder": "35 DVDs containing obscene films"
+    },
+    {
+     "id": "how",
+     "label": "How (by ...)",
+     "placeholder": "displaying them for sale to members of the public at a stall"
+    }
+   ],
+   "particulars": "{mode}, to wit, {objects}, by {how}",
+   "notes": [
+    "s.292(1): up to 3 months, or fine, or both. This wording of s.292 is in force from 17/8/2026 (Act 21 of 2025); for earlier offences use the section as it then stood.",
+    "Limbs of s.292(1): (a) sells, lets to hire, distributes, publicly exhibits or puts into circulation; (b) makes, produces or possesses for sale, hire, distribution, public exhibition or circulation; (c) imports, exports or conveys; (d) takes part in or receives profits from such a business; (e) advertises; (f) offers or attempts. This template covers (a) and (b); adapt the wording for the others.",
+    "'Object' includes data stored electronically that can be converted to images or writing; 'obscene object' includes any obscene book, paper, drawing, representation or figure (s.292(2)). An object is not obscene if dealing in it is authorised by written law (s.292(3)); religious items are excepted.",
+    "Pick another row when: by electronic means to 10 or more individuals → s.292(1A) (up to 2 years); the object depicts a person below 18 or one who appears or is implied to be below 18 → s.292(1B); electronic distribution on 2 or more occasions to a total of 10 or more → s.292(1C); online location operators → s.292B; child sex-doll → s.292A; to a person below 21 → s.293.",
+    "Evidence: seize and count the items, have a sample viewed and described in a neutral report, and show the dealing (price list, payment records, messages offering them). For possession, show the purpose from quantity, packaging and records.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Selling DVDs at a night market stall",
+     "scenario": "The accused sold obscene DVDs from a box under his stall table at a night market; an undercover officer bought two.",
+     "values": {
+      "mode": 0,
+      "objects": "2 DVDs containing obscene films",
+      "how": "handing them to one Station Inspector Goh Wei Lun in exchange for S$20"
+     },
+     "tips": [
+      "Charge the stock found under the table separately under limb (b) if the count is large."
+     ],
+     "accused": {
+      "name": "Lee Kok Wah",
+      "id": "NRIC No. S6834512H",
+      "age": "58"
+     },
+     "when": {
+      "date": "17th October 2026",
+      "time": "9.15 pm",
+      "place": "the night market at Hougang Avenue 10, near Blk 470"
+     }
+    },
+    {
+     "title": "Stock kept for sale in a store room",
+     "scenario": "A search of the accused's rented store room found 180 obscene DVDs packed in bundles with a price list.",
+     "values": {
+      "mode": 4,
+      "objects": "180 DVDs containing obscene films",
+      "how": "keeping them in bundles with a price list in the store room"
+     },
+     "changes": "Possession for sale is limb (b); the ending names s.292(1)(b) as the offence and s.292(1) as the punishment.",
+     "accused": {
+      "name": "Lee Kok Wah",
+      "id": "NRIC No. S6834512H",
+      "age": "58"
+     },
+     "when": {
+      "date": "18th October 2026",
+      "time": "11.00 am",
+      "place": "Blk 1012 Yishun Industrial Park A #01-215"
+     }
+    }
+   ]
+  },
+  {
+   "section": "334",
+   "title": "Voluntarily causing hurt on grave and sudden provocation",
+   "punishable": "section 334 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "punching him on the face"
+    },
+    {
+     "id": "provocation",
+     "label": "Provocation given (to wit)",
+     "placeholder": "the said Tan Ah Kow slapping you and spitting on you"
+    }
+   ],
+   "particulars": "did voluntarily cause hurt to one {victim}, to wit, by {act}, on grave and sudden provocation given by the said {victim}, to wit, {provocation}, not intending nor knowing yourself to be likely to cause hurt to any person other than the said {victim}",
+   "notes": [
+    "s.334: up to 6 months, or fine up to $2,500, or both.",
+    "Elements: hurt voluntarily caused (s.321); on grave and sudden provocation; the accused neither intended nor knew he was likely to hurt anyone other than the person who gave the provocation.",
+    "The provisos of Exception 1 to s.300 apply (Explanation to s.335): the provocation must not be sought or voluntarily provoked by the accused as an excuse; not given by anything done in obedience to the law or by a public servant lawfully exercising his powers; not given by lawful private defence. Whether it was grave and sudden is judged by an ordinary person of the same gender and age in the same situation; it may be words, gestures or conduct.",
+    "Pick another section when: no real provocation → s.323; simple hurt intended but grievous hurt caused on provocation → s.334A; grievous hurt intended on provocation → s.335. Provocation is often raised by the accused rather than charged; record what was said and done just before the blow, and how long after.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Punch after being slapped and spat on",
+     "scenario": "In a queue dispute the victim slapped the accused and spat on his face; the accused at once punched him once.",
+     "values": {
+      "victim": "Koh Jun Wei, NRIC No. S8812345C",
+      "act": "punching his face once",
+      "provocation": "the said Koh Jun Wei slapping your face and spitting on you"
+     },
+     "accused": {
+      "name": "Rajesh s/o Kumar",
+      "id": "NRIC No. S8723456D",
+      "age": "38"
+     },
+     "when": {
+      "date": "4th August 2026",
+      "time": "7.40 pm",
+      "place": "the taxi queue at Hougang Central, near Blk 805"
+     }
+    },
+    {
+     "title": "Shove after a sudden insult to the accused's mother",
+     "scenario": "During a void deck argument the victim suddenly hurled a grossly insulting remark about the accused's late mother; the accused pushed him and he fell, grazing his elbow.",
+     "values": {
+      "victim": "Teo Kian Seng, NRIC No. S7512398F",
+      "act": "pushing him so that he fell to the ground",
+      "provocation": "the said Teo Kian Seng suddenly uttering grossly insulting words about your late mother"
+     },
+     "changes": "Provocation by words alone can be enough (Explanation 2 to Exception 1, s.300); describe them neutrally.",
+     "accused": {
+      "name": "Ng Boon Hock",
+      "id": "NRIC No. S6912347B",
+      "age": "57"
+     },
+     "when": {
+      "date": "15th September 2026",
+      "time": "10.20 pm",
+      "place": "the void deck of Blk 233 Ang Mo Kio Avenue 3"
+     }
+    }
+   ]
+  },
+  {
+   "section": "335",
+   "title": "Causing grievous hurt on grave and sudden provocation",
+   "punishable": "section 335 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "punching him on the face"
+    },
+    {
+     "id": "injury",
+     "label": "Grievous hurt caused",
+     "placeholder": "a fracture of his nasal bone"
+    },
+    {
+     "id": "provocation",
+     "label": "Provocation given (to wit)",
+     "placeholder": "the said Tan Ah Kow striking you on the head with a bottle"
+    }
+   ],
+   "particulars": "did voluntarily cause grievous hurt to one {victim}, to wit, by {act}, thereby causing {injury}, on grave and sudden provocation given by the said {victim}, to wit, {provocation}, not intending nor knowing yourself to be likely to cause grievous hurt to any person other than the said {victim}",
+   "notes": [
+    "s.335: up to 6 years, or fine up to $10,000, or both.",
+    "Grievous hurt must be intended or known to be likely (s.322). If the accused meant only simple hurt but grievous hurt resulted on provocation, charge s.334A instead (up to 1 year, or fine up to $7,500, or both).",
+    "Same provisos as Exception 1 to s.300 (Explanation to s.335): not self-sought, not by lawful acts of a public servant or obedience to law, not by lawful private defence. Gravity is judged by an ordinary person of the same gender and age in the same situation.",
+    "Without provocation → s.325 (or s.326 with a weapon). State the s.320 kind of grievous hurt from the medical report.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Broken nose after being struck with a bottle",
+     "scenario": "At a coffeeshop the victim suddenly hit the accused on the head with a beer bottle; the accused punched him hard several times, breaking his nose.",
+     "values": {
+      "victim": "Chua Wee Kiat, NRIC No. S8034561G",
+      "act": "punching his face several times",
+      "injury": "a fracture of his nasal bone",
+      "provocation": "the said Chua Wee Kiat suddenly striking you on the head with a beer bottle"
+     },
+     "tips": [
+      "Check private defence (ss.96 to 106) first: if the accused was still under attack, he may have no offence at all; provocation only reduces the charge."
+     ],
+     "accused": {
+      "name": "Lim Soon Huat",
+      "id": "NRIC No. S7823459J",
+      "age": "48"
+     },
+     "when": {
+      "date": "29th August 2026",
+      "time": "11.50 pm",
+      "place": "the coffeeshop at Blk 727 Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Dislocated shoulder in a sudden family quarrel",
+     "scenario": "The victim, the accused's brother-in-law, suddenly kicked the accused's young son in front of him; the accused twisted the victim's arm and dislocated his shoulder.",
+     "values": {
+      "victim": "Haris bin Jamal, NRIC No. S8512376A",
+      "act": "forcefully twisting his right arm behind his back",
+      "injury": "a dislocation of his right shoulder",
+      "provocation": "the said Haris bin Jamal suddenly kicking your son in your presence"
+     },
+     "changes": "Provocation can come from conduct towards someone close to the accused; the hurt must still be aimed only at the person who gave it.",
+     "accused": {
+      "name": "Azman bin Yusof",
+      "id": "NRIC No. S8023417E",
+      "age": "46"
+     },
+     "when": {
+      "date": "3rd October 2026",
+      "time": "8.30 pm",
+      "place": "Blk 365 Yishun Ring Road #07-112"
+     }
+    }
+   ]
+  },
+  {
+   "section": "347",
+   "title": "Wrongful confinement to extort property or to constrain an illegal act",
+   "punishable": "section 347 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "place",
+     "label": "Place of confinement",
+     "placeholder": "the bedroom of Blk 123 Ang Mo Kio Avenue 3 #01-234"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "locking the door and taking away his mobile phone"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "extorting from the said {victim} property, to wit, {demand}",
+      "extorting from a person interested in the said {victim} property, to wit, {demand}",
+      "constraining the said {victim} to do something illegal, to wit, {demand}",
+      "constraining the said {victim} to give information which may facilitate the commission of an offence, to wit, {demand}"
+     ]
+    },
+    {
+     "id": "demand",
+     "label": "What was demanded (to wit)",
+     "placeholder": "S$5,000 in cash"
+    }
+   ],
+   "particulars": "did wrongfully confine one {victim}, in {place}, to wit, by {act}, for the purpose of {purpose}",
+   "notes": [
+    "s.347: up to 3 years, and liable to fine.",
+    "Wrongful confinement is defined in s.340 (restraint that keeps the person within certain limits). The purpose may be to extort property or a valuable security from the person confined or from any person interested in him, or to constrain either of them to do anything illegal or to give information which may facilitate an offence.",
+    "Pick another section when: no such purpose → s.342; to extort a confession or information leading to detection of an offence, or to compel restoration of property → s.348; confinement in secret → s.346 in addition; the victim was first kidnapped or abducted → consider s.365 (or s.363 / s.363A); property actually delivered under fear → also extortion (s.384).",
+    "Evidence: how the victim was kept in (locks, guards, taking his phone), how long, and the demand (messages to family, voice notes, ransom transfers).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Held in a flat until family paid a debt",
+     "scenario": "The accused locked a man who owed him money in a bedroom overnight and texted his sister that he would be released when S$8,000 was paid.",
+     "values": {
+      "victim": "Ong Kah Meng, NRIC No. S8723415B",
+      "place": "a bedroom of Blk 615 Hougang Avenue 8 #09-221",
+      "act": "locking the bedroom door from outside and taking away his mobile phone",
+      "purpose": 1,
+      "demand": "S$8,000 in cash from his sister, one Ong Siew Ling"
+     },
+     "tips": [
+      "A family member is a 'person interested' in the person confined. Exhibit the messages sent to her."
+     ],
+     "accused": {
+      "name": "Tan Chee Keong",
+      "id": "NRIC No. S8134562D",
+      "age": "45"
+     },
+     "when": {
+      "date": "12th September 2026",
+      "time": "11.00 pm",
+      "place": "Blk 615 Hougang Avenue 8 #09-221"
+     }
+    },
+    {
+     "title": "Kept in a store room to make him hand over bank details",
+     "scenario": "Two men kept a worker in a shop's store room and would not let him leave until he gave them his bank account login so they could use the account to receive scam money.",
+     "values": {
+      "victim": "Mohamad Irfan bin Salleh, NRIC No. T0123987C",
+      "place": "the store room of the shop at Blk 160 Yishun Street 11 #01-200",
+      "act": "blocking the only door and telling him he could not leave",
+      "purpose": 3,
+      "demand": "the login details of his bank account, for use in receiving money from scams"
+     },
+     "s34": true,
+     "changes": "Read with s.34 when both men kept him in together. Information that facilitates an offence is the second purpose limb.",
+     "accused": {
+      "name": "Bryan Koh Wei Ming",
+      "id": "NRIC No. T0034512H",
+      "age": "26",
+      "co": "Sean Tan Jia Le, NRIC No. T0045678B"
+     },
+     "when": {
+      "date": "26th November 2026",
+      "time": "4.30 pm",
+      "place": "Blk 160 Yishun Street 11 #01-200"
+     }
+    }
+   ]
+  },
+  {
+   "section": "363",
+   "title": "Kidnapping (from lawful guardianship or from Singapore)",
+   "punishable": "section 363 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "kind",
+     "label": "Kind of kidnapping",
+     "type": "select",
+     "options": [
+      "lawful guardianship, by taking the said {victim}, a minor below 16 years of age, out of the keeping of {guardian}, the lawful guardian of the said {victim}, without the consent of such guardian",
+      "lawful guardianship, by enticing the said {victim}, a minor below 16 years of age, out of the keeping of {guardian}, the lawful guardian of the said {victim}, without the consent of such guardian",
+      "Singapore, by conveying the said {victim} beyond the limits of Singapore without the consent of the said {victim} or of any person legally authorised to consent on behalf of the said {victim}"
+     ]
+    },
+    {
+     "id": "guardian",
+     "label": "Lawful guardian (name, ID, relationship; guardianship only)",
+     "placeholder": "Tan Mei Ling, NRIC No. S8012345A, his mother"
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "fetching him from his school and keeping him at your flat"
+    }
+   ],
+   "particulars": "did kidnap one {victim}, from {kind}, to wit, {act}",
+   "notes": [
+    "s.363: up to 10 years, and liable to fine or caning.",
+    "Kidnapping is of 2 kinds (s.359): from Singapore (s.360: conveying any person beyond the limits of Singapore without his consent or that of a person legally authorised to consent for him) and from lawful guardianship (s.361: taking or enticing a minor below 16, or a person of unsound mind, out of the keeping of the lawful guardian without the guardian's consent). 'Lawful guardian' includes anyone lawfully entrusted with the care or custody of the minor.",
+    "Exception to s.361: not for a person who in good faith believes himself to be the father of an illegitimate child or entitled to its lawful custody, unless the act is for an immoral or unlawful purpose. In parental custody disputes, check court orders first.",
+    "Pick another section when: force or deceit used to make a person (any age) go from a place → abduction, s.363A (up to 7 years); intent to secretly and wrongfully confine → s.365; in order to murder → s.364; a woman to compel marriage or illicit intercourse → s.366. For a person of unsound mind, adapt the wording of the first two options.",
+    "Evidence: the victim's age (birth certificate), who had lawful keeping and that he did not consent, CCTV of the taking, and where the victim was found. For kidnapping from Singapore, immigration records of the crossing.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Mother's ex-partner takes her son from school",
+     "scenario": "To pressure his ex-partner to reconcile, the accused fetched her 7-year-old son from his school gate without her consent and kept him at his flat until police found the boy the next morning.",
+     "values": {
+      "victim": "Ethan Lim Jun Hao, Birth Certificate No. T1912345D",
+      "kind": 0,
+      "guardian": "Lim Hui Min, NRIC No. S8834561E, his mother",
+      "act": "fetching the said Ethan Lim Jun Hao from the gate of his primary school and keeping him at Blk 452 Ang Mo Kio Avenue 10 #08-1123"
+     },
+     "tips": [
+      "The boy was 7, so below 16. The school and the mother's statement show he was in her lawful keeping and that she did not consent."
+     ],
+     "accused": {
+      "name": "Darren Goh Kok Leong",
+      "id": "NRIC No. S8512398H",
+      "age": "41"
+     },
+     "when": {
+      "date": "9th October 2026",
+      "time": "1.30 pm",
+      "place": "the main gate of a primary school along Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Debtor driven across the Causeway against his will",
+     "scenario": "The accused made a man who owed him money get into his car and drove him to Johor Bahru, refusing to let him alight.",
+     "values": {
+      "victim": "Wong Jia Wei, NRIC No. S9123456K",
+      "kind": 2,
+      "guardian": "not applicable (kidnapping from Singapore)",
+      "act": "driving the said Wong Jia Wei in motor car SLK1234M through Woodlands Checkpoint to Johor Bahru, Malaysia"
+     },
+     "changes": "Kidnapping from Singapore needs no age or guardian; the guardian field is not used. The crossing is the key fact, so get the checkpoint records.",
+     "tips": [
+      "Here the offence begins in Singapore; put where he was taken from as the place."
+     ],
+     "accused": {
+      "name": "Toh Wei Ming",
+      "id": "NRIC No. S8323457C",
+      "age": "43"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "10.15 pm",
+      "place": "the open car park at Blk 845 Yishun Street 81"
+     }
+    }
+   ]
+  },
+  {
+   "section": "365",
+   "title": "Kidnapping or abducting with intent secretly and wrongfully to confine",
+   "punishable": "section 365 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Kidnap or abduct",
+     "type": "select",
+     "options": [
+      "kidnap",
+      "abduct"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "How (to wit)",
+     "placeholder": "forcing him into a van and taking him to a rented flat"
+    }
+   ],
+   "particulars": "did {mode} one {victim}, with intent to cause the said {victim} to be secretly and wrongfully confined, to wit, by {act}",
+   "notes": [
+    "s.365: up to 10 years, and liable to fine or caning.",
+    "Kidnap = s.360 (from Singapore) or s.361 (minor below 16 or person of unsound mind from lawful guardianship). Abduct = by force compelling, or by any deceitful means inducing, any person to go from any place (s.362).",
+    "The intent is that the person be confined secretly and wrongfully: show the hidden place, steps to stop family or police learning where he was (phone taken, false messages), and that he was not free to leave.",
+    "Pick another section when: no intent of secret confinement → s.363 (kidnapping) or s.363A (abduction); confinement only, without kidnapping or abduction → s.342 / s.346; to extort property → s.347 in addition; in order to murder → s.364.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Forced into a van and hidden in a rented flat",
+     "scenario": "The accused and others forced a man into a van at a car park and took him to a rented flat, taking his phone so no one would know where he was.",
+     "values": {
+      "mode": 1,
+      "victim": "Lau Chee Seng, NRIC No. S8634512J",
+      "act": "forcing the said Lau Chee Seng into van GBC1234X and taking him to Blk 211 Hougang Street 21 #12-55, where his mobile phone was taken from him"
+     },
+     "tips": [
+      "Abduction by force. If the van driver and others shared the plan, read with s.34."
+     ],
+     "accused": {
+      "name": "Kelvin Sim Jun Jie",
+      "id": "NRIC No. S9034517A",
+      "age": "36"
+     },
+     "when": {
+      "date": "14th September 2026",
+      "time": "11.40 pm",
+      "place": "the multi-storey car park at Blk 682 Hougang Avenue 4"
+     }
+    },
+    {
+     "title": "Child lured away and hidden from her family",
+     "scenario": "The accused told a 10-year-old girl that her mother had asked him to bring her home, then took her to his flat and hid her there, telling no one.",
+     "values": {
+      "mode": 0,
+      "victim": "Chloe Tan Xin Yi, Birth Certificate No. T1623456G",
+      "act": "enticing the said Chloe Tan Xin Yi, a minor below 16 years of age, out of the keeping of her mother, one Tan Li Ping, NRIC No. S8645123F, without her consent, and taking her to Blk 320 Yishun Central #05-101"
+     },
+     "changes": "The girl is below 16, so taking or enticing her from her guardian is kidnapping (s.361) even with deceit.",
+     "accused": {
+      "name": "Yeo Kim Seng",
+      "id": "NRIC No. S7323451D",
+      "age": "53"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "5.10 pm",
+      "place": "the playground at Blk 310 Yishun Central"
      }
     }
    ]
