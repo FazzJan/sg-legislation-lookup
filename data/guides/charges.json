@@ -5497,6 +5497,159 @@
      }
     }
    ]
+  },
+  {
+   "section": "170",
+   "title": "Personating a public servant",
+   "punishable": "section 170 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "What the accused did",
+     "type": "select",
+     "options": [
+      "pretend to hold a particular office as a public servant, knowing that you did not hold such office",
+      "falsely personate another person holding an office as a public servant"
+     ]
+    },
+    {
+     "id": "office",
+     "label": "Office, or office holder personated",
+     "placeholder": "a police officer of the Singapore Police Force"
+    },
+    {
+     "id": "done",
+     "label": "In that character",
+     "type": "select",
+     "options": [
+      "do",
+      "attempt to do"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act under colour of the office",
+     "placeholder": "demanding to inspect the identity card of one Tan Ah Kow"
+    }
+   ],
+   "particulars": "did {limb}, to wit, {office}, and in such assumed character did {done} an act under colour of such office, to wit, {act}",
+   "notes": [
+    "Max: 2 years, or fine, or both (s.170). Arrestable, bailable.",
+    "Both parts are needed: the pretence, and an act done or attempted under colour of the office. For merely wearing garb or carrying a token, see s.171.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "171",
+   "title": "Wearing garb or carrying token used by public servant with fraudulent intent",
+   "punishable": "section 171 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "cls",
+     "label": "Class of public servants",
+     "placeholder": "police officers of the Singapore Police Force"
+    },
+    {
+     "id": "mode",
+     "label": "Conduct",
+     "type": "select",
+     "options": [
+      "wear a garb resembling a garb used by that class of public servants",
+      "carry a token resembling a token used by that class of public servants"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Garb or token",
+     "placeholder": "a dark blue uniform with police insignia"
+    },
+    {
+     "id": "mens",
+     "label": "Intention or knowledge",
+     "type": "select",
+     "options": [
+      "with the intention that it might be believed that you belonged to that class of public servants",
+      "with the knowledge that it was likely to be believed that you belonged to that class of public servants"
+     ]
+    }
+   ],
+   "particulars": "not belonging to a certain class of public servants, to wit, {cls}, did {mode}, to wit, {item}, {mens}",
+   "notes": [
+    "Max: 6 months, or fine up to $1,000, or both (s.171). Arrestable, bailable.",
+    "If the accused also did or attempted an act under colour of the office, consider s.170.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "204A",
+   "title": "Obstructing, preventing, perverting or defeating course of justice",
+   "punishable": "section 204A of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "effect",
+     "label": "Tendency of the act",
+     "type": "select",
+     "options": [
+      "obstruct",
+      "prevent",
+      "pervert",
+      "defeat"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done",
+     "placeholder": "deleting the closed-circuit television recording of the incident"
+    },
+    {
+     "id": "mens",
+     "label": "Knowledge or intention",
+     "type": "select",
+     "options": [
+      "knowing that the act was likely to obstruct, prevent, pervert or defeat the course of justice",
+      "intending to obstruct, prevent, pervert or defeat the course of justice"
+     ]
+    }
+   ],
+   "particulars": "did do an act that had a tendency to {effect} the course of justice, to wit, {act}, {mens}",
+   "notes": [
+    "Max: 7 years, or fine, or both (s.204A). Arrestable, not bailable.",
+    "Explanation 1: a mere warning to a witness that he may be prosecuted for perjury if he gives false evidence is insufficient. Explanation 2: a sentenced person who leaves or attempts to leave Singapore unlawfully to avoid serving the sentence has done such an act.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
+  },
+  {
+   "section": "453",
+   "title": "Possession of house-breaking implements or offensive weapons",
+   "punishable": "section 453(1) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb of s.453(1)",
+     "type": "select",
+     "options": [
+      "armed with an instrument for shooting, stabbing or cutting, or an instrument which, used as a weapon of offence, is likely to cause death, without lawful authority or a lawful purpose",
+      "having your face covered or being otherwise disguised with intent to commit an offence",
+      "equipped with an article or instrument for use in the course of or in connection with house-breaking"
+     ]
+    },
+    {
+     "id": "detail",
+     "label": "Instrument, article or disguise",
+     "placeholder": "a crowbar and a set of lock picks"
+    }
+   ],
+   "particulars": "were found {limb}, to wit, {detail}",
+   "notes": [
+    "Max: 2 years, or fine, or both; instruments under limb (a) or (c) are forfeited (s.453(1)). Arrestable, bailable.",
+    "s.453(2): for limb (a) it is enough to prove the accused was found armed with such an instrument; the accused must then show lawful authority or a lawful purpose. s.453(3) presumes lawful authority for listed persons, e.g. SAF, Police, Civil Defence and auxiliary police members. Do not use the Attempt toggle with this wording.",
+    "For limb (b), state the offence intended with the description of the disguise.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ]
   }
  ]
 }

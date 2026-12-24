@@ -174,7 +174,7 @@
   ],
   "arrestPower": {
    "type": "listed",
-   "provision": "ss.64(13), 65(12), 67, 70, 96(4), 127",
+   "provision": "ss.64(13), 65(12), 67, 68, 70, 84(11), 96(4), 97(4), 101(9), 116(8), 119(8), 127",
    "summary": "Several sections carry their own arrest power; s.127 is a qualified power. Otherwise CPC term defaults apply."
   }
  },
