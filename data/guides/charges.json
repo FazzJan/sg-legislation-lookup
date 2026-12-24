@@ -4148,6 +4148,30 @@
       "time": "9.50 pm",
       "place": "Blk 229 Ang Mo Kio Avenue 1 #09-215"
      }
+    },
+    {
+     "title": "Entering a shop to attack the shopkeeper with a knife",
+     "scenario": "The accused forced open the back door of a provision shop after closing, armed with a knife, intending to slash the shopkeeper he blamed for reporting him; he was caught by the shopkeeper's son inside.",
+     "values": {
+      "premises": "the provision shop at Blk 728 Ang Mo Kio Avenue 6 #01-4222",
+      "use": 1,
+      "victim": "Goh Ah Lian, NRIC No. S5823416J",
+      "intent": "voluntarily causing grievous hurt by a dangerous weapon, an offence punishable under section 326 of the Penal Code 1871"
+     },
+     "changes": "'A place for the custody of property' for a shop that is not lived in. The person in possession is the shop's occupier.",
+     "tips": [
+      "The intent is proved by the weapon brought and what he said before and after; if only hurt (not grievous hurt) was intended, s.324 is not punishable with life and s.451 applies."
+     ],
+     "accused": {
+      "name": "Chong Kar Weng",
+      "id": "NRIC No. S8223514H",
+      "age": "44"
+     },
+     "when": {
+      "date": "13th October 2026",
+      "time": "11.20 pm",
+      "place": "Blk 728 Ang Mo Kio Avenue 6 #01-4222"
+     }
     }
    ]
   },
@@ -6820,6 +6844,31 @@
       "time": "12.40 am",
       "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
      }
+    },
+    {
+     "title": "Misleading officers about where a suspect went",
+     "scenario": "Officers searching for a man who had fled a fight asked the accused where he had gone. Knowing he was hiding in her flat, she told them he had run towards the bus interchange, and they searched there for 20 minutes.",
+     "values": {
+      "victim": "Sergeant Nurul Ain binte Salleh, Hougang Neighbourhood Police Centre",
+      "role": "a police officer",
+      "pr": 1,
+      "act": "telling her that the person she was looking for had run towards Hougang Central Bus Interchange, knowing this to be false, as a result of which the search for him was delayed by about 20 minutes"
+     },
+     "changes": "Obstruction without physical means (s.186(2)); 'her' for a female officer.",
+     "tips": [
+      "Prove she knew the statement was false (the man found in her flat, her own later statement) and the delay it caused.",
+      "If she hid him to screen him from punishment for a serious offence, consider s.212 (harbouring) as well."
+     ],
+     "accused": {
+      "name": "Koh Siew Hwee",
+      "id": "NRIC No. S8834261D",
+      "age": "38"
+     },
+     "when": {
+      "date": "22nd May 2026",
+      "time": "1.15 am",
+      "place": "the void deck of Blk 681 Hougang Avenue 8"
+     }
     }
    ]
   },
@@ -7417,6 +7466,32 @@
       "time": "2.30 am",
       "place": "Blk 520 Hougang Avenue 6 #07-15"
      }
+    },
+    {
+     "title": "Unsigned letter to stop a neighbour complaining",
+     "scenario": "After his neighbour complained to the Town Council about his dogs, the accused slipped an unsigned letter under her door threatening to beat her son if she complained again.",
+     "values": {
+      "victim": "Rajeswari d/o Murugan, NRIC No. S7034512E",
+      "how": 0,
+      "injury": 0,
+      "threat": "slipping an unsigned letter under the door of her flat stating \"complain again to Town Council and your son will get beaten up\"",
+      "intent": 2
+     },
+     "changes": "'By an anonymous communication' for an unsigned letter, threat to the person, and intent to make her omit a lawful act (complaining).",
+     "tips": [
+      "Send the letter for fingerprint and DNA examination and compare the handwriting; CCTV of the corridor helps prove he delivered it.",
+      "The threat is to cause hurt, so the lower s.506 limb applies; a threat to kill or cause grievous hurt brings in the higher limb."
+     ],
+     "accused": {
+      "name": "Tan Boon Huat",
+      "id": "NRIC No. S6912348F",
+      "age": "57"
+     },
+     "when": {
+      "date": "27th July 2026",
+      "time": "4.10 am",
+      "place": "Blk 331 Yishun Street 31 #05-118"
+     }
     }
    ]
   },
@@ -7674,6 +7749,31 @@
       "from": "1st March 2026",
       "to": "30th April 2026",
       "places": "various places in Ang Mo Kio, including Blk 607 Ang Mo Kio Avenue 5"
+     }
+    },
+    {
+     "title": "Online and offline stalking of a former colleague",
+     "scenario": "After she rejected him, the accused kept creating new accounts to comment on her social media posts, left gifts at her door and photographed her at her gym, intending to frighten her.",
+     "values": {
+      "victim": "Lim Hui Min, NRIC No. S9223415D",
+      "acts": "repeatedly commenting on her Instagram posts from at least 5 different accounts after she had blocked you, leaving gifts and notes at the door of her flat on at least 4 occasions, and photographing her at her gym without her knowledge",
+      "feeling": 1,
+      "mens": 0
+     },
+     "changes": "The intent limb of the state of mind, and online acts (s.7(3)(ca) and (cb), from 29 June 2026) together with leaving material (s.7(3)(e)) and surveillance (s.7(3)(f)).",
+     "tips": [
+      "Link each account to him (subscriber records, device seizure) and prove she had blocked him.",
+      "Intent can be shown from his own messages (e.g. telling a friend he wanted her to 'feel watched')."
+     ],
+     "accused": {
+      "name": "Darren Soh Jun Wei",
+      "id": "NRIC No. S9334672B",
+      "age": "33"
+     },
+     "when": {
+      "from": "1st July 2026",
+      "to": "15th September 2026",
+      "places": "various places in Yishun, including Blk 301 Yishun Central 1"
      }
     }
    ]
@@ -17819,6 +17919,834 @@
     "s.453(2): for limb (a) it is enough to prove the accused was found armed with such an instrument; the accused must then show lawful authority or a lawful purpose. s.453(3) presumes lawful authority for listed persons, e.g. SAF, Police, Civil Defence and auxiliary police members. Do not use the Attempt toggle with this wording.",
     "For limb (b), state the offence intended with the description of the disguise.",
     "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Armed with a karambit at a void deck (limb (a))",
+     "scenario": "Officers checking a group at a void deck at 3 am found a karambit knife in the accused's waist pouch; he could give no reason for carrying it.",
+     "values": {
+      "limb": 0,
+      "detail": "a karambit knife with a blade of about 8 cm"
+     },
+     "tips": [
+      "Once he is shown to be armed, the burden is on him to show lawful authority or a lawful purpose (s.453(2)). Record his explanation in full.",
+      "A karambit is a scheduled weapon: in a public place, CESOWA s.7(1) (or s.6(1) for other offensive weapons) carries a heavier punishment; take the prosecutor's view on which to proceed with.",
+      "The knife is forfeited on conviction (s.453(1)); exhibit it."
+     ],
+     "accused": {
+      "name": "Muhammad Irfan bin Zulkifli",
+      "id": "NRIC No. T0234517C",
+      "age": "24"
+     },
+     "when": {
+      "date": "7th March 2026",
+      "time": "3.05 am",
+      "place": "the void deck of Blk 846 Yishun Street 81"
+     }
+    },
+    {
+     "title": "Equipped for house-breaking (limb (c))",
+     "scenario": "The accused was stopped along a common corridor at night carrying a crowbar, two screwdrivers, gloves and a torch, and was seen trying door handles.",
+     "values": {
+      "limb": 2,
+      "detail": "a crowbar, 2 flat-head screwdrivers, a pair of cotton gloves and a torch"
+     },
+     "changes": "Limb (c): the articles must be for use in or in connection with house-breaking. Show that from the time, place and conduct (CCTV of him trying doors), not just the tools.",
+     "tips": [
+      "If he had already entered a flat, charge house-breaking (s.451) or attempted house-breaking instead."
+     ],
+     "accused": {
+      "name": "Lee Chong Boon",
+      "id": "NRIC No. S8045126B",
+      "age": "46"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "2.40 am",
+      "place": "the 7th storey common corridor of Blk 563 Ang Mo Kio Avenue 3"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "141",
+   "title": "Traffic in women and girls",
+   "offenceUnder": "section 141(1) of the Women's Charter 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "What the accused did (s.141(1))",
+     "type": "select",
+     "options": [
+      "buy",
+      "sell",
+      "procure",
+      "traffic in",
+      "bring into Singapore, for the purpose of traffic,",
+      "take out of Singapore, for the purpose of traffic,"
+     ]
+    },
+    {
+     "id": "woman",
+     "label": "Woman or girl (name and ID)",
+     "placeholder": "Nguyen Thi Lan, Passport No. C1234567"
+    },
+    {
+     "id": "fem",
+     "label": "Woman or girl",
+     "type": "select",
+     "options": [
+      "a woman",
+      "a girl"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Facts (to wit)",
+     "placeholder": "paying S$5,000 in cash to one Ah Seng for her"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.141(1B))"
+     ],
+     "under": [
+      "141(1A)(a)",
+      "141(1A)(b)"
+     ]
+    }
+   ],
+   "particulars": "did {verb} one {woman}, {fem}, to wit, by {how}",
+   "notes": [
+    "s.141(1): any person who buys, sells, procures, traffics in, or brings into or takes out of Singapore for the purpose of such traffic, any woman or girl, whether or not for the purpose of present or subsequent prostitution. Prostitution need not be proved: the dealing in the woman or girl is the offence.",
+    "Punishment (s.141(1A)): imprisonment up to 7 years (mandatory) and liable to a fine up to $100,000 (para (a)); repeat offender (an earlier conviction or finding of guilt under s.141(1), s.141(1B)): imprisonment up to 10 years and liable to a fine up to $150,000 (para (b)).",
+    "s.141(2): no charge may be brought if the person satisfies the Director-General that the woman or girl was (or is intended to be) brought into or taken out of Singapore for her marriage or adoption, and that the marriage or adoption can be or has been solemnised or made under Singapore law and custom. Record any such claim in the statement.",
+    "Near misses: buying, hiring or obtaining a woman or girl with intent that she be used for prostitution is also s.140(1)(a); bringing her in by false pretence, false representation or fraudulent or deceitful means is s.142(1). One charge per woman or girl.",
+    "Arrest: WC s.174(1) covers s.141(1) (Director-General or authorised police officer not below sergeant, immigration officer or departmental officer), with seizure of related articles, books, documents and accounts. Evidence: payment records, chat messages negotiating the price, travel and immigration records, and the woman's statement.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Buying a woman from an agent",
+     "scenario": "The accused paid an agent S$6,000 in cash for a foreign woman, took her passport and moved her into a flat he rented.",
+     "values": {
+      "verb": 0,
+      "woman": "Nguyen Thi Hoa, Passport No. C4482719",
+      "fem": 0,
+      "how": "paying S$6,000 in cash to one Lim Ah Seng for her and taking her to the flat at Blk 216 Ang Mo Kio Avenue 1 #08-1032",
+      "pen": 0
+     },
+     "tips": [
+      "Seize the chat messages agreeing the price and any receipt or ledger; the price paid shows a sale, not a loan or a fee for a job.",
+      "If he bought her so she would be used for prostitution, a s.140(1)(a) charge may be added or preferred; take the prosecutor's view."
+     ],
+     "accused": {
+      "name": "Ong Kah Wee",
+      "id": "NRIC No. S7512648D",
+      "age": "51"
+     },
+     "when": {
+      "date": "14th April 2026",
+      "time": "9.15 pm",
+      "place": "the coffee shop at Blk 216 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Selling a woman to another person",
+     "scenario": "The accused handed a woman who had been staying in his flat over to another man in return for S$4,000.",
+     "values": {
+      "verb": 1,
+      "woman": "Siriporn Kaewmanee, Passport No. AB7731024",
+      "fem": 0,
+      "how": "handing the said Siriporn Kaewmanee over to one Tay Kok Leong, NRIC No. S6823417F, in return for S$4,000 in cash",
+      "pen": 0
+     },
+     "changes": "'Sell' instead of 'buy'; name the buyer in the to-wit, and charge him separately for buying.",
+     "accused": {
+      "name": "Heng Boon Kiat",
+      "id": "NRIC No. S7034582J",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd June 2026",
+      "time": "11.40 pm",
+      "place": "the car park at Blk 682 Hougang Avenue 4"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "142",
+   "title": "Importation of woman or girl by false pretences",
+   "offenceUnder": "section {limb:under} of the Women's Charter 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "means",
+     "label": "Means",
+     "type": "select",
+     "options": [
+      "false pretence",
+      "false representation",
+      "fraudulent or deceitful means"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What the accused did",
+     "type": "select",
+     "options": [
+      "bring into",
+      "take out of",
+      "assist in bringing into",
+      "assist in taking out of"
+     ]
+    },
+    {
+     "id": "woman",
+     "label": "Woman or girl (name and ID)",
+     "placeholder": "Nguyen Thi Lan, Passport No. C1234567"
+    },
+    {
+     "id": "fem",
+     "label": "Woman or girl",
+     "type": "select",
+     "options": [
+      "a woman",
+      "a girl"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Limb (s.142(1))",
+     "type": "select",
+     "options": [
+      "with intent that she was to be employed or used for the purpose of prostitution {where}",
+      "knowing or having reason to believe that she would be employed or used for the purpose of prostitution {where}",
+      "whether or not for the purpose of present or future prostitution"
+     ],
+     "under": [
+      "142(1)(a)",
+      "142(1)(b)",
+      "142(1)(c)"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Where she was to be used (limbs (a), (b))",
+     "placeholder": "in Singapore"
+    },
+    {
+     "id": "how",
+     "label": "The false pretence, representation or means (to wit)",
+     "placeholder": "telling her that she would work as a waitress in a restaurant for S$2,000 a month"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.142(3))"
+     ],
+     "under": [
+      "142(2)(a)",
+      "142(2)(b)"
+     ]
+    }
+   ],
+   "particulars": "did, by or under {means} made or used within or without Singapore, {act} Singapore one {woman}, {fem}, {limb}, to wit, by {how}",
+   "notes": [
+    "s.142(1): any person who by or under false pretence, false representation or fraudulent or deceitful means made or used either within or without Singapore brings into, or takes out of, or assists in bringing into, or assists in taking out of, Singapore any woman or girl (a) with intent that she is to be employed or used for prostitution either within or without Singapore; (b) knowing or having reason to believe that she will be so employed or used; or (c) whether or not for the purpose of present or future prostitution.",
+    "Punishment (s.142(2)): imprisonment up to 7 years (mandatory) and liable to a fine up to $100,000 (para (a)); repeat offender (an earlier conviction or finding of guilt under s.142(1), s.142(3)): imprisonment up to 10 years and liable to a fine up to $150,000 (para (b)).",
+    "The deception is the core element: record exactly what she was told (job, pay, employer), by whom, where and how (chat logs, recruitment ads, contracts), and what actually happened on arrival. Limb (c) does not need any link to prostitution.",
+    "Near misses: buying, selling, procuring or trafficking in a woman or girl without any deception is s.141(1); a person who receives or harbours a woman or girl knowing she was brought in in breach of s.142(1), intending she be used for prostitution, is s.140(1)(f). One charge per woman or girl.",
+    "The place in the charge is usually the checkpoint where she entered or left Singapore; for an 'assist' charge, state where the accused gave the help if that is in Singapore.",
+    "Arrest: WC s.174(1) covers s.142(1). Get the ICA entry and exit records and flight or ferry manifests.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Promise of a waitress job (limb (a))",
+     "scenario": "The accused recruited a woman abroad with a false offer of a restaurant waitress job, paid her air ticket and met her at the airport, intending to put her to work in a brothel he helped run.",
+     "values": {
+      "means": 1,
+      "act": 0,
+      "woman": "Tran Thi Mai, Passport No. C3391072",
+      "fem": 0,
+      "limb": 0,
+      "where": "in Singapore",
+      "how": "telling her, through WeChat messages sent between 1st and 20th February 2026, that she would work as a waitress at a restaurant in Ang Mo Kio for a monthly salary of S$2,200, when there was no such job",
+      "pen": 0
+     },
+     "tips": [
+      "The checkpoint is the place of the charge, so the example uses the airport.",
+      "If he then kept her in the brothel, consider s.140(1)(f) or (h) and s.148(1) as well."
+     ],
+     "accused": {
+      "name": "Lau Chee Wah",
+      "id": "NRIC No. S7223489B",
+      "age": "54"
+     },
+     "when": {
+      "date": "21st February 2026",
+      "time": "6.20 am",
+      "place": "Changi Airport Terminal 1"
+     }
+    },
+    {
+     "title": "Driver who knew the job was a lie (limb (b), assisting)",
+     "scenario": "The accused drove two women from the airport for a friend, knowing they had been told they would work in a spa but would be put to work as prostitutes.",
+     "values": {
+      "means": 0,
+      "act": 2,
+      "woman": "Dewi Lestari, Passport No. B6670213",
+      "fem": 0,
+      "limb": 1,
+      "where": "in Singapore",
+      "how": "collecting her at the arrival hall and driving her to a flat at Blk 845 Yishun Street 81, knowing that she had been told that she would work as a spa therapist when she was to be used for prostitution",
+      "pen": 0
+     },
+     "changes": "'Assist in bringing into' and limb (b): he did not make the false pretence himself but knew of it. Frame a second charge for the other woman.",
+     "tips": [
+      "Prove his knowledge from his messages with the friend and what he said to the women in the car."
+     ],
+     "accused": {
+      "name": "Sim Wee Liang",
+      "id": "NRIC No. S8545133E",
+      "age": "41"
+     },
+     "when": {
+      "date": "9th May 2026",
+      "time": "11.05 pm",
+      "place": "Changi Airport Terminal 3"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "147(2)",
+   "title": "Keeping, managing or assisting in the management of a club or place of public resort used as a place of assignation",
+   "offenceUnder": "section 147(2) of the Women's Charter 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "role",
+     "label": "Keep / manage / assist",
+     "type": "select",
+     "options": [
+      "keep",
+      "manage",
+      "assist in the management of"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Club or place of public resort",
+     "type": "select",
+     "options": [
+      "club",
+      "place of public resort"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Place",
+     "placeholder": "the KTV lounge at 123 Hougang Street 21 #02-45"
+    },
+    {
+     "id": "direct",
+     "label": "Directly or through an intermediary",
+     "type": "select",
+     "options": [
+      "directly",
+      "through an intermediary"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "arranging for customers to take hostesses from the lounge to a hotel for sex"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.147(4))"
+     ],
+     "under": [
+      "147(3)(a)",
+      "147(3)(b)"
+     ]
+    }
+   ],
+   "particulars": "did {role} a {kind}, namely {where}, which was used as a place of assignation, in that communication was established there with women, {direct}, for an immoral purpose, to wit, by {how}",
+   "notes": [
+    "s.147(2): any person who keeps, manages or assists in the management of a club or a place of public resort which is used as a place of assignation. 'Club' (s.2): any place used by an association of 2 or more persons for any purpose or object. 'Place of public resort' (s.2): any place to which the public for the time being has access. 'Place of assignation' (s.2): any place where communication is established with any woman or girl, directly or through an intermediary, for any immoral purpose.",
+    "Punishment (s.147(3)): imprisonment up to 7 years (mandatory) and liable to a fine up to $100,000 (para (a)); repeat offender (an earlier conviction or finding of guilt under s.147(2), s.147(4)): imprisonment up to 10 years and liable to a fine up to $150,000 (para (b)). This is heavier than s.147(1), where imprisonment is not mandatory.",
+    "Near misses: a place that is not a club or open to the public (e.g. a private flat or a shop with a closed door policy) is s.147(1). If sexual services are given at the premises by 2 or more women, consider s.148(1) (brothel). A hostess who only takes her own customers is not managing the place.",
+    "Evidence by a police officer not below the rank of sergeant that a place has been used as a place of assignation is sufficient until the contrary is proved (s.148(6)). Still record customers', hostesses' and staff statements on how the arrangements were made, and seize booking records, 'bar fine' or 'take-out' receipts and cash.",
+    "Arrest: WC s.174(1) covers s.147(2).",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "KTV lounge manager arranging 'take-outs'",
+     "scenario": "The accused managed a KTV lounge open to the public, where customers paid him a 'take-out fee' to leave with a hostess for sex at a nearby hotel.",
+     "values": {
+      "role": 1,
+      "kind": 1,
+      "where": "the KTV lounge at 21 Ang Mo Kio Industrial Park 2 #02-17",
+      "direct": 1,
+      "how": "collecting a 'take-out fee' of S$200 from customers of the said lounge and arranging for them to leave with hostesses of the said lounge for sex at a nearby hotel",
+      "pen": 0
+     },
+     "tips": [
+      "Show the lounge was open to anyone who walked in (no membership check, door staff statements): that makes it a place of public resort.",
+      "Seize the take-out record book and the cashier's daily summary."
+     ],
+     "accused": {
+      "name": "Yeo Kian Hock",
+      "id": "NRIC No. S7434512C",
+      "age": "52"
+     },
+     "when": {
+      "date": "18th July 2026",
+      "time": "11.50 pm",
+      "place": "21 Ang Mo Kio Industrial Park 2 #02-17"
+     }
+    },
+    {
+     "title": "Supervisor at a members' club (club)",
+     "scenario": "The accused supervised the hostesses at a members-only club and introduced members to hostesses who would meet them for sex after closing.",
+     "values": {
+      "role": 2,
+      "kind": 0,
+      "where": "the club premises at 1 Yishun Industrial Street 1 #04-22",
+      "direct": 1,
+      "how": "introducing members of the said club to hostesses of the said club and arranging for them to meet after closing hours for sex in return for payment",
+      "pen": 0
+     },
+     "changes": "'Club' instead of 'place of public resort', and 'assist in the management of' for a supervisor who does not own or run the club.",
+     "tips": [
+      "Get the membership list and constitution or registration papers to show an association of 2 or more persons."
+     ],
+     "accused": {
+      "name": "Wong Siew Lan",
+      "id": "NRIC No. S7956231G",
+      "age": "47"
+     },
+     "when": {
+      "date": "5th September 2026",
+      "time": "1.30 am",
+      "place": "1 Yishun Industrial Street 1 #04-22"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "148(3)",
+   "title": "Tenant, lessee, occupier or person in charge who lets a place used as a brothel",
+   "offenceUnder": "section 148(3) of the Women's Charter 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "cap",
+     "label": "Capacity",
+     "type": "select",
+     "options": [
+      "tenant",
+      "lessee",
+      "occupier",
+      "person in charge"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Place",
+     "placeholder": "the flat at Blk 123 Ang Mo Kio Avenue 3 #05-678"
+    },
+    {
+     "id": "part",
+     "label": "What was let",
+     "placeholder": "the said place"
+    },
+    {
+     "id": "to",
+     "label": "Let to (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "used",
+     "label": "Brothel limb (s.2)",
+     "type": "select",
+     "options": [
+      "was habitually used by 2 or more women for the purpose of prostitution",
+      "had been used by 2 or more women for the purpose of prostitution and was likely to be used again for that purpose",
+      "had been advertised or represented as being used for the purpose of prostitution and was likely to be used for that purpose"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Facts showing use as a brothel (to wit)",
+     "placeholder": "3 women provided sexual services there to customers for payment"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.148(5A))"
+     ],
+     "under": [
+      "148(5)(a)",
+      "148(5)(b)"
+     ]
+    }
+   ],
+   "particulars": "being the {cap} of a place, namely {where}, did let {part} to one {to}, and the place so let was used as a brothel, in that it {used}, to wit, {how}",
+   "notes": [
+    "s.148(3): any person who, being the tenant, lessee, occupier or person in charge of any place, lets the place or any part of it is guilty, despite the letting, if the place or part is used as a brothel, unless he proves that, when entering into the letting, he had no knowledge and could not with reasonable diligence have ascertained that it was to be used as a brothel.",
+    "Max (s.148(5)): fine up to $100,000, or up to 5 years, or both (para (a)); repeat offender: fine up to $150,000, or up to 7 years, or both (para (b)). An earlier conviction or finding of guilt under any of s.148(1) to (4) counts, whichever subsection (s.148(5A)).",
+    "'Brothel' (s.2): any place (a) habitually used by any 2 or more women or girls (at the same or different times) for prostitution; (b) that has been so used and is likely to be used again; or (c) that has been expressly or implicitly advertised or represented as used for prostitution, and is likely to be so used. Evidence by a police officer not below sergeant that a place has been used as a brothel is sufficient until the contrary is proved (s.148(6)).",
+    "The defence looks at the time of letting. The examples of reasonable diligence under s.148(4) (checking the tenant's identity documents in person and a face-to-face interview on the purpose of the tenancy, before the tenancy starts) are a useful guide: ask what checks he made, and get the tenancy or room-rental agreement, rent records and messages with the person he let to.",
+    "Near misses: a tenant or occupier who does not let the place but lives in or runs it while it is used as a brothel is s.148(2); the owner or owner's agent who lets it is s.148(4); the person who runs it is s.148(1).",
+    "Arrest: WC s.174(1) covers s.148(3).",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Tenant sublets the whole flat",
+     "scenario": "The accused, the tenant of a flat, sublet the whole flat to a man for S$3,800 a month without checking who he was or why he wanted it; it was then run as a brothel.",
+     "values": {
+      "cap": 0,
+      "where": "the flat at Blk 325 Ang Mo Kio Avenue 3 #06-2041",
+      "part": "the said place",
+      "to": "Zhang Wei, FIN No. G6612473P",
+      "used": 0,
+      "how": "3 women provided sexual services in the said flat to customers for payment on a daily basis",
+      "pen": 0
+     },
+     "tips": [
+      "He bears the burden of the defence: record what checks he made (or did not make) before letting, and whether the rent was well above the market rate.",
+      "Check the head tenancy; a sublet in breach of it may show he avoided the owner's checks."
+     ],
+     "accused": {
+      "name": "Toh Wee Kiat",
+      "id": "NRIC No. S7612385A",
+      "age": "50"
+     },
+     "when": {
+      "date": "12th August 2026",
+      "time": "9.40 pm",
+      "place": "Blk 325 Ang Mo Kio Avenue 3 #06-2041"
+     }
+    },
+    {
+     "title": "Occupier lets one room",
+     "scenario": "The accused lived in a shophouse unit and let out its rear room to a woman, who used it with another woman to see customers for payment.",
+     "values": {
+      "cap": 2,
+      "where": "the unit at 64 Hougang Avenue 8 #02-01",
+      "part": "a room in the said place, namely the rear bedroom,",
+      "to": "Lin Xiao Hong, FIN No. G7034528N",
+      "used": 1,
+      "how": "2 women had provided sexual services in the said rear bedroom to customers for payment in the 2 weeks before 3rd November 2026",
+      "pen": 0
+     },
+     "changes": "'Occupier', a part of the place let, and brothel limb (b), past use with likely future use.",
+     "accused": {
+      "name": "Ang Bee Choo",
+      "id": "NRIC No. S6512379H",
+      "age": "61"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "8.15 pm",
+      "place": "64 Hougang Avenue 8 #02-01"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "148(4)",
+   "title": "Owner or owner's agent who lets a place used as a brothel",
+   "offenceUnder": "section 148(4) of the Women's Charter 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "cap",
+     "label": "Owner or agent",
+     "type": "select",
+     "options": [
+      "the owner of a place, namely {where}",
+      "the agent of one {owner}, the owner of a place, namely {where}"
+     ]
+    },
+    {
+     "id": "owner",
+     "label": "Owner (agent option; name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "where",
+     "label": "Place",
+     "placeholder": "the flat at Blk 123 Ang Mo Kio Avenue 3 #05-678"
+    },
+    {
+     "id": "part",
+     "label": "What was let",
+     "placeholder": "the said place"
+    },
+    {
+     "id": "to",
+     "label": "Let to (name and ID)",
+     "placeholder": "Lee Mei Ling, FIN No. G1234567K"
+    },
+    {
+     "id": "used",
+     "label": "Brothel limb (s.2)",
+     "type": "select",
+     "options": [
+      "was habitually used by 2 or more women for the purpose of prostitution",
+      "had been used by 2 or more women for the purpose of prostitution and was likely to be used again for that purpose",
+      "had been advertised or represented as being used for the purpose of prostitution and was likely to be used for that purpose"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Facts showing use as a brothel (to wit)",
+     "placeholder": "3 women provided sexual services there to customers for payment"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.148(5A))"
+     ],
+     "under": [
+      "148(5)(a)",
+      "148(5)(b)"
+     ]
+    }
+   ],
+   "particulars": "being {cap}, did let {part} to one {to}, and the place so let was used as a brothel, in that it {used}, to wit, {how}",
+   "notes": [
+    "s.148(4): any person who, being the owner of a place or the agent of an owner, lets the place or any part of it is guilty, despite the letting, if the place or part is used as a brothel, unless he proves that, when entering into the letting, he had no knowledge and could not with reasonable diligence have ascertained that it was to be used as a brothel.",
+    "Examples of reasonable diligence (s.148(4)): (1) the owner or agent verifies the prospective tenant's identity and the purpose of the tenancy by personally inspecting identity documents (NRIC, passport or work permit) and a face-to-face interview, before the tenancy agreement or occupation; (2) an owner not resident in Singapore engages an agent to do those checks and verifies with the agent that they were done before authorising the tenancy. Record exactly what checks were made and when.",
+    "Max (s.148(5)): fine up to $100,000, or up to 5 years, or both (para (a)); repeat offender: fine up to $150,000, or up to 7 years, or both (para (b)). An earlier conviction or finding of guilt under any of s.148(1) to (4) counts, whichever subsection (s.148(5A)).",
+    "'Brothel' (s.2): any place (a) habitually used by any 2 or more women or girls (at the same or different times) for prostitution; (b) that has been so used and is likely to be used again; or (c) that has been expressly or implicitly advertised or represented as used for prostitution, and is likely to be so used. Evidence by a police officer not below sergeant that a place has been used as a brothel is sufficient until the contrary is proved (s.148(6)).",
+    "A notice under s.149 served on the owner after an earlier raid makes the no-knowledge defence much harder for a later letting; check for earlier notices on the address.",
+    "Near misses: a tenant, lessee, occupier or person in charge who lets the place is s.148(3); a person who keeps or manages the brothel is s.148(1). For the agent option, fill in the owner's name; for the owner option the owner field is not printed.",
+    "Arrest: WC s.174(1) covers s.148(4).",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Owner lets a flat without any checks",
+     "scenario": "The accused, the owner of a condominium unit, let it through an online listing to a man he never met, for cash rent well above the market rate, and did not check his identity. It was used as a brothel.",
+     "values": {
+      "cap": 0,
+      "owner": "Chua Lay Hoon, NRIC No. S6823471B",
+      "where": "the condominium unit at 30 Yishun Central 1 #09-14",
+      "part": "the said place",
+      "to": "Wang Jun, Passport No. EA5530217",
+      "used": 0,
+      "how": "4 women provided sexual services in the said unit to customers for payment on a daily basis",
+      "pen": 0
+     },
+     "tips": [
+      "Seize the listing, the chats with the tenant and the rent payments; cash rent far above the market and no meeting in person go to the reasonable diligence question.",
+      "Check the URA or HDB records for ownership and any earlier s.149 notice on the unit."
+     ],
+     "accused": {
+      "name": "Chua Lay Hoon",
+      "id": "NRIC No. S6823471B",
+      "age": "58"
+     },
+     "when": {
+      "date": "26th June 2026",
+      "time": "10.30 pm",
+      "place": "30 Yishun Central 1 #09-14"
+     }
+    },
+    {
+     "title": "Property agent lets an advertised unit (agent, limb (c))",
+     "scenario": "The accused, an agent acting for an overseas owner, let a flat to a woman and kept handling the tenancy after she had advertised 'massage with extras' at that address online.",
+     "values": {
+      "cap": 1,
+      "owner": "Lim Teck Soon, NRIC No. S7234156E",
+      "where": "the flat at Blk 158 Hougang Street 11 #04-117",
+      "part": "the said place",
+      "to": "Pham Thi Thu, FIN No. G7745231X",
+      "used": 2,
+      "how": "the said flat was advertised on a website as a place where sexual services were provided for payment, and a customer was found in the said flat on 9th October 2026",
+      "pen": 0
+     },
+     "changes": "The agent option names the owner; brothel limb (c), advertised and likely to be used.",
+     "tips": [
+      "The defence is judged at the time of letting: get the agent's file (ID copies, viewing records, emails with the owner).",
+      "Consider whether the owner (if he verified the agent's checks, example 2 of s.148(4)) has a defence; charge only the person who let it without diligence."
+     ],
+     "accused": {
+      "name": "Kelvin Ng Jun Hao",
+      "id": "NRIC No. S9034127F",
+      "age": "36"
+     },
+     "when": {
+      "date": "9th October 2026",
+      "time": "4.20 pm",
+      "place": "Blk 158 Hougang Street 11 #04-117"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "174(3)",
+   "title": "Obstructing or hindering an officer in an arrest or seizure under Women's Charter s.174(1)",
+   "punishable": "section 174(3) of the Women's Charter 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "verb",
+     "label": "Obstruct or hinder",
+     "type": "select",
+     "options": [
+      "obstruct",
+      "hinder"
+     ]
+    },
+    {
+     "id": "officer",
+     "label": "Officer (rank, name and unit)",
+     "placeholder": "Sergeant Lim Ah Seng, Ang Mo Kio Police Division"
+    },
+    {
+     "id": "cap",
+     "label": "Officer is",
+     "type": "select",
+     "options": [
+      "a police officer not below the rank of sergeant authorised in writing by the Director-General of Social Welfare for the purposes of section 174(1) of the Women's Charter 1961",
+      "an immigration officer authorised in writing by the Director-General of Social Welfare for the purposes of section 174(1) of the Women's Charter 1961"
+     ]
+    },
+    {
+     "id": "what",
+     "label": "In the",
+     "type": "select",
+     "options": [
+      "arrest of one {suspect}, a person reasonably believed to be liable to prosecution for an offence under section {sec} of the said Act",
+      "seizure of {items}, which the said officer had reason to believe related to an offence under section {sec} of the said Act",
+      "detention of {items}, which the said officer had reason to believe related to an offence under section {sec} of the said Act"
+     ]
+    },
+    {
+     "id": "suspect",
+     "label": "Suspect (arrest option; name and ID)",
+     "placeholder": "Tan Mei Ling, FIN No. G1234567K"
+    },
+    {
+     "id": "items",
+     "label": "Article, book, document or account (seizure options)",
+     "placeholder": "a booking ledger"
+    },
+    {
+     "id": "sec",
+     "label": "Offence section",
+     "placeholder": "148(1)"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "standing in the doorway and refusing to let the said officer escort her out"
+    }
+   ],
+   "particulars": "did {verb} one {officer}, {cap}, in the {what}, to wit, by {how}",
+   "notes": [
+    "s.174(3): any person who obstructs or hinders the Director-General or any person mentioned in s.174(1) in the arrest of any such suspected person or in the seizure or detention of any such article, book, document or account. Max: fine up to $1,000, or up to 12 months, or both (s.174(3)).",
+    "The persons in s.174(1): a police officer not below the rank of sergeant, an immigration officer within the meaning of the Immigration Act 1959, or a public officer of the Minister's department, in each case generally or specially authorised in writing by the Director-General (of Social Welfare, s.2). The officer's written authorisation is an element: exhibit it or get the officer to produce it. Edit the option for the Director-General or a departmental officer.",
+    "The arrest or seizure must be for an offence listed in s.174(1): s.140(1), 141(1), 142(1), 143(1), 144(1), 145(1), 146(1) or (1A), 146A(1), 147(1) or (2), or 148(1) to (4).",
+    "Not arrestable without warrant (CPC default for under 3 years; s.174(1) does not list s.174(3)). Where force was used on the officer, consider PC s.353 or s.332; for obstruction of a police officer outside a s.174 operation, PC s.186.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Blocking the door during an arrest at a brothel",
+     "scenario": "During a vice raid, the accused stood in the doorway of a flat and refused to let the sergeant take the arrested woman who ran the flat to the police vehicle, despite warnings.",
+     "values": {
+      "verb": 1,
+      "officer": "Sergeant 3 Muhammad Hafiz bin Rahman, Ang Mo Kio Police Division",
+      "cap": 0,
+      "what": 0,
+      "suspect": "Chen Li Na, FIN No. G7123546L",
+      "items": "a booking ledger",
+      "sec": "148(1)",
+      "how": "standing in the doorway of the flat at Blk 538 Hougang Street 52 #11-218 and refusing to move aside for about 5 minutes despite being told to do so"
+     },
+     "tips": [
+      "Body-worn camera footage of the warnings and the time taken is the best evidence of the hindrance.",
+      "If he pushed the officer, consider PC s.353 instead of or in addition to this charge."
+     ],
+     "accused": {
+      "name": "Liu Jian Guo",
+      "id": "FIN No. G6834215R",
+      "age": "45"
+     },
+     "when": {
+      "date": "16th September 2026",
+      "time": "10.55 pm",
+      "place": "Blk 538 Hougang Street 52 #11-218"
+     }
+    },
+    {
+     "title": "Snatching the ledger being seized",
+     "scenario": "As the sergeant was seizing the booking ledger of a place of assignation, the accused snatched it and ran into the toilet, where he tore out several pages.",
+     "values": {
+      "verb": 0,
+      "officer": "Station Inspector Goh Chin Huat, Yishun North Neighbourhood Police Centre",
+      "cap": 0,
+      "what": 1,
+      "suspect": "Chen Li Na, FIN No. G7123546L",
+      "items": "a booking ledger",
+      "sec": "147(1)",
+      "how": "snatching the said booking ledger from the said officer and tearing out several pages in the toilet of the said shop unit"
+     },
+     "changes": "The seizure option: name the item and the offence it relates to.",
+     "tips": [
+      "Tearing out pages to destroy evidence may also be a PC s.204A matter (obstructing the course of justice); ask the prosecutor.",
+      "Recover and exhibit the torn pages."
+     ],
+     "accused": {
+      "name": "Teo Kok Wah",
+      "id": "NRIC No. S7323165G",
+      "age": "53"
+     },
+     "when": {
+      "date": "4th October 2026",
+      "time": "9.20 pm",
+      "place": "the shop unit at 846 Yishun Ring Road #01-3611"
+     }
+    }
    ]
   }
  ]
