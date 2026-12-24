@@ -7889,6 +7889,31 @@
       "time": "11.20 pm",
       "place": "Blk 520 Hougang Avenue 6 #07-15"
      }
+    },
+    {
+     "title": "Waiting outside her block despite an expedited order",
+     "scenario": "An expedited protection order barred the accused from going near the victim's home. Two days after it was served, he waited at her void deck and followed her to the lift.",
+     "values": {
+      "order": 1,
+      "court": "the Protection from Harassment Court in PHC 388/2026",
+      "odate": "6th October 2026",
+      "term": "entering or remaining within 50 metres of Blk 645 Yishun Street 61, the residence of one Siti Aishah binte Kamal, NRIC No. S9523718D",
+      "act": "waiting at the void deck of the said block and following the said Siti Aishah to the lift lobby"
+     },
+     "changes": "An expedited protection order is made under s.13(1), so choose that option. It binds from when it takes effect; the accused is presumed to know its terms (s.10(1A)).",
+     "tips": [
+      "A second s.10 conviction is punished under s.8(2): fine up to $10,000, or up to 12 months, or both. Cite it as 'read with section 8(2)' only if he has an earlier s.10 conviction."
+     ],
+     "accused": {
+      "name": "Hendra Wijaya",
+      "id": "FIN No. G5823164M",
+      "age": "36"
+     },
+     "when": {
+      "date": "8th October 2026",
+      "time": "7.40 pm",
+      "place": "the void deck of Blk 645 Yishun Street 61"
+     }
     }
    ]
   },
@@ -8107,6 +8132,31 @@
       "time": "10.40 pm",
       "place": "the 9th-floor common corridor of Blk 712 Ang Mo Kio Avenue 6"
      }
+    },
+    {
+     "title": "Passenger in the car with the acid",
+     "scenario": "The accused rode in the front seat while his friend drove to the victim's workplace with a bottle of acid in the door pocket. Messages showed he knew why they were going.",
+     "values": {
+      "how": 1,
+      "other": "Kenneth Poh Wei Sheng, NRIC No. S9123476B",
+      "mode": 2,
+      "kind": 0,
+      "item": "one glass bottle containing about 250 ml of sulphuric acid"
+     },
+     "changes": "'Found in the company of' rather than 'consort with', and the acid was under the other person's control (in his car) rather than carried. Punishment is the same as the other person's under s.3.",
+     "tips": [
+      "Charge the other person under s.3 first; s.5 depends on his possession being in contravention of s.3."
+     ],
+     "accused": {
+      "name": "Alvin Chua Kah Hock",
+      "id": "NRIC No. S9223164C",
+      "age": "33"
+     },
+     "when": {
+      "date": "23rd September 2026",
+      "time": "6.10 pm",
+      "place": "the open-air car park beside Blk 5000 Ang Mo Kio Avenue 5"
+     }
     }
    ]
   },
@@ -8261,6 +8311,27 @@
       "time": "8.15 pm",
       "place": "the bus stop outside Blk 422 Ang Mo Kio Avenue 3"
      }
+    },
+    {
+     "title": "Delivering pepper spray by van",
+     "scenario": "The accused, paid per delivery, carried a carton of pepper spray canisters in his van to hand to buyers who had ordered online.",
+     "values": {
+      "mode": 1,
+      "item": "a noxious substance, to wit, 20 canisters of pepper spray",
+      "act": "carrying them in a van bearing registration number GBC4471K for delivery to buyers",
+      "pen": 1
+     },
+     "changes": "'Convey' means carriage on any conveyance, including loading, unloading and storage in transit (s.2). Pepper spray is a noxious substance, so s.34(b)(i).",
+     "accused": {
+      "name": "Tan Wei Lun",
+      "id": "NRIC No. S9034172D",
+      "age": "34"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "3.40 pm",
+      "place": "the loading bay of Blk 6 Ang Mo Kio Industrial Park 2A"
+     }
     }
    ]
   },
@@ -8377,6 +8448,28 @@
       "date": "5th December 2026",
       "time": "11.45 pm",
       "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Repeat offender drinking at a playground",
+     "scenario": "Convicted under s.12 in 2025, the accused was found drinking from a bottle of whisky at a playground at 1 am.",
+     "values": {
+      "liquor": "one bottle of whisky",
+      "lim": 1
+     },
+     "changes": "An earlier s.12 conviction within 5 years makes him a repeat offender (s.2(2)): fine up to $2,000, or up to 3 months, or both, under s.12(4)(b).",
+     "tips": [
+      "The 5 years run back from the date of the new conviction, not the offence. Check the earlier conviction date before charging as a repeat offender."
+     ],
+     "accused": {
+      "name": "Seah Kok Wah",
+      "id": "NRIC No. S6923415H",
+      "age": "57"
+     },
+     "when": {
+      "date": "3rd October 2026",
+      "time": "1.05 am",
+      "place": "the playground beside Blk 924 Hougang Street 91"
      }
     }
    ]
@@ -8576,6 +8669,26 @@
       "time": "11.50 pm",
       "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
      }
+    },
+    {
+     "title": "Refusing to say where the beer came from",
+     "scenario": "Found drinking at a void deck after 10.30 pm with a carton of beer, the accused gave his name but refused to say where he bought the beer.",
+     "values": {
+      "victim": "Staff Sergeant Nur Aini binte Salleh, NRIC No. S8834126J",
+      "req": 1,
+      "act": "refusing to say where you had bought the carton of beer"
+     },
+     "changes": "Limb (b) of s.21(1): only for liquor found in his possession. Still punished under s.21(2).",
+     "accused": {
+      "name": "Lau Chee Meng",
+      "id": "NRIC No. S7323418K",
+      "age": "52"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "11.25 pm",
+      "place": "the void deck of Blk 105 Yishun Ring Road"
+     }
     }
    ]
   },
@@ -8596,8 +8709,8 @@
      "label": "Officer type",
      "type": "select",
      "options": [
-      "public officer",
-      "auxiliary police officer"
+      "a public officer",
+      "an auxiliary police officer"
      ]
     },
     {
@@ -8615,7 +8728,7 @@
      "placeholder": "snatching back the bottle of liquor he was disposing of"
     }
    ],
-   "particulars": "did hinder or obstruct {victim}, a {who}, acting in the discharge of {pr} duties under the Liquor Control (Supply and Consumption) Act 2015, to wit, by {act}",
+   "particulars": "did hinder or obstruct {victim}, {who}, acting in the discharge of {pr} duties under the Liquor Control (Supply and Consumption) Act 2015, to wit, by {act}",
    "notes": [
     "Max: fine up to $2,500, or 3 months, or both.",
     "Police officers are public officers. For obstruction outside the Act's powers, use PC s.186.",
@@ -8640,6 +8753,27 @@
       "date": "5th December 2026",
       "time": "11.58 pm",
       "place": "the void deck of Blk 331 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Blocking an auxiliary police officer",
+     "scenario": "An auxiliary police officer deployed in a Liquor Control Zone was recording a drinker's particulars. The accused stood in front of her and pushed her notebook away.",
+     "values": {
+      "victim": "Corporal Kavitha d/o Rajan, Auxiliary Police Officer No. 42187",
+      "who": 1,
+      "pr": 1,
+      "act": "standing in front of her and pushing away her notebook while she was recording the particulars of one Lau Chee Meng"
+     },
+     "changes": "Auxiliary police officers are expressly covered by s.31. Confirm she was acting under the Act (e.g. as an approved person) at the time.",
+     "accused": {
+      "name": "Yeo Kian Seng",
+      "id": "NRIC No. S7534219A",
+      "age": "49"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "11.30 pm",
+      "place": "the void deck of Blk 105 Yishun Ring Road"
      }
     }
    ]
@@ -20242,6 +20376,731 @@
       "date": "11th October 2026",
       "time": "6.05 pm",
       "place": "Blk 228 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "64(2)",
+   "title": "Reckless or dangerous driving causing death",
+   "offenceUnder": "section 64(2) of the Road Traffic Act 1961",
+   "punishable": "section 64(6){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.64(1)",
+     "type": "select",
+     "options": [
+      "recklessly",
+      "at a speed which is dangerous to the public",
+      "in a manner which is dangerous to the public"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "driving at about 130 km/h along Ang Mo Kio Avenue 3, where the speed limit is 60 km/h, and through the junction with Ang Mo Kio Avenue 6 against the red light"
+    },
+    {
+     "id": "victim",
+     "label": "Deceased (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.64(6), (11), (16))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 64(1){limb:under} of the Road Traffic Act 1961, and death was caused to one {victim}, by your driving of the said vehicle",
+   "notes": [
+    "s.64(2): the driver contravenes s.64(1) and death is caused to another person by that driving. Grievous hurt is s.64(3); hurt is s.64(4); no injury is s.64(5). If the driving was only careless, use s.65(2).",
+    "s.64(1): driving a motor vehicle on a road (a) recklessly, or (b) at a speed or in a manner which is dangerous to the public, having regard to all the circumstances, including the nature, condition and use of the road and the amount of traffic that is or might reasonably be expected to be on it. Pick the speed option where speed is the main danger and the manner option for weaving, red-light running, driving against traffic and the like.",
+    "Punishment (s.64(6)): (a) up to 8 years; (b) repeat offender: 2 to 15 years; (c) serious offender: in addition, 1 to 2 years; (d) serious repeat offender: in addition, 2 to 4 years. The minimum terms apply unless the court finds special reasons (s.64(15)).",
+    "Repeat offender (s.64(11)): an earlier conviction under s.64(2) to (5), s.65 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.64(9), (10)): at least 10 years for a repeat offender, 12 years for a serious offender, 15 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.64(13)). A District Court or Magistrate's Court may impose the full punishment (s.64(14)).",
+    "Evidence: in-car and traffic camera footage, speed analysis by the Traffic Police reconstruction team, the scene sketch and photos, vehicle inspection report, the autopsy report linking death to the collision, and the driver's statement.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Speeding motorist hits a motorcyclist",
+     "scenario": "Racing along Yishun Avenue 2 at about 140 km/h in a 70 km/h zone, the accused lost control at a bend and struck a motorcyclist, who died at the scene.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SLA4821E",
+      "limb": 1,
+      "how": "driving at about 140 km/h along Yishun Avenue 2, where the speed limit is 70 km/h, losing control of the said vehicle at the bend near Blk 268, and colliding into a motorcycle bearing registration number FBN3192K",
+      "victim": "Muhammad Hafiz bin Rahmat, NRIC No. S9612783D",
+      "pen": 0
+     },
+     "changes": "Speed was the main danger, so the 'speed' option of limb (b). First offender: up to 8 years under s.64(6)(a).",
+     "tips": [
+      "Get the speed estimate from the in-car camera of the car behind or from crash reconstruction; state it as 'about' in the charge."
+     ],
+     "accused": {
+      "name": "Kelvin Tan Jun Hao",
+      "id": "NRIC No. S9823471B",
+      "age": "27"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "2.40 am",
+      "place": "Yishun Avenue 2, near Blk 268"
+     }
+    },
+    {
+     "title": "Drink driver runs a red light",
+     "scenario": "The accused, over the breath limit, drove through a red light at a junction and hit a pedestrian crossing on the green man, who died in hospital. He also faces a s.67(1) charge.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SJP2276H",
+      "limb": 0,
+      "how": "driving through the junction of Hougang Avenue 3 and Hougang Avenue 8 against the red light without slowing down, and colliding into a pedestrian who was crossing on the green man signal",
+      "victim": "Lim Soo Hwa, NRIC No. S4512678F",
+      "pen": 2
+     },
+     "changes": "Convicted under s.67 for the same driving, so a serious offender: s.64(6)(a) and (c), at least 1 year more on top, and disqualification of at least 12 years.",
+     "tips": [
+      "The serious offender limb depends on the s.67 conviction; proceed on both charges together."
+     ],
+     "accused": {
+      "name": "Ng Wee Liang",
+      "id": "NRIC No. S7834512C",
+      "age": "48"
+     },
+     "when": {
+      "date": "2nd August 2026",
+      "time": "11.55 pm",
+      "place": "the junction of Hougang Avenue 3 and Hougang Avenue 8"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "64(3)",
+   "title": "Reckless or dangerous driving causing grievous hurt",
+   "offenceUnder": "section 64(3) of the Road Traffic Act 1961",
+   "punishable": "section 64(7){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.64(1)",
+     "type": "select",
+     "options": [
+      "recklessly",
+      "at a speed which is dangerous to the public",
+      "in a manner which is dangerous to the public"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "driving at about 130 km/h along Ang Mo Kio Avenue 3, where the speed limit is 60 km/h, and through the junction with Ang Mo Kio Avenue 6 against the red light"
+    },
+    {
+     "id": "victim",
+     "label": "Person hurt (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "injury",
+     "label": "Grievous hurt caused",
+     "placeholder": "a fracture of his right femur"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.64(7), (11), (16))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 64(1){limb:under} of the Road Traffic Act 1961, and grievous hurt was caused to one {victim}, by your driving of the said vehicle, to wit, {injury}",
+   "notes": [
+    "s.64(3): the driver contravenes s.64(1) and grievous hurt is caused to another person by that driving. 'Grievous' has the meaning in PC s.320, except para (aa) (s.64(16)), e.g. a fracture or dislocation, or hurt causing severe bodily pain or inability to follow ordinary pursuits for 20 days. Simple hurt is s.64(4); careless driving causing grievous hurt is s.65(3).",
+    "s.64(1): driving a motor vehicle on a road (a) recklessly, or (b) at a speed or in a manner which is dangerous to the public, having regard to all the circumstances, including the nature, condition and use of the road and the amount of traffic that is or might reasonably be expected to be on it. Pick the speed option where speed is the main danger and the manner option for weaving, red-light running, driving against traffic and the like.",
+    "Punishment (s.64(7)): (a) up to 5 years; (b) repeat offender: 1 to 10 years; (c) serious offender: in addition, fine of $2,000 to $10,000 and 6 to 12 months; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and 1 to 2 years. Minimum terms apply unless special reasons (s.64(15)).",
+    "Repeat offender (s.64(11)): an earlier conviction under s.64(2) to (5), s.65 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.64(9), (10)): at least 8 years for a repeat offender, 10 years for a serious offender, 13 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.64(13)). A District Court or Magistrate's Court may impose the full punishment (s.64(14)).",
+    "Evidence: the victim's medical report must show which s.320 limb the injury falls under; also camera footage, scene sketch and photos, and the vehicle inspection report.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Red-light runner fractures a motorcyclist's leg",
+     "scenario": "The accused sped through a junction against the red light and hit a motorcyclist turning on the green arrow. The rider suffered a fractured right tibia.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMH8813A",
+      "limb": 2,
+      "how": "driving through the junction of Ang Mo Kio Avenue 1 and Ang Mo Kio Avenue 6 against the red light, and colliding into a motorcycle bearing registration number FBQ7204L which was turning right on the green arrow",
+      "victim": "Ravi s/o Subramaniam, NRIC No. S8723415G",
+      "injury": "a fracture of his right tibia",
+      "pen": 0
+     },
+     "changes": "The red-light running is the dangerous manner, so the 'manner' option of limb (b). A fracture is grievous hurt (PC s.320(g)).",
+     "accused": {
+      "name": "Soh Kai Wen",
+      "id": "NRIC No. S9534128H",
+      "age": "30"
+     },
+     "when": {
+      "date": "9th May 2026",
+      "time": "6.20 pm",
+      "place": "the junction of Ang Mo Kio Avenue 1 and Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Repeat offender cuts across lanes",
+     "scenario": "With a 2023 conviction for careless driving, the accused swerved across three lanes at speed to make an exit and hit a van, whose driver dislocated his shoulder.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SKV5506Z",
+      "limb": 2,
+      "how": "swerving from the third lane across the second and first lanes of the Seletar Expressway towards the Yishun Avenue 2 exit without checking that it was safe to do so, and colliding into a van bearing registration number GBF6631P",
+      "victim": "Goh Teck Seng, NRIC No. S6823519J",
+      "injury": "a dislocation of his left shoulder",
+      "pen": 1
+     },
+     "changes": "An earlier s.65 conviction makes him a repeat offender (s.64(11)(a)(ii)): 1 to 10 years under s.64(7)(b) and at least 8 years' disqualification.",
+     "tips": [
+      "Prove the earlier conviction with the certified record; the repeat offender limb is in the punishment section, so cite it there."
+     ],
+     "accused": {
+      "name": "Jason Lee Wei Ming",
+      "id": "NRIC No. S8412367K",
+      "age": "41"
+     },
+     "when": {
+      "date": "27th October 2026",
+      "time": "8.05 am",
+      "place": "the Seletar Expressway, near the Yishun Avenue 2 exit"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "64(4)",
+   "title": "Reckless or dangerous driving causing hurt",
+   "offenceUnder": "section 64(4) of the Road Traffic Act 1961",
+   "punishable": "section 64(8){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.64(1)",
+     "type": "select",
+     "options": [
+      "recklessly",
+      "at a speed which is dangerous to the public",
+      "in a manner which is dangerous to the public"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "driving at about 130 km/h along Ang Mo Kio Avenue 3, where the speed limit is 60 km/h, and through the junction with Ang Mo Kio Avenue 6 against the red light"
+    },
+    {
+     "id": "victim",
+     "label": "Person hurt (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "injury",
+     "label": "Hurt caused",
+     "placeholder": "abrasions on his left arm and a contusion on his left hip"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.64(8), (11), (16))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 64(1){limb:under} of the Road Traffic Act 1961, and hurt was caused to one {victim}, by your driving of the said vehicle, to wit, {injury}",
+   "notes": [
+    "s.64(4): the driver contravenes s.64(1) and hurt (PC s.319) is caused to another person by that driving. Grievous hurt is s.64(3); no injury is s.64(5); careless driving causing hurt is s.65(4).",
+    "s.64(1): driving a motor vehicle on a road (a) recklessly, or (b) at a speed or in a manner which is dangerous to the public, having regard to all the circumstances, including the nature, condition and use of the road and the amount of traffic that is or might reasonably be expected to be on it. Pick the speed option where speed is the main danger and the manner option for weaving, red-light running, driving against traffic and the like.",
+    "Max (s.64(8)): (a) fine up to $10,000, or up to 2 years, or both; (b) repeat offender: fine up to $20,000, or up to 4 years, or both; (c) serious offender: in addition, fine of $2,000 to $10,000, or up to 12 months, or both; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and up to 2 years.",
+    "Repeat offender (s.64(11)): an earlier conviction under s.64(2) to (5), s.65 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.64(9), (10)): at least 2 years for a serious offender, 5 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.64(13)). A District Court or Magistrate's Court may impose the full punishment (s.64(14)).",
+    "Evidence: camera footage, scene sketch and photos, vehicle inspection report, the victim's medical report confirming the hurt, and the driver's statement.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Driving against traffic",
+     "scenario": "The accused drove the wrong way along a one-way road to avoid a jam and collided head-on with a motorcycle. The rider had abrasions and a sprained wrist.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SNB3371D",
+      "limb": 2,
+      "how": "driving against the flow of traffic along the one-way Hougang Street 21, and colliding into a motorcycle bearing registration number FBK1186M travelling in the correct direction",
+      "victim": "Toh Jia Hui, NRIC No. S0012783E",
+      "injury": "abrasions on both knees and a sprain of his right wrist",
+      "pen": 0
+     },
+     "accused": {
+      "name": "Rajesh s/o Krishnan",
+      "id": "NRIC No. S7723146A",
+      "age": "49"
+     },
+     "when": {
+      "date": "18th June 2026",
+      "time": "7.50 am",
+      "place": "Hougang Street 21, near Blk 211"
+     }
+    },
+    {
+     "title": "Speeding repeat offender rear-ends a car",
+     "scenario": "The accused, with two speeding convictions in 2023 and 2025 each more than 40 km/h over the limit, drove at about 120 km/h on Ang Mo Kio Avenue 3 and rear-ended a car waiting at a junction. Its driver had neck strain.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SGQ9012R",
+      "limb": 1,
+      "how": "driving at about 120 km/h along Ang Mo Kio Avenue 3, where the speed limit is 60 km/h, and colliding into the rear of a motor car bearing registration number SKC4410T which was stationary at the junction with Ang Mo Kio Avenue 10",
+      "victim": "Chan Pei Shan, NRIC No. S8634172B",
+      "injury": "a strain of her neck and a contusion on her chest",
+      "pen": 1
+     },
+     "changes": "Two earlier s.63(4) convictions within 5 years, both more than 40 km/h over, make him a repeat offender under s.64(11)(b): up to 4 years and a fine up to $20,000 under s.64(8)(b).",
+     "tips": [
+      "Get both speeding court records showing the speed and the limit; the court must be satisfied each was more than 40 km/h over."
+     ],
+     "accused": {
+      "name": "Darren Koh Zhi Xiang",
+      "id": "NRIC No. S9145236C",
+      "age": "35"
+     },
+     "when": {
+      "date": "4th September 2026",
+      "time": "10.15 pm",
+      "place": "the junction of Ang Mo Kio Avenue 3 and Ang Mo Kio Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "64(5)",
+   "title": "Reckless or dangerous driving (no injury)",
+   "punishable": "section 64(5){pen:under} of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.64(1)",
+     "type": "select",
+     "options": [
+      "recklessly",
+      "at a speed which is dangerous to the public",
+      "in a manner which is dangerous to the public"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "driving at about 130 km/h along Ang Mo Kio Avenue 3, where the speed limit is 60 km/h, and through the junction with Ang Mo Kio Avenue 6 against the red light"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.64(5), (11), (16))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 64(1){limb:under} of the Road Traffic Act 1961",
+   "notes": [
+    "s.64(5): contravening s.64(1) is an offence even if no one is hurt. If death, grievous hurt or hurt is caused, charge s.64(2), (3) or (4) instead. Merely careless driving is s.65(5).",
+    "s.64(1): driving a motor vehicle on a road (a) recklessly, or (b) at a speed or in a manner which is dangerous to the public, having regard to all the circumstances, including the nature, condition and use of the road and the amount of traffic that is or might reasonably be expected to be on it. Pick the speed option where speed is the main danger and the manner option for weaving, red-light running, driving against traffic and the like.",
+    "Max (s.64(5)): (a) fine up to $5,000, or up to 12 months, or both; (b) repeat offender: fine up to $10,000, or up to 2 years, or both; (c) serious offender: in addition, fine of $2,000 to $10,000, or up to 12 months, or both; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and up to 2 years.",
+    "Repeat offender (s.64(11)): an earlier conviction under s.64(2) to (5), s.65 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.64(9), (10)): at least 2 years for a serious offender, 5 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.64(13)). A District Court or Magistrate's Court may impose the full punishment (s.64(14)).",
+    "Evidence: in-car camera footage from other motorists (ask the complainant for the original file), traffic camera footage, and a description of the traffic and road conditions at the time.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Weaving at speed on the expressway",
+     "scenario": "Dashcam footage showed the accused weaving between lanes at about 150 km/h on the CTE in moderate traffic, cutting in front of several vehicles.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMF7734K",
+      "limb": 1,
+      "how": "driving at about 150 km/h along the Central Expressway towards Seletar Expressway, where the speed limit is 80 km/h, and repeatedly changing lanes and cutting into the path of other vehicles",
+      "pen": 0
+     },
+     "changes": "No one hurt, so s.64(5), which is both the offence and the punishment provision; no 'offence under' wording is needed.",
+     "accused": {
+      "name": "Bryan Lim Kok Leong",
+      "id": "NRIC No. S9612345F",
+      "age": "28"
+     },
+     "when": {
+      "date": "21st February 2026",
+      "time": "1.10 am",
+      "place": "the Central Expressway, near the Ang Mo Kio Avenue 1 exit"
+     }
+    },
+    {
+     "title": "Drink driver mounts a kerb",
+     "scenario": "The accused, over the breath limit, drove through a red light and mounted the kerb at a bus stop where commuters were waiting. No one was hit. He also faces a s.67(1) charge.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SJH5528B",
+      "limb": 0,
+      "how": "driving through the junction of Yishun Avenue 1 and Yishun Ring Road against the red light and mounting the kerb at the bus stop outside Blk 745, where persons were waiting",
+      "pen": 2
+     },
+     "changes": "Convicted under s.67 for the same driving, so a serious offender: s.64(5)(a) and (c) and at least 2 years' disqualification (s.64(9)(a)).",
+     "accused": {
+      "name": "Tan Boon Huat",
+      "id": "NRIC No. S7034125G",
+      "age": "55"
+     },
+     "when": {
+      "date": "12th December 2026",
+      "time": "12.40 am",
+      "place": "the junction of Yishun Avenue 1 and Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "65(3)",
+   "title": "Careless driving causing grievous hurt",
+   "offenceUnder": "section 65(3) of the Road Traffic Act 1961",
+   "punishable": "section 65(7){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.65(1)",
+     "type": "select",
+     "options": [
+      "without due care and attention",
+      "without reasonable consideration for other persons using the road"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "failing to keep a proper lookout while turning right into Ang Mo Kio Avenue 3 and colliding into a motorcyclist travelling straight"
+    },
+    {
+     "id": "victim",
+     "label": "Person hurt (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "injury",
+     "label": "Grievous hurt caused",
+     "placeholder": "a fracture of his right femur"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.65(7), (11))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 65(1){limb:under} of the Road Traffic Act 1961, and grievous hurt was caused to one {victim}, by your driving of the said vehicle, to wit, {injury}",
+   "notes": [
+    "s.65(3): the driver contravenes s.65(1) (driving on a road without due care and attention, or without reasonable consideration for other road users) and grievous hurt is caused to another person by that driving. 'Grievous' is as in PC s.320, except para (aa) (s.64(16)). Simple hurt is s.65(4); death is s.65(2); if the driving was dangerous, use s.64(3).",
+    "Max (s.65(7)): (a) fine up to $5,000, or up to 2 years, or both; (b) repeat offender: fine up to $10,000, or up to 4 years, or both; (c) serious offender: in addition, fine of $2,000 to $10,000 and up to 12 months; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and up to 2 years.",
+    "Repeat offender (s.65(11)): an earlier conviction under s.65(2) to (5), s.64 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.65(9), (10)): at least 5 years for a repeat offender, 7 years for a serious offender, 10 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.65(12)).",
+    "Evidence: the medical report must show the s.320 limb (e.g. fracture); also camera footage, the scene sketch and photos, the vehicle inspection report and the driver's statement.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Failing to give way when turning",
+     "scenario": "Turning right on a green light without a green arrow, the accused failed to give way to an oncoming motorcycle. The rider fractured his left wrist.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SLK2209M",
+      "limb": 0,
+      "how": "failing to give way to oncoming traffic while turning right from Yishun Avenue 6 into Yishun Street 61, and colliding into a motorcycle bearing registration number FBA5547J travelling straight",
+      "victim": "Lee Jun Jie, NRIC No. S0123786H",
+      "injury": "a fracture of his left wrist",
+      "pen": 0
+     },
+     "accused": {
+      "name": "Mak Siew Ling",
+      "id": "NRIC No. S7612934D",
+      "age": "50"
+     },
+     "when": {
+      "date": "30th April 2026",
+      "time": "5.35 pm",
+      "place": "the junction of Yishun Avenue 6 and Yishun Street 61"
+     }
+    },
+    {
+     "title": "Pedestrian hit at a zebra crossing, repeat offender",
+     "scenario": "The accused did not stop at a zebra crossing and knocked down an elderly pedestrian, who fractured her hip. He was convicted under s.65(5) in 2024.",
+     "values": {
+      "vehicle": "a goods vehicle bearing registration number GBH3328E",
+      "limb": 0,
+      "how": "failing to stop for a pedestrian who was crossing at the zebra crossing along Hougang Avenue 1 near Blk 105, and colliding into her",
+      "victim": "Koh Ah Moi, NRIC No. S3523176J",
+      "injury": "a fracture of her right hip",
+      "pen": 1
+     },
+     "changes": "The 2024 s.65(5) conviction makes him a repeat offender (s.65(11)(a)(i)): s.65(7)(b), up to 4 years, and at least 5 years' disqualification.",
+     "accused": {
+      "name": "Abdul Rashid bin Osman",
+      "id": "NRIC No. S7234198F",
+      "age": "53"
+     },
+     "when": {
+      "date": "11th November 2026",
+      "time": "9.20 am",
+      "place": "Hougang Avenue 1, near Blk 105"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "65(5)",
+   "title": "Careless or inconsiderate driving (no injury)",
+   "punishable": "section 65(5){pen:under} of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.65(1)",
+     "type": "select",
+     "options": [
+      "without due care and attention",
+      "without reasonable consideration for other persons using the road"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "failing to keep a proper lookout while turning right into Ang Mo Kio Avenue 3 and colliding into a motorcyclist travelling straight"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.65(5), (11))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 65(1){limb:under} of the Road Traffic Act 1961",
+   "notes": [
+    "s.65(5): contravening s.65(1) is an offence even if no one is hurt. Limb (a), without due care and attention, is for lapses such as failing to keep a lookout; limb (b), without reasonable consideration for other road users, is for driving that inconveniences or endangers others, such as brake-checking or cutting in. If hurt, grievous hurt or death is caused, charge s.65(4), (3) or (2). Driving dangerous to the public is s.64(5).",
+    "Max (s.65(5)): (a) fine up to $1,500, or up to 6 months, or both; (b) repeat offender: fine up to $3,000, or up to 12 months, or both; (c) serious offender: in addition, fine of $2,000 to $10,000, or up to 12 months, or both; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and up to 2 years.",
+    "Repeat offender (s.65(11)): an earlier conviction under s.65(2) to (5), s.64 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within the 5 years before this conviction, at least 2 of them more than 40 km/h over the limit.",
+    "Serious offender (s.64(16)): also convicted under s.67 (drink or drug driving) or s.70(4) (failing to give a breath or blood specimen) for the same driving. Serious repeat offender: that, plus at least one earlier conviction for a 'specified offence' (s.67, 68 or 70(4), or the old s.67). Charge the s.67 or s.70(4) offence alongside.",
+    "Disqualification (s.65(9), (10)): at least 2 years for a serious offender, 5 years for a serious repeat offender with one earlier specified offence, and life with 2 or more, unless special reasons.",
+    "Any police officer may arrest without warrant (s.65(12)).",
+    "Evidence: dashcam footage from the complainant (keep the original file and its metadata), photos of any damage, and the driver's statement.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Side-swiping a parked lorry",
+     "scenario": "Looking at his GPS, the accused drifted out of his lane and scraped a lorry parked at the roadside. No one was hurt.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SKP6612A",
+      "limb": 0,
+      "how": "failing to keep a proper lookout and allowing the said vehicle to drift out of its lane along Ang Mo Kio Street 21, and colliding into a lorry bearing registration number YN4021C which was parked at the side of the road",
+      "pen": 0
+     },
+     "accused": {
+      "name": "Peh Chin Huat",
+      "id": "NRIC No. S6834217E",
+      "age": "58"
+     },
+     "when": {
+      "date": "7th July 2026",
+      "time": "3.15 pm",
+      "place": "Ang Mo Kio Street 21, near Blk 230"
+     }
+    },
+    {
+     "title": "Brake-checking a following car",
+     "scenario": "Annoyed at being followed closely, the accused cut in front of a car and braked hard twice for no reason, forcing it to emergency-brake. Dashcam captured it.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SNC1187P",
+      "limb": 1,
+      "how": "cutting into the path of a motor car bearing registration number SLB8820X and braking suddenly twice without cause, forcing the said motor car to brake hard to avoid a collision",
+      "pen": 0
+     },
+     "changes": "The driving was aimed at another road user rather than a lapse of attention, so limb (b), without reasonable consideration. Still s.65(5)(a) for punishment.",
+     "tips": [
+      "If the braking was at speed in heavy traffic, consider whether it was dangerous to the public (s.64(5))."
+     ],
+     "accused": {
+      "name": "Wong Jia Wei",
+      "id": "NRIC No. S9823164G",
+      "age": "31"
+     },
+     "when": {
+      "date": "19th September 2026",
+      "time": "6.45 pm",
+      "place": "Hougang Avenue 2, near Blk 335"
      }
     }
    ]
