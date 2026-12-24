@@ -536,8 +536,12 @@ are charged, in this amalgamated charge under section 124(4) of the Criminal Pro
       'On conviction the court may impose up to twice the maximum for one incident (s.124(8)(a)(ii)); caning stays within s.328. Not available if the accused relies on a different defence for each incident (s.124(7)).',
     );
   } else {
+    // A template marked "period" is a course of conduct (e.g. PHA s.7 stalking): between two dates, no time.
+    const when = t && t.period
+      ? `between ${F('start date', S.from)} and ${F('end date', S.to)}, at ${F('place or places', S.places)}, Singapore`
+      : `on ${F('date', S.date)}, at about ${F('time', S.time)}, at ${F('place', S.place)}, Singapore`;
     html = `${accused}
-are charged that you, ${together}on ${F('date', S.date)}, at about ${F('time', S.time)}, at ${F('place', S.place)}, Singapore, ${particulars}, ${ending}`;
+are charged that you, ${together}${when}, ${particulars}, ${ending}`;
   }
   return { html, notes };
 }
