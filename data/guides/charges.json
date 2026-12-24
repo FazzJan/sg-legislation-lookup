@@ -5614,6 +5614,26 @@
       "time": "4.00 pm",
       "place": "the coffee shop at Blk 702 Ang Mo Kio Avenue 8"
      }
+    },
+    {
+     "title": "Agent handing out loans for a syndicate",
+     "scenario": "The accused met borrowers, checked their IC and handed out loans in cash on behalf of an overseas syndicate, taking S$100 a loan.",
+     "values": {
+      "mode": 0,
+      "capacity": 1,
+      "details": "disbursing a loan of S$1,000 in cash to one Siti Rahmah binte Yusof, NRIC No. S7923461B, on behalf of a moneylending syndicate, repayable at S$1,300 within 4 weeks"
+     },
+     "changes": "As agent. If he only did acts such as opening bank accounts or handing over ATM cards for the syndicate, consider charging him with assisting under s.19(1) read with s.19(5) instead.",
+     "accused": {
+      "name": "Alvin Koh Jun Wei",
+      "id": "NRIC No. S9223465C",
+      "age": "34"
+     },
+     "when": {
+      "date": "22nd May 2026",
+      "time": "8.15 pm",
+      "place": "the void deck of Blk 260 Yishun Street 22"
+     }
     }
    ]
   },
@@ -8412,6 +8432,25 @@
       "time": "2.30 am",
       "place": "the pavement outside Blk 409 Ang Mo Kio Avenue 10"
      }
+    },
+    {
+     "title": "Repeat offender asleep at a bus stop",
+     "scenario": "The accused was found lying across a bus stop bench, unable to stand or give his address and smelling of alcohol. He had a previous conviction under s.14(1).",
+     "values": {
+      "signs": "lying across the bench of a bus stop, unable to stand or tell officers where you lived, slurring your speech, and smelling strongly of alcohol",
+      "lim": 1
+     },
+     "changes": "Repeat offender: s.14(1)(b), fine up to $2,000, or up to 3 months, or both. Get his record to confirm the earlier conviction.",
+     "accused": {
+      "name": "Ramli bin Hashim",
+      "id": "NRIC No. S6823451E",
+      "age": "58"
+     },
+     "when": {
+      "date": "12th April 2026",
+      "time": "4.10 am",
+      "place": "the bus stop outside Blk 718 Yishun Street 71"
+     }
     }
    ]
   },
@@ -8863,6 +8902,31 @@
       "time": "10.30 pm",
       "place": "the mobile phone shop at #01-35, Blk 712 Ang Mo Kio Avenue 6"
      }
+    },
+    {
+     "title": "False account to police to protect a son",
+     "scenario": "After her son slashed a neighbour with a knife, the accused told police the neighbour had cut himself while drunk and that her son was not at home.",
+     "values": {
+      "offence": "an offence of voluntarily causing grievous hurt by dangerous weapons or means under section 326 of the Penal Code 1871",
+      "how": 1,
+      "act": "telling police officers at the scene that the injured man had cut himself while drunk and that your son was not at home at the time",
+      "offender": "one Ashraf bin Kamal, NRIC No. S0112348H",
+      "lim": 1
+     },
+     "changes": "False information limb. s.326 is punishable with imprisonment for life or up to 15 years, so the (b) limb applies: up to 7 years and liable to fine.",
+     "tips": [
+      "Record her exact words in the statement or body-worn camera footage; the false information must relate to the offence and be given with the intention of screening the offender."
+     ],
+     "accused": {
+      "name": "Rohana binte Said",
+      "id": "NRIC No. S6712349D",
+      "age": "57"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "10.10 pm",
+      "place": "Blk 105 Yishun Ring Road #06-221"
+     }
     }
    ]
   },
@@ -8988,6 +9052,29 @@
       "date": "18th June 2026",
       "time": "5.40 pm",
       "place": "the Watsons outlet at Hougang Mall, 90 Hougang Avenue 10"
+     }
+    },
+    {
+     "title": "Escape from the police lock-up",
+     "scenario": "Arrested and lawfully detained for theft in a flat, the accused slipped out of the police station while being escorted to the toilet and was caught at a bus stop outside.",
+     "values": {
+      "limb": 1,
+      "offence": "theft in dwelling under section 380 of the Penal Code 1871",
+      "act": "running out of the station through the side gate while being escorted to the toilet"
+     },
+     "changes": "Escape limb. The punishment is in addition to that for the original offence (Explanation to s.224).",
+     "tips": [
+      "Confirm he had been charged (or convicted) for that offence, as s.224 requires; otherwise consider s.225B."
+     ],
+     "accused": {
+      "name": "Rizwan bin Osman",
+      "id": "NRIC No. S9612347C",
+      "age": "30"
+     },
+     "when": {
+      "date": "27th October 2026",
+      "time": "3.15 pm",
+      "place": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9"
      }
     }
    ]
@@ -9300,6 +9387,32 @@
       "time": "12.55 am",
       "place": "the coffee shop at Blk 409 Ang Mo Kio Avenue 10"
      }
+    },
+    {
+     "title": "Shoving an officer to stop an arrest",
+     "scenario": "As a woman police officer moved to arrest his friend, the accused shoved her hard to stop her. She fell against a railing and fractured her wrist.",
+     "values": {
+      "victim": "Sergeant Nur Aisyah binte Ahmad, NRIC No. S9412358F",
+      "role": "a police officer of the Singapore Police Force",
+      "limb": 1,
+      "pr": 1,
+      "act": "shoving her with both hands, causing her to fall against a metal railing",
+      "injury": "a fracture of her left wrist"
+     },
+     "changes": "Deterring limb and 'her' pronoun: the shove was meant to stop her arresting his friend. A wrist fracture is grievous hurt under s.320(g).",
+     "tips": [
+      "Charge the friend separately for the offence he was being arrested for; consider s.225 against the accused too, for obstructing the friend's apprehension."
+     ],
+     "accused": {
+      "name": "Chan Kwok Wai",
+      "id": "NRIC No. S6434512B",
+      "age": "60"
+     },
+     "when": {
+      "date": "16th February 2026",
+      "time": "10.20 pm",
+      "place": "the void deck of Blk 512 Hougang Avenue 10"
+     }
     }
    ]
   },
@@ -9364,6 +9477,27 @@
       "date": "2nd July 2026",
       "time": "1.20 am",
       "place": "the taxi stand at Blk 422 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Leaves a hotel without paying in full",
+     "scenario": "The accused stayed four nights at a budget hotel, paid only the deposit, and left through a side exit before check-out, never intending to pay the balance.",
+     "values": {
+      "services": "accommodation for 4 nights in room 305 of the said hotel",
+      "who": 0,
+      "limb": 1,
+      "value": "480"
+     },
+     "changes": "Partial payment limb: he paid a deposit but not the full bill. Prove the intention not to pay in full existed when he obtained the services (e.g. no means, false details given at check-in).",
+     "accused": {
+      "name": "Brandon Yeo Kai Xiang",
+      "id": "NRIC No. S9734512H",
+      "age": "29"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "6.30 am",
+      "place": "a hotel at 12 Yishun Industrial Street 1"
      }
     }
    ]
@@ -19458,6 +19592,656 @@
       "date": "26th September 2026",
       "time": "4.30 pm",
       "place": "Blk 465 Ang Mo Kio Avenue 10 #07-1180"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MA2008",
+   "section": "47",
+   "title": "Harassment on behalf of an unlicensed moneylender",
+   "punishable": "section 47{pen:under} of the Moneylenders Act 2008",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Act (s.47(1)(a) or (b))",
+     "type": "select",
+     "options": [
+      "commit an act likely to cause alarm or annoyance to {target}",
+      "display threatening, abusive or insulting writing to {target}",
+      "use threatening, abusive or insulting words to {target}"
+     ]
+    },
+    {
+     "id": "target",
+     "label": "Person or people affected",
+     "placeholder": "the occupants of Blk 456 Hougang Avenue 10 #05-12"
+    },
+    {
+     "id": "details",
+     "label": "What was done (to wit)",
+     "placeholder": "splashing red paint on the front door and gate of the said unit, thereby causing damage to property"
+    },
+    {
+     "id": "borrower",
+     "label": "Borrower (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment (first or repeat; damage or hurt proved)",
+     "type": "select",
+     "options": [
+      "first offence, no damage or hurt",
+      "first offence, damage to property",
+      "first offence, hurt to a person",
+      "first offence, hurt and damage",
+      "second or subsequent offence, no damage or hurt",
+      "second or subsequent offence, damage to property",
+      "second or subsequent offence, hurt to a person",
+      "second or subsequent offence, hurt and damage"
+     ],
+     "under": [
+      "(2)(a) read with section 47(3)(a)",
+      "(2)(a) read with section 47(3)(b)(i)",
+      "(2)(a) read with section 47(3)(b)(ii)",
+      "(2)(a) read with section 47(3)(b)(iii)",
+      "(2)(b) read with section 47(3)(c)",
+      "(2)(b) read with section 47(3)(d)(i)",
+      "(2)(b) read with section 47(3)(d)(ii)",
+      "(2)(b) read with section 47(3)(d)(iii)"
+     ]
+    }
+   ],
+   "particulars": "did, acting on behalf of an unlicensed moneylender, {act}, to wit, by {details}, in connection with a loan to one {borrower}, from the said unlicensed moneylender",
+   "notes": [
+    "This template is for the runner or harasser acting on behalf of the unlicensed moneylender (s.47(2)), who 'commits or attempts to commit' an act in s.47(1). Anyone doing the act in connection with a demand for repayment is presumed to act on the moneylender's behalf until the contrary is proved (s.47(6)). For the unlicensed moneylender himself, the offence and punishment are s.47(1)(d)(i) (first) or (d)(ii) (repeat); for a body corporate s.47(1)(c); edit the wording.",
+    "Max, s.47(2)(a): imprisonment up to 5 years and liable to a fine of $5,000 to $50,000. Second or subsequent offence, s.47(2)(b): imprisonment of 2 to 9 years and liable to a fine of $6,000 to $60,000.",
+    "Caning (s.47(3), subject to CPC ss.325(1) and 330(1)): first offence liable to up to 6 strokes (s.47(3)(a)), but mandatory where proved: damage to property 3 to 6 strokes ((b)(i)), hurt 5 to 8 ((b)(ii)), hurt and damage 6 to 12 ((b)(iii)). Second or subsequent: liable to up to 12 ((c)); damage 5 to 10 ((d)(i)), hurt 6 to 12 ((d)(ii)), hurt and damage 9 to 18 ((d)(iii)).",
+    "Damage is deemed (s.47(7)) for defacing with pen, marker or any substance, posting or displaying posters, notices or papers, paint, coffee or soya sauce, fire, or any other mischief that changes the property or lowers its value. Pick the 'damage' option only if you will prove it; state the damage in the 'to wit'.",
+    "Threatening or insulting words by phone, or anything sent containing them, from Singapore or abroad, count as limb (a) (s.47(4)); calls or messages likely to cause alarm or annoyance count as limb (b) (s.47(5)).",
+    "People who instruct the harasser, give transport, act as lookout, or verify the act was done (e.g. collect photos for payment) are deemed abettors under s.48; charge them with abetment under the Penal Code, not under this template.",
+    "Evidence: CCTV of the lift lobby and the corridor, the vehicle or motorcycle used, the phone used to send the photos, the paint and lock receipts, and the borrower's loan records. Match the borrower's name and unit number to the moneylender's chat messages to link the act to the loan.",
+    "Source: Sources/Moneylenders Act 2008.pdf, in force from 16/10/2026."
+   ],
+   "examples": [
+    {
+     "title": "Splashing paint on a borrower's door",
+     "scenario": "Paid S$150 a job through a chat group, the accused splashed red paint on the door of a flat and wrote 'O$P$' on the wall, then sent a photo to the moneylender's handler.",
+     "values": {
+      "act": 0,
+      "target": "the occupants of Blk 456 Hougang Avenue 10 #05-12",
+      "details": "splashing red paint on the front door and gate of the said unit and writing 'O$P$' on the wall beside it with a marker, thereby causing damage to property",
+      "borrower": "Lim Kok Wah, NRIC No. S7612398C",
+      "pen": 1
+     },
+     "changes": "Damage to property is proved, so caning of 3 to 6 strokes is mandatory on a first offence (s.47(3)(b)(i)).",
+     "tips": [
+      "Seize his phone: the photo sent to the handler and the chat about payment show both the act and that it was in connection with the loan.",
+      "Charge the handler who sent the address and paid him under s.48(1)(a) or (2) with abetment."
+     ],
+     "accused": {
+      "name": "Muhammad Hafiz bin Rahmat",
+      "id": "NRIC No. S0123497F",
+      "age": "26"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "3.40 am",
+      "place": "Blk 456 Hougang Avenue 10 #05-12"
+     }
+    },
+    {
+     "title": "Threatening note left at the door",
+     "scenario": "The accused taped a note to the door of a borrower's mother saying the family would 'see blood' if the son did not pay. He was arrested at the lift lobby.",
+     "values": {
+      "act": 1,
+      "target": "one Ng Siew Lan, NRIC No. S5512347H, the mother of the said borrower",
+      "details": "taping a note to the front door of the said place stating that her family would 'see blood' if the borrower did not repay the loan",
+      "borrower": "Ng Wei Jie, NRIC No. S9012364B",
+      "pen": 0
+     },
+     "changes": "Limb (a): threatening writing. No damage or hurt proved, so caning is discretionary, up to 6 strokes (s.47(3)(a)). If the tape left marks, consider whether you can prove damage under s.47(7)(b) (affixing a notice or paper).",
+     "accused": {
+      "name": "Teo Jun Hao",
+      "id": "NRIC No. S9834512E",
+      "age": "28"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "11.15 pm",
+      "place": "Blk 634 Yishun Street 61 #08-245"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "35(1)",
+   "title": "Driving without a valid driving licence for that class of vehicle",
+   "punishable": "section 35(3){rep:under} of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "cls",
+     "label": "Class or description",
+     "placeholder": "Class 3"
+    },
+    {
+     "id": "why",
+     "label": "Licence position",
+     "type": "select",
+     "options": [
+      "not being the holder of any driving licence",
+      "being the holder of a driving licence that did not authorise you to drive a motor vehicle of that class or description, namely {held}"
+     ]
+    },
+    {
+     "id": "held",
+     "label": "Licence held (if any)",
+     "placeholder": "a Class 2B driving licence"
+    },
+    {
+     "id": "rep",
+     "label": "First or repeat offender",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle of {cls}, to wit, {vehicle}, on a road, {why}, in contravention of section 35(1) of the Road Traffic Act 1961",
+   "notes": [
+    "s.35(1): a person must not drive a motor vehicle of any class or description on a road unless he holds a driving licence authorising him to drive that class or description. 'Except as otherwise provided in this Act': check for a provisional licence, a valid foreign or international licence, or an exemption before charging.",
+    "Max (s.35(3)(a)): fine up to $10,000, or imprisonment up to 3 years, or both. Repeat offender (s.35(3)(b)): fine up to $20,000, or up to 6 years, or both. A repeat offender is one with at least one earlier conviction under s.35(3) for contravening the same subsection (s.35(3A)).",
+    "Employing or permitting an unlicensed person to drive is s.35(2) (separate row). Driving while disqualified is s.43(4); while the licence is suspended, s.47(5).",
+    "Check whether the vehicle was also uninsured (third-party insurance offence under the Motor Vehicles (Third-Party Risks and Compensation) Act, not in Sources/), and whether the vehicle can be seized under the Act's seizure provisions.",
+    "Evidence: Traffic Police licence check printout showing no licence or the classes held, the vehicle's registration details, and the officer's or witness's identification of the driver.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Riding a motorcycle with no licence",
+     "scenario": "Stopped at a road block, the accused was riding a motorcycle. A licence check showed he had never held any driving licence.",
+     "values": {
+      "vehicle": "a motorcycle bearing registration number FBA1234K",
+      "cls": "Class 2B",
+      "why": 0,
+      "held": "",
+      "rep": 0
+     },
+     "accused": {
+      "name": "Ryan Tay Wei Ming",
+      "id": "NRIC No. T0412356J",
+      "age": "22"
+     },
+     "when": {
+      "date": "7th May 2026",
+      "time": "11.50 pm",
+      "place": "Ang Mo Kio Avenue 5, near Blk 563"
+     }
+    },
+    {
+     "title": "Class 3 holder driving a lorry",
+     "scenario": "The accused, who holds only a Class 3 licence, was driving a heavy lorry for his employer. He had a previous conviction under s.35(3) for driving without a licence.",
+     "values": {
+      "vehicle": "a heavy goods vehicle bearing registration number XD1234M",
+      "cls": "Class 5",
+      "why": 1,
+      "held": "a Class 3 driving licence",
+      "rep": 1
+     },
+     "changes": "Option 2 names the licence he does hold. Repeat offender: s.35(3)(b) applies only if the earlier conviction was also for contravening s.35(1).",
+     "tips": [
+      "Consider s.35(2) against the employer who let him drive the lorry."
+     ],
+     "accused": {
+      "name": "Selvam s/o Muthu",
+      "id": "NRIC No. S7834561D",
+      "age": "48"
+     },
+     "when": {
+      "date": "19th October 2026",
+      "time": "9.15 am",
+      "place": "Yishun Avenue 7, near Blk 101"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "65(4)",
+   "title": "Careless driving causing hurt",
+   "offenceUnder": "section 65(4) of the Road Traffic Act 1961",
+   "punishable": "section 65(8){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "limb",
+     "label": "Limb of s.65(1)",
+     "type": "select",
+     "options": [
+      "without due care and attention",
+      "without reasonable consideration for other persons using the road"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Manner of driving (to wit)",
+     "placeholder": "failing to keep a proper lookout while turning right into Ang Mo Kio Avenue 3 and colliding into a pedestrian crossing the road"
+    },
+    {
+     "id": "victim",
+     "label": "Person hurt (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "injury",
+     "label": "Hurt caused",
+     "placeholder": "abrasions on his left arm and a contusion on his left hip"
+    },
+    {
+     "id": "pen",
+     "label": "Offender type (s.65(8), (11))",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender",
+      "serious offender (also convicted under s.67 or 70(4) for this driving)",
+      "serious offender who is also a repeat offender",
+      "serious repeat offender",
+      "serious repeat offender who is also a repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(a) and (c)",
+      "(b) and (c)",
+      "(a) and (d)",
+      "(b) and (d)"
+     ]
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road {limb}, to wit, by {how}, in contravention of section 65(1){limb:under} of the Road Traffic Act 1961, and hurt was caused to one {victim}, by your driving of the said vehicle, to wit, {injury}",
+   "notes": [
+    "s.65(4): the driver contravenes s.65(1) (driving on a road without due care and attention, or without reasonable consideration for other road users) and hurt (PC s.319) is caused to another person by that driving. Grievous hurt (PC s.320, except para (aa)) is s.65(3); death is s.65(2); no injury is s.65(5).",
+    "Max (s.65(8)): (a) fine up to $2,500, or up to 12 months, or both; (b) repeat offender: fine up to $5,000, or up to 2 years, or both; (c) serious offender: in addition, fine of $2,000 to $10,000, or up to 12 months, or both; (d) serious repeat offender: in addition, fine of $5,000 to $20,000 and up to 2 years.",
+    "Repeat offender (s.65(11)): an earlier conviction under s.65(2) to (5), s.64 or s.116, older versions of ss.64 to 66, or PC ss.279, 304A, 336, 337 or 338 involving a motor vehicle; or 2 or more s.63(4) speeding convictions within 5 years with at least 2 more than 40 km/h over the limit. Serious offender (defined in s.64(16)): also convicted under s.67 or s.70(4) for the same driving; serious repeat offender: that, plus an earlier conviction for s.67, 68 or 70(4).",
+    "Disqualification is mandatory for a serious offender (2 years) and a serious repeat offender (5 years, or life with 2 or more earlier specified offences) unless special reasons (s.65(9), (10)).",
+    "If the driving was dangerous to the public rather than merely careless, consider s.64(4) (reckless or dangerous driving causing hurt).",
+    "Evidence: in-car or traffic camera footage, the accident scene sketch and photos, vehicle inspection report, the victim's medical report confirming the hurt, and the driver's statement.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Turning right into a pedestrian",
+     "scenario": "Turning right at a junction on a green arrow, the accused failed to see a pedestrian crossing and knocked her down. She had abrasions and bruising, with 3 days' medical leave.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMB2345C",
+      "limb": 0,
+      "how": "failing to keep a proper lookout while turning right from Ang Mo Kio Avenue 3 into Ang Mo Kio Avenue 6, and colliding into a pedestrian who was crossing at the pedestrian crossing",
+      "victim": "Chua Mei Ling, NRIC No. S6812349G",
+      "injury": "abrasions on her left forearm and a contusion on her left hip",
+      "pen": 0
+     },
+     "changes": "Simple hurt only, so s.65(4). If the medical report shows a fracture, the charge is s.65(3) (grievous hurt).",
+     "accused": {
+      "name": "Wong Chee Keong",
+      "id": "NRIC No. S7023519A",
+      "age": "56"
+     },
+     "when": {
+      "date": "21st January 2026",
+      "time": "7.45 am",
+      "place": "the junction of Ang Mo Kio Avenue 3 and Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Drink driver hits a cyclist",
+     "scenario": "The accused swerved into the cycling path area while changing lanes and hit a cyclist. His breath test was over the limit and he is also charged under s.67(1)(b).",
+     "values": {
+      "vehicle": "a motor car bearing registration number SGX6789T",
+      "limb": 0,
+      "how": "changing from the second lane to the first lane without checking that it was safe to do so, and colliding into a cyclist travelling in the first lane",
+      "victim": "Arjun s/o Ramasamy, NRIC No. S8512346H",
+      "injury": "a laceration on his right knee and abrasions on both palms",
+      "pen": 2
+     },
+     "changes": "He is also convicted under s.67 for the same driving, so he is a serious offender: s.65(8)(a) and (c) apply and disqualification of at least 2 years is mandatory (s.65(9)(i)).",
+     "tips": [
+      "Proceed with the s.67 charge alongside; the 'serious offender' status needs a conviction under s.67 or 70(4) for the same driving."
+     ],
+     "accused": {
+      "name": "Daniel Ong Kah Meng",
+      "id": "NRIC No. S8834512J",
+      "age": "38"
+     },
+     "when": {
+      "date": "8th November 2026",
+      "time": "1.20 am",
+      "place": "Hougang Avenue 8, near Blk 601"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "67",
+   "title": "Driving while under the influence of drink or drugs, or over the prescribed alcohol limit",
+   "offenceUnder": "section 67(1){limb:under} of the Road Traffic Act 1961",
+   "punishable": "section 67(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Driving or attempting",
+     "type": "select",
+     "options": [
+      "drive",
+      "attempt to drive"
+     ]
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "where",
+     "label": "Road or public place",
+     "type": "select",
+     "options": [
+      "on a road",
+      "in a public place"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "having so much alcohol in your body that the proportion of it in your {specimen}",
+      "being unfit to drive in that you were under the influence of {subst} to such an extent as to be incapable of having proper control of the said vehicle"
+     ],
+     "under": [
+      "(b)",
+      "(a)"
+     ]
+    },
+    {
+     "id": "specimen",
+     "label": "Breath or blood (limb (b))",
+     "type": "select",
+     "options": [
+      "breath, to wit, {reading}, exceeded the prescribed limit of 35 microgrammes of alcohol in 100 millilitres of breath",
+      "blood, to wit, {reading}, exceeded the prescribed limit of 80 milligrammes of alcohol in 100 millilitres of blood"
+     ]
+    },
+    {
+     "id": "reading",
+     "label": "Reading (limb (b))",
+     "placeholder": "62 microgrammes of alcohol in 100 millilitres of breath"
+    },
+    {
+     "id": "subst",
+     "label": "Drink, drug or substance (limb (a))",
+     "placeholder": "drink"
+    }
+   ],
+   "particulars": "did {mode} a motor vehicle, to wit, {vehicle}, {where}, while {limb}",
+   "notes": [
+    "s.67(1): when driving or attempting to drive a motor vehicle on a road or other public place, (a) being unfit to drive because under the influence of drink, a drug, a psychoactive substance or an intoxicating substance to the extent of being incapable of having proper control of the vehicle, or (b) having alcohol in breath or blood above the prescribed limit. Prescribed limit (s.72(1)): 35 microgrammes of alcohol per 100 ml of breath, or 80 milligrammes per 100 ml of blood.",
+    "Max (s.67(1)): fine of $2,000 to $10,000, or up to 12 months, or both. Second or subsequent conviction: fine of $5,000 to $20,000 and up to 2 years (both mandatory).",
+    "Disqualification (s.67(2)) unless special reasons: at least 2 years for a first offender, 5 years for a repeat offender (one earlier conviction under s.67(1) or s.68, s.67(4)). Life disqualification with 2 or more earlier convictions (s.67(2A)). Any police officer may arrest without warrant (s.67(3)).",
+    "In charge of a vehicle but not driving: s.68. Failing to give a breath or blood specimen: s.70. If someone was hurt or killed, add the s.64 or s.65 charge; the driver is then a 'serious offender' for that charge.",
+    "Use the reading from the evidential breath analysing device or blood analysis, not the preliminary breath test. Limb (a) needs evidence of impairment: driving behaviour, the officer's observations (speech, balance, smell), and for drugs the urine or blood analysis.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Over the breath limit at a road block",
+     "scenario": "Stopped at a road block, the accused smelled of alcohol and failed the preliminary breath test. The breath analysing device at the police station showed 62 microgrammes per 100 ml of breath.",
+     "values": {
+      "mode": 0,
+      "vehicle": "a motor car bearing registration number SLA4321P",
+      "where": 0,
+      "limb": 0,
+      "specimen": 0,
+      "reading": "62 microgrammes of alcohol in 100 millilitres of breath",
+      "subst": "drink"
+     },
+     "accused": {
+      "name": "Kenneth Lau Jia Hui",
+      "id": "NRIC No. S9123458E",
+      "age": "34"
+     },
+     "when": {
+      "date": "20th December 2026",
+      "time": "2.10 am",
+      "place": "Yishun Avenue 2, near Blk 852"
+     }
+    },
+    {
+     "title": "Unfit to drive in a carpark",
+     "scenario": "The accused was seen trying to drive out of a multi-storey carpark, hitting the barrier twice. He could not stand steadily and refused to say what he had taken; blood analysis found a controlled drug and alcohol.",
+     "values": {
+      "mode": 1,
+      "vehicle": "a motor car bearing registration number SJK8765L",
+      "where": 1,
+      "limb": 1,
+      "specimen": 0,
+      "reading": "",
+      "subst": "drink and a drug"
+     },
+     "changes": "Limb (a): unfit to drive, so the charge describes impairment instead of a reading. A carpark is charged as 'a public place'. 'Attempt to drive' is part of s.67(1) itself, so no separate attempt provision is cited.",
+     "tips": [
+      "Record the officer's observations (speech, balance, eyes, smell) in the first information report; they are the evidence for limb (a). Consider MDA charges for the drug."
+     ],
+     "accused": {
+      "name": "Lee Boon Kiat",
+      "id": "NRIC No. S8023467C",
+      "age": "46"
+     },
+     "when": {
+      "date": "4th July 2026",
+      "time": "11.40 pm",
+      "place": "the multi-storey carpark at Blk 681 Hougang Avenue 8"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "20",
+   "title": "Gambling with an unlicensed gambling service provider or at an unlawful gambling place",
+   "offenceUnder": "section 20{limb:under} of the Gambling Control Act 2022",
+   "punishable": "section 20(3) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "gamble with {provider}, using a gambling service provided by that person, when that person was providing the gambling service in contravention of section 18(1) of the Gambling Control Act 2022, which you knew or ought reasonably to have known",
+      "gamble with {provider} in or from a place in Singapore, to wit, {premises}, which you knew or ought reasonably to have known was an unlawful gambling place"
+     ],
+     "under": [
+      "(1)",
+      "(2)"
+     ]
+    },
+    {
+     "id": "provider",
+     "label": "Gambled with (who or what service)",
+     "placeholder": "the operator of an online betting website known as 'GoldStar88'"
+    },
+    {
+     "id": "premises",
+     "label": "Premises (limb (2))",
+     "placeholder": "the residential unit at the said place"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "placing bets totalling about S$1,200 on football matches"
+    }
+   ],
+   "particulars": "did {limb}, to wit, by {how}",
+   "notes": [
+    "s.20(1): an individual gambles with another person (B) using a gambling service provided by B, B is providing it in contravention of s.18(1) (no licence, class licence or other exception), and the individual knows or ought reasonably to have known that. s.20(2): an individual gambles with another person in or from a place in Singapore that he knows or ought reasonably to have known is an unlawful gambling place.",
+    "Max (s.20(3)): fine up to $10,000, or imprisonment up to 6 months, or both. Arrestable (s.20(4)).",
+    "Social gambling (s.12) is not unlawful: non-remote gambling in someone's home, among family or people who know each other personally, substantially spontaneous, not run for anyone's gain or as a business, and where the only way to profit is by winning. Rule this out before charging a s.20(2) case at a home.",
+    "Someone merely present in, entering or leaving the place (not proved to gamble) is s.26. Those running it: s.18 (conducting), s.23 (owner or occupier allowing use), s.24 (organising or managing), s.25 (financing).",
+    "Evidence for s.20(1): the betting account, bet history and top-up records, chats with the agent, and evidence that the site or agent is not licensed (check with the Gambling Regulatory Authority). For 'ought reasonably to have known', show how the bets were placed (through an agent, no licensing, credit betting).",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Betting through an illegal online site",
+     "scenario": "The accused placed football bets through an account on an unlicensed betting website, topped up by PayNow to an agent. His phone showed 40 bets over three weeks.",
+     "values": {
+      "limb": 0,
+      "provider": "the operator of an online betting website known as 'GoldStar88'",
+      "premises": "",
+      "how": "placing bets totalling about S$3,400 on football matches through an account on the said website using your mobile phone"
+     },
+     "changes": "If he bet on several days, one charge can cover the period as an amalgamated charge (CPC s.124(4)) instead of one charge per day.",
+     "accused": {
+      "name": "Gary Sim Wee Liang",
+      "id": "NRIC No. S8312457F",
+      "age": "42"
+     },
+     "when": {
+      "date": "15th August 2026",
+      "time": "9.30 pm",
+      "place": "Blk 330 Ang Mo Kio Avenue 1 #10-1180"
+     }
+    },
+    {
+     "title": "Card game at a gambling den",
+     "scenario": "In a raid on a flat run as a gambling den, the accused was found playing a card game for cash. The organiser took a cut of every pot.",
+     "values": {
+      "limb": 1,
+      "provider": "other persons",
+      "premises": "the residential unit at Blk 210 Hougang Street 21 #03-142",
+      "how": "playing a card game known as 'blackjack' for money with stakes of S$20 a hand"
+     },
+     "changes": "Limb (2). The organiser's cut shows the gambling was run for gain, so it is not social gambling (s.12(1)(d)).",
+     "tips": [
+      "Charge the organiser under s.24 and, if different, the occupier under s.23."
+     ],
+     "accused": {
+      "name": "Ho Kok Peng",
+      "id": "NRIC No. S6512348B",
+      "age": "61"
+     },
+     "when": {
+      "date": "26th November 2026",
+      "time": "10.45 pm",
+      "place": "Blk 210 Hougang Street 21 #03-142"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "26",
+   "title": "Being found in, entering or leaving an unlawful gambling place",
+   "offenceUnder": "section 26(1) of the Gambling Control Act 2022",
+   "punishable": "section 26(3) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Found in, entering or leaving",
+     "type": "select",
+     "options": [
+      "were found in",
+      "did enter",
+      "did leave"
+     ]
+    },
+    {
+     "id": "premises",
+     "label": "Premises",
+     "placeholder": "the residential unit at the said place"
+    },
+    {
+     "id": "use",
+     "label": "Used for (what made it unlawful)",
+     "placeholder": "unlawful gaming, to wit, games of mahjong conducted for money in contravention of section 18(1) of the Gambling Control Act 2022"
+    }
+   ],
+   "particulars": "{mode} an unlawful gambling place, to wit, {premises}, which was used for or in connection with {use}",
+   "notes": [
+    "s.26(1): an individual found in, or entering or leaving, an unlawful gambling place. Strict liability (s.26(5)). Arrestable (s.26(4)).",
+    "Max (s.26(3)): fine up to $10,000, or imprisonment up to 6 months, or both.",
+    "Defences (s.26(2), on a balance of probabilities): he did not know and had no reasonable cause to suspect it was an unlawful gambling place and took all reasonable steps to leave once he knew; or he was there for a lawful purpose or with other reasonable excuse (e.g. a delivery rider, a resident not taking part). Record what he says about why he was there.",
+    "An unlawful gambling place (s.2) is a place used for or in connection with an unlawful betting operation, unlawful gaming, an unlawful lottery or unlawful gambling, even on one occasion. Social gambling (s.12) is not unlawful.",
+    "If he was gambling, charge s.20(2) instead or as well. Organiser: s.24; owner or occupier: s.23.",
+    "Evidence: the raid team's record of who was where, photos of the tables, cash and gambling articles seized, and the organiser's admissions or records showing a cut was taken.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Found at a mahjong den during a raid",
+     "scenario": "Police raided a shop unit where mahjong was played for money and the operator charged a table fee. The accused was found sitting near a table but denied playing.",
+     "values": {
+      "mode": 0,
+      "premises": "the shop unit at the said place",
+      "use": "unlawful gaming, to wit, games of mahjong conducted for money in contravention of section 18(1) of the Gambling Control Act 2022"
+     },
+     "changes": "He was not seen playing, so s.26 rather than s.20(2). Strict liability, but he may raise the s.26(2) defences.",
+     "accused": {
+      "name": "Tan Ah Seng",
+      "id": "NRIC No. S5823461A",
+      "age": "68"
+     },
+     "when": {
+      "date": "3rd June 2026",
+      "time": "4.20 pm",
+      "place": "#01-12, Blk 925 Yishun Central 1"
+     }
+    },
+    {
+     "title": "Leaving a 4D betting station",
+     "scenario": "Under observation, the accused walked out of a void deck store room used to collect illegal 4D bets and was stopped with betting slips.",
+     "values": {
+      "mode": 2,
+      "premises": "the store room at the void deck of the said place",
+      "use": "an unlawful betting operation, to wit, the collection of bets on 4D draws in contravention of section 18(1) of the Gambling Control Act 2022"
+     },
+     "changes": "'did leave' limb. If the slips show he placed bets, also charge s.20(2).",
+     "accused": {
+      "name": "Lim Chin Huat",
+      "id": "NRIC No. S6234518G",
+      "age": "63"
+     },
+     "when": {
+      "date": "11th October 2026",
+      "time": "6.05 pm",
+      "place": "Blk 228 Ang Mo Kio Avenue 1"
      }
     }
    ]
