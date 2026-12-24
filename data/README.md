@@ -66,6 +66,16 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **24 Dec 2026 (scheduled review)**: SSO was tried once and returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule**: the first full pass of `PC1871.json` was finished on 21 Dec and the CPC PDF has not changed (in force from 15/9/2026), so no further block was checked. Spot-check only: the entries for ss.170, 171, 204A and 453 were read for the new templates and matched.
+  - **B. Row audit (7 rows, RTA 1961)** against `Sources/Road Traffic Act 1961.pdf` (in force from 23/9/2026). Only the 5 MRHA subsidiary-legislation rows now lack `verified`, so fewer than 20 rows were due.
+    - ss.63(4), 64(2), 64(3), 64(5), 65(2), 65B: now `verified`. Arrest and bail unchanged. Punishments now cite their subsections, "confirm on SSO" text is gone, and the serious offender and serious repeat offender bands are stated in full. s.63(4) takes the s.131(2) general penalty. An unsourced remark about 2026 demerit points and composition sums was removed.
+    - **Correction, s.84**: the row said s.84 had no arrest clause. s.84(11) lets any police officer arrest without warrant a person reasonably suspected of failing to comply with s.84(3) (render assistance). Arrest is now `depends` (was `conditional`).
+  - **C. Added (13 rows, RTA 1961)**, same PDF: ss.47(5), 64(4), 65A(1), 74(1), 79(1), 81(2), 81(3), 97(2), 101(1), 116(7), 119(8), 129(1) and 129(2). Express arrest powers apply to ss.97(2) (s.97(4)), 101(1) (s.101(9)), 116(7) (s.116(8)) and 119(8). The RTA `arrestPower` provision list in `acts.json` now includes ss.68, 84(11), 97(4), 101(9), 116(8) and 119(8).
+  - **D. Charge templates (4)**: PC 170, 171, 204A and 453(1), wording from `Sources/Penal Code 1871.pdf` (in force from 15/9/2026). None is in CPC s.124(3) or punishable with death or life imprisonment. There are now 84 templates. ss.454–458 are repealed, so they were not added.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged, so no action was needed.
+  - **Still open**: S 600/2026 (MRHA regulations) is not in `Sources/` (please upload) and its 5 rows stay unverified. The Attempt toggle does not rewrite particulars that do not start with "did" (e.g. PC 453); this is a UI matter and was not changed.
+
 - **22 Dec 2026 (charge revamp part 2)**: wording checked against `Sources/Penal Code 1871.pdf` (in force from 15/9/2026) and `Sources/Destitute Persons Act 1989.pdf` (in force from 1/7/2026).
   - **New templates (16)**: PC 377BB, 377BC, 377BD (including production, s.377BD(5)), 377BE, 377BF, 377BK, 186, 332, 336, 337, 338, 294, 290, 507, 419; DPA s.17 (limbs (a), (b), (c)). PC 377BA rebuilt to cover all five ways (word, sound, gesture, object, intrusion upon privacy). There are now 80 templates.
   - **Worked examples**: 108 in total. New examples for every new template and for PC 324, 354(1), 384, 392, 403, 406, 408(1) (amalgamated), 411(1), 414(1), 417, 427(1), 447, 448, 506, 352, 353, 341, 504, PHA s.3 and s.4, MOPONA s.20. All people and cases are made up.
