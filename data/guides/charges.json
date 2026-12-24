@@ -3208,6 +3208,32 @@
             "time": "11.20 pm",
             "place": "the staircase landing between the 3rd and 4th floors of Blk 528 Ang Mo Kio Avenue 10"
           }
+        },
+        {
+          "title": "Knife shown to stop her shouting",
+          "scenario": "The accused followed a woman into a lift lobby at night, showed her a knife and told her not to scream, then touched her buttocks before she ran off.",
+          "values": {
+            "victim": "Nur Aisyah binte Kamal, NRIC No. T0123786C",
+            "caused": 0,
+            "harm": 3,
+            "means": "showing her a knife and telling her not to scream",
+            "act": "touching her buttocks with your hand"
+          },
+          "changes": "Fear of instant hurt (from the knife) instead of wrongful restraint. In the lift lobby, not inside the lift: inside a lift is s.354A(2).",
+          "tips": [
+            "Seize and photograph the knife; consider a separate CESOWA s.6 charge for carrying it.",
+            "Check where exactly it happened on the CCTV: inside a lift car changes the charge to s.354A(2) (3 to 10 years)."
+          ],
+          "accused": {
+            "name": "Raymond Lim Teck Soon",
+            "id": "NRIC No. S8312459B",
+            "age": "43"
+          },
+          "when": {
+            "date": "9th August 2026",
+            "time": "11.45 pm",
+            "place": "the lift lobby on the 1st floor of Blk 731 Yishun Avenue 5"
+          }
         }
       ]
     },
@@ -3549,7 +3575,8 @@
         "s.385: whoever, in order to commit extortion, puts or attempts to put any person in fear of any harm to that person or to any other person, in body, mind, reputation or property, whether such harm is to be caused legally or illegally. Extortion: s.383.",
         "Max (from 17/8/2026, Act 21 of 2025): imprisonment of not less than 2 and not more than 5 years, and liable to caning.",
         "If the fear is of death or grievous hurt, check s.387. If extortion was completed, use s.384.",
-        "CPC First Schedule: arrestable, warrant, not bailable."
+        "CPC First Schedule: arrestable, warrant, not bailable.",
+        "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
       ],
       "examples": [
         {
@@ -3574,6 +3601,31 @@
             "date": "12th October 2026",
             "time": "11.20 pm",
             "place": "Blk 207 Hougang Street 21 #06-67"
+          }
+        },
+        {
+          "title": "Demanding 'protection money' from a hawker",
+          "scenario": "The accused told a hawker stall owner that his stall would be 'smashed up' unless he paid $500 every month. The owner reported it and paid nothing.",
+          "values": {
+            "victim": "Lim Chee Seng, NRIC No. S6823415F",
+            "puts": 0,
+            "harm": "harm to his property, namely his hawker stall",
+            "how": "telling him that his stall would be smashed up unless he paid you S$500 every month"
+          },
+          "changes": "Fear of harm to property, not to the person. The harm need not be to the victim himself: a threat to harm his family also counts.",
+          "tips": [
+            "If the threat was of death or grievous hurt, use s.387 instead.",
+            "Check for links to a secret society (Societies Act) and other stall owners approached."
+          ],
+          "accused": {
+            "name": "Tay Boon Huat",
+            "id": "NRIC No. S7534126C",
+            "age": "51"
+          },
+          "when": {
+            "date": "17th September 2026",
+            "time": "2.15 pm",
+            "place": "stall #01-12 of the hawker centre at Blk 628 Ang Mo Kio Avenue 4"
           }
         }
       ]
@@ -3807,7 +3859,8 @@
           "type": "select",
           "options": [
             "without the written authority of an authorised officer or representative of the Government",
-            "without the written consent of the owner or occupier"
+            "without the written consent of the owner or occupier",
+            "without the written authority of an authorised officer or representative of the statutory body to which it belongs"
           ]
         }
       ],
@@ -3841,6 +3894,31 @@
             "date": "25th October 2026",
             "time": "2.40 am",
             "place": "Blk 721 Ang Mo Kio Avenue 8"
+          }
+        },
+        {
+          "title": "Pasting stickers on a bus shelter",
+          "scenario": "The accused pasted 20 printed stickers advertising an unlicensed tuition service on the glass panels of a bus shelter.",
+          "values": {
+            "act": "affixing 20 printed stickers advertising a tuition service",
+            "property": "the glass panels of the bus shelter at bus stop 59009 along Yishun Avenue 2, belonging to the Land Transport Authority of Singapore",
+            "ptype": 0,
+            "authority": 2
+          },
+          "changes": "Affixing posters or notices is limb (a)(ii) of 'act of vandalism'. Public property: it belongs to a statutory body. No caning on a first conviction for limb (a)(ii) (s.3(b)).",
+          "tips": [
+            "Get confirmation from the statutory board that no written authority was given, and that it owns the shelter.",
+            "Seize any remaining stickers from him."
+          ],
+          "accused": {
+            "name": "Ho Jun Kai",
+            "id": "NRIC No. T0312478D",
+            "age": "21"
+          },
+          "when": {
+            "date": "12th November 2026",
+            "time": "6.40 am",
+            "place": "bus stop 59009 along Yishun Avenue 2"
           }
         }
       ]
@@ -3912,6 +3990,31 @@
             "date": "27th June 2026",
             "time": "5.30 pm",
             "place": "the motorcycle lot at the multi-storey car park of Blk 846 Yishun Ring Road"
+          }
+        },
+        {
+          "title": "Buying stolen catalytic converters",
+          "scenario": "The accused, a scrap dealer, bought four catalytic converters cut off parked cars for $200 each from a man with no receipts, well below their worth.",
+          "values": {
+            "mode": 0,
+            "property": "4 catalytic converters cut from motor cars",
+            "kind": "component parts of motor vehicles",
+            "value": "6,000"
+          },
+          "changes": "Component parts, not a whole vehicle: a component part attached to a motor vehicle is covered (s.379A(3)).",
+          "tips": [
+            "The low price and the lack of receipts go to 'reason to believe'. Record his usual buying price for such parts.",
+            "Match the converters to the theft reports by serial numbers or cut marks."
+          ],
+          "accused": {
+            "name": "Chia Swee Lim",
+            "id": "NRIC No. S6734128J",
+            "age": "59"
+          },
+          "when": {
+            "date": "3rd October 2026",
+            "time": "4.00 pm",
+            "place": "the scrap yard at 15 Yishun Industrial Street 1"
           }
         }
       ]
@@ -4110,6 +4213,30 @@
             "date": "14th September 2026",
             "time": "10.00 pm",
             "place": "Blk 155 Yishun Street 11 #05-123"
+          }
+        },
+        {
+          "title": "Vaping a synthetic cannabinoid",
+          "scenario": "The accused admitted vaping from a pod laced with a synthetic cannabinoid; HSA found MDMB-4en-PINACA metabolites in his urine.",
+          "values": {
+            "mode": 2,
+            "kind": 0,
+            "drug": "MDMB-4en-PINACA"
+          },
+          "changes": "MDMB-4en-PINACA is a Class A controlled drug (First Schedule Part 1) but is not in the Fourth Schedule, so it is s.8(b)(i), a controlled drug other than a specified drug.",
+          "tips": [
+            "Name the drug exactly as in the HSA certificate.",
+            "Seize the vaporiser and pods; possession of the e-vaporiser may also be a Tobacco Act offence, and any drug in the pod a s.8(a) charge."
+          ],
+          "accused": {
+            "name": "Darren Toh Jun Yi",
+            "id": "NRIC No. T0223457F",
+            "age": "24"
+          },
+          "when": {
+            "date": "6th November 2026",
+            "time": "11.30 pm",
+            "place": "Blk 456 Ang Mo Kio Avenue 10 #09-1552"
           }
         }
       ]
@@ -5165,6 +5292,31 @@
             "date": "4th June 2026",
             "time": "8.00 pm",
             "place": "Blk 422 Ang Mo Kio Avenue 3 #03-1144"
+          }
+        },
+        {
+          "title": "Money mule withdrawing scam proceeds",
+          "scenario": "The accused let a stranger use his bank account. When scam victims' money came in, he withdrew it in cash and handed it to a man at a void deck, for $300.",
+          "values": {
+            "mode": 1,
+            "property": "a sum of S$18,500 in cash, withdrawn from your DBS bank account",
+            "value": "18,500",
+            "origin": 1
+          },
+          "changes": "Property obtained through a criminal offence involving fraud or dishonesty (cheating), not stolen property.",
+          "tips": [
+            "Get the bank statements and ATM CCTV, and link each credit to the victims' police reports.",
+            "Also consider CDSA offences and PC s.424A or CMA s.8A for handing over account access."
+          ],
+          "accused": {
+            "name": "Hafiz bin Rahim",
+            "id": "NRIC No. T0034512E",
+            "age": "26"
+          },
+          "when": {
+            "date": "26th August 2026",
+            "time": "3.20 pm",
+            "place": "the void deck of Blk 314 Hougang Avenue 5"
           }
         }
       ]
@@ -16032,6 +16184,731 @@
             "date": "6th September 2026",
             "time": "3.15 pm",
             "place": "the atrium of Northpoint City, 930 Yishun Avenue 2"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "60A(6)",
+      "title": "Knowingly contravening a protection order",
+      "offenceUnder": "section 60A(6) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "order",
+          "label": "Order (court, date, case no.)",
+          "placeholder": "the Family Justice Courts on 5th February 2026 in FC/PPO 1234/2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "rel",
+          "label": "Relationship to accused",
+          "placeholder": "your wife"
+        },
+        {
+          "id": "how",
+          "label": "How the order was contravened (to wit)",
+          "placeholder": "slapping her on the face with your hand"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom a protection order was made by {order} under section 60A(1) of the Women's Charter 1961, restraining you from committing family violence against one {victim}, {rel}, did knowingly contravene the said protection order, to wit, by {how}",
+      "notes": [
+        "s.60A(6): a person who knowingly contravenes a protection order commits a family violence offence punishable under s.63C. A protection order restrains X from committing family violence against Y, and may also require X not to incite or assist any other person to commit family violence against Y (s.60A(2)).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult (as defined in the Vulnerable Adults Act 2018) and the offender has a previous conviction for another family violence offence involving the same order or another order protecting a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "Elements: (1) a protection order was in force against the accused (it has effect from the date made or a later specified date, indefinitely or for a specified period: s.60A(3)); (2) he knew of it; (3) he committed family violence against the protected person (or incited or assisted another to, if the order says so). Get a certified copy of the order and proof he was present when it was made or was served with it.",
+        "'Family violence' (s.58B): X, a family member of Y (s.58A: spouse or former spouse, child, parent, parent-in-law, sibling, a relative regarded as family, or an incapacitated or infirm person regarded as family), commits physical, sexual, or emotional or psychological abuse against Y. Physical abuse includes causing or threatening injury or pain and wrongful confinement or restraint; emotional or psychological abuse is conduct that torments, intimidates, harasses or distresses, or causes or may reasonably be expected to cause mental harm (s.58B(2) to (4)). The conduct need not be directed at Y but must be capable of being perceived by Y (s.58B(6)).",
+        "Near misses: breaching a domestic exclusion, stay away or no contact order made with the protection order is s.60B(9); breaching an expedited order is s.61(11); an emergency order by a protector is s.62(4). If the act is itself hurt or another Penal Code offence (e.g. s.323), charge that as well; it is a separate offence.",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Evidence: certified order and proof of service or presence, the protected person's statement, medical report or photographs of injuries, messages, CCTV, and statements from family members who saw or heard the incident.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Slapping his wife during a quarrel",
+          "scenario": "The accused's wife obtained a protection order against him in February. In June, during a quarrel at home, he slapped her face and pushed her against a cabinet.",
+          "values": {
+            "order": "the Family Justice Courts on 5th February 2026 in FC/PPO 1234/2026",
+            "victim": "Siti Nurhaliza binte Rahmat, NRIC No. S8723146E",
+            "rel": "your wife",
+            "how": "slapping her on the face with your hand and pushing her against a cabinet",
+            "pen": 0
+          },
+          "tips": [
+            "Consider a separate s.323 charge for the hurt caused.",
+            "Record in the statement that he was in court when the order was made, or get the affidavit of service."
+          ],
+          "accused": {
+            "name": "Mohamed Rizal bin Abdullah",
+            "id": "NRIC No. S8412763G",
+            "age": "41"
+          },
+          "when": {
+            "date": "14th June 2026",
+            "time": "9.40 pm",
+            "place": "Blk 512 Ang Mo Kio Avenue 8 #07-1123"
+          }
+        },
+        {
+          "title": "Threatening messages to his mother",
+          "scenario": "The accused's elderly mother has a protection order against him. He sent her voice messages threatening to smash up her flat if she did not give him money, and she was frightened to go home.",
+          "values": {
+            "order": "the Family Justice Courts on 20th March 2026 in FC/PPO 2087/2026",
+            "victim": "Ng Ah Moi, NRIC No. S4523187B",
+            "rel": "your mother",
+            "how": "sending her WhatsApp voice messages threatening to smash the furniture in her flat if she did not give you money, thereby intimidating and distressing her",
+            "pen": 0
+          },
+          "changes": "Emotional or psychological abuse (intimidating and distressing her) rather than physical abuse: no contact is needed.",
+          "tips": [
+            "Download the voice messages from her phone with the date and time shown, and identify his number.",
+            "If she is a vulnerable adult and he has a previous conviction for breaching such an order, choose the aggravated punishment and say so in the particulars."
+          ],
+          "accused": {
+            "name": "Lim Kok Wah",
+            "id": "NRIC No. S7834521C",
+            "age": "47"
+          },
+          "when": {
+            "date": "2nd August 2026",
+            "time": "11.15 pm",
+            "place": "Blk 267 Hougang Street 21 #04-56"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "60B(9)",
+      "title": "Knowingly contravening a domestic exclusion, stay away or no contact order (with a protection order)",
+      "offenceUnder": "section 60B(9) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "order",
+          "label": "Order (court, date, case no.)",
+          "placeholder": "the Family Justice Courts on 5th February 2026 in FC/PPO 1234/2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "kind",
+          "label": "Order (s.60B(2))",
+          "type": "select",
+          "options": [
+            "a domestic exclusion order excluding you from the home of the said {victim}, namely {area}",
+            "a stay away order prohibiting you from entering and remaining in {area}",
+            "a no contact order prohibiting you from visiting or communicating with the said {victim}"
+          ],
+          "under": [
+            "60B(2)(a)",
+            "60B(2)(b)",
+            "60B(2)(c)"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Home or area (for (a) or (b))",
+          "placeholder": "Blk 123 Ang Mo Kio Avenue 3 #05-678"
+        },
+        {
+          "id": "how",
+          "label": "How it was contravened (to wit)",
+          "placeholder": "entering the said flat"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom a protection order was made by {order} restraining you from committing family violence against one {victim}, together with {kind}, made under section {kind:under} of the Women's Charter 1961, did knowingly contravene the said order, to wit, by {how}",
+      "notes": [
+        "s.60B(9): a person who knowingly contravenes an order under s.60B(2) commits a family violence offence punishable under s.63C. With a protection order the court may make (a) a domestic exclusion order excluding X from Y's home and giving Y exclusive occupation, (b) a stay away order prohibiting X from entering and remaining in an area outside Y's home or any other place Y frequents, (c) a no contact order prohibiting X from visiting or communicating with Y (s.60B(2)).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult (as defined in the Vulnerable Adults Act 2018) and the offender has a previous conviction for another family violence offence involving the same order or another order protecting a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "No family violence needs to be proved: the offence is contravening the exclusion, stay away or no contact term itself. Read the order for its exact terms (which part of the home, which area, any permitted contact such as through lawyers or for child access) and its start and end dates (s.60B(5)); the order ends if the protection order ends (s.60B(8)).",
+        "Near misses: family violence itself is a breach of the protection order (s.60A(6)); with an expedited order the matching orders are under s.61A(2), breach s.61A(10); orders in an emergency order are part of that order and breach is s.62(4) (s.62A(3)).",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Evidence: certified order showing the exclusion, stay away or no contact term, proof of service or presence, CCTV or lift footage, call logs and message screenshots, and the protected person's statement.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Returning to the flat he was excluded from",
+          "scenario": "The court excluded the accused from his wife's flat together with the protection order. A week later he let himself in with a spare key at night and refused to leave until police arrived.",
+          "values": {
+            "order": "the Family Justice Courts on 10th April 2026 in FC/PPO 2311/2026",
+            "victim": "Chua Hui Ying, NRIC No. S8834215J",
+            "kind": 0,
+            "area": "Blk 845 Yishun Street 81 #09-312",
+            "how": "entering the said flat with a key at about 1.30 am and remaining there",
+            "pen": 0
+          },
+          "tips": [
+            "Seize the key and get the lift and corridor CCTV.",
+            "Check whether the order excludes him from the whole flat or only part of it (s.60B(6)(a))."
+          ],
+          "accused": {
+            "name": "Goh Jun Wei",
+            "id": "NRIC No. S8523617H",
+            "age": "38"
+          },
+          "when": {
+            "date": "18th April 2026",
+            "time": "1.30 am",
+            "place": "Blk 845 Yishun Street 81 #09-312"
+          }
+        },
+        {
+          "title": "Calling his ex-wife despite a no contact order",
+          "scenario": "A no contact order was made with the protection order for the accused's former wife. He called her 15 times in one evening and sent her text messages asking to meet.",
+          "values": {
+            "order": "the Family Justice Courts on 3rd March 2026 in FC/PPO 1765/2026",
+            "victim": "Rachel Ong Pei Shan, NRIC No. S8912543F",
+            "kind": 2,
+            "area": "not applicable",
+            "how": "calling her mobile phone 15 times and sending her 6 SMS messages asking to meet her",
+            "pen": 0
+          },
+          "changes": "No contact order (s.60B(2)(c)): the calls and messages are the breach, so no violence or threat is needed.",
+          "tips": [
+            "Obtain the call log and SMS screenshots from her phone and the subscriber details of his number.",
+            "Check the order for any permitted contact (e.g. arranging child access through a third party)."
+          ],
+          "accused": {
+            "name": "Teo Wei Jie",
+            "id": "NRIC No. S8634721A",
+            "age": "39"
+          },
+          "when": {
+            "date": "22nd May 2026",
+            "time": "8.00 pm",
+            "place": "Blk 615 Ang Mo Kio Avenue 4 #03-2201"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "61(11)",
+      "title": "Knowingly contravening an expedited order",
+      "offenceUnder": "section 61(11) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "order",
+          "label": "Order (court, date, case no.)",
+          "placeholder": "the Family Justice Courts on 2nd March 2026 in FC/EO 456/2026"
+        },
+        {
+          "id": "served",
+          "label": "Date served on accused",
+          "placeholder": "3rd March 2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "rel",
+          "label": "Relationship to accused",
+          "placeholder": "your wife"
+        },
+        {
+          "id": "how",
+          "label": "How the order was contravened (to wit)",
+          "placeholder": "punching her on the arm"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom an expedited order was made by {order} under section 61(2) of the Women's Charter 1961, restraining you from committing family violence against one {victim}, {rel}, which order was served on you on {served}, did knowingly contravene the said expedited order, to wit, by {how}",
+      "notes": [
+        "s.61(11): a person who knowingly contravenes an expedited order commits a family violence offence punishable under s.63C. An expedited order is made while a protection order application is pending, if there is a danger of X committing family violence against Y meanwhile (s.61(2)).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult (as defined in the Vulnerable Adults Act 2018) and the offender has a previous conviction for another family violence offence involving the same order or another order protecting a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "An expedited order takes effect from the date it is served on X in the prescribed manner, or a later date in the order (s.61(6)), and lasts 28 days including the day of service unless revoked or extended by the court (s.61(8), (9)). Check the date of the breach falls within that period and get the proof of service.",
+        "'Family violence' (s.58B): X, a family member of Y (s.58A: spouse or former spouse, child, parent, parent-in-law, sibling, a relative regarded as family, or an incapacitated or infirm person regarded as family), commits physical, sexual, or emotional or psychological abuse against Y. Physical abuse includes causing or threatening injury or pain and wrongful confinement or restraint; emotional or psychological abuse is conduct that torments, intimidates, harasses or distresses, or causes or may reasonably be expected to cause mental harm (s.58B(2) to (4)). The conduct need not be directed at Y but must be capable of being perceived by Y (s.58B(6)).",
+        "Near misses: once the protection order is made, breaches are s.60A(6); domestic exclusion, stay away or no contact orders made with the expedited order are s.61A(10); emergency orders by a protector are s.62(4).",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Punching his wife two days after service",
+          "scenario": "The accused was served with an expedited order while his wife's protection order application was pending. Two days later he punched her arm during an argument over money.",
+          "values": {
+            "order": "the Family Justice Courts on 2nd March 2026 in FC/EO 456/2026",
+            "served": "3rd March 2026",
+            "victim": "Lee Siew Hoon, NRIC No. S8634512D",
+            "rel": "your wife",
+            "how": "punching her on her left arm with your fist",
+            "pen": 0
+          },
+          "tips": [
+            "Get the affidavit or record of service showing the date and manner of service: the order only bites from service.",
+            "Medical report or photographs of the bruise; consider a separate s.323 charge."
+          ],
+          "accused": {
+            "name": "Ong Boon Keat",
+            "id": "NRIC No. S8312654B",
+            "age": "44"
+          },
+          "when": {
+            "date": "5th March 2026",
+            "time": "10.20 pm",
+            "place": "Blk 108 Hougang Avenue 1 #06-245"
+          }
+        },
+        {
+          "title": "Smashing items in front of his son",
+          "scenario": "An expedited order protected the accused's teenage son. The accused smashed plates and a chair in the kitchen while shouting at the boy, who was terrified.",
+          "values": {
+            "order": "the Family Justice Courts on 8th July 2026 in FC/EO 1102/2026",
+            "served": "9th July 2026",
+            "victim": "Tan Jia Hao, Birth Certificate No. T1012345B",
+            "rel": "your son",
+            "how": "shouting at him and smashing plates and a chair in the kitchen in his presence, thereby putting him in fear of personal injury and distressing him",
+            "pen": 0
+          },
+          "changes": "Follows illustration (b) to s.58B: smashing furniture in front of a child is physical and emotional or psychological abuse even though nothing was thrown at him.",
+          "tips": [
+            "Keep the description neutral. Arrange for the child's statement to be recorded with an appropriate adult present.",
+            "Photograph the damage before it is cleaned up."
+          ],
+          "accused": {
+            "name": "Tan Kim Seng",
+            "id": "NRIC No. S7923145F",
+            "age": "48"
+          },
+          "when": {
+            "date": "15th July 2026",
+            "time": "7.45 pm",
+            "place": "Blk 412 Yishun Avenue 11 #08-102"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "62(4)",
+      "title": "Knowingly contravening an emergency order made by a protector",
+      "offenceUnder": "section 62(4) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "protector",
+          "label": "Protector and date made",
+          "placeholder": "a protector, Jasmine Lee Hui Wen, on 1st April 2026"
+        },
+        {
+          "id": "served",
+          "label": "Date and manner of service",
+          "placeholder": "personally on 1st April 2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "rel",
+          "label": "Relationship to accused",
+          "placeholder": "your wife"
+        },
+        {
+          "id": "how",
+          "label": "How the order was contravened (to wit)",
+          "placeholder": "returning to her home and shouting threats at her"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom an emergency order was made by {protector} under section 62(1) of the Women's Charter 1961, restraining you from committing family violence against one {victim}, {rel}, which order was served on you {served}, did knowingly contravene the said emergency order, to wit, by {how}",
+      "notes": [
+        "s.62(4): a person who knowingly contravenes an emergency order commits a family violence offence punishable under s.63C. A protector may make an emergency order if satisfied there is a danger that X will commit family violence against Y in the next 14 days and the order is necessary for Y's protection or safety (s.62(1)). It may include a domestic exclusion, stay away or no contact order, and breaching those is a breach of the emergency order itself (s.62A).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult (as defined in the Vulnerable Adults Act 2018) and the offender has a previous conviction for another family violence offence involving the same order or another order protecting a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "The order takes effect when served on X, personally or by affixing it at X's home in the prescribed manner (s.62B(2), (3)), and lasts 14 days including the day of service (s.62B(6)). It ends early if the court makes a protection order or expedited order, or a protector cancels it by written notice (s.62B(7)). Confirm with the protector that it was still in force on the date of the breach.",
+        "'Protector' means a protector appointed by the Director-General under s.65(2)(a), and includes a person authorised under s.65(2)(b) (an approved welfare officer) for that function.",
+        "'Family violence' (s.58B): X, a family member of Y (s.58A: spouse or former spouse, child, parent, parent-in-law, sibling, a relative regarded as family, or an incapacitated or infirm person regarded as family), commits physical, sexual, or emotional or psychological abuse against Y. Physical abuse includes causing or threatening injury or pain and wrongful confinement or restraint; emotional or psychological abuse is conduct that torments, intimidates, harasses or distresses, or causes or may reasonably be expected to cause mental harm (s.58B(2) to (4)). The conduct need not be directed at Y but must be capable of being perceived by Y (s.58B(6)).",
+        "Near misses: a court protection order is s.60A(6); an expedited order is s.61(11).",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Returning home during a 14-day emergency order",
+          "scenario": "A protector made an emergency order, with a domestic exclusion term, after the accused threatened his wife. Four days after it was served on him, he returned to the flat and banged on the door shouting threats.",
+          "values": {
+            "protector": "a protector, Jasmine Lee Hui Wen, on 1st April 2026",
+            "served": "personally on 1st April 2026",
+            "victim": "Wong Mei Fong, NRIC No. S8412376H",
+            "rel": "your wife",
+            "how": "going to her home at Blk 322 Ang Mo Kio Avenue 3 #10-1544, from which the said emergency order excluded you, banging on the door and shouting that you would hurt her",
+            "pen": 0
+          },
+          "changes": "The exclusion term is part of the emergency order (s.62A(3)), so the charge is still under s.62(4), not s.60B(9).",
+          "tips": [
+            "Get a copy of the emergency order and the service record from the protector.",
+            "Check the 14-day period: day 1 is the day of service."
+          ],
+          "accused": {
+            "name": "Chan Wai Leong",
+            "id": "NRIC No. S8112437C",
+            "age": "45"
+          },
+          "when": {
+            "date": "5th April 2026",
+            "time": "11.50 pm",
+            "place": "Blk 322 Ang Mo Kio Avenue 3"
+          }
+        },
+        {
+          "title": "Order affixed at home, then threatening calls",
+          "scenario": "The emergency order protecting the accused's sister was affixed at his home after he could not be found. Two days later he phoned her repeatedly and threatened to beat her.",
+          "values": {
+            "protector": "an approved welfare officer, Nur Farhana binte Osman, on 9th September 2026",
+            "served": "by affixing it at your home on 9th September 2026",
+            "victim": "Kavitha d/o Raman, NRIC No. S9012487G",
+            "rel": "your sister",
+            "how": "telephoning her 8 times and threatening to beat her up",
+            "pen": 0
+          },
+          "changes": "Service by affixing at his home (s.62B(3)(b)); the knowledge element must then be shown by other evidence, e.g. he saw it, or he admits reading it.",
+          "tips": [
+            "Ask in the statement when he first saw the order on his door.",
+            "Get the call log from her phone and his subscriber details."
+          ],
+          "accused": {
+            "name": "Suresh s/o Raman",
+            "id": "NRIC No. S8723418J",
+            "age": "37"
+          },
+          "when": {
+            "date": "11th September 2026",
+            "time": "6.30 pm",
+            "place": "Blk 652 Hougang Avenue 8 #02-315"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "146",
+      "title": "Living on the earnings of prostitution, or receiving gratification for aiding prostitution",
+      "offenceUnder": "section {limb:under} of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "limb",
+          "label": "Offence",
+          "type": "select",
+          "options": [
+            "did knowingly live {extent} on the earnings of the prostitution of another person, namely one {woman}, {fem}, to wit, by {how}",
+            "did knowingly {recv} gratification, to wit, {grat}, as an inducement or reward for providing a service, to wit, {how}, by providing which service you did aid the prostitution of another person, namely one {woman}, {fem}"
+          ],
+          "under": [
+            "146(1)",
+            "146(1A)"
+          ]
+        },
+        {
+          "id": "extent",
+          "label": "Wholly or in part (s.146(1))",
+          "type": "select",
+          "options": [
+            "wholly",
+            "in part"
+          ]
+        },
+        {
+          "id": "woman",
+          "label": "Woman or girl (name and ID)",
+          "placeholder": "Nguyen Thi Lan, Passport No. C1234567"
+        },
+        {
+          "id": "fem",
+          "label": "Woman or girl",
+          "type": "select",
+          "options": [
+            "a woman",
+            "a girl"
+          ]
+        },
+        {
+          "id": "recv",
+          "label": "Solicit / receive / agree (s.146(1A))",
+          "type": "select",
+          "options": [
+            "solicit",
+            "receive",
+            "agree to receive"
+          ]
+        },
+        {
+          "id": "grat",
+          "label": "Gratification (s.146(1A))",
+          "placeholder": "S$50 for each customer"
+        },
+        {
+          "id": "how",
+          "label": "How (to wit)",
+          "placeholder": "collecting S$80 from each payment she received from her customers"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (match the offence)",
+          "type": "select",
+          "options": [
+            "s.146(1), first offender",
+            "s.146(1), repeat offender",
+            "s.146(1A), first offender",
+            "s.146(1A), repeat offender"
+          ],
+          "under": [
+            "146(1AA)(a)",
+            "146(1AA)(b)",
+            "146(1B)(a)",
+            "146(1B)(b)"
+          ]
+        }
+      ],
+      "particulars": "{limb}",
+      "notes": [
+        "s.146(1): any person who knowingly lives wholly or in part on the earnings of the prostitution of another person (being a woman or girl). s.146(1A): any person who knowingly solicits, receives or agrees to receive any gratification as an inducement or reward for providing any service, and who by providing that service does or will aid the prostitution of another person (being a woman or girl). Pick the punishment row that matches the offence chosen.",
+        "Punishment: s.146(1) offence under s.146(1AA), s.146(1A) offence under s.146(1B): imprisonment up to 7 years (mandatory) and liable to a fine up to $100,000 (para (a)); repeat offender (a previous conviction or finding of guilt under s.146(1) or (1A), s.146(1C)): imprisonment up to 10 years and liable to a fine up to $150,000 (para (b)).",
+        "'Prostitution' means the act of a female offering her body for sexual penetration for hire, whether in money or in kind (s.2). 'Gratification' includes money, gifts, loans, fees, commissions, employment, the release of a loan or liability, and any other service, favour or advantage (s.146(4)).",
+        "Presumption (s.146(3)): a person proved to live with or be habitually in the company of a prostitute, or to have exercised control, direction or influence over her movements in a way showing he is aiding, abetting or compelling her prostitution, is deemed, unless proved otherwise, to be knowingly living on the earnings of prostitution.",
+        "Near misses: a person who keeps, manages or assists in managing the place is s.148(1) (brothel) or s.147 (place of assignation); online advertising or arranging sexual services in the course of business is s.146A; procuring a woman or girl for prostitution is s.140; a girl below 18 is s.145 (and check the Penal Code s.376D, 376E). Drivers who ferry women to customers for a fee are often s.146(1A).",
+        "Arrest: WC s.174(1) lets the Director-General or an authorised police officer of the rank of sergeant or above arrest any person reasonably believed liable for s.146(1) or (1A), and seize documents and accounts. Evidence: bank and PayNow records, ledgers, phone chats arranging customers, the women's statements (through an interpreter), and surveillance showing control of their movements.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Taking a cut of each customer's payment",
+          "scenario": "The accused arranged customers for a foreign woman staying in a rented flat and took $60 out of every $150 she was paid, transferred to him by PayNow.",
+          "values": {
+            "limb": 0,
+            "extent": 1,
+            "woman": "Nguyen Thi Hoa, Vietnamese Passport No. C4512376",
+            "fem": 0,
+            "recv": 1,
+            "grat": "not applicable",
+            "how": "receiving from her, by PayNow transfers to your bank account, S$60 out of each S$150 paid to her by her customers for prostitution",
+            "pen": 0
+          },
+          "tips": [
+            "Use an amalgamated charge for the whole period if the transfers are many; total the sums received in the summary of facts.",
+            "Trace the PayNow transfers and match them to the customer bookings in his chats."
+          ],
+          "accused": {
+            "name": "Ang Chee Keong",
+            "id": "NRIC No. S7712368D",
+            "age": "52"
+          },
+          "when": {
+            "date": "21st May 2026",
+            "time": "11.00 pm",
+            "place": "Blk 211 Ang Mo Kio Avenue 3 #12-1502"
+          }
+        },
+        {
+          "title": "Driver paid to ferry a woman to customers",
+          "scenario": "The accused, a private-hire driver, agreed with a vice syndicate to drive a woman to hotels to meet customers, for $40 a trip.",
+          "values": {
+            "limb": 1,
+            "extent": 0,
+            "woman": "Li Xiaomei, Chinese Passport No. E87654321",
+            "fem": 0,
+            "recv": 1,
+            "grat": "S$40 for each trip",
+            "how": "driving a woman in your car to hotels to meet her customers for the purpose of prostitution",
+            "pen": 2
+          },
+          "changes": "Limb s.146(1A): he took a fee for a service (transport) that aided her prostitution, rather than living on her earnings. Punishment s.146(1B)(a).",
+          "tips": [
+            "Get his trip records, the chats with the syndicate fixing his fee, and the hotel CCTV.",
+            "Check whether he also helped manage the operation (s.148(1) or s.146A)."
+          ],
+          "accused": {
+            "name": "Wong Kah Meng",
+            "id": "NRIC No. S8023476B",
+            "age": "46"
+          },
+          "when": {
+            "date": "8th October 2026",
+            "time": "9.30 pm",
+            "place": "Yishun Central 1"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "148(1)",
+      "title": "Keeping, managing or assisting in the management of a brothel",
+      "offenceUnder": "section 148(1) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "role",
+          "label": "Keep / manage / assist",
+          "type": "select",
+          "options": [
+            "keep",
+            "manage",
+            "assist in the management of"
+          ]
+        },
+        {
+          "id": "where",
+          "label": "Place",
+          "placeholder": "the unit at Blk 123 Ang Mo Kio Avenue 3 #05-678"
+        },
+        {
+          "id": "used",
+          "label": "Brothel limb (s.2)",
+          "type": "select",
+          "options": [
+            "being a place habitually used by 2 or more women for the purpose of prostitution",
+            "being a place that had been used by 2 or more women for the purpose of prostitution and was likely to be used again for that purpose",
+            "being a place that had been advertised or represented as being used for the purpose of prostitution and was likely to be used for that purpose"
+          ]
+        },
+        {
+          "id": "how",
+          "label": "What the accused did (to wit)",
+          "placeholder": "renting the unit, recruiting the women and collecting payments from customers"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment",
+          "type": "select",
+          "options": [
+            "first offender",
+            "repeat offender (s.148(5A))"
+          ],
+          "under": [
+            "148(5)(a)",
+            "148(5)(b)"
+          ]
+        }
+      ],
+      "particulars": "did {role} a brothel, namely {where}, {used}, to wit, by {how}",
+      "notes": [
+        "s.148(1): any person who keeps, manages or assists in the management of a brothel. 'Brothel' (s.2) means any place (a) habitually used by any 2 or more women or girls (at the same or different times) for the purpose of prostitution; (b) that has been so used and is likely to be used again for that purpose; or (c) that has been expressly or implicitly advertised (in or on the place, in newspapers, on the Internet or otherwise) or represented as being used for prostitution, and is likely to be so used.",
+        "Max (s.148(5)): fine up to $100,000, or up to 5 years, or both (s.148(5)(a)); repeat offender: fine up to $150,000, or up to 7 years, or both (s.148(5)(b)). A previous conviction or finding of guilt under any of s.148(1) to (4) counts, whichever subsection (s.148(5A)).",
+        "Evidence that a place has been used as a brothel given by a police officer not below the rank of sergeant is sufficient evidence of that fact until the contrary is proved (s.148(6)). Still record the women's statements, customer statements, online advertisements, booking chats, ledgers and cash seized.",
+        "Near misses: the tenant, lessee, occupier or person in charge of a place used as a brothel is s.148(2); one who lets it out is s.148(3); the owner or owner's agent who lets it is s.148(4) (each has a no-knowledge defence). A place where sexual services are arranged but which is not a brothel may be a place of assignation (s.147(1)). Living on the women's earnings is s.146(1); online arranging in the course of business is s.146A. A licensed massage establishment used for prostitution: also check the Massage Establishments Act 2017.",
+        "Arrest: WC s.174(1) lets the Director-General or an authorised police officer of the rank of sergeant or above arrest any person reasonably believed liable for s.148(1) and seize related articles, books, documents and accounts. Not bailable by CPC default (max 5 years).",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Running a flat as a brothel",
+          "scenario": "The accused rented a flat, housed three women there and took bookings from customers through a messaging app, collecting the payments himself over two months.",
+          "values": {
+            "role": 0,
+            "where": "the flat at Blk 538 Hougang Street 52 #11-218",
+            "used": 0,
+            "how": "renting the said flat, housing 3 women there, taking bookings from customers through Telegram and collecting their payments",
+            "pen": 0
+          },
+          "tips": [
+            "Charge the keeper under s.148(1); the women's statements and the booking chats show habitual use by 2 or more women.",
+            "Check the flat's tenancy: the registered tenant or owner may face s.148(2) to (4)."
+          ],
+          "accused": {
+            "name": "Lau Chin Hock",
+            "id": "NRIC No. S7623148A",
+            "age": "54"
+          },
+          "when": {
+            "date": "30th June 2026",
+            "time": "10.10 pm",
+            "place": "Blk 538 Hougang Street 52 #11-218"
+          }
+        },
+        {
+          "title": "Caretaker assisting in the management",
+          "scenario": "The accused was paid by the keeper to stay at a shophouse unit, open the door to customers and collect cash, while women provided sexual services in the rooms. The unit was advertised online.",
+          "values": {
+            "role": 2,
+            "where": "the second-floor unit at 22 Yishun Industrial Street 1 #02-05",
+            "used": 2,
+            "how": "admitting customers to the said unit, collecting cash payments from them and keeping a record of the bookings",
+            "pen": 0
+          },
+          "changes": "He did not run the place, but helped manage it (door duty, collecting cash, the booking book): 'assist in the management of'. Brothel limb (c), since the unit was advertised online.",
+          "tips": [
+            "Seize the booking book and cash, and screenshot the online advertisement showing the address or photographs of the unit.",
+            "Record who paid him and how much, to identify the keeper."
+          ],
+          "accused": {
+            "name": "Pang Ah Seng",
+            "id": "NRIC No. S6912374E",
+            "age": "57"
+          },
+          "when": {
+            "date": "4th November 2026",
+            "time": "9.00 pm",
+            "place": "22 Yishun Industrial Street 1 #02-05"
           }
         }
       ]
