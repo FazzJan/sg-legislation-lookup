@@ -7147,6 +7147,31 @@
             "time": "4.20 pm",
             "place": "Blk 331 Ang Mo Kio Avenue 1 #08-1201"
           }
+        },
+        {
+          "title": "Firing a slingshot along a residential corridor",
+          "scenario": "The accused fired ball bearings from a slingshot at pigeons along a common corridor while residents were walking past. One ball bearing struck a neighbour in the face.",
+          "values": {
+            "rn": 0,
+            "victim": "Chia Bee Hoon, NRIC No. S7712356C",
+            "act": "firing ball bearings with a slingshot at pigeons along the common corridor while residents were walking along it",
+            "injury": "a fracture of the bone around her left eye"
+          },
+          "changes": "Rash limb s.338(a): he knew of the risk to people in the corridor and went ahead regardless.",
+          "tips": [
+            "The medical report must show an injury listed in s.320 (here a fracture).",
+            "Seize the slingshot and remaining ball bearings; consider s.336 charges for other residents put at risk."
+          ],
+          "accused": {
+            "name": "Neo Kai Xiang",
+            "id": "NRIC No. T0123546J",
+            "age": "25"
+          },
+          "when": {
+            "date": "20th August 2026",
+            "time": "6.15 pm",
+            "place": "the 9th-floor common corridor of Blk 640 Ang Mo Kio Avenue 6"
+          }
         }
       ]
     },
@@ -7199,6 +7224,29 @@
             "date": "2nd February 2026",
             "time": "5.50 pm",
             "place": "the first carriage of a North-South Line train travelling between Yio Chu Kang and Ang Mo Kio MRT Stations"
+          }
+        },
+        {
+          "title": "Shouting obscenities at a hawker centre",
+          "scenario": "After a dispute over a seat, the accused stood up in a crowded hawker centre and shouted obscene words at another diner, to the annoyance of patrons nearby.",
+          "values": {
+            "limb": 1,
+            "act": "by shouting obscene words in Hokkien at one Tan Siew Lan"
+          },
+          "changes": "Limb (b), obscene words in or near a public place, punishable under s.294(b). Quote the words in the statement of facts, not in the charge.",
+          "tips": [
+            "Statements from other patrons show annoyance to others, which s.294 needs.",
+            "If the words were aimed at insulting or alarming her, MOA s.3 or PHA s.3 or s.4 may fit better."
+          ],
+          "accused": {
+            "name": "Ong Kim Huat",
+            "id": "NRIC No. S6812345A",
+            "age": "60"
+          },
+          "when": {
+            "date": "7th June 2026",
+            "time": "12.30 pm",
+            "place": "Hougang Village Hawker Centre, 105 Hougang Avenue 1"
           }
         }
       ]
@@ -7267,6 +7315,30 @@
             "date": "20th July 2026",
             "time": "1.15 am",
             "place": "the 12th-floor common corridor of Blk 331 Ang Mo Kio Avenue 1"
+          }
+        },
+        {
+          "title": "Loud karaoke at the void deck",
+          "scenario": "The accused set up a portable karaoke speaker at a void deck and sang with friends past midnight, drawing complaints from residents. No evidence of earlier warnings.",
+          "values": {
+            "act": "playing loud music and singing through a portable karaoke speaker at the void deck after midnight",
+            "harm": 0,
+            "tier": 0
+          },
+          "changes": "Basic limb s.290(a) (fine only): use it when knowledge that the act would cause common annoyance cannot be shown, e.g. no earlier warnings or complaints made to him.",
+          "tips": [
+            "Record residents' statements and a noise video from a flat above.",
+            "If he was warned before and carried on, use s.290(b) with the warning as proof of knowledge; with a previous conviction, s.290(c)."
+          ],
+          "accused": {
+            "name": "Lim Chee Wah",
+            "id": "NRIC No. S7334512G",
+            "age": "53"
+          },
+          "when": {
+            "date": "25th September 2026",
+            "time": "12.40 am",
+            "place": "the void deck of Blk 115 Yishun Ring Road"
           }
         }
       ]
@@ -7395,6 +7467,30 @@
             "date": "1st November 2026",
             "time": "8.00 pm",
             "place": "Blk 547 Ang Mo Kio Avenue 10 #03-2440"
+          }
+        },
+        {
+          "title": "Online persona of an imaginary investor",
+          "scenario": "Using a fake dating profile, the accused posed as an overseas property investor named 'Daniel Koh' and got a woman to transfer money to him for a supposed customs fee.",
+          "values": {
+            "victim": "Lee Shu Fen, NRIC No. S8023156A",
+            "pretend": "one 'Daniel Koh', a property investor based in London",
+            "inducement": "transfer S$3,000 by PayNow to a bank account under your control as payment of a customs fee for a parcel"
+          },
+          "changes": "'Daniel Koh' does not exist: the person personated can be imaginary (s.416 Explanation), so the charge need not name a real person. If the facts are about the transfer of property, s.420(1) is the alternative; s.419 marks the personation.",
+          "tips": [
+            "Link the dating profile and the phone used to the accused (IP logs, device seizure) and trace the PayNow transfer.",
+            "Several victims: one charge per victim, or an amalgamated charge where they form a course of conduct."
+          ],
+          "accused": {
+            "name": "Toh Jia Wei",
+            "id": "NRIC No. S9123465F",
+            "age": "33"
+          },
+          "when": {
+            "date": "18th July 2026",
+            "time": "9.20 pm",
+            "place": "Blk 857 Yishun Ring Road #05-2214"
           }
         }
       ]
@@ -9622,6 +9718,32 @@
             "time": "10.00 pm",
             "place": "Blk 520 Hougang Avenue 6 #05-112"
           }
+        },
+        {
+          "title": "Knew of a planned attack, did not warn police",
+          "scenario": "The accused's friend told him he would slash a rival with a parang that night and showed him the weapon. The accused said nothing to the police; the attack took place hours later.",
+          "values": {
+            "limb": 1,
+            "kind": 1,
+            "subject": "the intention of one Lee Jia Hao, NRIC No. S0112453E, to commit an offence of voluntarily causing grievous hurt by dangerous weapons punishable under section 326 of the Penal Code 1871",
+            "servant": "a police officer or the officer in charge of the nearest police station",
+            "how": "by failing to give information of the said intention immediately, as required by section 424 of the Criminal Procedure Code 2010"
+          },
+          "changes": "The duty under CPC s.424 covers knowing of another person's intention to commit a listed offence, not only an offence already committed. s.326 is in Chapter 16 of the Penal Code, so it is covered; s.176(2)(a) applies because the information is for preventing an offence.",
+          "tips": [
+            "Prove he knew of the intention in time to report it (the chats or his statement), and that he had no reasonable excuse: the burden of proving a reasonable excuse is on him (CPC s.424).",
+            "Check whether his part goes further (abetment, s.107 to s.109) before settling on s.176."
+          ],
+          "accused": {
+            "name": "Ravi s/o Kumar",
+            "id": "NRIC No. S0034152B",
+            "age": "26"
+          },
+          "when": {
+            "date": "9th August 2026",
+            "time": "7.00 pm",
+            "place": "Blk 405 Ang Mo Kio Avenue 10 #02-1123"
+          }
         }
       ]
     },
@@ -9676,6 +9798,30 @@
           "when": {
             "date": "12th April 2026",
             "time": "4.30 pm",
+            "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
+          }
+        },
+        {
+          "title": "Repair shop owner refuses to name a customer",
+          "scenario": "In a theft investigation, the owner of a phone repair shop was examined about a stolen phone brought to his shop for unlocking. He confirmed the job but refused to give the customer's name and contact number from his job records.",
+          "values": {
+            "subject": "the facts and circumstances of the case of theft of a mobile phone belonging to one Teo Hui Lin under investigation",
+            "servant": "Sergeant Muhammad Iskandar bin Osman of Ang Mo Kio Police Division",
+            "question": "the name and contact number of the customer who brought the said mobile phone to your shop for unlocking"
+          },
+          "changes": "A witness examined under CPC s.22, bound to state truly what he knows about the case, refusing one specific question.",
+          "tips": [
+            "Record the question and the refusal word for word in the statement, and that he was told he was bound to answer truthfully.",
+            "CPC s.22(2) lets a person decline to answer only where the answer would expose him to a criminal charge; note whether he raised that."
+          ],
+          "accused": {
+            "name": "Goh Teck Seng",
+            "id": "NRIC No. S7612453I",
+            "age": "50"
+          },
+          "when": {
+            "date": "15th October 2026",
+            "time": "3.00 pm",
             "place": "Ang Mo Kio Police Division, 51 Ang Mo Kio Avenue 9"
           }
         }
@@ -16909,6 +17055,737 @@
             "date": "4th November 2026",
             "time": "9.00 pm",
             "place": "22 Yishun Industrial Street 1 #02-05"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "60C(9)",
+      "title": "Knowingly contravening an electronic monitoring order",
+      "offenceUnder": "section 60C(9) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "order",
+          "label": "Protection order (court, date, case no.)",
+          "placeholder": "the Family Justice Courts on 5th February 2026 in FC/PPO 1234/2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "emo",
+          "label": "Electronic monitoring order (court and date)",
+          "placeholder": "the said court on 5th February 2026"
+        },
+        {
+          "id": "arr",
+          "label": "Arrangements required by the order",
+          "placeholder": "wear an electronic monitoring tag on your ankle at all times"
+        },
+        {
+          "id": "how",
+          "label": "How it was contravened (to wit)",
+          "placeholder": "cutting off the said tag and discarding it"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom a protection order was made by {order} restraining you from committing family violence against one {victim}, and against whom an electronic monitoring order was made by {emo} under section 60C(2) of the Women's Charter 1961 requiring you to {arr}, did knowingly contravene the said electronic monitoring order, to wit, by {how}",
+      "notes": [
+        "s.60C(9): a person who knowingly contravenes an electronic monitoring order commits a family violence offence punishable under s.63C. With a protection order against X, the court may make an electronic monitoring order requiring X to comply with one or more prescribed electronic monitoring arrangements, if satisfied on a balance of probabilities that it is necessary for the protection or personal safety of Y (s.60C(2)). It may only be made on a protector's application (s.60C(4)), with the protection order or at any time while it has effect (s.60C(5)).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult and the offender has been convicted of another family violence offence involving the same order or another order that also protects a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "The order must be for a specified period (s.60C(6)) and ends if the protection order ends (s.60C(8)). Check the breach falls within that period and that the order was not varied, suspended or revoked (s.60C(7)). The arrangements themselves are prescribed by regulations, which are not in Sources/: describe in the charge exactly what the order required, in its own words.",
+        "Knowledge: prove the accused knew of the order and its terms (service, his presence in court, the fitting of the device and the briefing given) and that the breach was deliberate, not a device fault. Get the monitoring provider's alert log and device report.",
+        "Near misses: family violence itself is a breach of the protection order (s.60A(6)); breach of a domestic exclusion, stay away or no contact order made with the protection order is s.60B(9); with an expedited order, s.61A(10). Damaging the device may also be mischief (PC s.426 or s.427).",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Cutting off the ankle tag",
+          "scenario": "The court ordered the accused to wear an electronic monitoring tag with a protection order for his wife. Two weeks later he cut the strap off and left the tag in a rubbish chute.",
+          "values": {
+            "order": "the Family Justice Courts on 12th May 2026 in FC/PPO 2874/2026",
+            "victim": "Siti Aishah binte Rahmat, NRIC No. S8723154G",
+            "emo": "the said court on 12th May 2026",
+            "arr": "wear an electronic monitoring tag on your ankle at all times",
+            "how": "cutting the strap of the said tag and throwing the tag into the refuse chute",
+            "pen": 0
+          },
+          "tips": [
+            "Get the provider's tamper alert with its time, and seize the cut tag from the chute.",
+            "Record how and when he was briefed on the order when the tag was fitted."
+          ],
+          "accused": {
+            "name": "Mohamed Hafiz bin Yusof",
+            "id": "NRIC No. S8634127C",
+            "age": "41"
+          },
+          "when": {
+            "date": "27th May 2026",
+            "time": "11.40 pm",
+            "place": "Blk 467 Hougang Avenue 10 #04-512"
+          }
+        },
+        {
+          "title": "Switching off the tracking device overnight",
+          "scenario": "The order required the accused to keep a location-tracking device charged and switched on. He switched it off one evening and it stayed off until the next morning, when officers found him at home.",
+          "values": {
+            "order": "the Family Justice Courts on 2nd July 2026 in FC/PPO 3310/2026",
+            "victim": "Lim Bee Lian, NRIC No. S7912654E",
+            "emo": "the said court on 16th July 2026",
+            "arr": "keep the electronic monitoring device issued to you charged and switched on at all times",
+            "how": "switching off the said device at about 9.15 pm and keeping it switched off until about 7.00 am the next day",
+            "pen": 0
+          },
+          "changes": "Order made later, while the protection order had effect (s.60C(5)(b)); the breach is an omission over a period rather than damage.",
+          "tips": [
+            "Ask the provider for the device's power-off log and any low-battery warnings, to rule out a flat battery.",
+            "Get his explanation in a statement: a genuine fault is not a knowing contravention."
+          ],
+          "accused": {
+            "name": "Koh Wee Kiat",
+            "id": "NRIC No. S7823564B",
+            "age": "48"
+          },
+          "when": {
+            "date": "3rd August 2026",
+            "time": "9.15 pm",
+            "place": "Blk 712 Yishun Avenue 5 #08-1634"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "61A(10)",
+      "title": "Knowingly contravening a domestic exclusion, stay away or no contact order (with an expedited order)",
+      "offenceUnder": "section 61A(10) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "order",
+          "label": "Expedited order (court, date, case no.)",
+          "placeholder": "the Family Justice Courts on 2nd March 2026 in FC/EO 456/2026"
+        },
+        {
+          "id": "victim",
+          "label": "Protected person (name and ID)",
+          "placeholder": "Tan Mei Ling, NRIC No. S8512345A"
+        },
+        {
+          "id": "kind",
+          "label": "Order (s.61A(2))",
+          "type": "select",
+          "options": [
+            "a domestic exclusion order excluding you from the home of the said {victim}, namely {area}",
+            "a stay away order prohibiting you from entering and remaining in {area}",
+            "a no contact order prohibiting you from visiting or communicating with the said {victim}"
+          ],
+          "under": [
+            "61A(2)(a)",
+            "61A(2)(b)",
+            "61A(2)(c)"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Home or area (for (a) or (b))",
+          "placeholder": "Blk 123 Ang Mo Kio Avenue 3 #05-678"
+        },
+        {
+          "id": "served",
+          "label": "Date the order was served on the accused",
+          "placeholder": "3rd March 2026"
+        },
+        {
+          "id": "how",
+          "label": "How it was contravened (to wit)",
+          "placeholder": "entering the said flat"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment (s.63C(1))",
+          "type": "select",
+          "options": [
+            "not aggravated",
+            "aggravated under section 63C(2) (order protects a vulnerable adult, and a previous family violence conviction for such an order)"
+          ],
+          "under": [
+            "63C(1)(b)",
+            "63C(1)(a)"
+          ]
+        }
+      ],
+      "particulars": "being a person against whom an expedited order was made by {order} restraining you from committing family violence against one {victim}, together with {kind}, made under section {kind:under} of the Women's Charter 1961 and served on you on {served}, did knowingly contravene the said order, to wit, by {how}",
+      "notes": [
+        "s.61A(10): a person who knowingly contravenes an order under s.61A(2) commits a family violence offence punishable under s.63C. With an expedited order the court may make (a) a domestic exclusion order excluding X from Y's home and granting Y exclusive occupation, (b) a stay away order prohibiting X from entering and remaining in an area outside Y's home or any other place Y frequents, (c) a no contact order prohibiting X from visiting or communicating with Y (s.61A(2)).",
+        "Max (s.63C(1)): fine up to $10,000, or up to 12 months, or both (s.63C(1)(b)). Aggravated (s.63C(2)): the offence involves contravening an order that protects a vulnerable adult and the offender has been convicted of another family violence offence involving the same order or another order that also protects a vulnerable adult: fine up to $10,000, or up to 18 months, or both (s.63C(1)(a)). For the aggravated limb, add to the particulars that the order protects a vulnerable adult and give the previous conviction.",
+        "The order has effect from the date it is served on X in the prescribed manner, or a later date in it (s.61A(6)); it may be made even if the protection order application was not served or X did not attend (s.61A(5)). It ends when the expedited order ends (s.61A(9)). Get the record of service and check the breach date falls within the order's life.",
+        "No family violence needs to be proved: the offence is contravening the exclusion, stay away or no contact term itself. Read the order for any part of the home excluded (s.61A(7)(a)) and any permitted contact.",
+        "Near misses: family violence itself under the expedited order is s.61(11); the same orders made with a full protection order are s.60B(9); orders in an emergency order by a protector are part of that order and breach is s.62(4).",
+        "Arrestable: s.63D makes every family violence offence arrestable for the purposes of the CPC 2010. Enforcement officers (s.65(4)) also have powers under Part 7 Division 7.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Waiting outside her workplace despite a stay away order",
+          "scenario": "With an expedited order, the court ordered the accused to stay away from his estranged wife's workplace. Three days after service he waited at the entrance of her office building and followed her to the bus stop.",
+          "values": {
+            "order": "the Family Justice Courts on 9th June 2026 in FC/EO 812/2026",
+            "victim": "Ng Hui Min, NRIC No. S8834127A",
+            "kind": 1,
+            "area": "the premises of 51 Ang Mo Kio Industrial Park 2",
+            "served": "10th June 2026",
+            "how": "waiting at the entrance of the said premises for about 40 minutes and following the said Ng Hui Min to the bus stop along Ang Mo Kio Street 63",
+            "pen": 0
+          },
+          "tips": [
+            "Get the building CCTV and her statement on what he said, if anything.",
+            "Map the area in the order: the charge must show he entered and remained in it."
+          ],
+          "accused": {
+            "name": "Chew Kian Seng",
+            "id": "NRIC No. S8512376J",
+            "age": "40"
+          },
+          "when": {
+            "date": "13th June 2026",
+            "time": "6.10 pm",
+            "place": "51 Ang Mo Kio Industrial Park 2"
+          }
+        },
+        {
+          "title": "Messages in breach of a no contact order",
+          "scenario": "An expedited order and a no contact order were made for the accused's elderly father. After service, the accused sent him a string of WhatsApp messages demanding money.",
+          "values": {
+            "order": "the Family Justice Courts on 1st September 2026 in FC/EO 1290/2026",
+            "victim": "Tan Ah Kow, NRIC No. S3812457D",
+            "kind": 2,
+            "area": "not applicable",
+            "served": "2nd September 2026",
+            "how": "sending 12 WhatsApp messages to the said Tan Ah Kow demanding money",
+            "pen": 0
+          },
+          "changes": "No contact limb (s.61A(2)(c)): the messages are the breach. If the messages also threaten him, consider a separate s.61(11) charge for family violence.",
+          "tips": [
+            "Screenshot the messages on the father's phone with the sender's number and timestamps; get subscriber details for the number."
+          ],
+          "accused": {
+            "name": "Tan Wei Ming",
+            "id": "NRIC No. S7923541H",
+            "age": "47"
+          },
+          "when": {
+            "date": "6th September 2026",
+            "time": "10.30 am",
+            "place": "Blk 322 Hougang Avenue 5 #07-118"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "140",
+      "title": "Offences relating to prostitution (selling, procuring, harbouring or detaining a woman or girl, etc.)",
+      "offenceUnder": "section {limb:under} of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "limb",
+          "label": "Limb (s.140(1))",
+          "type": "select",
+          "options": [
+            "did {deal} one {woman}, {fem}, with intent that she is to be employed or used for the purpose of prostitution {where}",
+            "did procure one {woman}, {fem}, for the purpose of prostitution {where}",
+            "did by threats or intimidation procure one {woman}, {fem}, to have carnal connection, except by way of marriage, with a male person {where}",
+            "did {deal} one {woman}, {fem}, knowing or having reason to believe that she had been procured for the purpose of prostitution {where}, and with intent to aid such purpose",
+            "knowing or having reason to believe that one {woman}, {fem}, had been procured by threats or intimidation for the purpose of having carnal connection, except by way of marriage, with a male person, did {deal} her with intent to aid such purpose",
+            "knowing or having reason to believe that one {woman}, {fem}, had been brought into Singapore in breach of section 142(1) of the Women's Charter 1961, did {deal} her with intent that she may be employed or used for the purpose of prostitution {where}",
+            "did detain one {woman}, {fem}, against her will in a brothel",
+            "did detain one {woman}, {fem}, in a place against her will with intent that she may be employed or used for the purpose of prostitution",
+            "did have carnal connection with one {woman}, a girl below 16 years of age who was not your spouse"
+          ],
+          "under": [
+            "140(1)(a)",
+            "140(1)(b)",
+            "140(1)(c)",
+            "140(1)(d)",
+            "140(1)(e)",
+            "140(1)(f)",
+            "140(1)(g)",
+            "140(1)(h)",
+            "140(1)(i)"
+          ]
+        },
+        {
+          "id": "deal",
+          "label": "Verb (limbs (a), (d), (e), (f))",
+          "placeholder": "buy"
+        },
+        {
+          "id": "woman",
+          "label": "Woman or girl (name and ID)",
+          "placeholder": "Nguyen Thi Lan, Passport No. C1234567"
+        },
+        {
+          "id": "fem",
+          "label": "Woman or girl",
+          "type": "select",
+          "options": [
+            "a woman",
+            "a girl"
+          ]
+        },
+        {
+          "id": "where",
+          "label": "Where (within or without Singapore)",
+          "placeholder": "in Singapore"
+        },
+        {
+          "id": "how",
+          "label": "What the accused did (to wit)",
+          "placeholder": "paying S$3,000 to one Ah Seng for her and housing her in a flat used for prostitution"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment",
+          "type": "select",
+          "options": [
+            "first offender",
+            "repeat offender (s.140(1B))"
+          ],
+          "under": [
+            "140(1A)(a)",
+            "140(1A)(b)"
+          ]
+        }
+      ],
+      "particulars": "{limb}, to wit, by {how}",
+      "notes": [
+        "s.140(1): (a) sells, lets for hire or otherwise disposes of, or buys, hires or otherwise obtains possession of, a woman or girl with intent that she is to be employed or used for prostitution (in or outside Singapore), or knowing or having reason to believe she will be; (b) procures a woman or girl to have carnal connection except by way of marriage with any male person, or for prostitution; (c) by threats or intimidation procures her to have such carnal connection; (d) brings into Singapore, receives or harbours her knowing or having reason to believe she seeks entry, has entered or has been procured for carnal connection or prostitution, with intent to aid that purpose; (e) knowing or having reason to believe she was procured by threats or intimidation for carnal connection, receives or harbours her with intent to aid that purpose; (f) knowing or having reason to believe she was brought into Singapore in breach of s.142(1) or sold or bought in breach of (a), receives or harbours her with intent that she may be used for prostitution; (g) detains her against her will on any premises with intent that she have carnal connection, or in a brothel; (h) detains her in any place against her will with intent that she may be used for prostitution or any unlawful or immoral purpose; (i) has carnal connection with a girl below 16 (except his spouse, with consent); (j) attempts any of these. The limb options are shortened: edit the wording for the 'knowing or having reason to believe' form of (a), the carnal connection form of (b), the 'on any premises' form of (g) or the 'unlawful or immoral purpose' form of (h). For an attempt under (j), write it by hand.",
+        "Punishment (s.140(1A)): imprisonment up to 7 years (mandatory) and liable to a fine up to $100,000 (para (a)); repeat offender (an earlier conviction or finding of guilt under s.140(1), s.140(1B)): imprisonment up to 10 years and liable to a fine up to $150,000 (para (b)). There is no caning: s.140(2) was deleted by Act 21 of 2025 from 17/8/2026.",
+        "Presumptions (s.140(3)), until the contrary is proved: taking a woman or girl into a brothel is disposing of her with the (a) intent; receiving her into a brothel is obtaining possession with that intent; and a person detains her against her will if, to make her stay, he withholds her clothing or other property, threatens legal proceedings if she takes away clothing or property lent or supplied to her, or threatens legal proceedings over a debt or uses any other threat. A reasonable mistake as to a girl's age is not a defence to (i) (s.140(4)).",
+        "'Prostitution' means a female offering her body for sexual penetration for hire, whether in money or in kind (s.2). Near misses: trafficking whether or not for prostitution is s.141; bringing her in by false pretences is s.142; living on her earnings or being paid to aid her prostitution is s.146; keeping a brothel is s.148(1). For a girl below 16, also consider PC s.376A (sexual penetration of a minor below 16); for a girl below 18 in prostitution, WC s.145 and PC s.376B and s.376C. Where force, deception or abuse of vulnerability is used to recruit or harbour for exploitation, also check the Prevention of Human Trafficking Act 2014 (not in Sources/).",
+        "Arrest: WC s.174(1) lets the Director-General or an authorised police officer not below the rank of sergeant arrest any person reasonably believed liable for an offence under s.140(1), and seize related articles, books, documents and accounts. Not bailable by CPC default (max 7 years).",
+        "Evidence: the woman's statement through an interpreter, her passport and travel records, chats and payment records with recruiters, and what was withheld from her (passport, phone, clothing) for the s.140(3)(c) presumption. Keep descriptions in the statement of facts neutral.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Recruiting a woman for prostitution",
+          "scenario": "The accused persuaded a woman he met at a coffeeshop to provide sexual services for payment, found customers for her and took her to a hotel to meet the first one.",
+          "values": {
+            "limb": 1,
+            "deal": "not applicable",
+            "woman": "Pham Thi Mai, Vietnamese Passport No. C6612847",
+            "fem": 0,
+            "where": "in Singapore",
+            "how": "persuading her to provide sexual services to customers for payment, arranging customers for her and bringing her to a hotel at 21 Yishun Central 1 to meet a customer",
+            "pen": 0
+          },
+          "tips": [
+            "Her statement and the chats in which he arranged the customers are the core evidence.",
+            "If he also took a share of her earnings, add a s.146(1) charge."
+          ],
+          "accused": {
+            "name": "Low Kok Hwa",
+            "id": "NRIC No. S7834512F",
+            "age": "53"
+          },
+          "when": {
+            "date": "14th August 2026",
+            "time": "9.00 pm",
+            "place": "21 Yishun Central 1"
+          }
+        },
+        {
+          "title": "Keeping a woman's passport to stop her leaving",
+          "scenario": "The accused housed a foreign woman in a flat used for prostitution, kept her passport and phone, and told her she could not leave until she repaid a 'debt' for her air ticket.",
+          "values": {
+            "limb": 7,
+            "deal": "not applicable",
+            "woman": "Lin Xiaoyan, Chinese Passport No. E54321876",
+            "fem": 0,
+            "where": "not applicable",
+            "how": "keeping her passport and mobile phone from her and telling her that she could not leave the flat at Blk 683 Hougang Avenue 8 #10-331 until she repaid a debt of S$4,000",
+            "pen": 0
+          },
+          "changes": "Limb (h), detaining against her will. Withholding her property and threatening over a debt raise the s.140(3)(c) presumption that she was detained against her will.",
+          "tips": [
+            "Seize the passport and phone where found; record who held them and where.",
+            "Consider s.148(1) for keeping the brothel and s.146(1) for living on her earnings."
+          ],
+          "accused": {
+            "name": "Seah Boon Huat",
+            "id": "NRIC No. S7512634Z",
+            "age": "57"
+          },
+          "when": {
+            "date": "2nd November 2026",
+            "time": "3.30 pm",
+            "place": "Blk 683 Hougang Avenue 8 #10-331"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "146A",
+      "title": "Using a remote communication service to offer, facilitate or organise sexual services",
+      "offenceUnder": "section {limb:under} of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "svc",
+          "label": "Remote communication service",
+          "placeholder": "a Telegram channel named 'SG Night Angels'"
+        },
+        {
+          "id": "limb",
+          "label": "Limb (s.146A(1))",
+          "type": "select",
+          "options": [
+            "offer or facilitate the provision by {women} to other persons of sexual services in Singapore in return for payment or reward",
+            "organise, manage or supervise the provision by {women} to other persons of sexual services in Singapore in return for payment or reward"
+          ],
+          "under": [
+            "146A(1)(a)",
+            "146A(1)(b)"
+          ]
+        },
+        {
+          "id": "women",
+          "label": "Woman or women (or girls)",
+          "placeholder": "4 women"
+        },
+        {
+          "id": "how",
+          "label": "What the accused did (to wit)",
+          "placeholder": "posting photographs and rates of the women on the channel and taking bookings from customers"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment",
+          "type": "select",
+          "options": [
+            "first offender",
+            "repeat offender (s.146A(1A))"
+          ],
+          "under": [
+            "146A(1)(c)",
+            "146A(1)(d)"
+          ]
+        }
+      ],
+      "particulars": "did, in the course of business, use a remote communication service with a Singapore link, namely {svc}, to {limb}, to wit, by {how}",
+      "notes": [
+        "s.146A(1): a person in or outside Singapore who, in the course of business, uses a remote communication service with a Singapore link to (a) offer or facilitate the provision by a woman or girl to another person of sexual services in Singapore in return for payment or reward; or (b) organise, manage or supervise the provision of such services, which may include inviting others to receive or take part in providing them. Sexual services include, but are not limited to, prostitution (s.146A(2)).",
+        "Max: fine up to $100,000, or up to 5 years, or both (s.146A(1)(c)); repeat offender (an earlier conviction or finding of guilt under s.146A(1), s.146A(1A)): fine up to $150,000, or up to 7 years, or both (s.146A(1)(d)).",
+        "'Remote communication service' (s.146A(3)): any website, web service or Internet application; any service using voice telephony; any messaging system; or any other technology for facilitating communication. It has a Singapore link if any person physically present in Singapore can access matter communicated using it, assuming that person does not falsify or conceal identity or location (s.146A(4)); access includes access behind a password, by push technology or by standing request (s.146A(5)). Defence (s.146A(1B)): the accused proves on a balance of probabilities that he did not know and could not with reasonable diligence have found out that the service had a Singapore link.",
+        "Extraterritorial: an offence committed outside Singapore may be dealt with as if committed in Singapore (s.146A(6)). Prove 'in the course of business': repeated postings, rate cards, payment records, commissions.",
+        "Near misses: keeping or managing the place itself is s.148(1) (brothel) or s.147(1) (place of assignation); living on the earnings is s.146(1); being paid for a service that aids prostitution is s.146(1A); procuring the woman is s.140(1)(b). Where a girl below 18 is offered, also consider WC s.145 and PC s.376D and s.376E.",
+        "Arrest: WC s.174(1) covers s.146A(1) (Director-General or authorised police officer not below sergeant), with seizure of related articles, books, documents and accounts. Evidence: screen captures of the site or channel with the URL and date, account subscriber and login records, the accused's phone (bookings, rate lists, payments) and the women's statements.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Running a Telegram channel advertising women",
+          "scenario": "The accused ran a Telegram channel that posted photographs and rates of women and took bookings from customers in Singapore, keeping a fee for each booking.",
+          "values": {
+            "svc": "a Telegram channel named 'NE Night Angels'",
+            "limb": 0,
+            "women": "women",
+            "how": "posting photographs and rates of women providing sexual services in Singapore on the said channel, and arranging bookings for customers who contacted you through it, for a fee of S$30 for each booking",
+            "pen": 0
+          },
+          "tips": [
+            "Capture the channel (name, link, subscriber count, posts) with the date and time, and preserve it with Telegram account details from the accused's phone.",
+            "Use an amalgamated charge or a period description if bookings span several months."
+          ],
+          "accused": {
+            "name": "Yeo Jun Hao",
+            "id": "NRIC No. T0034561G",
+            "age": "26"
+          },
+          "when": {
+            "date": "5th October 2026",
+            "time": "10.00 pm",
+            "place": "Blk 238 Yishun Ring Road #06-1092"
+          }
+        },
+        {
+          "title": "Managing women through a chat group",
+          "scenario": "The accused set up a WhatsApp group with 3 women, assigned them customers found through an online forum, told them where and when to go, and collected their takings.",
+          "values": {
+            "svc": "a WhatsApp group chat named 'Work Schedule'",
+            "limb": 1,
+            "women": "3 women",
+            "how": "assigning customers to the said women in the said group chat, directing them to the hotels where they were to meet the customers and the times, and collecting payments from them",
+            "pen": 0
+          },
+          "changes": "Limb (b): organising and supervising the services rather than offering them.",
+          "tips": [
+            "Name the 3 women in the statement of facts.",
+            "Consider s.146(1) as well if he kept part of their earnings."
+          ],
+          "accused": {
+            "name": "Kwek Li Ting",
+            "id": "NRIC No. S8912364C",
+            "age": "37"
+          },
+          "when": {
+            "date": "19th November 2026",
+            "time": "2.00 pm",
+            "place": "Blk 108 Ang Mo Kio Avenue 4 #09-145"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "147(1)",
+      "title": "Keeping, managing or assisting in the management of a place of assignation",
+      "offenceUnder": "section 147(1) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "role",
+          "label": "Keep / manage / assist",
+          "type": "select",
+          "options": [
+            "keep",
+            "manage",
+            "assist in the management of"
+          ]
+        },
+        {
+          "id": "where",
+          "label": "Place",
+          "placeholder": "the shop unit at 123 Hougang Street 21 #01-45"
+        },
+        {
+          "id": "direct",
+          "label": "Directly or through an intermediary",
+          "type": "select",
+          "options": [
+            "directly",
+            "through an intermediary"
+          ]
+        },
+        {
+          "id": "how",
+          "label": "What the accused did (to wit)",
+          "placeholder": "letting customers choose from women seated in the shop and arranging for them to meet at a hotel for sex"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment",
+          "type": "select",
+          "options": [
+            "first offender",
+            "repeat offender (s.147(1B))"
+          ],
+          "under": [
+            "147(1A)(a)",
+            "147(1A)(b)"
+          ]
+        }
+      ],
+      "particulars": "did {role} a place of assignation, namely {where}, being a place where communication was established with women, {direct}, for an immoral purpose, to wit, by {how}",
+      "notes": [
+        "s.147(1): any person who keeps, manages or assists in the management of a place of assignation. 'Place of assignation' (s.2): any place where communication is established with any woman or girl, either directly or through an intermediary, for any immoral purpose. 'Place' includes any building, flat, room or cubicle or part of one, any open or enclosed space, any vessel and any vehicle (s.2).",
+        "Max (s.147(1A)): fine up to $100,000, or up to 5 years, or both (para (a)); repeat offender (an earlier conviction or finding of guilt under s.147(1), s.147(1B)): fine up to $150,000, or up to 7 years, or both (para (b)).",
+        "Use s.147(2) instead where the place is a club or a place of public resort (a place the public has access to, s.2) used as a place of assignation: that carries mandatory imprisonment up to 7 years (s.147(3)). If the sexual services take place at the premises and 2 or more women are involved, it is likely a brothel (s.148(1)).",
+        "Evidence that a place has been used as a place of assignation, given by a police officer not below the rank of sergeant, is sufficient evidence of that fact until the contrary is proved (s.148(6)). Still record customers' statements on how the meeting was arranged, the women's statements and any decoy or surveillance evidence.",
+        "Arrest: WC s.174(1) covers s.147(1) and (2) (Director-General or authorised police officer not below sergeant), with seizure of related articles, books, documents and accounts.",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Shop where customers pick women to meet elsewhere",
+          "scenario": "The accused ran a shop unit where women sat waiting; customers chose a woman, paid the accused a 'booking fee' and met her at a nearby hotel.",
+          "values": {
+            "role": 0,
+            "where": "the shop unit at 702 Ang Mo Kio Avenue 8 #01-2511",
+            "direct": 1,
+            "how": "allowing customers to choose from women seated in the said shop unit, collecting a booking fee of S$50 from each customer and arranging for them to meet the women at a nearby hotel for sex",
+            "pen": 0
+          },
+          "tips": [
+            "Decoy or customer statements describing the booking are key; seize the booking book and cash.",
+            "If sex took place in the shop itself, consider s.148(1) instead."
+          ],
+          "accused": {
+            "name": "Chan Mui Keng",
+            "id": "NRIC No. S6923415B",
+            "age": "58"
+          },
+          "when": {
+            "date": "11th September 2026",
+            "time": "8.45 pm",
+            "place": "702 Ang Mo Kio Avenue 8 #01-2511"
+          }
+        },
+        {
+          "title": "Cashier assisting in the management",
+          "scenario": "The accused worked as the cashier at the same shop, greeting customers, showing them the women and collecting the booking fee for the owner.",
+          "values": {
+            "role": 2,
+            "where": "the shop unit at 702 Ang Mo Kio Avenue 8 #01-2511",
+            "direct": 1,
+            "how": "greeting customers, showing them the women seated in the said shop unit and collecting the booking fees for the keeper of the said shop unit",
+            "pen": 0
+          },
+          "changes": "'Assist in the management of' for an employee who helps run the place without owning or managing it.",
+          "tips": [
+            "Record her role, pay and how long she worked there; a cleaner with no part in the bookings may not be 'assisting in the management'."
+          ],
+          "accused": {
+            "name": "Huang Mei Fang",
+            "id": "FIN No. G7234516K",
+            "age": "44"
+          },
+          "when": {
+            "date": "11th September 2026",
+            "time": "8.45 pm",
+            "place": "702 Ang Mo Kio Avenue 8 #01-2511"
+          }
+        }
+      ]
+    },
+    {
+      "act": "WC1961",
+      "section": "148(2)",
+      "title": "Tenant, lessee, occupier or person in charge of a place used as a brothel",
+      "offenceUnder": "section 148(2) of the Women's Charter 1961",
+      "punishable": "section {pen:under} of the said Act",
+      "named": false,
+      "fields": [
+        {
+          "id": "cap",
+          "label": "Capacity",
+          "type": "select",
+          "options": [
+            "tenant",
+            "lessee",
+            "occupier",
+            "person in charge"
+          ]
+        },
+        {
+          "id": "where",
+          "label": "Place",
+          "placeholder": "the flat at Blk 123 Ang Mo Kio Avenue 3 #05-678"
+        },
+        {
+          "id": "used",
+          "label": "Brothel limb (s.2)",
+          "type": "select",
+          "options": [
+            "was habitually used by 2 or more women for the purpose of prostitution",
+            "had been used by 2 or more women for the purpose of prostitution and was likely to be used again for that purpose",
+            "had been advertised or represented as being used for the purpose of prostitution and was likely to be used for that purpose"
+          ]
+        },
+        {
+          "id": "how",
+          "label": "Facts showing use as a brothel (to wit)",
+          "placeholder": "3 women provided sexual services there to customers for payment"
+        },
+        {
+          "id": "pen",
+          "label": "Punishment",
+          "type": "select",
+          "options": [
+            "first offender",
+            "repeat offender (s.148(5A))"
+          ],
+          "under": [
+            "148(5)(a)",
+            "148(5)(b)"
+          ]
+        }
+      ],
+      "particulars": "being the {cap} of a place, namely {where}, which place was used as a brothel, in that it {used}, to wit, {how}",
+      "notes": [
+        "s.148(2): any person who is the tenant, lessee, occupier or person in charge of any place which is used as a brothel is guilty, unless the person proves that he has no knowledge and could not with reasonable diligence have found out that the place is used as a brothel. The prosecution proves the capacity and the use as a brothel; the burden of the defence is on the accused.",
+        "Max (s.148(5)): fine up to $100,000, or up to 5 years, or both (para (a)); repeat offender: fine up to $150,000, or up to 7 years, or both (para (b)). An earlier conviction or finding of guilt under any of s.148(1) to (4) counts, whichever subsection (s.148(5A)).",
+        "'Brothel' (s.2): any place (a) habitually used by any 2 or more women or girls (at the same or different times) for prostitution; (b) that has been so used and is likely to be used again; or (c) that has been expressly or implicitly advertised (in or on the place, in newspapers, on the Internet or otherwise) or represented as used for prostitution, and is likely to be so used. Evidence by a police officer not below sergeant that a place has been used as a brothel is sufficient until the contrary is proved (s.148(6)).",
+        "Near misses: the person who keeps, manages or assists in managing it is s.148(1); a tenant, lessee, occupier or person in charge who lets the place or part of it out is s.148(3); the owner or owner's agent who lets it is s.148(4). A notice under s.149 served on the owner and occupier helps rebut a later claim of no knowledge.",
+        "Arrest: WC s.174(1) covers s.148(2) (Director-General or authorised police officer not below sergeant). Evidence: tenancy agreement or HDB or management records showing the capacity, the accused's presence or visits, utility and rent payments, and what he saw or was told (to meet the no-knowledge defence).",
+        "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+      ],
+      "examples": [
+        {
+          "title": "Tenant living in a flat used as a brothel",
+          "scenario": "The accused was the tenant of a flat and lived in the master bedroom while his friend ran the other rooms as a brothel, with customers coming and going every night.",
+          "values": {
+            "cap": 0,
+            "where": "the flat at Blk 538 Hougang Street 52 #11-218",
+            "used": 0,
+            "how": "3 women provided sexual services in the said flat to customers for payment on a nightly basis",
+            "pen": 0
+          },
+          "tips": [
+            "The tenancy agreement and his own presence in the flat answer the no-knowledge defence.",
+            "Charge the friend who ran it under s.148(1)."
+          ],
+          "accused": {
+            "name": "Peh Chong Wee",
+            "id": "NRIC No. S7034125D",
+            "age": "56"
+          },
+          "when": {
+            "date": "30th June 2026",
+            "time": "10.10 pm",
+            "place": "Blk 538 Hougang Street 52 #11-218"
+          }
+        },
+        {
+          "title": "Caretaker in charge of an advertised shophouse unit",
+          "scenario": "The accused was the caretaker in charge of an upper-floor unit, which was advertised online as offering 'full service' and had been used by 2 women for prostitution the week before the raid.",
+          "values": {
+            "cap": 3,
+            "where": "the unit at 12 Yishun Industrial Street 1 #03-08",
+            "used": 1,
+            "how": "2 women had provided sexual services in the said unit to customers for payment in the week before 21st October 2026, and the said unit was advertised on a website as offering such services",
+            "pen": 0
+          },
+          "changes": "'Person in charge' and brothel limb (b), past use with likely future use.",
+          "tips": [
+            "Show who put him in charge (keys, salary, instructions) and capture the online advertisement.",
+            "If he also took bookings or collected money, s.148(1) (assist in management) fits better."
+          ],
+          "accused": {
+            "name": "Raju s/o Selvam",
+            "id": "NRIC No. S6834512H",
+            "age": "61"
+          },
+          "when": {
+            "date": "21st October 2026",
+            "time": "7.30 pm",
+            "place": "12 Yishun Industrial Street 1 #03-08"
           }
         }
       ]
