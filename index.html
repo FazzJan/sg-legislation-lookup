@@ -21,6 +21,7 @@
     try {
       const d = document.documentElement, s = localStorage;
       if (s.getItem('legis-theme')) d.dataset.theme = s.getItem('legis-theme');
+      if (s.getItem('legis-palette')) d.dataset.palette = s.getItem('legis-palette');
       if (s.getItem('legis-font')) d.style.setProperty('--sans', s.getItem('legis-font'));
       if (s.getItem('legis-zoom')) d.style.setProperty('--zoom', s.getItem('legis-zoom'));
     } catch (_) {}
@@ -70,6 +71,7 @@
               <button type="button" data-theme-val="dark">Dark</button>
             </div>
           </div>
+          <label class="sheet-row"><span>Colours</span><select id="paletteSelect" aria-label="Colour theme"></select></label>
           <button type="button" class="text-btn" id="resetDisplay">Reset</button>
           <button type="button" class="text-btn" id="reloadLatest">Reload latest version</button>
         </div>

@@ -32,6 +32,8 @@ const FONTS = [
   ['Lora (serif)', "'Lora', Georgia, serif"],
 ];
 const ZOOMS = [0.85, 0.9, 1, 1.1, 1.2, 1.35, 1.5];
+// Colour themes (css/style.css, "colour themes"): each has a light and a dark version, so Appearance still applies.
+const PALETTES = [['default', 'Default (iOS)'], ['outlook', 'Outlook blue'], ['navy', 'Navy'], ['forest', 'Forest green'], ['sepia', 'Sepia (reading)'], ['contrast', 'High contrast']];
 const root = document.documentElement;
 const store = {
   get: (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } },
@@ -41,6 +43,21 @@ function applyTheme(t) {
   if (t === 'auto') { delete root.dataset.theme; store.set('legis-theme', null); }
   else { root.dataset.theme = t; store.set('legis-theme', t); }
   document.querySelectorAll('#themeSeg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeVal === t)));
+  syncThemeColor();
+}
+function applyPalette(p) {
+  if (!PALETTES.some(([k]) => k === p)) p = 'default';
+  if (p === 'default') { delete root.dataset.palette; store.set('legis-palette', null); }
+  else { root.dataset.palette = p; store.set('legis-palette', p); }
+  $('paletteSelect').value = p;
+  syncThemeColor();
+}
+// Browser / status bar colour: the stock values for the default look, the theme's background otherwise.
+function syncThemeColor() {
+  const metas = document.querySelectorAll('meta[name="theme-color"]');
+  metas.forEach((m) => { if (!m.dataset.orig) m.dataset.orig = m.getAttribute('content'); });
+  const bg = root.dataset.palette ? getComputedStyle(root).getPropertyValue('--bg').trim() : '';
+  metas.forEach((m) => m.setAttribute('content', bg || m.dataset.orig));
 }
 function applyFont(stack) {
   root.style.setProperty('--sans', stack); store.set('legis-font', stack);
@@ -65,8 +82,12 @@ function initSettings() {
   $('zoomOut').addEventListener('click', () => step(-1));
   document.querySelectorAll('#themeSeg button').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeVal)));
   applyTheme(store.get('legis-theme') || 'auto');
+  $('paletteSelect').innerHTML = PALETTES.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('');
+  $('paletteSelect').addEventListener('change', (e) => applyPalette(e.target.value));
+  applyPalette(store.get('legis-palette') || 'default');
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncThemeColor); } catch (_) {}
   $('resetDisplay').addEventListener('click', () => {
-    z = 1; applyZoom(1); applyFont(FONTS[0][1]); applyTheme('auto');
+    z = 1; applyZoom(1); applyFont(FONTS[0][1]); applyTheme('auto'); applyPalette('default');
   });
   document.addEventListener('click', (e) => { if (!e.target.closest('#settings')) $('settings').open = false; });
 }
