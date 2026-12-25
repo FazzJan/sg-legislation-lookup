@@ -28077,6 +28077,4026 @@
      }
     }
    ]
+  },
+  {
+   "section": "172",
+   "title": "Absconding to avoid arrest or service of a summons, notice or order",
+   "punishable": "section 172 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "avoid",
+     "label": "To avoid",
+     "type": "select",
+     "options": [
+      "being arrested on a warrant",
+      "being served with a summons",
+      "being served with a notice",
+      "being served with an order"
+     ]
+    },
+    {
+     "id": "process",
+     "label": "Warrant, summons, notice or order (details)",
+     "placeholder": "a summons issued by the State Courts on 3rd March 2026 requiring you to attend court on 20th April 2026"
+    },
+    {
+     "id": "servant",
+     "label": "Issued by (public servant)",
+     "placeholder": "a Magistrate of the State Courts"
+    },
+    {
+     "id": "how",
+     "label": "How he absconded (to wit)",
+     "placeholder": "leaving your registered address and staying at an unknown place so that the said summons could not be served on you"
+    }
+   ],
+   "particulars": "did abscond in order to avoid {avoid}, namely {process}, proceeding from {servant}, a public servant legally competent, as such public servant, to issue the same, to wit, by {how}",
+   "notes": [
+    "s.172: absconding in order to avoid being arrested on a warrant, or being served with a summons, notice or order, proceeding from a public servant legally competent to issue it.",
+    "Max: imprisonment up to 1 month, or fine up to $1,500, or both. If the summons, notice or order is to attend in person or by agent, or to produce a document or electronic record, before a court of justice: up to 6 months, or fine up to $5,000, or both. The ending stays 'section 172'; say in the particulars that the process required attendance before a court where it did.",
+    "Elements: the process was issued by a public servant legally competent to issue it; the accused knew of it or expected it; he absconded (left or hid) for the purpose of avoiding arrest or service. Mere absence is not enough: show the purpose.",
+    "Near misses: intentionally preventing service on oneself or another, or removing an affixed summons, is s.173. Being served and then not turning up is s.174. Escaping from lawful custody after arrest: s.224.",
+    "Evidence: the warrant, summons or notice; the process server's or IO's record of attempts to serve; landlord, family and employer statements on when and why he left; phone and travel records; any message showing he knew of the process.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Moving out to dodge a court summons",
+     "scenario": "Told by his sister that police were trying to serve him a court summons, the accused moved out of his flat and stayed with friends, switching off his registered phone, so that it could not be served for two months.",
+     "values": {
+      "avoid": 1,
+      "process": "a summons issued on 3rd March 2026 requiring you to attend before a court of justice on 20th April 2026",
+      "servant": "a Magistrate of the State Courts",
+      "how": "leaving your registered address at Blk 219 Ang Mo Kio Avenue 1 #07-1245, switching off your registered mobile phone and staying at undisclosed places so that the said summons could not be served on you"
+     },
+     "tips": [
+      "The summons was to attend court, so the higher range (up to 6 months or $5,000) applies; keep the words 'before a court of justice' in the particulars.",
+      "Record the sister's statement on what she told him and when."
+     ],
+     "accused": {
+      "name": "Lim Wee Kiat",
+      "id": "NRIC No. S8851247H",
+      "age": "38"
+     },
+     "when": {
+      "date": "10th March 2026",
+      "time": "9.00 am",
+      "place": "Blk 219 Ang Mo Kio Avenue 1 #07-1245"
+     }
+    },
+    {
+     "title": "Hiding from officers executing an arrest warrant",
+     "scenario": "When officers came to his flat with a warrant of arrest, the accused told his wife to say he was overseas and hid in a neighbour's flat for several days.",
+     "values": {
+      "avoid": 0,
+      "process": "a warrant of arrest issued on 5th June 2026",
+      "servant": "a District Judge of the State Courts",
+      "how": "hiding in the flat of a neighbour at Blk 532 Hougang Avenue 6 and causing your wife to tell the police officers that you were overseas"
+     },
+     "changes": "Avoiding arrest on a warrant rather than service of a summons: the lower range (1 month or $1,500) applies.",
+     "accused": {
+      "name": "Teo Kok Wah",
+      "id": "NRIC No. S7551382C",
+      "age": "51"
+     },
+     "when": {
+      "date": "8th June 2026",
+      "time": "7.30 am",
+      "place": "Blk 532 Hougang Avenue 6 #05-210"
+     }
+    }
+   ]
+  },
+  {
+   "section": "174",
+   "title": "Not attending in obedience to a summons, notice or order",
+   "punishable": "section 174{lim:under} of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "process",
+     "label": "Summons, notice, order or proclamation (details)",
+     "placeholder": "a notice issued under section 21 of the Criminal Procedure Code 2010 dated 2nd February 2026"
+    },
+    {
+     "id": "servant",
+     "label": "Issued by (public servant)",
+     "placeholder": "Inspector Tan Wei Liang of Ang Mo Kio Police Division"
+    },
+    {
+     "id": "where",
+     "label": "Place and time to attend",
+     "placeholder": "Ang Mo Kio Police Division Headquarters at 10.00 am on 9th February 2026"
+    },
+    {
+     "id": "act",
+     "label": "Omitted to attend or left early",
+     "type": "select",
+     "options": [
+      "intentionally omit to attend at the said place at the said time",
+      "depart from the said place before the time at which it was lawful for you to depart"
+     ]
+    },
+    {
+     "id": "lim",
+     "label": "Attendance before",
+     "type": "select",
+     "options": [
+      "a public servant (not a court)",
+      "a court"
+     ],
+     "under": [
+      "(1)(a)",
+      "(2)(a)"
+     ]
+    }
+   ],
+   "particulars": "being legally bound to attend in person at {where}, in obedience to {process}, proceeding from {servant}, a public servant legally competent, as such public servant, to issue the same, did {act}",
+   "notes": [
+    "s.174(1): being legally bound to attend in person or by agent at a certain place and time in obedience to a summons, notice, order or proclamation from a public servant legally competent to issue it, intentionally omitting to attend, or departing before it is lawful to depart.",
+    "Max (individual): up to 1 month, or fine up to $1,500, or both (s.174(1)(a)); if the attendance is before a court, up to 6 months, or fine up to $5,000, or both (s.174(2)(a)). A non-individual: fine up to $10,000 (s.174(1)(b), (2)(b)); edit the ending.",
+    "Elements: a valid summons, notice or order from a competent public servant (e.g. a written order to attend under CPC s.21); proof it was served or made known to the accused; intentional non-attendance. Ask for his reasons: illness or another reasonable excuse goes to intention.",
+    "Near misses: absconding to avoid service is s.172; preventing service is s.173; not producing a document when required is s.175. Failing to attend court on bail is dealt with under the bail provisions of the CPC, not s.174.",
+    "Evidence: the notice or summons and proof of service (acknowledgment, delivery record), the attendance record or station diary showing he did not attend, and any calls or messages reminding him.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Ignoring a written order to attend for an interview",
+     "scenario": "The accused was served a written order to attend at the police division for a statement to be recorded as a witness. He acknowledged it but did not turn up and gave no reason.",
+     "values": {
+      "process": "a written order issued under section 21 of the Criminal Procedure Code 2010 dated 2nd February 2026 and served on you on 3rd February 2026",
+      "servant": "Inspector Tan Wei Liang of Ang Mo Kio Police Division",
+      "where": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9, at 10.00 am on 9th February 2026",
+      "act": 0,
+      "lim": 0
+     },
+     "tips": [
+      "Keep the signed acknowledgment of service. Record any reminder calls and his replies."
+     ],
+     "accused": {
+      "name": "Ng Boon Huat",
+      "id": "NRIC No. S8251693F",
+      "age": "44"
+     },
+     "when": {
+      "date": "9th February 2026",
+      "time": "10.00 am",
+      "place": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9"
+     }
+    },
+    {
+     "title": "Walking out before the court allowed her to leave",
+     "scenario": "Summoned as a witness, the accused attended court but left during the lunch break without the court's permission and did not return when her evidence was due.",
+     "values": {
+      "process": "a summons to a witness issued by the State Courts on 15th April 2026",
+      "servant": "a District Judge of the State Courts",
+      "where": "Court 12 of the State Courts at 9.30 am on 6th May 2026",
+      "act": 1,
+      "lim": 1
+     },
+     "changes": "Departing early rather than not attending, and before a court: punishable under s.174(2)(a).",
+     "accused": {
+      "name": "Chua Mei Ling",
+      "id": "NRIC No. S9051476D",
+      "age": "36"
+     },
+     "when": {
+      "date": "6th May 2026",
+      "time": "1.00 pm",
+      "place": "the State Courts, 1 Havelock Square"
+     }
+    }
+   ]
+  },
+  {
+   "section": "181",
+   "title": "False statement on oath to a public servant",
+   "punishable": "section 181 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "servant",
+     "label": "Public servant or person authorised to administer the oath",
+     "placeholder": "Mr Lee Kok Meng, a Commissioner for Oaths"
+    },
+    {
+     "id": "subject",
+     "label": "Subject he was bound to state the truth on",
+     "placeholder": "the circumstances in which your identity card was lost"
+    },
+    {
+     "id": "statement",
+     "label": "False statement (to wit)",
+     "placeholder": "stating in a statutory declaration that you had lost your identity card on 2nd January 2026"
+    },
+    {
+     "id": "know",
+     "label": "Knew, believed or did not believe true",
+     "type": "select",
+     "options": [
+      "which you knew to be false",
+      "which you believed to be false",
+      "which you did not believe to be true"
+     ]
+    }
+   ],
+   "particulars": "being legally bound by an oath to state the truth to {servant}, on {subject}, did make to the said person, touching that subject, a statement which was false, to wit, {statement}, {know}",
+   "notes": [
+    "s.181: being legally bound by an oath to state the truth on any subject to a public servant or other person authorised by law to administer oaths, making to that person, touching that subject, a statement which is false and which the maker knows or believes to be false or does not believe to be true.",
+    "Max: imprisonment up to 3 years, and liable to fine.",
+    "Elements: an oath (or affirmation) administered by a public servant or person authorised by law; a statement on the subject of the oath; falsity; the mental element (knew or believed false, or did not believe true). Prove what the true facts were.",
+    "Near misses: false information to a public servant without an oath is s.177 (where legally bound to furnish it) or s.182 (with intent to cause the public servant to use lawful power to another's injury). False evidence in a judicial proceeding is s.191/193. Using a false declaration as true: s.200.",
+    "Evidence: the sworn document or record of the oath, the person who administered it, proof of the true facts (records, CCTV, phone data), and the accused's statement.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "False statutory declaration of a lost IC",
+     "scenario": "To get a replacement identity card, the accused declared before a Commissioner for Oaths that she had lost her IC. In fact she had pledged it to a moneylender as security for a loan.",
+     "values": {
+      "servant": "Mr Lee Kok Meng, a Commissioner for Oaths",
+      "subject": "the circumstances in which your identity card was no longer in your possession",
+      "statement": "stating in a statutory declaration that your identity card had been lost at Ang Mo Kio Hub on 2nd January 2026, when you had in fact handed it to a moneylender as security for a loan",
+      "know": 0
+     },
+     "tips": [
+      "Check whether the declaration was used to obtain a replacement IC; consider also s.199 or 200 depending on how the declaration was used."
+     ],
+     "accused": {
+      "name": "Siti Rahmah binte Kassim",
+      "id": "NRIC No. S8551729B",
+      "age": "41"
+     },
+     "when": {
+      "date": "12th January 2026",
+      "time": "3.20 pm",
+      "place": "the office of the Commissioner for Oaths at Blk 712 Ang Mo Kio Avenue 6 #01-4056"
+     }
+    },
+    {
+     "title": "Affidavit stating he never received a notice",
+     "scenario": "In an affidavit sworn before a Commissioner for Oaths, the accused stated he had never received a notice from the town council, though he had signed for it.",
+     "values": {
+      "servant": "Ms Ho Siew Lan, a Commissioner for Oaths",
+      "subject": "whether you had received a notice from the town council",
+      "statement": "stating in an affidavit that you had never received the notice dated 4th March 2026 from the town council, when you had signed an acknowledgment of its receipt on 6th March 2026",
+      "know": 0
+     },
+     "changes": "An affidavit rather than a statutory declaration; the signed acknowledgment proves knowledge.",
+     "accused": {
+      "name": "Goh Chin Keong",
+      "id": "NRIC No. S6951384A",
+      "age": "57"
+     },
+     "when": {
+      "date": "2nd June 2026",
+      "time": "11.00 am",
+      "place": "the law firm office at 1 Hougang Street 91 #02-10"
+     }
+    }
+   ]
+  },
+  {
+   "section": "189",
+   "title": "Threat of injury to a public servant",
+   "punishable": "section 189 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "servant",
+     "label": "Public servant (rank, name, unit)",
+     "placeholder": "Staff Sergeant Lim Wei Ming of Ang Mo Kio Police Division"
+    },
+    {
+     "id": "target",
+     "label": "Threat of injury to",
+     "type": "select",
+     "options": [
+      "{servant}, a public servant",
+      "a person in whom you believed {servant}, a public servant, to be interested, namely {other}"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Other person (if any)",
+     "placeholder": "his wife"
+    },
+    {
+     "id": "threat",
+     "label": "Threat (to wit)",
+     "placeholder": "saying to him \"I know where you live, if you issue me the summons I will make sure you get hurt\""
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "to do an act connected with the exercise of the public functions of the said public servant, namely {act}",
+      "to forbear to do an act connected with the exercise of the public functions of the said public servant, namely {act}",
+      "to delay to do an act connected with the exercise of the public functions of the said public servant, namely {act}"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "The act",
+     "placeholder": "issuing a traffic summons to you"
+    }
+   ],
+   "particulars": "did hold out a threat of injury to {target}, for the purpose of inducing the said public servant {purpose}, to wit, by {threat}",
+   "notes": [
+    "s.189: holding out a threat of injury to a public servant, or to a person in whom the offender believes the public servant to be interested, for the purpose of inducing the public servant to do, forbear or delay to do any act connected with the exercise of his public functions.",
+    "Max: imprisonment up to 2 years, or fine, or both.",
+    "Elements: a threat of injury (harm to body, mind, reputation or property); made to the public servant or someone the accused believes he cares about; the purpose of influencing an act in his public functions. The purpose separates s.189 from plain criminal intimidation.",
+    "Near misses: a threat only to cause alarm is s.506 (or s.507 if anonymous). Threat to make a person refrain from applying for protection: s.190. Using criminal force or causing hurt to deter a public servant: s.353 or s.332. Abuse of a public servant without such purpose: POHA s.6.",
+    "Evidence: body-worn camera footage, the officer's and witnesses' statements quoting the exact words, and any messages or calls.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Threatening an officer not to issue a summons",
+     "scenario": "Stopped for a traffic offence, the accused told the officer he knew where he lived and would make sure he was hurt if he issued the summons. Body-worn camera recorded it.",
+     "values": {
+      "servant": "Staff Sergeant Lim Wei Ming of the Traffic Police",
+      "target": 0,
+      "other": "none",
+      "threat": "saying to him \"I know where you live, if you give me the summons I will make sure you get hurt\"",
+      "purpose": 1,
+      "act": "issuing a traffic summons to you"
+     },
+     "accused": {
+      "name": "Tan Boon Seng",
+      "id": "NRIC No. S8051936E",
+      "age": "46"
+     },
+     "when": {
+      "date": "14th April 2026",
+      "time": "10.15 pm",
+      "place": "Yishun Avenue 2, near Blk 360"
+     }
+    },
+    {
+     "title": "Threatening a town council officer's family over a removal",
+     "scenario": "The accused told a town council enforcement officer that his family would \"have problems\" unless he delayed removing her items from the common corridor.",
+     "values": {
+      "servant": "Mr Muhammad Rizwan bin Ahmad, an enforcement officer of the town council",
+      "target": 1,
+      "other": "his family",
+      "threat": "saying to him \"if you take my things away, your family will have problems\"",
+      "purpose": 2,
+      "act": "removing your items from the common corridor"
+     },
+     "changes": "The threat was to people the accused believed he was interested in (his family), and the purpose was to delay an act.",
+     "tips": [
+      "Confirm the officer is a 'public servant' within s.21 of the Penal Code before charging; if not, consider s.506."
+     ],
+     "accused": {
+      "name": "Lee Ah Moi",
+      "id": "NRIC No. S6251847J",
+      "age": "64"
+     },
+     "when": {
+      "date": "21st July 2026",
+      "time": "4.40 pm",
+      "place": "the common corridor of Blk 945 Hougang Street 92"
+     }
+    }
+   ]
+  },
+  {
+   "section": "206",
+   "title": "Fraudulent removal or concealment of property to prevent its seizure",
+   "punishable": "section 206 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Removed, concealed, transferred or delivered",
+     "type": "select",
+     "options": [
+      "remove",
+      "conceal",
+      "transfer to one {person},",
+      "deliver to one {person},"
+     ]
+    },
+    {
+     "id": "person",
+     "label": "Transferee (if any, name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    },
+    {
+     "id": "prevent",
+     "label": "To prevent it being taken",
+     "type": "select",
+     "options": [
+      "as a forfeiture under a sentence which had been pronounced by a court of justice",
+      "as a forfeiture under a sentence which you knew to be likely to be pronounced by a court of justice",
+      "in satisfaction of a fine under a sentence which had been pronounced by a court of justice",
+      "in execution of an order which had been made by a court of justice in a civil suit",
+      "in execution of an order which you knew to be likely to be made by a court of justice in a civil suit"
+     ]
+    },
+    {
+     "id": "detail",
+     "label": "Sentence, order or proceedings",
+     "placeholder": "the judgment in DC/OC 123/2026"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "moving the said car to a car park in Johor"
+    }
+   ],
+   "particulars": "did fraudulently {act} {property}, intending thereby to prevent the said property from being taken {prevent}, namely {detail}, to wit, by {how}",
+   "notes": [
+    "s.206: fraudulently removing, concealing, transferring or delivering to any person any property or interest in it, intending to prevent it being taken as a forfeiture or in satisfaction of a fine under a sentence pronounced (or known to be likely to be pronounced) by a court or other competent authority, or in execution of a decree or order, or under an enforcement order, made (or known to be likely to be made) by a court in a civil suit.",
+    "Max: imprisonment up to 2 years, or fine, or both.",
+    "Elements: fraudulent intent; the act (remove, conceal, transfer, deliver); the purpose of defeating forfeiture, a fine or civil execution; the sentence or order existed or the accused knew it was likely. Edit 'court of justice' to 'other competent authority' where that is the source of the sentence.",
+    "Near misses: a fraudulent claim to the property to prevent seizure is s.207; suffering a fraudulent decree is s.208; fraudulently removing property to defeat creditors generally is s.421; preventing a debt being available for creditors is s.422.",
+    "Evidence: the judgment, order or charge showing the likely forfeiture; seizure attempts by the bailiff or police; transfer records (LTA, bank), dates showing the transfer followed the order, and the transferee's statement.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Car hidden from the bailiff",
+     "scenario": "After a court ordered his car to be seized in execution of a judgment debt, the accused drove it to a relative's private car park and covered it, telling the bailiff he had sold it.",
+     "values": {
+      "act": 1,
+      "person": "none",
+      "property": "a motor car bearing registration number SKP5512E",
+      "prevent": 3,
+      "detail": "the order for seizure and sale made in DC/ORC 451/2026",
+      "how": "parking the said car in a covered lot at a private car park at 18 Yishun Industrial Street 1 and telling the bailiff that you had sold it"
+     },
+     "accused": {
+      "name": "Kwek Chee Hong",
+      "id": "NRIC No. S7351624G",
+      "age": "53"
+     },
+     "when": {
+      "date": "18th August 2026",
+      "time": "2.00 pm",
+      "place": "18 Yishun Industrial Street 1"
+     }
+    },
+    {
+     "title": "Transferring cash to a sister before a confiscation hearing",
+     "scenario": "Charged with cheating and knowing the court was likely to order forfeiture of the proceeds, the accused transferred S$40,000 from his account to his sister's account.",
+     "values": {
+      "act": 2,
+      "person": "Tan Mei Hua, NRIC No. S8251473C",
+      "property": "a sum of S$40,000 standing in your DBS bank account ending 4417",
+      "prevent": 1,
+      "detail": "the forfeiture order likely to be pronounced in the proceedings on your charges of cheating",
+      "how": "transferring the said sum by FAST transfer to the bank account of the said Tan Mei Hua"
+     },
+     "changes": "Transfer to another person, before the sentence was pronounced but when he knew forfeiture was likely.",
+     "tips": [
+      "Check the timing of the transfer against the charge and court dates. Consider whether the sister knew (s.207 or abetment)."
+     ],
+     "accused": {
+      "name": "Tan Wei Ming",
+      "id": "NRIC No. S8551362D",
+      "age": "41"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "11.30 am",
+      "place": "Blk 421 Ang Mo Kio Avenue 10 #05-1149"
+     }
+    }
+   ]
+  },
+  {
+   "section": "175",
+   "title": "Omitting to produce a document to a public servant",
+   "punishable": "section 175({who:under}) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Produce or deliver up",
+     "type": "select",
+     "options": [
+      "produce",
+      "deliver up"
+     ]
+    },
+    {
+     "id": "doc",
+     "label": "Document or electronic record",
+     "placeholder": "the sales invoices of your shop for March 2026"
+    },
+    {
+     "id": "ps",
+     "label": "Public servant (name and rank)",
+     "placeholder": "Inspector Tan Wei Ming of the Singapore Police Force"
+    },
+    {
+     "id": "law",
+     "label": "Legal duty (under ...)",
+     "placeholder": "a written order issued under section 20(1)(a)(i) of the Criminal Procedure Code 2010 dated 2nd April 2026"
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "failing to produce the said invoices at the time and place stated in the said order"
+    },
+    {
+     "id": "who",
+     "label": "Accused is",
+     "type": "select",
+     "options": [
+      "an individual",
+      "not an individual (e.g. a company)"
+     ],
+     "under": [
+      "a",
+      "b"
+     ]
+    }
+   ],
+   "particulars": "being legally bound by {law} to {act} {doc} to {ps}, a public servant, as such, did intentionally omit so to {act} the same, to wit, by {how}",
+   "notes": [
+    "s.175: a person legally bound to produce or deliver up any document or electronic record to a public servant, as such, who intentionally omits to do so.",
+    "Max: (a) individual: up to 1 month, or fine up to $1,500, or both; (b) any other case: fine up to $10,000.",
+    "Prove the legal duty: the written order (e.g. a CPC s.20 order to produce a document at a stated time and place) and its service on the accused, and that the omission was intentional (reminders, the accused's replies). Name the officer who issued the order; under CPC s.20(1) a police officer must be of or above the rank of sergeant, or an authorised person.",
+    "Near misses: omitting to give notice or information a person is legally bound to give is s.176; refusing to answer a public servant's questions is s.179; giving false information is s.177 or 182. Destroying a document to prevent its production as evidence is s.204.",
+    "Evidence: the order with proof of service, the time and place stated, the officer's record that nothing was produced, and any reason given.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Shop owner ignores a CPC s.20 order",
+     "scenario": "Investigating a cheating case, an Inspector served a written order on the accused to produce her shop's sales invoices for March 2026 at Ang Mo Kio Police Division by 10 am on 9th April. She did not turn up or send them, despite two reminders.",
+     "values": {
+      "act": 0,
+      "doc": "the sales invoices of your shop for March 2026",
+      "ps": "Inspector Tan Wei Ming of the Singapore Police Force",
+      "law": "a written order issued under section 20(1)(a)(i) of the Criminal Procedure Code 2010 dated 2nd April 2026",
+      "how": "failing to produce the said invoices at Ang Mo Kio Police Division Headquarters by 10.00 am on 9th April 2026, the time and place stated in the said order",
+      "who": 0
+     },
+     "tips": [
+      "Date, time and place of the charge: the deadline and place in the order."
+     ],
+     "accused": {
+      "name": "Lim Siew Ling",
+      "id": "NRIC No. S7852316C",
+      "age": "48"
+     },
+     "when": {
+      "date": "9th April 2026",
+      "time": "10.00 am",
+      "place": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9"
+     }
+    },
+    {
+     "title": "Coffee shop manager does not deliver up a CCTV recorder",
+     "scenario": "For a hit-and-run investigation, the accused, a coffee shop manager, was ordered to deliver up the shop's CCTV recorder at Hougang Neighbourhood Police Centre by noon on 12th May. He did not do so and gave no reason.",
+     "values": {
+      "act": 1,
+      "doc": "the CCTV recorder of the coffee shop at Blk 312 Hougang Avenue 5 containing the recordings for 3rd May 2026",
+      "ps": "Station Inspector Goh Kok Wee of the Singapore Police Force",
+      "law": "a written order issued under section 20(1)(a)(i) of the Criminal Procedure Code 2010 dated 5th May 2026",
+      "how": "failing to deliver up the said recorder at Hougang Neighbourhood Police Centre by 12.00 pm on 12th May 2026, the time and place stated in the said order",
+      "who": 0
+     },
+     "changes": "'Deliver up' rather than 'produce'; the recordings on the device are electronic records. If the accused is a company, choose limb (b) (fine up to $10,000) and use the company's name and UEN.",
+     "accused": {
+      "name": "Tan Chee Wah",
+      "id": "NRIC No. S7452183B",
+      "age": "52"
+     },
+     "when": {
+      "date": "12th May 2026",
+      "time": "12.00 pm",
+      "place": "Hougang Neighbourhood Police Centre"
+     }
+    }
+   ]
+  },
+  {
+   "section": "205",
+   "title": "False personation in a suit or criminal prosecution",
+   "punishable": "section 205 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "person",
+     "label": "Person personated (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act done in the assumed character",
+     "placeholder": "appeared in court and made a statement to the court"
+    },
+    {
+     "id": "proceeding",
+     "label": "Suit or criminal prosecution",
+     "placeholder": "the criminal prosecution of the said Tan Ah Kow in State Court 3 for an offence under section 323 of the Penal Code 1871"
+    }
+   ],
+   "particulars": "did falsely personate one {person}, and in such assumed character, in {proceeding}, {act}",
+   "notes": [
+    "s.205: falsely personating another, and in that assumed character making an admission or statement, confessing judgment, causing process to be issued, becoming bail or security, or doing any other act in a suit or criminal prosecution.",
+    "Max: up to 3 years, or fine, or both.",
+    "State the act done in the assumed character (e.g. 'stood bail for ...', 'made a statement to the court', 'signed the bail bond') and identify the suit or prosecution (case number, court, offence).",
+    "Near misses: cheating by personation outside proceedings is s.419; personating a public servant is s.170. If a document was signed in the other person's name, consider forgery (ss.463, 465) too.",
+    "Evidence: the court record or bail bond, the court officer's or bailor-interview record, photographs or CCTV at the court, and the real person's statement.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Brother answers a court mention in the accused's place",
+     "scenario": "The accused's brother was facing a charge of voluntarily causing hurt. The accused went to court in his brother's name, answered to his brother's name when the case was called and asked the court for an adjournment.",
+     "values": {
+      "person": "Lim Kok Hwa, NRIC No. S8952714B",
+      "act": "answered to the name of the said Lim Kok Hwa when the case was called and made a statement to the court asking for an adjournment",
+      "proceeding": "the criminal prosecution of the said Lim Kok Hwa in State Court 3 for an offence under section 323 of the Penal Code 1871"
+     },
+     "accused": {
+      "name": "Lim Kok Seng",
+      "id": "NRIC No. S9152836D",
+      "age": "35"
+     },
+     "when": {
+      "date": "14th May 2026",
+      "time": "9.30 am",
+      "place": "State Court 3, State Courts, 1 Havelock Square"
+     }
+    },
+    {
+     "title": "Standing bail under a friend's name",
+     "scenario": "The accused used a friend's NRIC and stood bail in the friend's name for an accused person, signing the bail bond as the friend.",
+     "values": {
+      "person": "Ong Wei Jie, NRIC No. S8852619H",
+      "act": "became bail for the said Tay Boon Keat by signing the bail bond in the name of the said Ong Wei Jie",
+      "proceeding": "the criminal prosecution of one Tay Boon Keat, NRIC No. S9052471E, for an offence under section 379 of the Penal Code 1871"
+     },
+     "changes": "The act is becoming bail. Consider a forgery charge for the signature on the bail bond as well.",
+     "accused": {
+      "name": "Chan Kah Wai",
+      "id": "NRIC No. S8552397G",
+      "age": "41"
+     },
+     "when": {
+      "date": "20th June 2026",
+      "time": "3.00 pm",
+      "place": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9"
+     }
+    }
+   ]
+  },
+  {
+   "section": "211",
+   "title": "False charge of an offence made with intent to injure",
+   "punishable": "section 211 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person falsely charged (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "mode",
+     "label": "Charge or proceeding",
+     "type": "select",
+     "options": [
+      "falsely charge the said {victim} with having committed {offence}, knowing that there was no just or lawful ground for such charge against the said {victim}",
+      "institute criminal proceedings against the said {victim} for {offence}, knowing that there was no just or lawful ground for such proceeding against the said {victim}",
+      "cause criminal proceedings to be instituted against the said {victim} for {offence}, knowing that there was no just or lawful ground for such proceeding against the said {victim}"
+     ]
+    },
+    {
+     "id": "offence",
+     "label": "Offence alleged",
+     "placeholder": "theft, an offence punishable under section 379 of the Penal Code 1871"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "lodging a police report alleging that the said Tan Ah Kow had stolen your handbag"
+    }
+   ],
+   "particulars": "did, with intent to cause injury to one {victim}, {mode}, to wit, by {how}",
+   "notes": [
+    "s.211: with intent to cause injury to any person, instituting or causing to be instituted criminal proceedings against that person, or falsely charging that person with having committed an offence, knowing there is no just or lawful ground for the proceeding or charge.",
+    "Max: up to 2 years, or fine, or both. If the criminal proceeding is instituted on a false charge of an offence punishable with death, or with imprisonment for 7 years or upwards: up to 7 years, and liable to fine. The higher limb needs a proceeding actually instituted, not just a false charge.",
+    "'Injury' (s.44) includes harm to body, mind, reputation or property. Prove the intent to injure (motive, messages) and knowledge that there was no ground (the accused's own admission, CCTV contradicting the report).",
+    "Near misses: giving false information to a public servant intending him to use his power to the injury of another is s.182; s.211 fits better where the false information names a person as the offender. Fabricating evidence: ss.192 and 193.",
+    "Evidence: the police report or complaint, the investigation showing it was false, the accused's statement, and the effect on the person charged (arrest, interview).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "False theft report against an ex-colleague",
+     "scenario": "After a quarrel, the accused lodged a police report that her former colleague had stolen her handbag at a food court. CCTV showed she still had the bag when she left. She admitted she wanted to get the colleague into trouble.",
+     "values": {
+      "victim": "Nur Aisyah binte Kamal, NRIC No. S9452183F",
+      "mode": 0,
+      "offence": "theft, an offence punishable under section 379 of the Penal Code 1871",
+      "how": "lodging a police report alleging that the said Nur Aisyah binte Kamal had stolen your handbag at the food court at Blk 712 Ang Mo Kio Avenue 6"
+     },
+     "accused": {
+      "name": "Teo Hui Min",
+      "id": "NRIC No. S9252418J",
+      "age": "34"
+     },
+     "when": {
+      "date": "4th March 2026",
+      "time": "9.15 pm",
+      "place": "Ang Mo Kio North Neighbourhood Police Centre"
+     }
+    },
+    {
+     "title": "False robbery report leading to an investigation",
+     "scenario": "To get back at a neighbour, the accused reported that the neighbour had robbed him at knifepoint at a void deck. The neighbour was arrested and investigated before CCTV showed nothing had happened.",
+     "values": {
+      "victim": "Kumar s/o Rajan, NRIC No. S8152763A",
+      "mode": 2,
+      "offence": "robbery, an offence punishable under section 392 of the Penal Code 1871",
+      "how": "lodging a police report alleging that the said Kumar s/o Rajan had robbed you of S$300 at knifepoint at the void deck of Blk 334 Yishun Ring Road, as a result of which he was arrested and investigated"
+     },
+     "changes": "Proceedings were caused to be instituted on a false charge of robbery, which is punishable with imprisonment of 7 years or more, so the higher limb applies: up to 7 years and liable to fine. Confirm with your DPP that the arrest and investigation amount to instituting a criminal proceeding.",
+     "accused": {
+      "name": "Wong Ah Huat",
+      "id": "NRIC No. S7252649E",
+      "age": "54"
+     },
+     "when": {
+      "date": "18th July 2026",
+      "time": "11.20 pm",
+      "place": "Yishun South Neighbourhood Police Centre"
+     }
+    }
+   ]
+  },
+  {
+   "section": "216",
+   "title": "Harbouring an offender who has escaped from custody or whose apprehension has been ordered",
+   "punishable": "section 216(1)({pun:under}) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Harbour or conceal",
+     "type": "select",
+     "options": [
+      "harbour",
+      "conceal"
+     ]
+    },
+    {
+     "id": "offender",
+     "label": "Person harboured (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "status",
+     "label": "Escaped or ordered to be apprehended",
+     "type": "select",
+     "options": [
+      "had escaped from lawful custody in which the said {offender} was held for {offence}",
+      "had been ordered by {ps}, in the exercise of lawful powers as a public servant, to be apprehended for {offence}"
+     ]
+    },
+    {
+     "id": "offence",
+     "label": "Offence (and conviction or charge)",
+     "placeholder": "robbery, an offence punishable under section 392 of the Penal Code 1871, with which he had been charged"
+    },
+    {
+     "id": "ps",
+     "label": "Public servant who ordered the arrest",
+     "placeholder": "a District Judge, by a warrant of arrest issued on 3rd March 2026"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "letting the said offender stay at your flat"
+    },
+    {
+     "id": "pun",
+     "label": "The offence is punishable with",
+     "type": "select",
+     "options": [
+      "death",
+      "imprisonment for life, or for up to 20 years",
+      "imprisonment of at least 1 year but less than 20 years (maximum)"
+     ],
+     "under": [
+      "a",
+      "b",
+      "c"
+     ]
+    }
+   ],
+   "particulars": "did {mode} one {offender}, knowing that the said {offender} {status}, with the intention of preventing the said {offender} from being apprehended, to wit, by {how}",
+   "notes": [
+    "s.216(1): where a person convicted of or charged with an offence, being in lawful custody for it, escapes, or a public servant in the exercise of lawful powers orders a person to be apprehended for an offence, whoever, knowing of the escape or order, harbours or conceals that person with the intention of preventing his apprehension.",
+    "Max (s.216(1)): (a) offence punishable with death: up to 10 years, and liable to fine; (b) punishable with life or up to 20 years: up to 7 years, and liable to fine; (c) punishable with imprisonment which may extend to 1 year and not to 20 years: up to one quarter of the longest term for that offence, or fine, or both. Pick the limb from the punishment of the offence the person was in custody for or ordered to be arrested for.",
+    "'Harbour' includes supplying shelter, food, drink, money, clothes, arms, ammunition or means of conveyance, or helping a person in any way to evade apprehension (s.216B). 'Offence' includes overseas conduct for which the person is liable to be apprehended or detained in Singapore under extradition law or otherwise (s.216(2)).",
+    "Prove knowledge of the escape or the order (e.g. the accused was told of the warrant, saw the news, or was asked by police) and the intention to prevent apprehension. Without an escape or an order, use s.212 (harbouring an offender to screen him from punishment). Harbouring robbers or gang-robbers: s.216A.",
+    "Evidence: the custody record or warrant of arrest, how the accused knew of it, CCTV or lift records, messages, money or items supplied.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hiding a cousin wanted on a warrant",
+     "scenario": "The accused's cousin was charged with robbery and a warrant was issued when he failed to attend court. Police told the accused about the warrant, but she let him stay in her flat for two weeks and lied that she had not seen him.",
+     "values": {
+      "mode": 0,
+      "offender": "Hafiz bin Ramli, NRIC No. S9552176H",
+      "status": 1,
+      "offence": "robbery, an offence punishable under section 392 of the Penal Code 1871, with which he had been charged",
+      "ps": "a District Judge, by a warrant of arrest issued on 3rd March 2026",
+      "how": "letting the said Hafiz bin Ramli stay at your flat from 5th March 2026 to 19th March 2026 and telling police officers that you had not seen him",
+      "pun": 2
+     },
+     "tips": [
+      "Robbery is punishable with up to 10 years (14 years at night), so limb (c): up to a quarter of that term. Check the time of the robbery charged."
+     ],
+     "accused": {
+      "name": "Siti Rahmah binte Osman",
+      "id": "NRIC No. S8852134D",
+      "age": "38"
+     },
+     "when": {
+      "date": "19th March 2026",
+      "time": "6.30 am",
+      "place": "Blk 640 Hougang Avenue 8 #09-312"
+     }
+    },
+    {
+     "title": "Driving an escaped detainee away from a hospital",
+     "scenario": "A man charged with voluntarily causing grievous hurt by dangerous weapons escaped from police custody while at a hospital. The accused, his friend, knew of the escape and drove him to a flat to hide.",
+     "values": {
+      "mode": 1,
+      "offender": "Raymond Teo Kah Leng, NRIC No. S8752694C",
+      "status": 0,
+      "offence": "voluntarily causing grievous hurt by dangerous weapons, an offence punishable under section 326 of the Penal Code 1871, with which he had been charged",
+      "ps": "none",
+      "how": "driving the said Raymond Teo Kah Leng in your car from the hospital to a flat at Blk 255 Yishun Ring Road and hiding him there",
+      "pun": 1
+     },
+     "changes": "Escape from lawful custody rather than an order for apprehension. s.326 is punishable with life imprisonment, so limb (b): up to 7 years, and liable to fine.",
+     "accused": {
+      "name": "Kelvin Lim Boon Hock",
+      "id": "NRIC No. S8652917A",
+      "age": "40"
+     },
+     "when": {
+      "date": "2nd August 2026",
+      "time": "4.10 pm",
+      "place": "Blk 255 Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "section": "404",
+   "title": "Dishonest misappropriation of a deceased person's property",
+   "punishable": "section 404 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Misappropriate or convert",
+     "type": "select",
+     "options": [
+      "misappropriate",
+      "convert to your own use"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "S$4,800 in cash"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "4,800"
+    },
+    {
+     "id": "deceased",
+     "label": "Deceased (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "emp",
+     "label": "Clerk or servant of the deceased?",
+     "type": "select",
+     "options": [
+      "",
+      ", you having been employed by the said {deceased} as a clerk or servant at the time of the said death"
+     ]
+    }
+   ],
+   "particulars": "did dishonestly {mode} {property}, valued at about S${value}, knowing that the said property was in the possession of one {deceased}, at the time of the death of the said {deceased} and had not since been in the possession of any person legally entitled to such possession{emp}",
+   "notes": [
+    "s.404: dishonestly misappropriating or converting to one's own use property, knowing that it was in the possession of a deceased person at the time of death and has not since been in the possession of any person legally entitled to it.",
+    "Max: up to 3 years, and liable to fine. If the offender was employed by the deceased as a clerk or servant at the time of death: up to 7 years (and liable to fine). Choose the second 'Clerk or servant' option only where that employment is proved; it adds the words that bring in the higher term.",
+    "Typical cases: taking cash or valuables from a flat after the occupant's death and before the next of kin or administrator takes over; a domestic worker or employee taking the employer's property after death (illustration).",
+    "Near misses: once the property is in the possession of someone legally entitled (executor, administrator, next of kin who has taken charge), taking it is theft (s.379) or criminal misappropriation (s.403); an executor dishonestly disposing of the estate is criminal breach of trust (s.405, illustration (a)).",
+    "Evidence: the time of death, what property was there (photographs, bank records, next of kin's list), who had access, and when the legally entitled person took possession.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Neighbour takes cash from a deceased neighbour's flat",
+     "scenario": "The accused found his elderly neighbour dead in her flat. Before calling the police, he took S$4,800 in cash from a drawer. No relative had yet been told of the death.",
+     "values": {
+      "mode": 0,
+      "property": "S$4,800 in cash",
+      "value": "4,800",
+      "deceased": "Low Ah Mui, NRIC No. S3852174B",
+      "emp": 0
+     },
+     "accused": {
+      "name": "Chia Boon Leong",
+      "id": "NRIC No. S6552813F",
+      "age": "61"
+     },
+     "when": {
+      "date": "11th January 2026",
+      "time": "7.40 am",
+      "place": "Blk 106 Ang Mo Kio Avenue 4 #05-311"
+     }
+    },
+    {
+     "title": "Domestic worker takes jewellery after her employer died",
+     "scenario": "On the night her employer died in hospital, the accused, his domestic worker, took his gold watch and jewellery from the flat before his children arrived and sent them to her family overseas.",
+     "values": {
+      "mode": 1,
+      "property": "one gold wristwatch and 3 gold rings",
+      "value": "18,500",
+      "deceased": "Ng Kok Leong, NRIC No. S3452716E",
+      "emp": 1
+     },
+     "changes": "She was his servant at the time of death, so the higher term (up to 7 years) applies; the second 'Clerk or servant' option prints the words that show this.",
+     "tips": [
+      "Prove her employment at the time of death with the work permit and the employer's records."
+     ],
+     "accused": {
+      "name": "Maria Lourdes Santos",
+      "id": "Philippine Passport No. P4521876C",
+      "age": "39"
+     },
+     "when": {
+      "date": "27th September 2026",
+      "time": "11.30 pm",
+      "place": "Blk 845 Yishun Street 81 #06-121"
+     }
+    }
+   ]
+  },
+  {
+   "section": "269",
+   "title": "Negligent act likely to spread infection of a disease dangerous to life",
+   "punishable": "section 269 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Unlawfully or negligently",
+     "type": "select",
+     "options": [
+      "unlawfully",
+      "negligently"
+     ]
+    },
+    {
+     "id": "disease",
+     "label": "Disease",
+     "placeholder": "tuberculosis, a disease dangerous to life"
+    },
+    {
+     "id": "know",
+     "label": "Knew or had reason to believe",
+     "type": "select",
+     "options": [
+      "which you knew",
+      "which you had reason to believe"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "going to work at a food stall while under a home isolation order for the said disease"
+    }
+   ],
+   "particulars": "did {mode} do an act {know} to be likely to spread the infection of {disease}, to wit, by {act}",
+   "notes": [
+    "s.269: whoever unlawfully or negligently does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life. Max: 1 year, or fine, or both.",
+    "Elements: (1) an act done unlawfully or negligently; (2) the act is in fact likely to spread the infection of a disease dangerous to life; (3) the accused knew or had reason to believe it was likely to do so. 'Negligently' (s.26F): doing an act a reasonable person would not do, or omitting an act a reasonable person would do. Name the disease and state that it is dangerous to life.",
+    "Near misses: done intentionally or rashly, s.270 (max 4 years). Knowingly disobeying a quarantine rule for vessels or between infected and other places, s.271. Breach of an order under public health legislation may be charged under that legislation instead; that legislation is not in Sources/.",
+    "Evidence: medical evidence of the diagnosis and that the disease is dangerous to life; the order or advice given to the accused (isolation order, doctor's advice) and proof he received it; where he went and whom he met (CCTV, phone location, witnesses).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Working at a food stall while under isolation",
+     "scenario": "Diagnosed with infectious tuberculosis and told by his doctor to stay home until cleared, the accused went back to work at a coffee shop drinks stall the next day and served customers for a full shift.",
+     "values": {
+      "mode": 1,
+      "disease": "tuberculosis, a disease dangerous to life",
+      "know": 0,
+      "act": "working at a drinks stall and serving customers there while you had infectious tuberculosis and had been advised by your doctor to stay at home until cleared"
+     },
+     "tips": [
+      "Get the doctor's written advice and the clinic record that it was explained to him; that proves knowledge."
+     ],
+     "accused": {
+      "name": "Lim Kok Seng",
+      "id": "NRIC No. S7253418C",
+      "age": "54"
+     },
+     "when": {
+      "date": "12th March 2026",
+      "time": "7.00 am",
+      "place": "the coffee shop at Blk 722 Ang Mo Kio Avenue 8 #01-2825"
+     }
+    },
+    {
+     "title": "Visiting a nursing home with a dangerous infection",
+     "scenario": "Told by the hospital that she had a dangerous infectious disease and must not visit vulnerable people, the accused visited her elderly father at a nursing home and spent an hour in a shared ward.",
+     "values": {
+      "mode": 1,
+      "disease": "measles, a disease dangerous to life",
+      "know": 1,
+      "act": "visiting a shared ward at a nursing home for about an hour while you were infected with measles"
+     },
+     "changes": "'Had reason to believe' rather than 'knew': the evidence is the hospital's advice, not an admission.",
+     "tips": [
+      "Expert evidence should confirm the disease is dangerous to life for the residents at risk."
+     ],
+     "accused": {
+      "name": "Tan Mei Ling",
+      "id": "NRIC No. S8853276H",
+      "age": "38"
+     },
+     "when": {
+      "date": "4th May 2026",
+      "time": "3.30 pm",
+      "place": "the nursing home at 7 Yishun Avenue 5"
+     }
+    }
+   ]
+  },
+  {
+   "section": "270",
+   "title": "Intentional or rash act likely to spread infection of a disease dangerous to life",
+   "punishable": "section 270 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Intentionally or rashly",
+     "type": "select",
+     "options": [
+      "intentionally",
+      "rashly"
+     ]
+    },
+    {
+     "id": "disease",
+     "label": "Disease",
+     "placeholder": "tuberculosis, a disease dangerous to life"
+    },
+    {
+     "id": "know",
+     "label": "Knew or had reason to believe",
+     "type": "select",
+     "options": [
+      "which you knew",
+      "which you had reason to believe"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "coughing deliberately at a police officer while telling him you had tuberculosis"
+    }
+   ],
+   "particulars": "did {mode} do an act {know} to be likely to spread the infection of {disease}, to wit, by {act}",
+   "notes": [
+    "s.270: whoever intentionally or rashly does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life. Max: 4 years, or fine, or both.",
+    "'Rashly' (s.26E): doing an act knowing there is a real risk that an effect will be caused, where it would have been unreasonable to take that risk. Rashness is also established if the act was done intentionally or knowingly (s.26E(3)).",
+    "Near misses: only negligent or unlawful, s.269 (max 1 year). Where actual hurt or grievous hurt is caused, consider the hurt provisions as well. Threatening to infect someone without an act likely to spread infection: consider s.506.",
+    "Evidence: diagnosis and medical evidence that the disease is dangerous to life and that the act could spread it; what the accused said and did (video, body-worn camera, witnesses); proof he knew of his infection.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Spitting at an officer after saying he was infected",
+     "scenario": "During an arrest, the accused, who had been diagnosed with infectious tuberculosis the week before, said he had the disease and spat in the arresting officer's face.",
+     "values": {
+      "mode": 0,
+      "disease": "tuberculosis, a disease dangerous to life",
+      "know": 0,
+      "act": "spitting in the face of Sergeant Koh Wei Jie, a police officer, after telling him that you had tuberculosis"
+     },
+     "tips": [
+      "Add a separate charge for the assault on the officer (s.332 or s.353) as the facts allow. Get the officer medically assessed and screened."
+     ],
+     "accused": {
+      "name": "Ramli bin Osman",
+      "id": "NRIC No. S7953284D",
+      "age": "47"
+     },
+     "when": {
+      "date": "19th June 2026",
+      "time": "11.20 pm",
+      "place": "the void deck of Blk 561 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Leaving hospital isolation to go drinking",
+     "scenario": "Warded in isolation with a dangerous infectious disease, the accused left the hospital against advice and spent the evening drinking with friends at a crowded coffee shop.",
+     "values": {
+      "mode": 1,
+      "disease": "measles, a disease dangerous to life",
+      "know": 0,
+      "act": "leaving the isolation ward of a hospital against medical advice and spending about 3 hours at a crowded coffee shop drinking with friends while you were infected with measles"
+     },
+     "changes": "'Rashly': he knew of the real risk of spreading the infection and it was unreasonable to take it.",
+     "accused": {
+      "name": "Chua Boon Hock",
+      "id": "NRIC No. S9153427F",
+      "age": "35"
+     },
+     "when": {
+      "date": "2nd August 2026",
+      "time": "8.30 pm",
+      "place": "the coffee shop at Blk 209 Hougang Street 21 #01-185"
+     }
+    }
+   ]
+  },
+  {
+   "section": "277",
+   "title": "Fouling the water of a public spring or reservoir",
+   "punishable": "section 277 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "water",
+     "label": "Public spring or reservoir",
+     "placeholder": "Lower Seletar Reservoir, a public reservoir"
+    },
+    {
+     "id": "act",
+     "label": "Corrupts or fouls",
+     "type": "select",
+     "options": [
+      "corrupt",
+      "foul"
+     ]
+    },
+    {
+     "id": "use",
+     "label": "Purpose it is ordinarily used for",
+     "placeholder": "the supply of water for public use"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "pouring about 20 litres of used engine oil into the said reservoir"
+    }
+   ],
+   "particulars": "did voluntarily {act} the water of {water}, so as to render it less fit for the purpose for which it is ordinarily used, namely {use}, to wit, by {how}",
+   "notes": [
+    "s.277: whoever voluntarily corrupts or fouls the water of any public spring or reservoir, so as to render it less fit for the purpose for which it is ordinarily used. Max: 3 years, or fine, or both.",
+    "Elements: (1) the water is that of a public spring or reservoir; (2) the accused voluntarily corrupted or fouled it; (3) it was thereby made less fit for its ordinary purpose. Describe the ordinary purpose (e.g. water supply, recreation) and how it was affected.",
+    "Near misses: making the air noxious, s.278. Mischief by damaging the reservoir's works, s.425 to 427. Pollution offences under environmental or water legislation may apply; that legislation is not in Sources/.",
+    "Evidence: water samples taken at the point of discharge and at a control point, laboratory analysis, the operator's evidence of the water's ordinary use and the effect on it, and evidence linking the accused (CCTV, containers, vehicle).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Dumping used engine oil into a reservoir",
+     "scenario": "The accused, a car workshop assistant, drove to a reservoir at night and poured four jerry cans of used engine oil into the water to avoid disposal fees. An oil slick spread along the bank.",
+     "values": {
+      "water": "Lower Seletar Reservoir, a public reservoir",
+      "act": 1,
+      "use": "the collection and storage of water for public supply",
+      "how": "pouring about 80 litres of used engine oil from jerry cans into the said reservoir"
+     },
+     "tips": [
+      "Seize the jerry cans for comparison with the samples. Get the reservoir operator's evidence on treatment and closure caused."
+     ],
+     "accused": {
+      "name": "Muhammad Faris bin Kamal",
+      "id": "NRIC No. S9653172G",
+      "age": "30"
+     },
+     "when": {
+      "date": "14th April 2026",
+      "time": "1.30 am",
+      "place": "the bank of Lower Seletar Reservoir off Yishun Avenue 1"
+     }
+    },
+    {
+     "title": "Pouring dye into a park reservoir as a prank",
+     "scenario": "The accused emptied several bottles of industrial dye into a reservoir used for recreation and as a water source, turning a section of it bright green.",
+     "values": {
+      "water": "Lower Seletar Reservoir, a public reservoir",
+      "act": 0,
+      "use": "the storage of water for public supply and for public recreation",
+      "how": "emptying 6 bottles of industrial dye into the said reservoir"
+     },
+     "changes": "'Corrupt' rather than 'foul', and two ordinary purposes are stated.",
+     "accused": {
+      "name": "Jayden Ong Kai Wen",
+      "id": "NRIC No. T0353481J",
+      "age": "23"
+     },
+     "when": {
+      "date": "1st November 2026",
+      "time": "4.15 pm",
+      "place": "the jetty at Lower Seletar Reservoir Park, Yishun Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "section": "278",
+   "title": "Making the atmosphere noxious to health",
+   "punishable": "section 278 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Place",
+     "placeholder": "the yard behind 15 Yishun Industrial Street 1"
+    },
+    {
+     "id": "persons",
+     "label": "Persons affected",
+     "type": "select",
+     "options": [
+      "persons in general dwelling in the neighbourhood",
+      "persons in general carrying on business in the neighbourhood",
+      "persons in general passing along a public way"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "burning plastic waste and rubber tyres in an open drum for several hours"
+    }
+   ],
+   "particulars": "did voluntarily vitiate the atmosphere in {where}, so as to make it noxious to the health of {persons}, to wit, by {how}",
+   "notes": [
+    "s.278: whoever voluntarily vitiates the atmosphere in any place so as to make it noxious to the health of persons in general dwelling or carrying on business in the neighbourhood or passing along a public way. Max: 3 years, or fine, or both.",
+    "Elements: (1) the accused voluntarily vitiated (fouled) the air in a place; (2) it became noxious to health, not merely unpleasant; (3) the people affected are persons in general in the neighbourhood or using a public way, not one individual. Choose the class of persons that fits the evidence.",
+    "Near misses: a mere common annoyance without harm to health is a public nuisance (s.268, punishable under s.290). Fouling water, s.277. Rash or negligent conduct with fire, s.285; with a dangerous or harmful substance, s.284. Environmental legislation on open burning or emissions may apply; it is not in Sources/.",
+    "Evidence: residents' and workers' complaints and statements (symptoms), medical records, air readings if taken, photographs and video of the smoke or fumes, and what was being burned or released.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Burning plastic and tyres in an industrial yard",
+     "scenario": "Over an afternoon, the accused burned plastic waste and old tyres in an open drum behind his workshop. Thick black smoke drifted into nearby workshops and several workers needed treatment for breathing difficulties.",
+     "values": {
+      "where": "the yard behind 15 Yishun Industrial Street 1",
+      "persons": 1,
+      "how": "burning plastic waste and rubber tyres in an open drum for about 4 hours"
+     },
+     "tips": [
+      "Record the affected workers and get their medical records; that shows the air was noxious to health."
+     ],
+     "accused": {
+      "name": "Goh Teck Huat",
+      "id": "NRIC No. S6853219A",
+      "age": "58"
+     },
+     "when": {
+      "date": "22nd May 2026",
+      "time": "2.00 pm",
+      "place": "15 Yishun Industrial Street 1"
+     }
+    },
+    {
+     "title": "Releasing chemical fumes in a residential block",
+     "scenario": "The accused mixed strong cleaning chemicals in large quantities in his corridor, producing fumes that spread through the floor and caused neighbours to cough and feel dizzy.",
+     "values": {
+      "where": "the common corridor of Blk 412 Hougang Avenue 10, 8th floor",
+      "persons": 0,
+      "how": "mixing large quantities of bleach and acid-based cleaning agents in pails along the said corridor, releasing fumes"
+     },
+     "changes": "The class affected is persons dwelling in the neighbourhood (the residents of the floor).",
+     "accused": {
+      "name": "Lee Ah Kow",
+      "id": "NRIC No. S6553148E",
+      "age": "61"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "9.00 pm",
+      "place": "Blk 412 Hougang Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "section": "283",
+   "title": "Causing danger, obstruction or injury in a public way or line of navigation",
+   "punishable": "section 283 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "how",
+     "label": "Act or omission",
+     "type": "select",
+     "options": [
+      "by doing an act, namely {act},",
+      "by omitting to take order with property in your possession or under your charge, namely {act},"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act or property (details)",
+     "placeholder": "stacking crates of goods across the five-foot way"
+    },
+    {
+     "id": "result",
+     "label": "Danger, obstruction or injury",
+     "type": "select",
+     "options": [
+      "danger",
+      "obstruction",
+      "injury"
+     ]
+    },
+    {
+     "id": "person",
+     "label": "Person affected",
+     "placeholder": "pedestrians"
+    },
+    {
+     "id": "way",
+     "label": "Public way or line of navigation",
+     "placeholder": "a public way, namely the five-foot way in front of Blk 105 Yishun Ring Road"
+    }
+   ],
+   "particulars": "did, {how} cause {result} to {person} in {way}",
+   "notes": [
+    "s.283: whoever, by doing any act, or by omitting to take order with any property in his possession or under his charge, causes danger, obstruction or injury to any person in any public way or public line of navigation. Max: fine up to $1,000 (no imprisonment).",
+    "Elements: (1) an act, or an omission to deal with property in the accused's possession or charge; (2) danger, obstruction or injury caused to a person; (3) in a public way or public line of navigation.",
+    "Near misses: a public nuisance more generally, s.268 (punishable under s.290). Rash or negligent driving, s.279. Rash or negligent conduct with a dangerous substance, fire, machinery or animals, ss.284 to 289. Specific road and street obstruction offences in other Acts (e.g. MOPONA) may fit better; check those templates.",
+    "Evidence: photographs or video of the obstruction, measurements of the space left, complaints and statements from people affected, earlier warnings given, and who owns or is in charge of the property.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Shopkeeper blocks a five-foot way with crates",
+     "scenario": "Despite earlier warnings, the accused stacked crates of goods across the full width of the five-foot way outside his shop, forcing pedestrians, including a wheelchair user, onto the road.",
+     "values": {
+      "how": 0,
+      "act": "stacking crates of goods outside your shop",
+      "result": 1,
+      "person": "pedestrians",
+      "way": "a public way, namely the five-foot way in front of Blk 105 Yishun Ring Road, by blocking its full width"
+     },
+     "tips": [
+      "Fine only, so it is often dealt with by summons. Photograph the full width and the people forced onto the road."
+     ],
+     "accused": {
+      "name": "Heng Kim Chuan",
+      "id": "NRIC No. S7153264B",
+      "age": "55"
+     },
+     "when": {
+      "date": "7th March 2026",
+      "time": "10.30 am",
+      "place": "Blk 105 Yishun Ring Road"
+     }
+    },
+    {
+     "title": "Unsecured scaffolding pole falls onto a footpath",
+     "scenario": "The accused, the site supervisor, left a loose scaffolding pole leaning over the site hoarding. It fell onto the public footpath and struck a passer-by on the shoulder.",
+     "values": {
+      "how": 1,
+      "act": "a scaffolding pole left unsecured and leaning over the site hoarding",
+      "result": 2,
+      "person": "one Wong Siew Lan, NRIC No. S7553186D,",
+      "way": "a public way, namely the footpath along Ang Mo Kio Avenue 6 beside Blk 712"
+     },
+     "changes": "An omission to take order with property under his charge, and injury to a named person.",
+     "tips": [
+      "If the injury is more than minor, consider s.337 or s.338 instead (check those templates)."
+     ],
+     "accused": {
+      "name": "Ravi s/o Muniandy",
+      "id": "NRIC No. S7453291H",
+      "age": "52"
+     },
+     "when": {
+      "date": "18th August 2026",
+      "time": "4.45 pm",
+      "place": "Ang Mo Kio Avenue 6 beside Blk 712"
+     }
+    }
+   ]
+  },
+  {
+   "section": "284",
+   "title": "Rash or negligent conduct with a dangerous or harmful substance",
+   "offenceUnder": "section 284(1){limb:under} of the Penal Code 1871",
+   "punishable": "section 284(3){pen:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "substance",
+     "label": "Dangerous or harmful substance",
+     "placeholder": "a bottle of concentrated hydrochloric acid"
+    },
+    {
+     "id": "rn",
+     "label": "Rashly or negligently",
+     "type": "select",
+     "options": [
+      "rashly",
+      "negligently"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Result (s.284(1))",
+     "type": "select",
+     "options": [
+      "to be likely to cause hurt or injury to any other person",
+      "to endanger human life",
+      "to cause hurt to one {victim}",
+      "to cause grievous hurt or injury to one {victim}",
+      "to cause the death of one {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person affected (limbs (c) to (e), name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act or omission (to wit)",
+     "placeholder": "leaving the said bottle uncapped on a low shelf in the common corridor"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment (s.284(3), must match the result)",
+     "type": "select",
+     "options": [
+      "limb (a) or (b): likely to cause hurt, or endangering life",
+      "limb (c): hurt caused",
+      "limb (d): grievous hurt or injury caused",
+      "limb (e): death caused"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+     ]
+    }
+   ],
+   "particulars": "did, with a dangerous or harmful substance, namely {substance}, do an act so {rn} as {limb}, to wit, by {act}",
+   "notes": [
+    "s.284(1): doing, with any dangerous or harmful substance, any act so rashly or negligently as (a) to be likely to cause hurt or injury to any other person; (b) to endanger human life; (c) to cause hurt to any other person; (d) to cause grievous hurt or injury to any other person; or (e) to cause the death of any other person. An 'act' includes omitting to take measures with a substance in one's possession sufficient to guard against probable danger to life, grievous hurt or hurt (s.284(2)). 'Dangerous or harmful substance' includes fire or anything likely to cause fire (s.284(4)).",
+    "Max (s.284(3)): limbs (a) or (b): up to 1 year, or fine up to $5,000, or both (s.284(3)(a)); (c): up to 3 years, or fine, or both (s.284(3)(b)); (d): up to 6 years, or fine, or both (s.284(3)(c)); (e): up to 7 years, or fine, or both (s.284(3)(d)). The 'Punishment' select must match the 'Result' select: (a)/(b) → (3)(a), (c) → (3)(b), (d) → (3)(c), (e) → (3)(d).",
+    "'Rashly' (s.26E): doing an act knowing there is a real risk that a circumstance exists or an effect will be caused, where it was unreasonable to take that risk; intention or knowledge also satisfies it. 'Negligently' (s.26F): doing what a reasonable person would not do, or omitting what a reasonable person would do; intention, knowledge or rashness also satisfies it. Choose the fault the evidence supports.",
+    "Near misses: a rash or negligent act not involving a dangerous substance is s.336 (endangering life), s.337 (hurt) or s.338 (grievous hurt); death by a rash or negligent act generally is s.304A. A fire that actually occurs is better charged under s.285 (with the s.286 presumption for cigarettes, embers and the like). Intentionally causing hurt with a corrosive or harmful substance: s.324 or 326, or the Corrosive and Explosive Substances and Offensive Weapons Act.",
+    "Evidence: the substance seized and its HSA or forensic report, photographs of how it was kept or used, medical reports for any person hurt, safety data sheets, and the accused's statement on what he knew of the risk.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Acid left in a common corridor",
+     "scenario": "The accused, a cleaning contractor, left an uncapped bottle of concentrated hydrochloric acid on the floor of an HDB common corridor while he went for lunch. Children were playing nearby. No one was hurt.",
+     "values": {
+      "substance": "a bottle of concentrated hydrochloric acid",
+      "rn": 1,
+      "limb": 0,
+      "victim": "none",
+      "act": "leaving the said bottle uncapped and unattended on the floor of the common corridor outside #06-321 for about an hour",
+      "pen": 0
+     },
+     "tips": [
+      "No one was hurt, so limb (a): likely to cause hurt or injury. Photograph the bottle where it was found and get the HSA report on the acid."
+     ],
+     "accused": {
+      "name": "Gan Kok Leong",
+      "id": "NRIC No. S7154312C",
+      "age": "55"
+     },
+     "when": {
+      "date": "16th March 2026",
+      "time": "12.40 pm",
+      "place": "the common corridor of Blk 412 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Burning rubbish near a gas cylinder, neighbour burnt",
+     "scenario": "The accused burnt rubbish in a metal bin beside a gas cylinder at the back of his shop, despite a neighbour warning him. The flames flared and burnt the neighbour's forearm.",
+     "values": {
+      "substance": "fire in a metal bin placed beside a liquefied petroleum gas cylinder",
+      "rn": 0,
+      "limb": 2,
+      "victim": "Lim Siew Hong, NRIC No. S8054217D",
+      "act": "burning rubbish in the said bin beside the gas cylinder after being warned of the danger, causing the flames to flare and burn the right forearm of the said Lim Siew Hong",
+      "pen": 1
+     },
+     "changes": "Fire counts as a dangerous or harmful substance (s.284(4)). Hurt caused, so limb (c) and punishment under s.284(3)(b). 'Rashly', because he went on after being warned of the risk.",
+     "tips": [
+      "If property was damaged by an actual fire, consider s.285(1)(c) as well.",
+      "Fire counts as a 'dangerous or harmful substance' for s.284 (s.284(4)). Where the fire itself spread and caused the harm, also consider s.285."
+     ],
+     "accused": {
+      "name": "Chew Ah Bah",
+      "id": "NRIC No. S6754218E",
+      "age": "59"
+     },
+     "when": {
+      "date": "9th July 2026",
+      "time": "8.15 pm",
+      "place": "the back lane behind Blk 210 Hougang Street 21"
+     }
+    }
+   ]
+  },
+  {
+   "section": "285",
+   "title": "Causing or contributing to the risk of a dangerous fire",
+   "offenceUnder": "section 285(1){limb:under} of the Penal Code 1871",
+   "punishable": "section 285(2){pen:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "thing",
+     "label": "Fire or thing likely to cause fire",
+     "placeholder": "a lighted cigarette"
+    },
+    {
+     "id": "rn",
+     "label": "Rashly or negligently",
+     "type": "select",
+     "options": [
+      "rashly",
+      "negligently"
+     ]
+    },
+    {
+     "id": "cause",
+     "label": "Caused or substantially contributed",
+     "type": "select",
+     "options": [
+      "cause a fire",
+      "substantially contribute to the risk of causing a fire"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Result of the fire (s.285(1))",
+     "type": "select",
+     "options": [
+      "the said fire was likely to cause hurt or injury to any other person",
+      "the said fire endangered human life",
+      "the said fire caused damage to property belonging to another person, namely {property}",
+      "the said fire caused hurt or injury to one {victim}",
+      "the said fire caused grievous hurt to one {victim}",
+      "the said fire caused the death of one {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)",
+      "(f)"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property damaged (limb (c), with owner)",
+     "placeholder": "the bicycle of one Tan Ah Kow parked at the said place"
+    },
+    {
+     "id": "victim",
+     "label": "Person affected (limbs (d) to (f), name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "What the accused did (to wit)",
+     "placeholder": "throwing the said cigarette, still lit, down the refuse chute"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment (s.285(2), must match the result)",
+     "type": "select",
+     "options": [
+      "limb (a) or (b)",
+      "limb (c): property damaged",
+      "limb (d): hurt or injury caused",
+      "limb (e): grievous hurt caused",
+      "limb (f): death caused"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)"
+     ]
+    }
+   ],
+   "particulars": "did, with {thing}, {rn} {cause}, which fire occurred, and {limb}, to wit, by {act}",
+   "notes": [
+    "s.285(1): whoever, with any fire or anything likely to cause fire, rashly or negligently causes or substantially contributes to the risk of causing a fire, if the fire occurs and (a) it is likely to cause hurt or injury to any other person; (b) it endangers human life; (c) it causes damage to, or diminishes the value or utility of, any property belonging to any other person or the Government; (d) it causes hurt or injury to any other person; (e) it causes grievous hurt to any other person; or (f) it causes death to any other person. For limb (c), describe the damage or loss of value or utility, and the owner (another person or the Government).",
+    "Max (s.285(2)): (a) or (b): up to 1 year, or fine up to $5,000, or both (s.285(2)(a)); (c): up to 18 months, or fine, or both (s.285(2)(b)); (d): up to 3 years, or fine, or both (s.285(2)(c)); (e): up to 6 years, or fine, or both (s.285(2)(d)); (f): up to 7 years, or fine, or both (s.285(2)(e)). The 'Punishment' select must match the 'Result' select.",
+    "Presumption (s.286): where a person deposits, drops, places or throws a cigarette or part of one, cigar, match stick, charcoal, incense, embers or anything likely to cause fire in a place, and a fire occurs there or nearby within 60 minutes, he is presumed, until the contrary is proved, to have substantially contributed to the risk of causing that fire. Record the times carefully.",
+    "'Rashly' (s.26E): doing an act knowing there is a real risk that a circumstance exists or an effect will be caused, where it was unreasonable to take that risk; intention or knowledge also satisfies it. 'Negligently' (s.26F): doing what a reasonable person would not do, or omitting what a reasonable person would do; intention, knowledge or rashness also satisfies it. Choose the fault the evidence supports.",
+    "Near misses: no fire occurred, but the conduct with fire was rash or negligent: s.284 (fire is a 'dangerous or harmful substance', s.284(4)). Fire set intentionally to damage property: mischief by fire (s.435 or 436). Death or hurt by a rash act not involving fire: s.304A, 337, 338.",
+    "Evidence: SCDF fire investigation report on the origin and cause, CCTV around the time (for the s.286 60-minute window), the item seized (cigarette butt, joss paper, charcoal), photographs of damage, repair quotes, and medical reports.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Lighted cigarette down the refuse chute",
+     "scenario": "The accused flicked a lit cigarette into the refuse chute hopper on his floor. About 15 minutes later a fire broke out in the bin centre and damaged the town council's refuse bin and chute door. CCTV showed him at the hopper.",
+     "values": {
+      "thing": "a lighted cigarette",
+      "rn": 1,
+      "cause": 1,
+      "limb": 2,
+      "property": "a refuse bin and the chute door of the bin centre belonging to Ang Mo Kio Town Council",
+      "victim": "none",
+      "act": "throwing the said cigarette, still lit, into the refuse chute hopper on the 9th floor",
+      "pen": 1
+     },
+     "tips": [
+      "The fire started within 60 minutes, so s.286 presumes he substantially contributed to the risk. Get the CCTV timestamps and the SCDF report."
+     ],
+     "accused": {
+      "name": "Lee Wei Jian",
+      "id": "NRIC No. S8854127B",
+      "age": "38"
+     },
+     "when": {
+      "date": "21st May 2026",
+      "time": "10.50 pm",
+      "place": "Blk 525 Ang Mo Kio Avenue 5"
+     }
+    },
+    {
+     "title": "Unattended joss paper burning injures a passer-by",
+     "scenario": "The accused burnt a large pile of joss paper on a grass patch in strong wind and walked away. Burning paper blew onto a passer-by, burning his neck and arm.",
+     "values": {
+      "thing": "burning joss paper",
+      "rn": 0,
+      "cause": 0,
+      "limb": 3,
+      "property": "none",
+      "victim": "Muthu s/o Raman, NRIC No. S6954213H",
+      "act": "burning a large pile of joss paper on the grass patch in strong wind and leaving it unattended, causing burning paper to be blown onto the said Muthu s/o Raman",
+      "pen": 2
+     },
+     "changes": "Hurt caused (limb (d)), so punishable under s.285(2)(c). 'Rashly': he knew it was windy and left the fire burning.",
+     "accused": {
+      "name": "Tan Ah Moi",
+      "id": "NRIC No. S5954218F",
+      "age": "67"
+     },
+     "when": {
+      "date": "27th August 2026",
+      "time": "7.30 pm",
+      "place": "the grass patch beside Blk 742 Yishun Avenue 5"
+     }
+    }
+   ]
+  },
+  {
+   "section": "287",
+   "title": "Rash or negligent conduct with machinery",
+   "offenceUnder": "section 287(1){limb:under} of the Penal Code 1871",
+   "punishable": "section 287(3){pen:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "machine",
+     "label": "Machinery",
+     "placeholder": "a mobile crane"
+    },
+    {
+     "id": "poss",
+     "label": "Possession or care",
+     "type": "select",
+     "options": [
+      "possession",
+      "care"
+     ]
+    },
+    {
+     "id": "rn",
+     "label": "Rashly or negligently",
+     "type": "select",
+     "options": [
+      "rashly",
+      "negligently"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Result (s.287(1))",
+     "type": "select",
+     "options": [
+      "to be likely to cause hurt or injury to any other person",
+      "to endanger human life",
+      "to cause hurt or injury to one {victim}",
+      "to cause grievous hurt to one {victim}",
+      "to cause the death of one {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person affected (limbs (c) to (e), name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act or omission (to wit)",
+     "placeholder": "operating the said crane with its safety cut-off switched off"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment (s.287(3), must match the result)",
+     "type": "select",
+     "options": [
+      "limb (a) or (b)",
+      "limb (c): hurt or injury caused",
+      "limb (d): grievous hurt caused",
+      "limb (e): death caused"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+     ]
+    }
+   ],
+   "particulars": "did, with machinery in your {poss}, namely {machine}, do an act so {rn} as {limb}, to wit, by {act}",
+   "notes": [
+    "s.287(1): doing, with any machinery in one's possession or under one's care, any act so rashly or negligently as (a) to be likely to cause hurt or injury to any other person; (b) to endanger human life; (c) to cause hurt or injury to any other person; (d) to cause grievous hurt to any other person; or (e) to cause the death of any other person. An 'act' includes omitting to take measures with the machinery sufficient to guard against probable danger to life, grievous hurt or hurt (s.287(2)).",
+    "Max (s.287(3)): (a) or (b): up to 1 year, or fine up to $5,000, or both (s.287(3)(a)); (c): up to 3 years, or fine, or both (s.287(3)(b)); (d): up to 6 years, or fine, or both (s.287(3)(c)); (e): up to 7 years, or fine, or both (s.287(3)(d)). The 'Punishment' select must match the 'Result' select.",
+    "'Rashly' (s.26E): doing an act knowing there is a real risk that a circumstance exists or an effect will be caused, where it was unreasonable to take that risk; intention or knowledge also satisfies it. 'Negligently' (s.26F): doing what a reasonable person would not do, or omitting what a reasonable person would do; intention, knowledge or rashness also satisfies it. Choose the fault the evidence supports.",
+    "Near misses: a rash or negligent act not involving machinery in the accused's possession or care: s.336, 337, 338, or s.304A for death. Driving a motor vehicle: the Road Traffic Act (e.g. s.64, 65) or s.279. Pulling down or repairing a building: s.288. Workplace safety breaches may also be dealt with under workplace safety legislation, which is not in Sources/.",
+    "Evidence: the machinery seized or inspected, an engineer's or MOM report, maintenance and safety records, CCTV, who was operating or in charge of it, and medical reports.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Forklift driven through a crowded loading bay",
+     "scenario": "The accused drove a forklift at speed through a loading bay with a raised load while workers were walking past. A pallet fell and struck a worker's foot, fracturing two toes.",
+     "values": {
+      "machine": "a forklift",
+      "poss": 1,
+      "rn": 0,
+      "limb": 3,
+      "victim": "Arif bin Kamal, NRIC No. S9054178J",
+      "act": "driving the said forklift at speed through the loading bay with its load raised while workers were walking past, causing a pallet to fall onto the right foot of the said Arif bin Kamal and fracture two of his toes",
+      "pen": 2
+     },
+     "tips": [
+      "A fracture is grievous hurt (s.320). Get the warehouse CCTV and the company's forklift safety rules."
+     ],
+     "accused": {
+      "name": "Kumar s/o Rajan",
+      "id": "NRIC No. S8354126A",
+      "age": "43"
+     },
+     "when": {
+      "date": "13th April 2026",
+      "time": "3.20 pm",
+      "place": "the loading bay of 5 Ang Mo Kio Industrial Park 2"
+     }
+    },
+    {
+     "title": "Unguarded wood saw at a home renovation",
+     "scenario": "A renovation contractor left a table saw running unguarded and unattended in a flat where the owner's children were moving around. No one was hurt.",
+     "values": {
+      "machine": "an electric table saw",
+      "poss": 0,
+      "rn": 1,
+      "limb": 0,
+      "victim": "none",
+      "act": "leaving the said saw switched on, running and unguarded in the living room of the said flat while you went downstairs",
+      "pen": 0
+     },
+     "changes": "An omission to guard against danger (s.287(2)), with no one hurt: limb (a), punishable under s.287(3)(a).",
+     "accused": {
+      "name": "Ng Boon Huat",
+      "id": "NRIC No. S7254183G",
+      "age": "54"
+     },
+     "when": {
+      "date": "2nd October 2026",
+      "time": "11.00 am",
+      "place": "Blk 688 Hougang Street 61 #09-112"
+     }
+    }
+   ]
+  },
+  {
+   "section": "289",
+   "title": "Negligent conduct with respect to an animal",
+   "offenceUnder": "section 289(1){limb:under} of the Penal Code 1871",
+   "punishable": "section 289(2){pen:under} of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "kn",
+     "label": "Knowingly or negligently",
+     "type": "select",
+     "options": [
+      "knowingly",
+      "negligently"
+     ]
+    },
+    {
+     "id": "animal",
+     "label": "Animal",
+     "placeholder": "a Rottweiler dog"
+    },
+    {
+     "id": "limb",
+     "label": "Result (s.289(1))",
+     "type": "select",
+     "options": [
+      "was likely to cause grievous hurt",
+      "endangered human life",
+      "caused grievous hurt to one {victim}",
+      "caused the death of one {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person affected (limbs (c), (d), name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Omission (to wit)",
+     "placeholder": "letting the said dog roam the void deck unleashed and unmuzzled"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment (s.289(2), must match the result)",
+     "type": "select",
+     "options": [
+      "limb (a) or (b)",
+      "limb (c): grievous hurt caused",
+      "limb (d): death caused"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ]
+    }
+   ],
+   "particulars": "did {kn} omit to take such measure with an animal, namely {animal}, as was sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt, from the said animal, and such omission {limb}, to wit, by {act}",
+   "notes": [
+    "s.289(1): knowingly or negligently omitting to take such measure with any animal as is sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt, from the animal, where the omission (a) is likely to cause grievous hurt; (b) endangers human life; (c) causes grievous hurt to any other person; or (d) causes the death of any other person.",
+    "Max (s.289(2)): (a) or (b): up to 1 year, or fine up to $5,000, or both (s.289(2)(a)); (c): up to 6 years, or fine, or both (s.289(2)(b)); (d): up to 7 years, or fine, or both (s.289(2)(c)). The 'Punishment' select must match the 'Result' select. There is no limb for simple hurt: a dog bite that causes only hurt is MOPONA s.10(1) (owner of a dog causing injury).",
+    "'Negligently' (s.26F): omitting what a reasonable person would do. 'Knowingly' fits where the accused knew of the danger (earlier attacks, warnings) and still took no measure.",
+    "Near misses: MOPONA s.10(1) (dog causing injury) and the other MOPONA dog nuisances; using an animal to hurt someone deliberately is s.324 or 326 ('by means of any animal').",
+    "Evidence: the animal's history (earlier bites, complaints, AVS records), photographs of the enclosure, leash or muzzle, CCTV, witness statements, and medical reports classifying the injury.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Dog with a history of attacks bites a child",
+     "scenario": "The accused's dog had bitten two people before and he had been warned by neighbours. He let it out unleashed at a playground, where it mauled a 7-year-old boy, leaving deep wounds that needed surgery and left permanent scarring on his face.",
+     "values": {
+      "kn": 0,
+      "animal": "a Rottweiler dog",
+      "limb": 2,
+      "victim": "Ryan Lim Jun Hao, Birth Certificate No. T1954213C",
+      "act": "letting the said dog out unleashed and unmuzzled at the playground despite knowing that it had bitten 2 persons before",
+      "pen": 1
+     },
+     "tips": [
+      "Permanent disfigurement of the face is grievous hurt (s.320). Record the earlier bite incidents and the neighbours' warnings to prove 'knowingly'."
+     ],
+     "accused": {
+      "name": "Chua Kok Wee",
+      "id": "NRIC No. S8154319H",
+      "age": "45"
+     },
+     "when": {
+      "date": "5th April 2026",
+      "time": "5.40 pm",
+      "place": "the playground beside Blk 618 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Python escapes from a poorly secured tank",
+     "scenario": "The accused kept a large python in a tank with a broken lid that he had not repaired. The snake escaped into the common corridor, where residents found it near a lift lobby. No one was hurt.",
+     "values": {
+      "kn": 1,
+      "animal": "a reticulated python about 3 metres long",
+      "limb": 0,
+      "victim": "none",
+      "act": "keeping the said python in a tank with a broken lid which you did not repair, allowing it to escape into the common corridor",
+      "pen": 0
+     },
+     "changes": "No one was hurt: limb (a) (likely to cause grievous hurt), punishable under s.289(2)(a).",
+     "accused": {
+      "name": "Wong Jun Kai",
+      "id": "NRIC No. S9254137D",
+      "age": "34"
+     },
+     "when": {
+      "date": "18th September 2026",
+      "time": "9.10 pm",
+      "place": "Blk 336 Yishun Avenue 11"
+     }
+    }
+   ]
+  },
+  {
+   "section": "291",
+   "title": "Continuing a public nuisance after being enjoined to stop",
+   "punishable": "section 291 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Repeat or continue",
+     "type": "select",
+     "options": [
+      "repeat",
+      "continue"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "The nuisance (to wit)",
+     "placeholder": "playing loud music through a karaoke set at the void deck past midnight"
+    },
+    {
+     "id": "servant",
+     "label": "Public servant who enjoined (name and office)",
+     "placeholder": "Sergeant Tan Wei Ming, a police officer"
+    },
+    {
+     "id": "order",
+     "label": "Injunction (when and how)",
+     "placeholder": "a verbal direction given to you at about 11.30 pm on the same day"
+    }
+   ],
+   "particulars": "did {mode} a public nuisance, to wit, by {act}, having been enjoined by {servant}, a public servant having lawful authority to issue such injunction, by {order}, not to repeat or continue such nuisance",
+   "notes": [
+    "s.291: whoever repeats or continues a public nuisance, having been enjoined by any public servant who has lawful authority to issue such injunction not to repeat or continue it. 'Public nuisance' (s.268): an act or illegal omission which causes any common injury, danger or annoyance to the public or to the people in general who dwell or occupy property in the vicinity, or which must necessarily cause injury, obstruction, danger or annoyance to persons who may have occasion to use any public right.",
+    "Max (s.291): up to 6 months, or fine, or both.",
+    "Prove the public servant's lawful authority to issue the injunction: name the power relied on in the statement (it is in other written law, not in s.291 itself) and record exactly what was said or written, and when. Without an injunction, charge the nuisance itself under s.290.",
+    "Evidence: the written notice or a record of the verbal direction (body-worn camera), proof of the nuisance before and after (videos, noise readings, residents' statements), and the time between the injunction and the repetition.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Karaoke at a void deck after a court order",
+     "scenario": "After residents complained, a Magistrate ordered the accused to stop holding late-night karaoke sessions at the void deck. Two weeks later he held another session past midnight.",
+     "values": {
+      "mode": 0,
+      "act": "playing loud music and singing through a karaoke set at the void deck, causing annoyance to the residents of the said block",
+      "servant": "a Magistrate of the State Courts",
+      "order": "an order dated 1st June 2026 directing you to stop holding karaoke sessions at the said void deck"
+     },
+     "tips": [
+      "Name the power under which the order or notice was made, and prove it was served on the accused. A police officer's on-the-spot direction is not shown to be an 'injunction' by a public servant with lawful authority unless a written law gives that power."
+     ],
+     "accused": {
+      "name": "Ismail bin Hamzah",
+      "id": "NRIC No. S7654128F",
+      "age": "50"
+     },
+     "when": {
+      "date": "14th June 2026",
+      "time": "12.15 am",
+      "place": "the void deck of Blk 152 Yishun Street 11"
+     }
+    },
+    {
+     "title": "Goods stacked on a walkway after a written notice",
+     "scenario": "After a written notice from a public officer to stop stacking crates of goods on a public walkway outside his shop, the accused kept doing so for two more weeks, forcing pedestrians onto the road.",
+     "values": {
+      "mode": 1,
+      "act": "stacking crates of goods on the public walkway outside your shop, obstructing pedestrians who had occasion to use the walkway",
+      "servant": "Lim Hui Ling, an enforcement officer of a public agency",
+      "order": "a written notice served on you on 1st September 2026"
+     },
+     "changes": "'Continue' rather than 'repeat': the obstruction never stopped after the notice. Name the officer's agency and the power used in the notice.",
+     "accused": {
+      "name": "Teo Chin Huat",
+      "id": "NRIC No. S6854312B",
+      "age": "58"
+     },
+     "when": {
+      "date": "15th September 2026",
+      "time": "10.00 am",
+      "place": "the walkway in front of Blk 205 Hougang Street 21 #01-87"
+     }
+    }
+   ]
+  },
+  {
+   "section": "307(1)",
+   "title": "Attempt to murder",
+   "punishable": "section 307(1) of the Penal Code 1871",
+   "named": false,
+   "deathOrLife": true,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Lim Ah Seng, NRIC No. S7654321B"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "stabbing him in the chest with a knife"
+    },
+    {
+     "id": "hurt",
+     "label": "Hurt caused?",
+     "type": "select",
+     "options": [
+      "",
+      ", and by the said act you caused hurt to the said {victim}"
+     ]
+    }
+   ],
+   "particulars": "did, with the intention of causing the death of one {victim}, do an act, to wit, {act}, under such circumstances that if you had by that act caused the death of the said {victim} you would have been guilty of murder{hurt}",
+   "notes": [
+    "s.307(1): doing any act with the intention of causing death, in circumstances that if death were caused the offender would be guilty of murder. The intention to cause death is the element: s.300(b) to (d) intentions are not enough (consider s.326 or s.308 instead).",
+    "Max (s.307(1)): imprisonment up to 15 years, and liable to fine. If hurt is caused to any person by the act: (a) imprisonment for life, and liable to caning; or (b) imprisonment up to 20 years, and liable to fine or caning or both. Choose 'Hurt caused?' to state it in the charge. A person under a life sentence who causes hurt may be punished with death (s.307(2), a separate row).",
+    "The act must go beyond preparation: buying and loading a gun, or poisoning food that stays in the accused's keeping, is not yet the offence; firing the gun or placing the food before the victim is (illustrations (c) and (d)).",
+    "Near misses: attempted culpable homicide not amounting to murder is s.308. Where intention to kill cannot be proved but grievous hurt was caused with a dangerous weapon, s.326. The attempt toggle should not be used with this template: the section is itself the attempt.",
+    "Evidence: the accused's words before and after the act, the weapon and how it was used, the number and site of wounds (medical report), and any planning (messages, purchases).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Stabbing his ex-partner in the chest, hurt caused",
+     "scenario": "After telling friends he would kill her, the accused waited outside his ex-partner's flat and stabbed her twice in the chest with a kitchen knife. She survived after surgery.",
+     "values": {
+      "victim": "Tan Mei Xin, NRIC No. S9255318D",
+      "act": "stabbing her twice in the chest with a kitchen knife",
+      "hurt": 1
+     },
+     "tips": [
+      "His earlier messages and statements to friends go to the intention to cause death.",
+      "Hurt was caused, so the higher range (life imprisonment, or up to 20 years) applies."
+     ],
+     "accused": {
+      "name": "Ng Wei Kang",
+      "id": "NRIC No. S8955143F",
+      "age": "37"
+     },
+     "when": {
+      "date": "14th April 2026",
+      "time": "10.40 pm",
+      "place": "the corridor outside Blk 213 Ang Mo Kio Avenue 3 #07-1430"
+     }
+    },
+    {
+     "title": "Pushing a man towards an oncoming lorry, no hurt (s.34)",
+     "scenario": "During a dispute, the accused and his friend shoved the victim off the kerb into the path of a lorry, shouting that they would kill him. The lorry swerved and missed him.",
+     "values": {
+      "victim": "Rahman bin Ismail, NRIC No. S8155276H",
+      "act": "pushing him off the kerb into the path of an oncoming lorry",
+      "hurt": 0
+     },
+     "s34": true,
+     "changes": "Read with s.34, and no hurt was caused, so the lower range (up to 15 years) applies.",
+     "accused": {
+      "name": "Lee Jun Hao",
+      "id": "NRIC No. S9455821C",
+      "age": "32",
+      "co": "Teo Kok Wei, NRIC No. S9355674B"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "1.15 am",
+      "place": "Hougang Avenue 1, near Blk 109"
+     }
+    }
+   ]
+  },
+  {
+   "section": "327",
+   "title": "Voluntarily causing hurt to extort property, or to constrain to an illegal act",
+   "punishable": "section 327 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act causing hurt (to wit)",
+     "placeholder": "punching him repeatedly on the face"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "extorting from the said {victim} {thing}",
+      "extorting from {other}, a person interested in the said {victim}, {thing}",
+      "constraining the said {victim} to do a thing which was illegal, namely to {thing}",
+      "constraining the said {victim} to do a thing which might facilitate the commission of an offence, namely to {thing}"
+     ]
+    },
+    {
+     "id": "thing",
+     "label": "Property extorted, or act constrained to",
+     "placeholder": "S$500 in cash"
+    },
+    {
+     "id": "other",
+     "label": "Person interested (if any)",
+     "placeholder": "Tan Ah Huat, NRIC No. S2345678B"
+    }
+   ],
+   "particulars": "did voluntarily cause hurt to one {victim}, for the purpose of {purpose}, to wit, by {act}",
+   "notes": [
+    "s.327: voluntarily causing hurt for the purpose of extorting from the sufferer, or from any person interested in the sufferer, any property or valuable security, or of constraining the sufferer or a person interested in the sufferer to do anything which is illegal or which may facilitate the commission of an offence.",
+    "Max (s.327): imprisonment up to 10 years, and liable to fine or caning.",
+    "Near misses: grievous hurt for the same purposes is s.329. Hurt to extort a confession or to compel restoration of property or satisfy a claim is s.330. Where property is actually taken in the presence of the victim by causing hurt or fear, consider robbery (s.390, 392, 394). Extortion without hurt: s.384 to 389.",
+    "Evidence: the victim's account of the demand and the hurt, medical report, messages showing the demand, and any money or property handed over.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Beating a debtor to make him pay",
+     "scenario": "The accused cornered a man who owed money to his friend's illegal gambling ring and slapped and punched him, demanding he hand over S$2,000 on the spot.",
+     "values": {
+      "victim": "Goh Chee Meng, NRIC No. S7855193A",
+      "act": "slapping his face and punching his chest several times",
+      "purpose": 0,
+      "thing": "S$2,000 in cash",
+      "other": "none"
+     },
+     "tips": [
+      "Whether the money was owed is no defence: the purpose of extorting property is enough. If he took money from the victim there and then, consider robbery (s.394)."
+     ],
+     "accused": {
+      "name": "Kumar s/o Rajan",
+      "id": "NRIC No. S8455627E",
+      "age": "42"
+     },
+     "when": {
+      "date": "11th June 2026",
+      "time": "10.20 pm",
+      "place": "the void deck of Blk 846 Yishun Ring Road"
+     }
+    },
+    {
+     "title": "Hurt to force a worker to sign a false statement",
+     "scenario": "The accused, a supervisor, twisted a worker's arm until he agreed to sign a statement falsely saying he had caused a workplace accident, so that the accused could avoid blame in an investigation.",
+     "values": {
+      "victim": "Md Hasan Ali, FIN No. G5355721P",
+      "act": "twisting his right arm behind his back",
+      "purpose": 2,
+      "thing": "sign a statement falsely stating that he had caused the accident at the worksite at 30 Ang Mo Kio Industrial Park 2 on 3rd March 2026",
+      "other": "none"
+     },
+     "changes": "The purpose is constraining him to do something illegal (making a false statement for an investigation), not extorting property.",
+     "accused": {
+      "name": "Ong Kah Seng",
+      "id": "NRIC No. S7655482J",
+      "age": "50"
+     },
+     "when": {
+      "date": "5th March 2026",
+      "time": "4.30 pm",
+      "place": "the site office at 30 Ang Mo Kio Industrial Park 2"
+     }
+    }
+   ]
+  },
+  {
+   "section": "330",
+   "title": "Voluntarily causing hurt to extort a confession or to compel restoration of property",
+   "punishable": "section 330 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "act",
+     "label": "Act causing hurt (to wit)",
+     "placeholder": "slapping him repeatedly on the face"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "extorting from the said {victim} a confession, namely {thing}",
+      "extorting from the said {victim} information which might lead to the detection of an offence or misconduct, namely {thing}",
+      "constraining the said {victim} to restore property, namely {thing}",
+      "constraining the said {victim} to satisfy a claim or demand, namely {thing}",
+      "constraining the said {victim} to give information which might lead to the restoration of property, namely {thing}"
+     ]
+    },
+    {
+     "id": "thing",
+     "label": "Confession, information, property or claim",
+     "placeholder": "that he had stolen cash from the shop till"
+    }
+   ],
+   "particulars": "did voluntarily cause hurt to one {victim}, for the purpose of {purpose}, to wit, by {act}",
+   "notes": [
+    "s.330: voluntarily causing hurt for the purpose of extorting from the sufferer, or from any person interested in the sufferer, any confession or information which may lead to the detection of an offence or misconduct; or of constraining the sufferer or a person interested in the sufferer to restore or cause the restoration of property or a valuable security, to satisfy any claim or demand, or to give information which may lead to the restoration of property. Where the person pressed is someone interested in the sufferer, edit the purpose to name him or her.",
+    "Max (s.330): imprisonment up to 7 years, and liable to fine or caning.",
+    "Typical cases: employers or shop owners hurting a suspected thief to make him confess or return goods; the illustrations also cover public officers torturing suspects. Suspecting the victim of theft is no defence.",
+    "Near misses: grievous hurt for the same purposes is s.331. Hurt to extort property or to constrain to an illegal act is s.327. Confining the victim as well: s.342 to 348 (s.348 for confinement to extort a confession or compel restoration).",
+    "Evidence: the victim's account, medical report and photographs, CCTV, witnesses, and what was said (the demand for a confession or the return of property).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Shop owner slaps a worker to make him confess to theft",
+     "scenario": "Suspecting his shop assistant of taking cash from the till, the accused slapped and kicked him in the back room until he admitted taking S$300.",
+     "values": {
+      "victim": "Aung Kyaw Min, FIN No. G7155214W",
+      "act": "slapping his face and kicking his legs several times",
+      "purpose": 0,
+      "thing": "that he had taken cash from the till of the said shop"
+     },
+     "tips": [
+      "Investigate the alleged theft separately; the confession obtained this way is not reliable evidence of it."
+     ],
+     "accused": {
+      "name": "Heng Boon Kiat",
+      "id": "NRIC No. S7055316G",
+      "age": "56"
+     },
+     "when": {
+      "date": "18th May 2026",
+      "time": "9.30 pm",
+      "place": "the back room of the provision shop at Blk 726 Ang Mo Kio Avenue 6 #01-4146"
+     }
+    },
+    {
+     "title": "Punching a man to make him return a phone",
+     "scenario": "Believing a neighbour had taken his mobile phone, the accused punched him and twisted his arm, demanding that he give the phone back.",
+     "values": {
+      "victim": "Faizal bin Yusof, NRIC No. S9055847B",
+      "act": "punching his face and twisting his left arm",
+      "purpose": 2,
+      "thing": "a mobile phone which you believed the said Faizal bin Yusof had taken"
+     },
+     "changes": "The purpose is compelling restoration of property rather than a confession.",
+     "accused": {
+      "name": "Lim Chee Wai",
+      "id": "NRIC No. S8255379H",
+      "age": "44"
+     },
+     "when": {
+      "date": "7th October 2026",
+      "time": "8.15 pm",
+      "place": "the corridor outside Blk 461 Hougang Avenue 10 #05-1231"
+     }
+    }
+   ]
+  },
+  {
+   "section": "356",
+   "title": "Assault or criminal force in committing or attempting theft of property worn or carried",
+   "punishable": "section 356 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "force",
+     "label": "Assault or criminal force",
+     "type": "select",
+     "options": [
+      "use criminal force on",
+      "assault"
+     ]
+    },
+    {
+     "id": "stage",
+     "label": "Committing or attempting",
+     "type": "select",
+     "options": [
+      "committing theft of",
+      "attempting to commit theft of"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one gold chain valued at about S$1,800"
+    },
+    {
+     "id": "wear",
+     "label": "Worn or carried",
+     "type": "select",
+     "options": [
+      "wearing",
+      "carrying"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "grabbing the said chain from her neck"
+    }
+   ],
+   "particulars": "did {force} one {victim}, in {stage} {property}, which the said {victim} was then {wear}, to wit, by {act}",
+   "notes": [
+    "s.356: assaulting or using criminal force on any person in committing or attempting to commit theft of property which that person is then wearing or carrying. 'Criminal force' (s.350) is intentional force without consent, in order to commit an offence or knowing it likely to cause injury, fear or annoyance; 'assault' (s.351) is a gesture or preparation making the person apprehend criminal force.",
+    "Punishment (s.356): imprisonment of not less than 1 year and not more than 7 years (minimum term mandatory), and liable to caning.",
+    "Near misses: if the offender causes or attempts to cause hurt, wrongful restraint, or fear of instant death, hurt or wrongful restraint in order to commit the theft or carry the property away, it is robbery (s.390(2), 392). A snatch with no force on the person beyond taking the item may be theft (s.379) or theft in a dwelling (s.380). An attempt that fails is still within s.356 ('attempting to commit theft').",
+    "Evidence: CCTV, the victim's account of the force used, injuries or marks (e.g. from a chain), recovery of the property, and pawnshop records.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Chain snatch at a void deck",
+     "scenario": "The accused approached an elderly woman from behind and yanked the gold chain from her neck, pulling her backwards, then ran off with it.",
+     "values": {
+      "victim": "Wong Ah Lan, NRIC No. S4555213C",
+      "force": 0,
+      "stage": 0,
+      "property": "one 916 gold chain valued at about S$1,800",
+      "wear": 0,
+      "act": "yanking the said chain from her neck, pulling her backwards"
+     },
+     "tips": [
+      "If the yank caused hurt (e.g. a neck abrasion), robbery under s.394 or s.392 may be the right charge instead. Check pawnshops for the chain."
+     ],
+     "accused": {
+      "name": "Muhammad Iqbal bin Jaafar",
+      "id": "NRIC No. S9655184D",
+      "age": "30"
+     },
+     "when": {
+      "date": "23rd February 2026",
+      "time": "7.10 am",
+      "place": "the void deck of Blk 628 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Failed bag grab on a footpath",
+     "scenario": "The accused grabbed the strap of a woman's handbag and tugged at it, but she held on and shouted, and he fled without the bag.",
+     "values": {
+      "victim": "Siti Zubaidah binte Ali, NRIC No. S8855347J",
+      "force": 0,
+      "stage": 1,
+      "property": "one black handbag",
+      "wear": 1,
+      "act": "grabbing the strap of the said handbag and tugging at it"
+     },
+     "changes": "Attempting, not committing, the theft; the bag was being carried. Still s.356, with the same mandatory minimum.",
+     "accused": {
+      "name": "Tan Wei Liang",
+      "id": "NRIC No. S9155682F",
+      "age": "35"
+     },
+     "when": {
+      "date": "16th August 2026",
+      "time": "9.45 pm",
+      "place": "the footpath along Yishun Avenue 2, near Blk 360"
+     }
+    }
+   ]
+  },
+  {
+   "section": "357",
+   "title": "Assault or criminal force in attempting wrongfully to confine a person",
+   "punishable": "section 357 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "force",
+     "label": "Assault or criminal force",
+     "type": "select",
+     "options": [
+      "use criminal force on",
+      "assault"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "grabbing her arm and pulling her towards the storeroom"
+    }
+   ],
+   "particulars": "did {force} one {victim}, in attempting wrongfully to confine the said {victim}, to wit, by {act}",
+   "notes": [
+    "s.357: assaulting or using criminal force on any person in attempting wrongfully to confine that person. 'Wrongfully confine' (s.340): wrongfully restraining a person so as to prevent him or her from proceeding beyond certain circumscribing limits.",
+    "Max (s.357): imprisonment up to 1 year, or fine up to $3,000, or both.",
+    "Near misses: if the confinement was achieved, charge wrongful confinement (s.342; s.343 to 348 for longer or aggravated forms). Restraint without confinement: s.341. Force with no confining purpose: s.352. Force to outrage modesty: s.354.",
+    "Evidence: the victim's account of what the accused tried to do (e.g. pull into a room, lock a door), CCTV, witnesses, and the layout of the place.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Pulling a debtor towards a storeroom",
+     "scenario": "The accused grabbed a customer who owed him money and tried to drag her into the shop's storeroom to keep her there until she paid. She broke free.",
+     "values": {
+      "victim": "Chong Li Ping, NRIC No. S8355126E",
+      "force": 0,
+      "act": "grabbing her right arm and pulling her towards the storeroom of the said shop"
+     },
+     "accused": {
+      "name": "Seow Kok Hua",
+      "id": "NRIC No. S6955831A",
+      "age": "57"
+     },
+     "when": {
+      "date": "9th July 2026",
+      "time": "3.20 pm",
+      "place": "the shop at Blk 107 Yishun Ring Road #01-213"
+     }
+    },
+    {
+     "title": "Moving to lock a door on a man after a quarrel",
+     "scenario": "After a quarrel, the accused rushed towards the victim with a padlock, shouting that he would lock him in the bin centre. The victim ran out before the accused reached him.",
+     "values": {
+      "victim": "Peter Ho Kian Seng, NRIC No. S7555248D",
+      "force": 1,
+      "act": "rushing towards him with a padlock while shouting that you would lock him inside the bin centre"
+     },
+     "changes": "No contact, so 'assault' (a gesture making him apprehend criminal force) rather than criminal force.",
+     "accused": {
+      "name": "Yap Boon Huat",
+      "id": "NRIC No. S7255913K",
+      "age": "54"
+     },
+     "when": {
+      "date": "27th November 2026",
+      "time": "6.40 am",
+      "place": "the bin centre of Blk 334 Hougang Avenue 5"
+     }
+    }
+   ]
+  },
+  {
+   "section": "358",
+   "title": "Assault or use of criminal force on grave and sudden provocation",
+   "punishable": "section 358 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "force",
+     "label": "Assault or criminal force",
+     "type": "select",
+     "options": [
+      "use criminal force on",
+      "assault"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "provocation",
+     "label": "Provocation given (what the victim did)",
+     "placeholder": "spitting on your face"
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "pushing him away with both hands"
+    }
+   ],
+   "particulars": "did {force} one {victim}, on grave and sudden provocation given by the said {victim}, namely {provocation}, to wit, by {act}",
+   "notes": [
+    "s.358: whoever assaults or uses criminal force to any person on grave and sudden provocation given by that person. It is subject to the same Explanation as s.352: provocation does not mitigate if it was sought or voluntarily provoked by the offender as an excuse, if it was given by anything done in obedience to the law or by a public servant lawfully exercising his powers, or if it was given by anything done in the lawful exercise of private defence. Whether it was grave and sudden enough is a question of fact.",
+    "Max: 1 month, or fine up to $1,000, or both.",
+    "Criminal force is defined in s.350 and assault in s.351. Without such provocation, the charge is s.352 (max 3 months, or fine up to $1,500, or both). Where hurt is caused, look at s.323 or 334 (hurt on grave and sudden provocation) instead.",
+    "Usually framed where the facts show provocation from the victim; the prosecution may instead charge s.352 and leave provocation as mitigation. Record what the victim said or did immediately before, and how soon the accused reacted.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Push after being spat on",
+     "scenario": "In a quarrel over a parking lot, the victim spat in the accused's face. The accused immediately shoved him away with both hands. There was no injury.",
+     "values": {
+      "force": 0,
+      "victim": "Gary Lim Teck Soon, NRIC No. S7856203D",
+      "provocation": "spitting on your face",
+      "act": "pushing him on the chest with both hands"
+     },
+     "tips": [
+      "The push followed at once, so the provocation was sudden. If the accused walked away and came back later, use s.352."
+     ],
+     "accused": {
+      "name": "Raymond Chua Boon Leong",
+      "id": "NRIC No. S7256418B",
+      "age": "54"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "6.15 pm",
+      "place": "the car park of Blk 225 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Raising a fist after being slapped",
+     "scenario": "At a coffee shop the victim slapped the accused and insulted him. The accused raised his fist at the victim as if to strike him but was held back by friends.",
+     "values": {
+      "force": 1,
+      "victim": "Kenneth Ho Wei Liang, NRIC No. S8856143D",
+      "provocation": "slapping you on your face and insulting you",
+      "act": "raising your fist at him as if about to strike him"
+     },
+     "changes": "No contact, so 'assault' (s.351) rather than criminal force. The victim may face his own charges for the slap.",
+     "accused": {
+      "name": "Muhammad Faris bin Kamal",
+      "id": "NRIC No. S9156872H",
+      "age": "35"
+     },
+     "when": {
+      "date": "2nd May 2026",
+      "time": "10.40 pm",
+      "place": "the coffee shop at Blk 106 Hougang Avenue 1 #01-1299"
+     }
+    }
+   ]
+  },
+  {
+   "section": "386",
+   "title": "Extortion by putting a person in fear of death or grievous hurt",
+   "punishable": "section 386 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person put in fear (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "fear",
+     "label": "Fear of",
+     "type": "select",
+     "options": [
+      "death",
+      "grievous hurt"
+     ]
+    },
+    {
+     "id": "whom",
+     "label": "To whom",
+     "placeholder": "the said Tan Ah Kow"
+    },
+    {
+     "id": "property",
+     "label": "Property delivered",
+     "placeholder": "S$500 in cash"
+    },
+    {
+     "id": "recipient",
+     "label": "Delivered to",
+     "placeholder": "you"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "holding a knife to his neck and saying \"pay me or I will kill you\""
+    }
+   ],
+   "particulars": "did commit extortion by putting one {victim}, in fear of {fear} to {whom}, and thereby dishonestly inducing the said {victim} to deliver {property} to {recipient}, to wit, by {how}",
+   "notes": [
+    "s.386: whoever commits extortion by putting any person in fear of death or of grievous hurt to that person or to any other. Extortion (s.383): intentionally putting a person in fear of harm and thereby dishonestly inducing him to deliver property, a valuable security or anything signed or sealed that may be converted into one. Grievous hurt is defined in s.320.",
+    "Max: imprisonment of not less than 2 and not more than 10 years, and caning (mandatory).",
+    "Near misses: fear of other harm is s.384; no property delivered is s.387 (fear of death or grievous hurt) or s.385. Extortion in the presence of the person put in fear and of instant death, hurt or wrongful restraint is robbery (s.390(3)): charge s.392.",
+    "'To whom' may be the victim himself ('the said ...') or another person, e.g. 'his son, one ...' (the ', and thereby' that follows supplies the comma).",
+    "Evidence: the threats (messages, calls, recordings), proof of delivery (cash handed over, bank or PayNow transfers), and the victim's account of why he feared death or grievous hurt.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Debt collector threatens to kill a shop owner",
+     "scenario": "Over several visits the accused told a minimart owner he would be 'chopped to death' unless he paid S$2,000. Afraid, the owner transferred the money by PayNow.",
+     "values": {
+      "victim": "Ong Chee Hwa, NRIC No. S6956204K",
+      "fear": 0,
+      "whom": "the said Ong Chee Hwa",
+      "property": "S$2,000 by PayNow transfer",
+      "recipient": "you",
+      "how": "telling him at his minimart that he would be chopped to death unless he paid you S$2,000"
+     },
+     "tips": [
+      "Not in the victim's presence with fear of instant death at the moment of delivery, so extortion, not robbery."
+     ],
+     "accused": {
+      "name": "Lim Kok Seng",
+      "id": "NRIC No. S8356719F",
+      "age": "43"
+     },
+     "when": {
+      "date": "10th June 2026",
+      "time": "9.00 pm",
+      "place": "the minimart at Blk 729 Yishun Street 71 #01-120"
+     }
+    },
+    {
+     "title": "Threat to break a son's legs unless paid",
+     "scenario": "The accused told the victim by phone that his teenage son's legs would be broken unless she handed over S$5,000. She left the cash at the agreed place.",
+     "values": {
+      "victim": "Tan Siew Ling, NRIC No. S7456918C",
+      "fear": 1,
+      "whom": "her son, one Ryan Ng Jun Hao",
+      "property": "S$5,000 in cash",
+      "recipient": "you",
+      "how": "telephoning her and saying that her son's legs would be broken unless she paid you S$5,000"
+     },
+     "changes": "Fear of grievous hurt (fracture of a bone, s.320) to another person, her son.",
+     "accused": {
+      "name": "Desmond Koh Jun Wei",
+      "id": "NRIC No. S9456381C",
+      "age": "32"
+     },
+     "when": {
+      "date": "18th August 2026",
+      "time": "3.30 pm",
+      "place": "the void deck of Blk 456 Hougang Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "section": "387",
+   "title": "Putting a person in fear of death or grievous hurt in order to commit extortion",
+   "punishable": "section 387 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person put in fear (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "puts",
+     "label": "Puts or attempts",
+     "type": "select",
+     "options": [
+      "did put",
+      "did attempt to put"
+     ]
+    },
+    {
+     "id": "fear",
+     "label": "Fear of",
+     "type": "select",
+     "options": [
+      "death",
+      "grievous hurt"
+     ]
+    },
+    {
+     "id": "whom",
+     "label": "To whom",
+     "placeholder": "the said Tan Ah Kow"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "sending him a text message stating \"pay $5,000 or you will die\""
+    }
+   ],
+   "particulars": "in order to commit extortion, {puts} one {victim}, in fear of {fear} to {whom}, to wit, by {how}",
+   "notes": [
+    "s.387: whoever, in order to commit extortion, puts or attempts to put any person in fear of death or of grievous hurt to that person or to any other. Extortion: s.383. Grievous hurt: s.320.",
+    "Max (from 17/8/2026, Act 21 of 2025): imprisonment of not less than 2 and not more than 7 years, and liable to caning.",
+    "Near misses: if the property was delivered, use s.386. Fear of other harm without delivery is s.385. A threat without any demand for property may be criminal intimidation (s.506).",
+    "The attempt is built into the section ('did attempt to put'), so do not also read with s.511.",
+    "Evidence: the threats and the demand (messages, call logs, recordings), and the victim's account of the fear caused.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Threatening to kill unless paid, no money handed over",
+     "scenario": "The accused messaged a former business partner that he would be killed unless he paid S$10,000 within a week. The partner reported it to the police and paid nothing.",
+     "values": {
+      "victim": "Chan Wai Keong, NRIC No. S7756932E",
+      "puts": 0,
+      "fear": 0,
+      "whom": "the said Chan Wai Keong",
+      "how": "sending him WhatsApp messages stating that he would be killed unless he paid you S$10,000 within a week"
+     },
+     "tips": [
+      "Nothing was delivered, so s.387 rather than s.386."
+     ],
+     "accused": {
+      "name": "Heng Boon Huat",
+      "id": "NRIC No. S6656813G",
+      "age": "60"
+     },
+     "when": {
+      "date": "5th September 2026",
+      "time": "11.20 pm",
+      "place": "Blk 538 Ang Mo Kio Avenue 10 #07-2341"
+     }
+    },
+    {
+     "title": "Note threatening to hurt a child, never seen by the parent",
+     "scenario": "The accused slipped a note under a neighbour's door saying her daughter would be 'disfigured' unless S$3,000 was left at the bin centre. The neighbour was away and the note was found by police before she saw it.",
+     "values": {
+      "victim": "Rosmah binte Ali, NRIC No. S8656147J",
+      "puts": 1,
+      "fear": 1,
+      "whom": "her daughter",
+      "how": "slipping under the door of her flat a note stating that her daughter would be disfigured unless S$3,000 was left at the bin centre of Blk 311 Yishun Ring Road"
+     },
+     "changes": "The victim never saw the note, so 'did attempt to put' in fear. Permanent disfiguration of the head or face is grievous hurt (s.320).",
+     "accused": {
+      "name": "Tay Kian Meng",
+      "id": "NRIC No. S9056428A",
+      "age": "36"
+     },
+     "when": {
+      "date": "21st October 2026",
+      "time": "2.00 am",
+      "place": "Blk 311 Yishun Ring Road #05-1102"
+     }
+    }
+   ]
+  },
+  {
+   "section": "388",
+   "title": "Extortion by threat of accusation of a serious offence",
+   "punishable": "section 388 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person put in fear (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "whom",
+     "label": "Against whom",
+     "placeholder": "the said Tan Ah Kow"
+    },
+    {
+     "id": "limb",
+     "label": "Accusation of",
+     "type": "select",
+     "options": [
+      "having committed {accused}",
+      "having attempted to commit {accused}",
+      "having attempted to induce another person to commit {accused}"
+     ]
+    },
+    {
+     "id": "accused",
+     "label": "Accused of (offence threatened)",
+     "placeholder": "the offence of criminal breach of trust as an employee, punishable under section 408(1) of the Penal Code 1871 with imprisonment for a term which may extend to 15 years"
+    },
+    {
+     "id": "property",
+     "label": "Property delivered",
+     "placeholder": "S$3,000 in cash"
+    },
+    {
+     "id": "recipient",
+     "label": "Delivered to",
+     "placeholder": "you"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "telling him that you would report him to the police for misappropriating his employer's money unless he paid you"
+    }
+   ],
+   "particulars": "did commit extortion by putting one {victim}, in fear of an accusation against {whom} of {limb}, and thereby dishonestly inducing the said {victim} to deliver {property} to {recipient}, to wit, by {how}",
+   "notes": [
+    "s.388: whoever commits extortion by putting any person in fear of an accusation against that person or any other, of having committed or attempted to commit an offence punishable with death, with imprisonment for life, or with imprisonment for a term which may extend to 10 years, or of having attempted to induce any other person to commit such an offence. Extortion: s.383.",
+    "Max: imprisonment up to 10 years, and liable to fine or to caning.",
+    "The offence threatened must carry death, life imprisonment, or a term which may extend to 10 years. State it and its maximum in 'Accused of'. A threat to report a lesser offence is ordinary extortion (s.384). No property delivered: s.389. It does not matter whether the accusation is true (s.383 covers harm 'whether ... caused legally or illegally').",
+    "'Against whom': 'the said ...', or another person followed by a comma, e.g. 'his son, one [name],'.",
+    "Evidence: the messages or recordings of the threat and demand, proof of payment, and what the accused knew or claimed about the alleged offence.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Threat to report a cashier for theft unless paid",
+     "scenario": "The accused, a co-worker, told the cashier he had seen her pocket the day's cash takings entrusted to her and would report her unless she paid him S$1,500. She paid him in cash.",
+     "values": {
+      "victim": "Lee Mei Fang, NRIC No. S8556271H",
+      "whom": "the said Lee Mei Fang",
+      "limb": 0,
+      "accused": "the offence of criminal breach of trust as an employee, punishable under section 408(1) of the Penal Code 1871 with imprisonment for a term which may extend to 15 years",
+      "property": "S$1,500 in cash",
+      "recipient": "you",
+      "how": "telling her that you would report her to the police and the management for misappropriating the cash takings unless she paid you S$1,500"
+     },
+     "tips": [
+      "The offence threatened must carry at least a term which may extend to 10 years. Employee theft (s.381, up to 7 years) would not qualify; CBT as an employee (s.408(1), up to 15 years) does. Check the maximum in each case."
+     ],
+     "accused": {
+      "name": "Ng Wei Kiat",
+      "id": "NRIC No. S8156498B",
+      "age": "45"
+     },
+     "when": {
+      "date": "16th April 2026",
+      "time": "10.30 pm",
+      "place": "the supermarket at Blk 712 Ang Mo Kio Avenue 6 #01-4056"
+     }
+    },
+    {
+     "title": "Threat to accuse a son of robbery",
+     "scenario": "The accused told a man that he had a video of the man's son snatching a bag and punching its owner, and would give it to the police unless he paid S$8,000. The man paid by bank transfer.",
+     "values": {
+      "victim": "Rahim bin Osman, NRIC No. S6856734F",
+      "whom": "his son, one Hafiz bin Rahim,",
+      "limb": 0,
+      "accused": "the offence of robbery, punishable under section 392 of the Penal Code 1871 with imprisonment for a term of not more than 10 years",
+      "property": "S$8,000 by bank transfer",
+      "recipient": "you",
+      "how": "telling him that you would hand the police a video of his son committing robbery unless he paid you S$8,000"
+     },
+     "changes": "The accusation is against another person (his son).",
+     "accused": {
+      "name": "Joseph Tan Kok Hua",
+      "id": "NRIC No. S7956852D",
+      "age": "47"
+     },
+     "when": {
+      "date": "7th November 2026",
+      "time": "8.15 pm",
+      "place": "Blk 322 Hougang Avenue 5 #09-310"
+     }
+    }
+   ]
+  },
+  {
+   "section": "389",
+   "title": "Putting a person in fear of accusation of a serious offence in order to commit extortion",
+   "punishable": "section 389 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Person put in fear (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "puts",
+     "label": "Puts or attempts",
+     "type": "select",
+     "options": [
+      "did put",
+      "did attempt to put"
+     ]
+    },
+    {
+     "id": "whom",
+     "label": "Against whom",
+     "placeholder": "the said Tan Ah Kow"
+    },
+    {
+     "id": "limb",
+     "label": "Accusation of",
+     "type": "select",
+     "options": [
+      "having committed {accused}",
+      "having attempted to commit {accused}"
+     ]
+    },
+    {
+     "id": "accused",
+     "label": "Accused of (offence threatened)",
+     "placeholder": "the offence of criminal breach of trust as an employee, punishable under section 408(1) of the Penal Code 1871 with imprisonment for a term which may extend to 15 years"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "telling him that you would report him to the police for stealing from his employer unless he paid you S$3,000"
+    }
+   ],
+   "particulars": "in order to commit extortion, {puts} one {victim}, in fear of an accusation against {whom} of {limb}, to wit, by {how}",
+   "notes": [
+    "s.389: whoever, in order to commit extortion, puts or attempts to put any person in fear of an accusation against that person or any other, of having committed or attempted to commit an offence punishable with death, with imprisonment for life, or with imprisonment for a term which may extend to 10 years. Unlike s.388, it does not mention an accusation of attempting to induce another to commit such an offence.",
+    "Max: imprisonment up to 10 years, and liable to fine or to caning.",
+    "If property was delivered, use s.388. A threat to report a lesser offence with no delivery is s.385. The attempt is built in ('did attempt to put'); do not also read with s.511.",
+    "'Against whom': 'the said ...', or another person followed by a comma, e.g. 'his son, one [name],'.",
+    "Evidence: the threat and the demand, and the maximum punishment of the offence threatened.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Demand for money not to report an assault",
+     "scenario": "The accused told a neighbour he had CCTV footage of her husband beating a man and breaking his arm, and would give it to the police unless she paid S$4,000. She reported him instead.",
+     "values": {
+      "victim": "Jessica Loh Pei Ling, NRIC No. S9256418E",
+      "puts": 0,
+      "whom": "her husband, one Bernard Tan Kok Wee,",
+      "limb": 0,
+      "accused": "the offence of voluntarily causing grievous hurt, punishable under section 325 of the Penal Code 1871 with imprisonment for a term which may extend to 10 years",
+      "how": "telling her that you would give the police CCTV footage of her husband beating a man and breaking his arm unless she paid you S$4,000"
+     },
+     "tips": [
+      "The offence threatened must carry death, life imprisonment or a term which may extend to 10 years; if its maximum is lower, charge s.385 instead."
+     ],
+     "accused": {
+      "name": "Alvin Seah Chee Wei",
+      "id": "NRIC No. S8456902C",
+      "age": "42"
+     },
+     "when": {
+      "date": "3rd July 2026",
+      "time": "9.45 pm",
+      "place": "Blk 860 Yishun Avenue 4 #03-131"
+     }
+    },
+    {
+     "title": "Letter threatening to accuse a man of a serious offence",
+     "scenario": "The accused mailed a letter to a businessman saying she would tell the police he had sexually assaulted her unless he paid S$50,000. He handed the letter to the police and paid nothing.",
+     "values": {
+      "victim": "Goh Seng Kiat, NRIC No. S6756238J",
+      "puts": 0,
+      "whom": "the said Goh Seng Kiat",
+      "limb": 0,
+      "accused": "the offence of rape, punishable under section 375(2) of the Penal Code 1871 with imprisonment for a term which may extend to 20 years",
+      "how": "sending him a letter stating that you would tell the police he had raped you unless he paid you S$50,000"
+     },
+     "changes": "The offence threatened carries more than 10 years, so s.389 applies. Consider a separate charge for any false report actually made (s.182 or 211).",
+     "accused": {
+      "name": "Lina Teo Hui Shan",
+      "id": "NRIC No. S8856019A",
+      "age": "38"
+     },
+     "when": {
+      "date": "11th December 2026",
+      "time": "4.00 pm",
+      "place": "Blk 601 Ang Mo Kio Avenue 5 #11-2770"
+     }
+    }
+   ]
+  },
+  {
+   "section": "397",
+   "title": "Robbery when armed, or causing or attempting grievous hurt",
+   "punishable": "section {stage:under} read with section 397 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "stage",
+     "label": "Robbery or attempt",
+     "type": "select",
+     "options": [
+      "commit robbery of",
+      "attempt to commit robbery of"
+     ],
+     "under": [
+      "392",
+      "393"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one black iPhone 15 mobile phone"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "1,200"
+    },
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "weapon",
+     "label": "Deadly weapon (if any)",
+     "placeholder": "a knife"
+    },
+    {
+     "id": "gh",
+     "label": "Person hurt or attacked (if not the victim)",
+     "placeholder": "the said Tan Ah Kow"
+    },
+    {
+     "id": "aggr",
+     "label": "Aggravating fact (s.397)",
+     "type": "select",
+     "options": [
+      "were armed with a deadly weapon, namely {weapon}",
+      "used a deadly weapon, namely {weapon}",
+      "caused grievous hurt to {gh}",
+      "attempted to cause grievous hurt to {gh}",
+      "attempted to cause death to {gh}"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What was done (to wit)",
+     "placeholder": "pointing the said knife at him and demanding his mobile phone"
+    }
+   ],
+   "particulars": "did {stage} {property}, valued at about S${value}, from one {victim}, and at the time of so doing you {aggr}, to wit, by {act}",
+   "notes": [
+    "s.397: if, at the time of committing or attempting to commit robbery, the offender is armed with or uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the offender, and any other person jointly concerned in committing or attempting the robbery, is punished with caning of not less than 12 strokes, in addition to any other punishment under any other section. s.397 sets no punishment of its own besides the caning, so the charge is for robbery (s.392) or attempted robbery (s.393), read with s.397.",
+    "Max: robbery (s.392): 2 to 10 years and at least 6 strokes; after 7 pm and before 7 am, 3 to 14 years and at least 12 strokes. Attempted robbery (s.393): 2 to 7 years, and liable to caning. Plus s.397: caning of at least 12 strokes.",
+    "Do not also tick 'Attempt': the 'Robbery or attempt' select already prints s.393. Robbery is defined in s.390. 'Deadly weapon' is not defined in the Code; describe the weapon exactly and keep it as an exhibit.",
+    "Every person jointly concerned in the robbery is liable to the s.397 caning, even if only one was armed or caused the grievous hurt; read with s.34 for the co-accused. Hurt (not grievous) in robbery is s.394. Five or more persons: gang-robbery (s.395), read with s.397 where the facts fit.",
+    "Evidence: the weapon seized, CCTV, the victim's account of the weapon and threats, and a medical report showing grievous hurt (s.320) where that limb is used.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Knife pointed at a delivery rider at night",
+     "scenario": "At about 11.30 pm the accused pointed a knife at a delivery rider at a void deck and made him hand over his phone and wallet.",
+     "values": {
+      "stage": 0,
+      "property": "one Samsung Galaxy S25 mobile phone and one wallet containing S$80 in cash",
+      "value": "1,180",
+      "victim": "Hairul bin Rasid, NRIC No. S9557214D",
+      "weapon": "a kitchen knife",
+      "gh": "none",
+      "aggr": 1,
+      "act": "pointing the said kitchen knife at him and ordering him to hand over his mobile phone and wallet"
+     },
+     "changes": "Robbery after 7 pm and before 7 am, so s.392 carries 3 to 14 years and at least 12 strokes, and s.397 adds at least 12 more strokes.",
+     "tips": [
+      "State the time precisely: it decides the s.392 range."
+     ],
+     "accused": {
+      "name": "Shaun Lee Wei Hao",
+      "id": "NRIC No. S9857316B",
+      "age": "28"
+     },
+     "when": {
+      "date": "4th March 2026",
+      "time": "11.30 pm",
+      "place": "the void deck of Blk 433 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Attempted robbery, victim's arm fractured",
+     "scenario": "The accused and a friend tried to snatch a man's sling bag. When he resisted, the accused struck him with a metal rod, fracturing his arm. They fled without the bag.",
+     "values": {
+      "stage": 1,
+      "property": "one sling bag containing S$300 in cash",
+      "value": "350",
+      "victim": "Goh Seng Kiat, NRIC No. S6857439F",
+      "weapon": "none",
+      "gh": "the said Goh Seng Kiat",
+      "aggr": 2,
+      "act": "striking his left arm with a metal rod, fracturing it"
+     },
+     "changes": "Attempted robbery (s.393) read with s.397 for the grievous hurt. The friend is equally liable to the s.397 caning as a person jointly concerned; charge him the same way, adding 'together with' and s.34 (with the s.34 box ticked the ending reads 'section 393 read with section 397 read with section 34'; tidy it to 'sections 34 and 397' if preferred).",
+     "accused": {
+      "name": "Marcus Tan Jun Rong",
+      "id": "NRIC No. T0157624H",
+      "age": "25"
+     },
+     "when": {
+      "date": "19th July 2026",
+      "time": "2.10 pm",
+      "place": "the footpath beside Blk 215 Hougang Street 21"
+     }
+    }
+   ]
+  },
+  {
+   "section": "401",
+   "title": "Belonging to a gang of thieves",
+   "punishable": "section 401 of the Penal Code 1871",
+   "named": false,
+   "period": true,
+   "fields": [
+    {
+     "id": "gang",
+     "label": "Gang (members)",
+     "placeholder": "a gang consisting of yourself, Lim Ah Seng and Ong Boon Huat"
+    },
+    {
+     "id": "what",
+     "label": "Habitually committing",
+     "type": "select",
+     "options": [
+      "theft",
+      "robbery",
+      "theft or robbery"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "acting as the lookout while the other members stole motorcycle parts on not less than 8 occasions"
+    }
+   ],
+   "particulars": "did belong to a gang of persons, namely {gang}, associated for the purpose of habitually committing {what}, the said gang not being gang-robbers, to wit, by {how}",
+   "notes": [
+    "s.401: whoever belongs to any gang of persons associated for the purpose of habitually committing theft or robbery, and not being gang-robbers. Max: 7 years.",
+    "The elements are membership of a gang, an association for the purpose of habitual theft or robbery, and that they are not gang-robbers. Belonging to a gang associated for habitual gang-robbery is s.400; being one of 5 or more assembled to commit gang-robbery is s.402.",
+    "Charge the individual thefts or robberies as well, or instead, where they can be proved. s.401 suits evidence of an organised group (shared chats, division of roles, shared proceeds) across many incidents.",
+    "Evidence: the group's chats and call records, a schedule of the incidents with CCTV, recovered property and who sold it, and each member's role.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Lookout for a motorcycle-parts theft ring",
+     "scenario": "Over three months, the accused acted as lookout and driver for a group of four who stole motorcycle parts from HDB car parks at night, sharing the proceeds of sale.",
+     "values": {
+      "gang": "a gang consisting of yourself, Lim Kok Leong, Ong Wei Ming and Muhammad Firdaus bin Ali",
+      "what": 0,
+      "how": "acting as the lookout and driving the other members to and from HDB car parks where they stole motorcycle parts on not less than 12 occasions, and sharing in the proceeds"
+     },
+     "tips": [
+      "Attach a schedule of the 12 incidents. Charge the thefts (s.379A) as well where each can be proved."
+     ],
+     "accused": {
+      "name": "Teo Jun Kai",
+      "id": "NRIC No. S9757418E",
+      "age": "29"
+     },
+     "when": {
+      "from": "1st March 2026",
+      "to": "31st May 2026",
+      "places": "various HDB car parks in Ang Mo Kio and Yishun"
+     }
+    },
+    {
+     "title": "Member of a group snatching phones",
+     "scenario": "The accused was one of three men who repeatedly snatched phones from commuters at bus stops, using a motorcycle, and sold them to a dealer.",
+     "values": {
+      "gang": "a gang consisting of yourself, Raj s/o Kumar and Lee Chee Wai",
+      "what": 2,
+      "how": "riding the motorcycle used by the gang to snatch mobile phones from commuters on not less than 7 occasions and selling the phones to a dealer"
+     },
+     "changes": "'Theft or robbery': some snatches involved force (robbery), others not.",
+     "accused": {
+      "name": "Haziq bin Rosli",
+      "id": "NRIC No. T0257913G",
+      "age": "24"
+     },
+     "when": {
+      "from": "15th August 2026",
+      "to": "30th October 2026",
+      "places": "various bus stops in Hougang"
+     }
+    }
+   ]
+  },
+  {
+   "section": "407",
+   "title": "Criminal breach of trust by a carrier or warehouse keeper",
+   "punishable": "section 407 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "20 cartons of Marlboro cigarettes"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "3,200"
+    },
+    {
+     "id": "entrustedBy",
+     "label": "Entrusted by",
+     "placeholder": "one ABC Trading Pte Ltd (UEN 201912345K)"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "transportation for hire",
+      "storage for rent or charge"
+     ]
+    },
+    {
+     "id": "mode",
+     "label": "How (dishonestly ...)",
+     "placeholder": "selling the said property to a third party and keeping the proceeds"
+    }
+   ],
+   "particulars": "being entrusted with {property}, valued at about S${value}, by {entrustedBy}, for the purpose of {purpose}, did commit criminal breach of trust in respect of the said property, to wit, by dishonestly {mode}",
+   "notes": [
+    "s.407: whoever, being entrusted with property for the purpose of transportation for hire or storage for rent or charge, commits criminal breach of trust in respect of it. Max: 15 years, and liable to fine. Illustration: a carrier (transportation for hire) and a warehouse owner or operator (storage for rent or charge).",
+    "Criminal breach of trust is defined in s.405: dishonest misappropriation or conversion of entrusted property, or dishonest use or disposal in violation of a direction of law or legal contract.",
+    "Near misses: an employee entrusted in that capacity is s.408(1) (e.g. a driver employed by the logistics company, rather than the company or contractor itself). Ordinary entrustment is s.406. Write 'by one [name]' or 'by [company name] (UEN ...)' in the 'Entrusted by' field.",
+    "Evidence: the delivery order or storage agreement and the fee, the consignee's records showing non-delivery, GPS or delivery logs, where the goods went, and payments received.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Lorry owner sells the goods he was paid to deliver",
+     "scenario": "The accused, who runs his own lorry for hire, was paid S$350 to deliver 40 boxes of frozen seafood. He sold them to a restaurant instead and told the supplier they had been stolen.",
+     "values": {
+      "property": "40 boxes of frozen prawns",
+      "value": "6,400",
+      "entrustedBy": "Seaway Foods Pte Ltd (UEN 201857342R)",
+      "purpose": 0,
+      "mode": "selling the said property to a restaurant and keeping the proceeds"
+     },
+     "accused": {
+      "name": "Koh Boon Seng",
+      "id": "NRIC No. S7257640J",
+      "age": "54"
+     },
+     "when": {
+      "date": "12th May 2026",
+      "time": "3.00 pm",
+      "place": "Blk 3015 Ang Mo Kio Industrial Park 2"
+     }
+    },
+    {
+     "title": "Storage operator pawns a customer's stored jewellery",
+     "scenario": "The accused operated a self-storage unit business. He opened a customer's locker, took her jewellery box and pawned the contents.",
+     "values": {
+      "property": "one jewellery box containing 4 gold bangles",
+      "value": "8,200",
+      "entrustedBy": "one Lim Hui Ling, NRIC No. S8357219A",
+      "purpose": 1,
+      "mode": "removing the said property from the storage locker and pledging the bangles at a pawnshop for your own purposes"
+     },
+     "changes": "Storage for rent rather than transportation for hire.",
+     "accused": {
+      "name": "Tan Kok Wee",
+      "id": "NRIC No. S7957186C",
+      "age": "47"
+     },
+     "when": {
+      "date": "8th September 2026",
+      "time": "11.00 am",
+      "place": "the self-storage facility at 20 Yishun Industrial Street 1"
+     }
+    }
+   ]
+  },
+  {
+   "section": "414(2)",
+   "title": "Assisting in disposing of a stolen motor vehicle or motor vehicle part",
+   "offenceUnder": "section 414(1) of the Penal Code 1871",
+   "punishable": "section 414(2) of the said Code",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Assisted in",
+     "type": "select",
+     "options": [
+      "concealing",
+      "disposing of",
+      "making away with"
+     ]
+    },
+    {
+     "id": "property",
+     "label": "Property",
+     "placeholder": "one Honda motorcycle bearing registration number FBR1234K"
+    },
+    {
+     "id": "value",
+     "label": "Value (S$)",
+     "placeholder": "4,500"
+    },
+    {
+     "id": "kind",
+     "label": "Motor vehicle or part",
+     "type": "select",
+     "options": [
+      "a motor vehicle",
+      "a component part of a motor vehicle",
+      "component parts of a motor vehicle"
+     ]
+    },
+    {
+     "id": "origin",
+     "label": "Property obtained through",
+     "type": "select",
+     "options": [
+      "stolen property",
+      "property obtained in whole or in part through a criminal offence involving fraud or dishonesty"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "removing its registration plates and keeping it in your shed"
+    }
+   ],
+   "particulars": "did voluntarily assist in {mode} {property}, valued at about S${value}, being {kind}, which you knew or had reason to believe to be {origin}, to wit, by {how}",
+   "notes": [
+    "s.414(1): voluntarily assisting in concealing, disposing of or making away with property known or believed to be stolen or obtained through a criminal offence involving fraud or dishonesty. s.414(2): where the property is a motor vehicle or component part (as defined in s.379A(3)), the punishment is up to 5 years, and liable to fine (s.414(2)(a)), and the court may disqualify the person from holding or obtaining a driving licence for a period from release from imprisonment (s.414(2)(b)).",
+    "s.379A(3): 'motor vehicle' is a mechanically propelled vehicle intended or adapted for use on roads, including a trailer drawn by a motor vehicle; 'component part' includes any part attached to it, including a tyre, accessory or equipment.",
+    "Receiving or retaining the vehicle is s.411 (s.411(2) for motor vehicles). The thief is s.379A. Other property: s.414(1).",
+    "Evidence: the vehicle's identity (chassis and engine numbers, LTA records), the theft report, what the accused did with it (plates removed, resprayed, sold), and the price paid or received.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hiding a stolen motorcycle in a workshop",
+     "scenario": "A friend asked the accused to keep a motorcycle he had just stolen. The accused removed its plates and hid it under a cover at the back of his workshop.",
+     "values": {
+      "mode": 0,
+      "property": "one Yamaha motorcycle bearing registration number FBN4721T",
+      "value": "5,800",
+      "kind": 0,
+      "origin": 0,
+      "how": "removing its registration plates and hiding it under a cover at the back of your workshop"
+     },
+     "tips": [
+      "Ask the court to consider disqualification under s.414(2)(b)."
+     ],
+     "accused": {
+      "name": "Ng Kok Hua",
+      "id": "NRIC No. S7657328D",
+      "age": "50"
+     },
+     "when": {
+      "date": "27th April 2026",
+      "time": "10.30 am",
+      "place": "the workshop at 8 Yishun Industrial Street 1 #01-21"
+     }
+    },
+    {
+     "title": "Selling stolen car rims online",
+     "scenario": "The accused listed and sold four car rims online for a friend, knowing they had been removed from a car in a car park overnight.",
+     "values": {
+      "mode": 1,
+      "property": "4 alloy rims",
+      "value": "2,400",
+      "kind": 2,
+      "origin": 0,
+      "how": "listing them for sale on Carousell and selling them to a buyer for S$900"
+     },
+     "changes": "Component parts of a motor vehicle, not the vehicle itself.",
+     "accused": {
+      "name": "Darren Chia Wei Lun",
+      "id": "NRIC No. S9157842H",
+      "age": "35"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "8.15 pm",
+      "place": "Blk 631 Hougang Avenue 8 #04-112"
+     }
+    }
+   ]
+  },
+  {
+   "section": "418",
+   "title": "Cheating a person whose interest the offender is bound to protect",
+   "punishable": "section 418 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Victim (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "bound",
+     "label": "Bound by law or contract",
+     "type": "select",
+     "options": [
+      "by law",
+      "by a legal contract"
+     ]
+    },
+    {
+     "id": "role",
+     "label": "Accused's role",
+     "placeholder": "his property agent engaged to sell his flat"
+    },
+    {
+     "id": "transaction",
+     "label": "Transaction",
+     "placeholder": "the sale of his flat"
+    },
+    {
+     "id": "deception",
+     "label": "Deception (\"into believing that ...\")",
+     "placeholder": "the highest offer received for his flat was S$520,000"
+    },
+    {
+     "id": "inducement",
+     "label": "Induced to (\"to ...\")",
+     "placeholder": "accept an offer of S$520,000 for his flat"
+    }
+   ],
+   "particulars": "being bound {bound} to protect the interest of one {victim}, in {transaction}, as {role}, did cheat the said {victim}, by deceiving the said {victim} into believing that {deception}, and by such manner of deception you intentionally induced the said {victim} to {inducement}, which the said {victim} would not have done if not so deceived, with the knowledge that you were likely thereby to cause wrongful loss to the said {victim}",
+   "notes": [
+    "s.418: whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest, in the transaction to which the cheating relates, he was bound either by law or by a legal contract to protect. Max: 5 years, or fine, or both.",
+    "Cheating is defined in s.415. The extra elements are the legal or contractual duty to protect the victim's interest in that transaction, and knowledge of likely wrongful loss. Prove the duty with the agency agreement, appointment or other contract.",
+    "Near misses: where the deception dishonestly induced delivery of property, s.420(1) (up to 10 years) may fit better; cheating by personation is s.419; simple cheating is s.417. An agent who misappropriates entrusted money is CBT (s.409).",
+    "Evidence: the contract creating the duty, the true facts (other offers, real prices), the victim's decision and loss, and the accused's gain (secret commission, side payments).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Property agent hides a higher offer",
+     "scenario": "The accused, engaged under a written agreement to sell the victim's flat, told him the best offer was S$520,000, hiding a S$545,000 offer, and arranged the sale to a buyer who paid her a secret S$10,000.",
+     "values": {
+      "victim": "Lim Teck Seng, NRIC No. S6657213A",
+      "bound": 1,
+      "role": "his property agent engaged under a written agency agreement to sell his flat",
+      "transaction": "the sale of his flat at Blk 520 Ang Mo Kio Avenue 10 #06-1234",
+      "deception": "the highest offer received for his flat was S$520,000",
+      "inducement": "accept an offer of S$520,000 for his flat"
+     },
+     "tips": [
+      "Get the agency agreement and the messages showing the higher offer, and trace the S$10,000 payment."
+     ],
+     "accused": {
+      "name": "Jasmine Lee Pei Ling",
+      "id": "NRIC No. S8457631B",
+      "age": "42"
+     },
+     "when": {
+      "date": "10th June 2026",
+      "time": "4.00 pm",
+      "place": "Blk 520 Ang Mo Kio Avenue 10 #06-1234"
+     }
+    },
+    {
+     "title": "Renovation contractor inflates the supplier's price",
+     "scenario": "Engaged under a contract to buy materials at cost for a client's renovation, the accused showed her a doctored quotation claiming the tiles cost S$9,000 when they cost S$5,500, and she approved the higher amount.",
+     "values": {
+      "victim": "Siti Rahmah binte Ismail, NRIC No. S7857423C",
+      "bound": 1,
+      "role": "her renovation contractor engaged under a written contract to buy materials for her at cost",
+      "transaction": "the purchase of floor tiles for the renovation of her flat",
+      "deception": "the floor tiles cost S$9,000",
+      "inducement": "approve payment of S$9,000 for the floor tiles"
+     },
+     "changes": "The inducement is approving a payment; if she paid him directly, consider s.420(1) as well.",
+     "accused": {
+      "name": "Chua Wei Liang",
+      "id": "NRIC No. S8157346F",
+      "age": "45"
+     },
+     "when": {
+      "date": "2nd October 2026",
+      "time": "7.30 pm",
+      "place": "Blk 316 Yishun Avenue 9 #09-450"
+     }
+    }
+   ]
+  },
+  {
+   "section": "422",
+   "title": "Dishonestly or fraudulently preventing a debt from being available for creditors",
+   "punishable": "section 422 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Dishonestly or fraudulently",
+     "type": "select",
+     "options": [
+      "dishonestly",
+      "fraudulently"
+     ]
+    },
+    {
+     "id": "debt",
+     "label": "Debt or demand",
+     "placeholder": "a sum of S$38,000 owed by Kim Seng Renovation Pte Ltd for renovation works"
+    },
+    {
+     "id": "whose",
+     "label": "Due to and debts of",
+     "type": "select",
+     "options": [
+      "due to yourself, from being made available according to law for payment of your debts",
+      "due to one {debtor}, from being made available according to law for payment of the debts of the said {debtor}"
+     ]
+    },
+    {
+     "id": "debtor",
+     "label": "Other person (if not the accused)",
+     "placeholder": "Lim Builders Pte Ltd (UEN 201512345K)"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "instructing the said company to pay the said sum into your wife's bank account after a garnishee order had been served"
+    }
+   ],
+   "particulars": "did {mode} prevent {debt}, {whose}, to wit, by {how}",
+   "notes": [
+    "s.422: whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of that other person. Max: 3 years, or fine, or both.",
+    "'Dishonestly' and 'fraudulently' are defined in ss.24 and 25. Pick the one the evidence supports: an intention to cause wrongful gain or loss (dishonestly), or an intention to defraud (fraudulently).",
+    "Near misses: moving or hiding property itself (not a debt owed to the accused) to defeat creditors is s.421. A deed with a false statement of consideration is s.423. Hiding property from seizure under a court order is s.206.",
+    "Evidence: the judgment, bankruptcy order or garnishee order and when it was served or known, records of the debt (invoices, contracts), how and to whom the debtor was told to pay, bank statements, and statements of the creditors and the person who paid.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Diverting a receivable after a garnishee order",
+     "scenario": "After a creditor obtained a garnishee order over money owed to the accused by a client, the accused told the client to pay the S$38,000 into his wife's account instead.",
+     "values": {
+      "mode": 0,
+      "debt": "a sum of S$38,000 owed by Kim Seng Renovation Pte Ltd for renovation works",
+      "whose": 0,
+      "debtor": "none",
+      "how": "instructing the said company to pay the said sum into your wife's bank account after a garnishee order over the said sum had been served on the said company"
+     },
+     "tips": [
+      "Get the court's garnishee order and proof of service, the client's statement and the bank transfer record."
+     ],
+     "accused": {
+      "name": "Tan Boon Huat",
+      "id": "NRIC No. S7258314D",
+      "age": "54"
+     },
+     "when": {
+      "date": "12th May 2026",
+      "time": "3.00 pm",
+      "place": "Blk 562 Ang Mo Kio Avenue 3 #02-2851"
+     }
+    },
+    {
+     "title": "Director diverts a company's debts during winding up",
+     "scenario": "A company was being wound up. Its director told two customers to pay the company's outstanding invoices of S$21,500 to a new firm he had set up, so the money never reached the liquidator.",
+     "values": {
+      "mode": 1,
+      "debt": "debts totalling S$21,500 owed by two customers",
+      "whose": 1,
+      "debtor": "Lim Builders Pte Ltd (UEN 201512345K)",
+      "how": "telling the said customers to pay the said sums to Lim Construction Pte Ltd, a company controlled by you, after the said Lim Builders Pte Ltd had been ordered to be wound up"
+     },
+     "changes": "The debts were due to another person (the company), for payment of its debts: the second option of 'Due to and debts of'.",
+     "tips": [
+      "The liquidator's report and the customers' payment records show where the money went."
+     ],
+     "accused": {
+      "name": "Lim Kok Leong",
+      "id": "NRIC No. S6858471B",
+      "age": "58"
+     },
+     "when": {
+      "date": "20th August 2026",
+      "time": "11.00 am",
+      "place": "the office at 8 Yishun Industrial Street 1 #04-12"
+     }
+    }
+   ]
+  },
+  {
+   "section": "440",
+   "title": "Mischief after preparation for causing death, hurt or wrongful restraint",
+   "punishable": "section 440 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Mischief (act done)",
+     "placeholder": "smashing the glass door of the shop with a hammer"
+    },
+    {
+     "id": "victim",
+     "label": "Property belonging to",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "prep",
+     "label": "Preparation made",
+     "placeholder": "arming yourself with a parang"
+    },
+    {
+     "id": "harm",
+     "label": "Preparation for causing",
+     "type": "select",
+     "options": [
+      "death",
+      "hurt",
+      "wrongful restraint",
+      "fear of death",
+      "fear of hurt",
+      "fear of wrongful restraint"
+     ]
+    },
+    {
+     "id": "whom",
+     "label": "To whom",
+     "placeholder": "any person"
+    }
+   ],
+   "particulars": "did commit mischief by {act}, the said property belonging to one {victim}, having made preparation for causing {harm} to {whom}, to wit, by {prep}",
+   "notes": [
+    "s.440: whoever commits mischief, having made preparation for causing to any person death or hurt or wrongful restraint, or fear of death or of hurt or of wrongful restraint. Max: 5 years, and liable to fine. 'Mischief' is defined in s.425.",
+    "The aggravating element is the preparation, not the harm: evidence of a weapon brought along, or companions positioned to block or threaten anyone who intervened. If hurt was actually caused, charge the hurt separately (s.323, 324).",
+    "Near misses: plain mischief is s.426; mischief causing disruption to a key service or Government function is s.427(1). Criminal intimidation with the weapon is s.506.",
+    "Evidence: CCTV, the weapon or tool seized, witnesses to what was carried or said, the cost of the damage, and the owner's statement.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Smashing a shop door while armed with a parang",
+     "scenario": "Over a debt dispute, the accused went to a hardware shop with a parang in his waistband and smashed the glass door with a hammer, shouting at the staff inside.",
+     "values": {
+      "act": "smashing the glass door of the hardware shop at Blk 210 Hougang Street 21 #01-185 with a hammer",
+      "victim": "Ng Seng Huat, NRIC No. S6958213G",
+      "prep": "arming yourself with a parang, which you carried in your waistband",
+      "harm": 4,
+      "whom": "the persons in the said shop"
+     },
+     "tips": [
+      "Seize the parang and the hammer. The shouting may also support a s.506 charge."
+     ],
+     "accused": {
+      "name": "Muhammad Iqbal bin Rahim",
+      "id": "NRIC No. S8958162J",
+      "age": "37"
+     },
+     "when": {
+      "date": "2nd April 2026",
+      "time": "9.15 pm",
+      "place": "Blk 210 Hougang Street 21 #01-185"
+     }
+    },
+    {
+     "title": "Slashing car tyres with a knife, friend keeping watch",
+     "scenario": "The accused slashed the tyres of his ex-business partner's car with a knife while a friend stood beside the car to block anyone who came near.",
+     "values": {
+      "act": "slashing the four tyres of the motor car bearing registration number SKP4417M with a knife",
+      "victim": "Teo Chee Meng, NRIC No. S7558326E",
+      "prep": "arranging for one Ravi s/o Kumar to stand beside the said motor car to stop anyone who approached",
+      "harm": 2,
+      "whom": "any person who approached"
+     },
+     "changes": "The preparation is a companion positioned to restrain anyone who intervened: preparation for wrongful restraint.",
+     "accused": {
+      "name": "Gary Lee Wee Kiat",
+      "id": "NRIC No. S8158247A",
+      "age": "45"
+     },
+     "when": {
+      "date": "18th July 2026",
+      "time": "1.40 am",
+      "place": "the car park of Blk 846 Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "section": "461",
+   "title": "Dishonestly breaking open a closed receptacle containing property",
+   "punishable": "section 461 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Break open or unfasten",
+     "type": "select",
+     "options": [
+      "break open",
+      "unfasten"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Closed receptacle",
+     "placeholder": "a locked donation box"
+    },
+    {
+     "id": "contents",
+     "label": "Contains or believed to contain",
+     "type": "select",
+     "options": [
+      "which contained property",
+      "which you believed to contain property"
+     ]
+    },
+    {
+     "id": "intent",
+     "label": "Intent",
+     "type": "select",
+     "options": [
+      "dishonestly",
+      "with intent to commit mischief"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Belonging to",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "prising off its padlock with a screwdriver"
+    }
+   ],
+   "particulars": "did {intent} {act} a closed receptacle, namely {item}, belonging to one {victim}, {contents}, to wit, by {how}",
+   "notes": [
+    "s.461: whoever dishonestly, or with intent to commit mischief, breaks open or unfastens any closed receptacle which contains or which he believes to contain property. Max: 2 years, or fine, or both.",
+    "Useful where the receptacle was opened but nothing was taken, or for the breaking open itself alongside a theft charge (s.379, 380). If the accused was entrusted with the receptacle and had no authority to open it, use s.462 (up to 3 years).",
+    "'Dishonestly' is defined in s.24 and 'mischief' in s.425. 'Believes to contain property' covers a receptacle that turns out to be empty.",
+    "Evidence: CCTV, the receptacle and the tool used, signs of forcing, and what was inside (or what the accused said he expected to find).",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Prising open a temple donation box",
+     "scenario": "The accused prised the padlock off a donation box at a temple with a screwdriver, but fled when a caretaker shouted before taking anything.",
+     "values": {
+      "act": 0,
+      "item": "a locked donation box",
+      "contents": 0,
+      "intent": 0,
+      "victim": "Tan Kim Hock, NRIC No. S5658274C, the chairman of the temple management committee",
+      "how": "prising off its padlock with a screwdriver"
+     },
+     "tips": [
+      "Nothing was taken, so s.461 fits where a theft charge would not. An attempted theft charge (s.379 read with s.511) is an alternative."
+     ],
+     "accused": {
+      "name": "Koh Ah Bah",
+      "id": "NRIC No. S7058193F",
+      "age": "56"
+     },
+     "when": {
+      "date": "27th January 2026",
+      "time": "4.20 am",
+      "place": "the temple at 9 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Forcing an empty locker at a gym",
+     "scenario": "The accused forced open a locker at a gym, believing it held a member's wallet. It was empty.",
+     "values": {
+      "act": 0,
+      "item": "a locked locker in the changing room",
+      "contents": 1,
+      "intent": 0,
+      "victim": "Fitlife Gym Pte Ltd (UEN 201812234N)",
+      "how": "forcing its door open with a metal rod"
+     },
+     "changes": "The locker was empty, so 'which you believed to contain property'.",
+     "accused": {
+      "name": "Bryan Ho Wei Jie",
+      "id": "NRIC No. S9658312H",
+      "age": "30"
+     },
+     "when": {
+      "date": "6th June 2026",
+      "time": "8.10 pm",
+      "place": "the gym at 90 Hougang Avenue 10 #03-12"
+     }
+    }
+   ]
+  },
+  {
+   "section": "462",
+   "title": "Breaking open a closed receptacle by a person entrusted with it",
+   "punishable": "section 462 of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "item",
+     "label": "Closed receptacle",
+     "placeholder": "a sealed cash bag"
+    },
+    {
+     "id": "victim",
+     "label": "Entrusted by",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "contents",
+     "label": "Contains or believed to contain",
+     "type": "select",
+     "options": [
+      "which contained property",
+      "which you believed to contain property"
+     ]
+    },
+    {
+     "id": "intent",
+     "label": "Intent",
+     "type": "select",
+     "options": [
+      "dishonestly",
+      "with intent to commit mischief"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Break open or unfasten",
+     "type": "select",
+     "options": [
+      "break open",
+      "unfasten"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "cutting open its seal with a penknife"
+    }
+   ],
+   "particulars": "being entrusted by one {victim}, with a closed receptacle, namely {item}, {contents}, and not having authority to open the same, did {intent} {act} the said receptacle, to wit, by {how}",
+   "notes": [
+    "s.462: whoever, being entrusted with any closed receptacle which contains or which he believes to contain property, without having authority to open it, dishonestly or with intent to commit mischief breaks open or unfastens it. Max: 3 years, or fine, or both.",
+    "The extra elements over s.461 are the entrustment and the lack of authority to open. Prove what the accused was told to do with the receptacle (deliver it unopened, keep it safe).",
+    "If property inside was then misappropriated, criminal breach of trust (s.406, or s.407 for a carrier, s.408(1) for an employee) is usually the main charge; s.462 covers the opening itself.",
+    "Evidence: the delivery or custody instructions, the seal or lock and how it was broken, CCTV, and a comparison of the contents before and after.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Driver cuts open a sealed cash bag",
+     "scenario": "A delivery driver entrusted with a sealed cash bag of a supermarket's takings to take to the bank cut the seal open in his van and counted the cash before resealing it with tape.",
+     "values": {
+      "item": "a sealed cash bag holding the daily takings of its supermarket outlet",
+      "victim": "FreshMart Pte Ltd (UEN 201812345K)",
+      "contents": 0,
+      "intent": 0,
+      "act": 0,
+      "how": "cutting open its seal with a penknife in your van"
+     },
+     "tips": [
+      "If cash is missing, add a CBT charge (s.407 or s.408(1)). The broken seal and the tape are key exhibits."
+     ],
+     "accused": {
+      "name": "Lee Chee Wah",
+      "id": "NRIC No. S8458274B",
+      "age": "42"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "6.30 pm",
+      "place": "the loading bay of Blk 712 Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Flatmate unlocks a friend's suitcase left in her care",
+     "scenario": "A friend left a locked suitcase with the accused while travelling and told her not to open it. The accused unfastened the combination lock to look for jewellery inside.",
+     "values": {
+      "item": "a locked suitcase",
+      "victim": "Joanne Lim Pei Ling, NRIC No. S9058326D",
+      "contents": 1,
+      "intent": 0,
+      "act": 1,
+      "how": "unfastening its combination lock by trying different combinations"
+     },
+     "changes": "'Unfasten' rather than 'break open', and she believed it held jewellery.",
+     "accused": {
+      "name": "Cheryl Tan Hui Min",
+      "id": "NRIC No. S9258147G",
+      "age": "34"
+     },
+     "when": {
+      "date": "9th November 2026",
+      "time": "10.00 pm",
+      "place": "Blk 324 Yishun Central #10-58"
+     }
+    }
+   ]
+  },
+  {
+   "section": "489A",
+   "title": "Forging or counterfeiting currency or bank notes",
+   "punishable": "section 489A(1) of the Penal Code 1871",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "What was done",
+     "type": "select",
+     "options": [
+      "counterfeit",
+      "forge",
+      "knowingly perform part of the process of counterfeiting",
+      "knowingly perform part of the process of forging"
+     ]
+    },
+    {
+     "id": "note",
+     "label": "Currency or bank note(s)",
+     "placeholder": "42 Singapore S$50 currency notes"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "printing images of genuine S$50 currency notes on paper with a colour printer and cutting them to size"
+    }
+   ],
+   "particulars": "did {act} {note}, to wit, by {how}",
+   "notes": [
+    "s.489A(1): whoever forges or counterfeits, or knowingly performs any part of the process of forging or counterfeiting, any currency or bank note. Max: 20 years, and liable to fine.",
+    "'Currency' includes any currency note or coin legal tender in the country where it is issued; 'bank note' covers notes payable to bearer on demand issued by a bank or government anywhere (s.489A(2)). Foreign notes are covered. 'Counterfeit' (s.28): causing one thing to resemble another, intending deception or knowing deception is likely; the imitation need not be exact.",
+    "Near misses: using, selling, buying or importing the notes is s.489B; possessing them intending use as genuine is s.489C; possessing dies, machinery or materials for making them is s.489D. Someone who only printed or cut the notes for another knowingly performs part of the process.",
+    "Evidence: the notes and the equipment seized (printer, paper, cutter, files on the computer), MAS or the issuing bank's report that the notes are not genuine, and forensic links between the equipment and the notes.",
+    "Source: Sources/Penal Code 1871.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Printing S$50 notes at home",
+     "scenario": "Police found the accused printing S$50 notes on a colour printer in his bedroom; 42 cut notes and printed sheets were seized.",
+     "values": {
+      "act": 0,
+      "note": "42 Singapore S$50 currency notes",
+      "how": "printing images of genuine Singapore S$50 currency notes on paper with a colour printer and cutting them to size"
+     },
+     "tips": [
+      "Seize the printer, the paper stock and the computer; the image files link the equipment to the notes. Possession of the materials is also s.489D."
+     ],
+     "accused": {
+      "name": "Desmond Ong Kah Wee",
+      "id": "NRIC No. S9158463C",
+      "age": "35"
+     },
+     "when": {
+      "date": "23rd February 2026",
+      "time": "7.40 am",
+      "place": "Blk 441 Ang Mo Kio Avenue 10 #08-1525"
+     }
+    },
+    {
+     "title": "Cutting printed sheets for a counterfeiter",
+     "scenario": "The accused was paid to cut printed sheets of US$100 notes into individual notes for another man, knowing they were fake.",
+     "values": {
+      "act": 2,
+      "note": "150 United States US$100 bank notes",
+      "how": "cutting sheets printed with images of United States US$100 bank notes into individual notes for one Lau Kok Meng"
+     },
+     "changes": "He did not print them, but knowingly performed part of the process of counterfeiting. Foreign notes are covered.",
+     "accused": {
+      "name": "Ahmad Rizal bin Osman",
+      "id": "NRIC No. S8758291E",
+      "age": "39"
+     },
+     "when": {
+      "date": "11th September 2026",
+      "time": "11.30 pm",
+      "place": "Blk 760 Yishun Street 72 #05-210"
+     }
+    }
+   ]
   }
  ]
 }
