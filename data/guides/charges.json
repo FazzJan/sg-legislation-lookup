@@ -1578,6 +1578,34 @@
       "time": "11.05 pm",
       "place": "the walkway beside Blk 161 Ang Mo Kio Avenue 4"
      }
+    },
+    {
+     "title": "Night robbery: one holds the victim, the other takes his wallet (s.34)",
+     "scenario": "At about 1.30 am the accused held the victim's arms from behind while his friend took the victim's wallet from his pocket.",
+     "values": {
+      "property": "one black wallet containing S$260 in cash",
+      "value": "300",
+      "victim": "Kelvin Sim Jun Wei, NRIC No. T0123874D",
+      "cause": 0,
+      "harm": 1,
+      "act": "holding his arms from behind while his wallet was taken from his pocket"
+     },
+     "s34": true,
+     "accused": {
+      "name": "Jayden Low Zhi Hao",
+      "id": "NRIC No. T0234817F",
+      "age": "24",
+      "co": "Bryan Ang Wei Ming, NRIC No. T0312846B"
+     },
+     "changes": "Read with s.34, and 'wrongful restraint' (holding him) rather than hurt. Committed after 7 pm and before 7 am, so the higher s.392 range applies: 3 to 14 years and at least 12 strokes.",
+     "tips": [
+      "State the time precisely: it decides the punishment range."
+     ],
+     "when": {
+      "date": "18th April 2026",
+      "time": "1.30 am",
+      "place": "the footpath beside Blk 221 Ang Mo Kio Avenue 1"
+     }
     }
    ]
   },
@@ -1654,6 +1682,29 @@
       "date": "19th March 2026",
       "time": "9.00 pm",
       "place": "Blk 133 Ang Mo Kio Avenue 3 #07-1655"
+     }
+    },
+    {
+     "title": "Wallet found at a coffee shop, cash spent",
+     "scenario": "The accused found a wallet left on a coffee shop table, took out the cash and threw the wallet and cards away.",
+     "values": {
+      "property": "S$120 in cash",
+      "value": "120",
+      "victim": "Tham Kok Keong, NRIC No. S7134829J"
+     },
+     "changes": "Only the cash is charged: he took it for himself and threw the rest away. Finding property is not theft, but keeping it dishonestly is s.403.",
+     "tips": [
+      "Check the coffee shop CCTV and whether he made any effort to find the owner (Explanation 2 to s.403)."
+     ],
+     "accused": {
+      "name": "Pang Wei Ming",
+      "id": "NRIC No. S8312476H",
+      "age": "43"
+     },
+     "when": {
+      "date": "2nd March 2026",
+      "time": "12.30 pm",
+      "place": "the coffee shop at Blk 354 Hougang Avenue 7 #01-805"
      }
     }
    ]
@@ -2083,6 +2134,30 @@
       "time": "5.20 pm",
       "place": "the OCBC ATM at Blk 706 Ang Mo Kio Avenue 8"
      }
+    },
+    {
+     "title": "Second-hand dealer receives several stolen laptops",
+     "scenario": "The accused, who runs a second-hand electronics stall, bought two laptops and three phones from a man for S$400, without asking for proof of ownership. All had been stolen in a break-in the day before.",
+     "values": {
+      "mode": 0,
+      "property": "2 laptop computers and 3 mobile phones",
+      "value": "6,800",
+      "origin": 0
+     },
+     "changes": "Several items in one charge, with their total value. 'Reason to believe' is shown by the very low price and no questions asked.",
+     "tips": [
+      "Record the price paid against the items' value, and seize any purchase record he keeps."
+     ],
+     "accused": {
+      "name": "Kwek Boon Siang",
+      "id": "NRIC No. S7023864F",
+      "age": "56"
+     },
+     "when": {
+      "date": "24th June 2026",
+      "time": "5.10 pm",
+      "place": "Blk 701 Ang Mo Kio Avenue 8 #01-2531"
+     }
     }
    ]
   },
@@ -2159,6 +2234,29 @@
       "date": "28th July 2026",
       "time": "2.15 pm",
       "place": "Blk 868 Yishun Street 81 #05-90"
+     }
+    },
+    {
+     "title": "Posing as a town council contractor to get into a flat",
+     "scenario": "The accused told an elderly resident he was a town council contractor sent to check her water pipes, so she let him into her flat. He looked around and left; no one had sent him.",
+     "values": {
+      "victim": "Wong Ah Moi, NRIC No. S4623817D",
+      "deception": "you were a contractor sent by the town council to inspect the water pipes in her flat",
+      "inducement": "allow you to enter her flat"
+     },
+     "changes": "No property was delivered, so s.417 (inducing her to do something likely to harm her in mind or property) rather than s.420.",
+     "tips": [
+      "If he took anything, add a theft charge. Check whether he has targeted other elderly residents in the estate."
+     ],
+     "accused": {
+      "name": "Teo Wei Lun",
+      "id": "NRIC No. S8834721C",
+      "age": "38"
+     },
+     "when": {
+      "date": "11th May 2026",
+      "time": "10.30 am",
+      "place": "Blk 562 Ang Mo Kio Avenue 3 #05-2871"
      }
     }
    ]
@@ -2410,6 +2508,29 @@
       "time": "3.15 am",
       "place": "15 Jalan Kechubong"
      }
+    },
+    {
+     "title": "Entering a neighbour's flat to intimidate him",
+     "scenario": "After a dispute over noise, the accused walked into his neighbour's flat through the open door and stood in the living room shouting threats at him.",
+     "values": {
+      "premises": "the residential unit at Blk 341 Yishun Avenue 11 #09-412",
+      "victim": "Haikal bin Rahman, NRIC No. S9123647J",
+      "intent": "intimidate the said Haikal bin Rahman"
+     },
+     "changes": "The intent is to intimidate, a different limb of s.441 from 'annoy' or 'commit theft'.",
+     "tips": [
+      "The threats themselves may be a s.506 charge."
+     ],
+     "accused": {
+      "name": "Toh Kian Beng",
+      "id": "NRIC No. S7312846E",
+      "age": "53"
+     },
+     "when": {
+      "date": "29th July 2026",
+      "time": "11.45 pm",
+      "place": "Blk 341 Yishun Avenue 11 #09-412"
+     }
     }
    ]
   },
@@ -2497,6 +2618,30 @@
       "date": "11th November 2026",
       "time": "1.30 am",
       "place": "Blk 726 Yishun Street 71 #01-118"
+     }
+    },
+    {
+     "title": "Ex-boyfriend climbs in through a window to confront her",
+     "scenario": "After she ended the relationship, the accused climbed into the victim's ground-floor flat through a window to confront her.",
+     "values": {
+      "premises": "the residential unit at Blk 117 Hougang Avenue 1 #01-1210",
+      "use": 0,
+      "victim": "Michelle Tan Ying Xuan, NRIC No. S9834216H",
+      "intent": "intimidate the said Michelle Tan Ying Xuan"
+     },
+     "changes": "House-breaking with intent to intimidate rather than to steal. A former partner: s.74C does not apply because s.448 is not a Chapter 16 offence.",
+     "tips": [
+      "Check for a protection order; a breach is a separate WC charge."
+     ],
+     "accused": {
+      "name": "Ryan Goh Jun Kai",
+      "id": "NRIC No. S9712843B",
+      "age": "29"
+     },
+     "when": {
+      "date": "6th December 2026",
+      "time": "1.10 am",
+      "place": "Blk 117 Hougang Avenue 1 #01-1210"
      }
     }
    ]
@@ -23651,6 +23796,647 @@
       "date": "2nd October 2026",
       "time": "3.00 pm",
       "place": "Blk 322 Yishun Central #08-77"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "27(1), 27(2)",
+   "title": "Gaming with or operating a prohibited or unapproved gaming machine",
+   "offenceUnder": "section 27{sub:under} of the Gambling Control Act 2022",
+   "punishable": "section 27{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "machine",
+     "label": "Machine(s)",
+     "placeholder": "6 electronic jackpot machines"
+    },
+    {
+     "id": "sub",
+     "label": "Limb (s.27(1) or (2))",
+     "type": "select",
+     "options": [
+      "conduct gaming involving prohibited gaming machines, namely {machine}, where you knew, or ought reasonably to have known, that they were prohibited gaming machines",
+      "use or operate in Singapore prohibited gaming machines, namely {machine}, for the purposes of gaming activities by other persons, where you knew, or ought reasonably to have known, that they were prohibited gaming machines",
+      "allow the use or operation in Singapore of prohibited gaming machines, namely {machine}, for the purposes of gaming activities by other persons, where you knew, or ought reasonably to have known, that they were prohibited gaming machines",
+      "conduct gaming involving gaming machines that were not approved under section 74 of the Gambling Control Act 2022, namely {machine}, where you knew, or ought reasonably to have known, that they were not so approved",
+      "use or operate gaming machines that were not approved under section 74 of the Gambling Control Act 2022, namely {machine}, for the purposes of gaming activities by other persons, where you knew, or ought reasonably to have known, that they were not so approved",
+      "allow the use or operation of gaming machines that were not approved under section 74 of the Gambling Control Act 2022, namely {machine}, for the purposes of gaming activities by other persons, where you knew, or ought reasonably to have known, that they were not so approved"
+     ],
+     "under": [
+      "(1)(a)",
+      "(1)(b)",
+      "(1)(b)",
+      "(2)(a)",
+      "(2)(b)",
+      "(2)(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What he did (to wit)",
+     "placeholder": "installing the said machines in the back room of the said premises and letting customers play them for cash prizes"
+    },
+    {
+     "id": "pen",
+     "label": "Penalty limb (s.27(3), (4))",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender",
+      "acting for or under arrangements made by another (s.8(3)), first offence",
+      "acting for or under arrangements made by another, repeat offender"
+     ],
+     "under": [
+      "(3)(a)",
+      "(3)(b)",
+      "(4)(a)",
+      "(4)(b)"
+     ]
+    }
+   ],
+   "particulars": "did {sub}, to wit, by {how}",
+   "notes": [
+    "s.27(1): a person must not (a) conduct gaming involving any prohibited gaming machine, or (b) use or operate, or allow the use or operation of, in or from Singapore any prohibited gaming machine for the purposes of gaming activities by another person, where he knows or ought reasonably to know that it is a prohibited gaming machine. s.27(2): the same for a gaming machine or gaming machine game not approved under s.74, where he knows or ought reasonably to know it is not approved.",
+    "Max (s.27(3)): (a) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (b) repeat offender: fine up to $700,000 and imprisonment up to 10 years. Lower range (s.27(4)) where the conduct is only that described in s.8(3) (acting on behalf of, or under arrangements made by, another): (a) fine up to $200,000 and imprisonment up to 5 years; (b) repeat offender: fine up to $300,000 and imprisonment up to 7 years. The court takes into account the number of prohibited gaming machines (s.27(6)). Arrestable (s.27(7)). Not for conduct within a casino (s.27(8)).",
+    "'Prohibited gaming machine' (s.2) is a machine declared by the Regulations to be prohibited, of a class so declared, or kept, used or operated in circumstances prescribed by the Regulations. The Regulations are not in Sources/: check which applies and cite the regulation in the 'to wit' or in the machine description. Where the machine is simply not approved by the Gambling Regulatory Authority, use the s.27(2) options.",
+    "'Conducts gaming' (s.8(1)) includes, in the course of business, installing and operating or making available a gaming machine for gambling, and organising, managing, supervising or assisting in that. A player is s.27(5) (fine up to $10,000, or 6 months, or both); the premises may also be an unlawful gambling place (ss.23, 24, 26).",
+    "The options are worded for several machines, as in most raids. For a single machine, change 'machines' to 'a machine' and 'they were' to 'it was' after copying. To charge an unapproved gaming machine game rather than a machine, edit the wording to 'gaming machine game' (s.27(2)).",
+    "Evidence: photographs and seizure of each machine, a GRA certificate that the machine or game is not approved (or is prohibited), cash boxes and payout records, statements of players, and who owns, installed and maintains the machines.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Jackpot machines in the back room of a coffee shop",
+     "scenario": "The accused, the coffee shop's operator, installed four unapproved electronic jackpot machines in a back room and let customers play them for cash payouts, which he paid from the till.",
+     "values": {
+      "machine": "4 electronic jackpot machines",
+      "sub": 4,
+      "how": "installing the said machines in the back room of the said coffee shop, letting customers play them for cash prizes and paying out the winnings",
+      "pen": 0
+     },
+     "tips": [
+      "Get a GRA certificate for each machine. If the Regulations declare that type prohibited, use the s.27(1)(b) option instead.",
+      "The players can be charged under s.27(5)."
+     ],
+     "accused": {
+      "name": "Tay Boon Huat",
+      "id": "NRIC No. S6823741B",
+      "age": "58"
+     },
+     "when": {
+      "date": "3rd October 2026",
+      "time": "11.40 pm",
+      "place": "the coffee shop at Blk 210 Hougang Street 21 #01-201"
+     }
+    },
+    {
+     "title": "Paid attendant runs the machines for the owner",
+     "scenario": "The accused was paid S$100 a night by the owner of an unlicensed club room to switch on the jackpot machines, top up credits for players and pay out wins.",
+     "values": {
+      "machine": "3 electronic jackpot machines",
+      "sub": 4,
+      "how": "switching on the said machines, loading credits for players in exchange for cash and paying out winnings, on behalf of the owner of the said premises",
+      "pen": 2
+     },
+     "changes": "He acted on behalf of the owner (s.8(3)), so the lower range under s.27(4)(a) applies.",
+     "accused": {
+      "name": "Lim Ah Chai",
+      "id": "NRIC No. S6512947H",
+      "age": "61"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "1.15 am",
+      "place": "Blk 848 Yishun Street 81 #01-142"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "36",
+   "title": "Possession of a suspected unlawful gambling instrument at or near unlawful gambling",
+   "offenceUnder": "section 36(1){limb:under} of the Gambling Control Act 2022",
+   "punishable": "section 36(1){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "thing",
+     "label": "Thing possessed",
+     "placeholder": "S$2,350 in cash and 3 decks of playing cards"
+    },
+    {
+     "id": "num",
+     "label": "One thing or several",
+     "type": "select",
+     "options": [
+      "a thing that may reasonably be suspected of being an unlawful gambling instrument",
+      "things that may reasonably be suspected of being unlawful gambling instruments"
+     ]
+    },
+    {
+     "id": "gambling",
+     "label": "Unlawful gambling",
+     "placeholder": "a game of baccarat conducted in the course of business"
+    },
+    {
+     "id": "limb",
+     "label": "Where (s.36(1)(a) or (b))",
+     "type": "select",
+     "options": [
+      "present at unlawful gambling, namely {gambling}",
+      "in or near a place in which unlawful gambling, namely {gambling}, was taking place",
+      "in or near a place which was habitually used for unlawful gambling, namely {gambling}"
+     ],
+     "under": [
+      "(a)",
+      "(b)(i)",
+      "(b)(ii)"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(c)",
+      "(d)"
+     ]
+    }
+   ],
+   "particulars": "did have in your possession {thing}, being {num}, when you were {limb}",
+   "notes": [
+    "s.36(1): an individual in possession of any thing that may reasonably be suspected of being an unlawful gambling instrument when he or she is (a) present at any unlawful gambling, or (b) in or near a place (i) in which unlawful gambling is taking place, or (ii) which is habitually used for unlawful gambling. 'Unlawful gambling instrument' (s.2): any money or gambling article used for or in connection with unlawful gambling, or for a transaction dependent on it.",
+    "Max: (c) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (d) repeat offender: fine up to $700,000 and imprisonment up to 10 years. Countable offences include the repealed Betting Act s.3 and Common Gaming Houses Act s.4 (s.36(3)). Arrestable (s.36(4)).",
+    "Defences, on a balance of probabilities (s.36(2)): he did not know and could not reasonably be expected to know it was an unlawful gambling instrument; it came to him unsolicited and he took reasonable steps to destroy or surrender it once aware; or he had a reasonable excuse for possession.",
+    "This is a heavy charge for what is often a raid on a den: consider whether the facts fit better as s.20(2) (gambling at an unlawful gambling place), s.26 (being found in one), or s.24 (organising or managing it). Use s.36 where the person holds the bank, the betting slips or the takings.",
+    "Evidence: an inventory of what was seized from each person (cash counted in their presence, cards, chips, betting slips, phones), photographs of the gambling in progress, and evidence the place was used for unlawful gambling (surveillance, earlier raids).",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Banker caught with the bank at a card den",
+     "scenario": "In a raid on a flat used as a baccarat den, the accused was found at the table holding the bank of S$4,800 in cash and the card shoe.",
+     "values": {
+      "thing": "S$4,800 in cash and a card shoe containing 6 decks of playing cards",
+      "gambling": "a game of baccarat conducted in the course of business",
+      "limb": 0,
+      "pen": 0,
+      "num": 1
+     },
+     "tips": [
+      "Count the cash in his presence and have him sign the count. The organiser can be charged under s.24 and the occupier under s.23."
+     ],
+     "accused": {
+      "name": "Ng Kok Wah",
+      "id": "NRIC No. S7023681J",
+      "age": "56"
+     },
+     "when": {
+      "date": "12th July 2026",
+      "time": "2.30 am",
+      "place": "Blk 634 Ang Mo Kio Avenue 6 #03-5122"
+     }
+    },
+    {
+     "title": "Runner with betting slips near a habitual betting spot",
+     "scenario": "The accused was arrested at a void deck known from several earlier raids as a spot for illegal 4-D betting, holding a notebook of betting entries and S$1,260 in small notes.",
+     "values": {
+      "thing": "a notebook containing 4-D betting entries and S$1,260 in cash",
+      "gambling": "unlawful betting on 4-D results",
+      "limb": 2,
+      "pen": 0,
+      "num": 1
+     },
+     "changes": "No gambling was in progress when he was arrested, but the place was habitually used for it: s.36(1)(b)(ii).",
+     "tips": [
+      "Record the earlier raids and surveillance to prove habitual use. If he was taking bets, s.18 (read with the s.18(3) lower range for a runner) may fit better."
+     ],
+     "accused": {
+      "name": "Goh Chee Keong",
+      "id": "NRIC No. S6734821D",
+      "age": "59"
+     },
+     "when": {
+      "date": "5th September 2026",
+      "time": "6.45 pm",
+      "place": "the void deck of Blk 152 Yishun Street 11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(l)",
+   "title": "Using or possessing a forged, altered or irregular pass or permit",
+   "offenceUnder": "section 57(1)(l) of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(g) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "use",
+     "label": "Use or possess",
+     "type": "select",
+     "options": [
+      "use",
+      "without lawful authority have in your possession"
+     ]
+    },
+    {
+     "id": "doc",
+     "label": "Document",
+     "placeholder": "Long-Term Visit Pass card"
+    },
+    {
+     "id": "kind",
+     "label": "Forged, altered or irregular",
+     "type": "select",
+     "options": [
+      "a forged {doc}",
+      "an unlawfully altered {doc}",
+      "an irregular {doc}",
+      "a {doc} on which an endorsement had been forged",
+      "a {doc} on which an endorsement had been unlawfully altered"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Description",
+     "placeholder": "a card bearing your photograph, the name \"Tran Thi Lan\" and FIN No. G1234567X"
+    },
+    {
+     "id": "how",
+     "label": "What he did (to wit)",
+     "placeholder": "producing it to a police officer as proof of your identity and status"
+    }
+   ],
+   "particulars": "did {use} {kind}, namely {item}, to wit, by {how}",
+   "notes": [
+    "s.57(1)(l): using, or without lawful authority having in one's possession, any forged, unlawfully altered or irregular entry or re-entry permit, pass, Singapore visa or certificate or other document issued under the Act or the regulations, or any such document on which an endorsement has been forged or unlawfully altered.",
+    "Max (s.57(1AA)(g)): fine up to $4,000, or up to 12 months, or both.",
+    "The document must be one issued under the Immigration Act or its regulations (an entry or re-entry permit, a visit pass, a Long-Term Visit Pass, a Singapore visa, a certificate). A work pass is issued under the Employment of Foreign Manpower Act 1990; a forged one is not within s.57(1)(l) (consider the EFMA or PC s.471/474). A passport is not issued under the Act either, but a forged pass endorsed on it is.",
+    "Using another person's genuine pass as one's own is s.57(1)(j). Making or possessing tools for forging endorsements or documents: s.57(1)(m), (n). Consider PC s.471 (using as genuine a forged document) where the document is used to cheat.",
+    "Evidence: the document seized, ICA's verification that it is forged, altered or irregular (or that no such pass was issued), and how it was used or where it was found.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Forged LTVP card produced at a road block",
+     "scenario": "Stopped at a road block, the accused produced a Long-Term Visit Pass card in her name. ICA confirmed no such pass had been issued and the card was forged.",
+     "values": {
+      "use": 0,
+      "doc": "Long-Term Visit Pass card",
+      "kind": 0,
+      "item": "a card bearing your photograph, the name \"Tran Thi Lan\" and FIN No. G5163827K",
+      "how": "producing it to a police officer as proof of your immigration status"
+     },
+     "tips": [
+      "Also check her actual status: overstaying may be a separate s.15 charge."
+     ],
+     "accused": {
+      "name": "Tran Thi Lan",
+      "id": "Vietnamese Passport No. C6213748",
+      "age": "34"
+     },
+     "when": {
+      "date": "26th June 2026",
+      "time": "1.20 am",
+      "place": "Ang Mo Kio Avenue 3, near Blk 230"
+     }
+    },
+    {
+     "title": "Altered visit pass printout kept in a drawer",
+     "scenario": "During a check of a dormitory room, officers found a printout of the accused's electronic Visit Pass in his drawer with the expiry date changed from 4th March to 4th June 2026.",
+     "values": {
+      "use": 1,
+      "doc": "Visit Pass",
+      "kind": 1,
+      "item": "a printout of the electronic Visit Pass issued to you, on which the expiry date had been changed from 4th March 2026 to 4th June 2026",
+      "how": "keeping it in a drawer in your room at the said place"
+     },
+     "changes": "Possession, not use, and an 'unlawfully altered' pass rather than a forged one.",
+     "accused": {
+      "name": "Md Shahin Alam",
+      "id": "Bangladeshi Passport No. EF0472619",
+      "age": "29"
+     },
+     "when": {
+      "date": "30th May 2026",
+      "time": "10.00 am",
+      "place": "Room 3-12, 9 Yishun Industrial Street 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "5(2)",
+   "title": "Advertising or holding out an unlicensed massage business",
+   "offenceUnder": "section 5(2) of the Massage Establishments Act 2017",
+   "punishable": "section 5(4){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Advertise or hold out",
+     "type": "select",
+     "options": [
+      "advertise",
+      "hold out"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "posting an advertisement on Carousell offering body massages at the said premises for S$48 an hour"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.5(5)(b))"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did {act} that you were carrying on the business of providing massage services in an establishment for massage, namely {where}, when you did not hold a valid licence to do so at the said premises, to wit, by {how}",
+   "notes": [
+    "s.5(2): a person must not advertise or otherwise hold out that the person is carrying on the business of providing massage services in an establishment for massage unless the person holds a valid licence to do so at those premises. 'Advertise' means to advertise, directly or indirectly, by spoken words, printed or written matter or any other medium (s.2(1)).",
+    "Max (s.5(4)): fine up to $10,000, or up to 2 years, or both (s.5(4)(a)); repeat offender (an earlier conviction for contravening s.5(2), or s.9(e) of the repealed Act): fine up to $20,000, or up to 5 years, or both (s.5(4)(b), s.5(5)(b)).",
+    "Use s.5(2) where the advertisement is the main evidence, e.g. online listings, flyers or a signboard, with or without proof that massages were actually given. Where massages were given for payment, s.5(1) (carrying on the business) is usually the main charge; both may be charged.",
+    "Check the exemptions in the Massage Establishments (Exemption) Order 2018 (healthcare premises, registered practitioners, head or scalp only, customers below 12, full public view).",
+    "Evidence: screenshots of the advertisement with the date, URL and account details, the account owner (subscriber records), the phone number on the listing, and a Licensing Officer's certificate that no licence was held for the premises.",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Online listing for home-based massage",
+     "scenario": "The accused posted listings on an online marketplace offering 'relaxing full-body massage' at her flat for S$48 an hour, with her phone number. No licence was held.",
+     "values": {
+      "act": 0,
+      "where": "the flat at Blk 455 Hougang Avenue 10 #07-386",
+      "how": "posting listings on Carousell offering full-body massages at the said premises for S$48 an hour",
+      "pen": 0
+     },
+     "tips": [
+      "Capture the listings with the account name, posting date and URL. A decoy booking showing a massage was given supports a s.5(1) charge as well."
+     ],
+     "accused": {
+      "name": "Zhang Xiu Mei",
+      "id": "NRIC No. S7834216G",
+      "age": "48"
+     },
+     "when": {
+      "date": "14th May 2026",
+      "time": "3.00 pm",
+      "place": "Blk 455 Hougang Avenue 10 #07-386"
+     }
+    },
+    {
+     "title": "Signboard on a shop after the licence was revoked",
+     "scenario": "After her licence was revoked, the accused kept a lit 'Body Massage' signboard and price list at the shop front and told walk-in customers the shop was open.",
+     "values": {
+      "act": 1,
+      "where": "the shop unit at Blk 107 Yishun Ring Road #01-215",
+      "how": "displaying a signboard reading \"Body Massage\" and a price list at the front of the said premises and telling customers that massage services were available there",
+      "pen": 0
+     },
+     "changes": "'Hold out' rather than 'advertise': the shop front and what she told customers, not a published advertisement.",
+     "accused": {
+      "name": "Chen Li Ping",
+      "id": "NRIC No. S8023617F",
+      "age": "46"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "8.20 pm",
+      "place": "Blk 107 Yishun Ring Road #01-215"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "5(3)",
+   "title": "Owner or occupier allowing premises to be used for an unlicensed massage business",
+   "offenceUnder": "section 5(3) of the Massage Establishments Act 2017",
+   "punishable": "section 5(4)(a) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "status",
+     "label": "Owner or occupier",
+     "type": "select",
+     "options": [
+      "the owner",
+      "the occupier"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the shop unit at Blk 107 Yishun Ring Road #01-215"
+    },
+    {
+     "id": "person",
+     "label": "Unlicensed operator (name and ID)",
+     "placeholder": "Chen Li Ping, NRIC No. S8012345A"
+    },
+    {
+     "id": "how",
+     "label": "How allowed (to wit)",
+     "placeholder": "continuing to let the said premises to her after being told by the police that she had no licence"
+    }
+   ],
+   "particulars": "being {status} of premises, namely {where}, did allow the said premises to be used by one {person}, whom you knew was carrying on the business of providing massage services in an establishment for massage without a valid licence to do so at the said premises, to wit, by {how}",
+   "notes": [
+    "s.5(3): an owner or occupier of any premises must not allow the premises, or any part of them, to be used by any person whom the owner or occupier knows is carrying on the business of providing massage services in an establishment for massage without a valid licence to do so at those premises. 'Owner' and 'occupier' are defined in s.2(1); 'occupier' includes a tenant, subtenant or lessee or person in charge, whether or not in actual occupation.",
+    "Max (s.5(4)(a)): fine up to $10,000, or up to 2 years, or both. The repeat-offender limb (s.5(4)(b)) is defined in s.5(5) only for contraventions of s.5(1) and (2), so it is not offered here.",
+    "Knowledge is the key element. Good evidence: a police or Licensing Officer's warning letter or notice to the owner, the tenancy agreement naming a massage use, rent paid knowing the business, or the owner visiting the shop. For 'part of the premises', describe the part (e.g. 'the rear room of').",
+    "The operator is charged under s.5(1); advertising is s.5(2). Premises used for prostitution: WC s.148(2) to (4).",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Landlord keeps letting after a police warning",
+     "scenario": "The accused owned a shop unit let to a woman running an unlicensed massage business. After police served him a letter in June saying she had no licence, he renewed her tenancy and kept collecting rent.",
+     "values": {
+      "status": 0,
+      "where": "the shop unit at Blk 107 Yishun Ring Road #01-215",
+      "person": "Chen Li Ping, NRIC No. S8023617F",
+      "how": "renewing the tenancy of the said premises to her and continuing to collect rent from her after being informed in writing by the police on 10th June 2026 that she did not hold a licence"
+     },
+     "tips": [
+      "The police letter, his acknowledgement and the renewed tenancy prove knowledge."
+     ],
+     "accused": {
+      "name": "Ong Teck Seng",
+      "id": "NRIC No. S6234187A",
+      "age": "64"
+     },
+     "when": {
+      "date": "9th September 2026",
+      "time": "8.20 pm",
+      "place": "Blk 107 Yishun Ring Road #01-215"
+     }
+    },
+    {
+     "title": "Main tenant sublets a room for massage",
+     "scenario": "The accused, the main tenant of a shophouse unit, sublet a back room to a man he knew was giving paid massages there without a licence, taking S$1,200 a month.",
+     "values": {
+      "status": 1,
+      "where": "the rear room of the unit at 30 Ang Mo Kio Industrial Park 2 #01-12",
+      "person": "Hu Jian Guo, FIN No. G7218364N",
+      "how": "subletting the said room to him for S$1,200 a month knowing that he was providing massages to customers there for payment"
+     },
+     "changes": "The accused is the occupier (main tenant), and the premises used are part of the unit.",
+     "accused": {
+      "name": "Wee Chong Lim",
+      "id": "NRIC No. S7123649D",
+      "age": "55"
+     },
+     "when": {
+      "date": "17th October 2026",
+      "time": "4.00 pm",
+      "place": "30 Ang Mo Kio Industrial Park 2 #01-12"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "144(1)",
+   "title": "Owner or occupier permitting a woman with a mental impairment to use premises for sexual penetration",
+   "offenceUnder": "section 144(1) of the Women's Charter 1961",
+   "punishable": "section 144(3){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "status",
+     "label": "Owner, occupier or manager",
+     "type": "select",
+     "options": [
+      "the owner of",
+      "the occupier of",
+      "a person having the management or control of",
+      "a person assisting in the management or control of"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the premises at 12 Hougang Street 21"
+    },
+    {
+     "id": "act",
+     "label": "Induce or knowingly permit",
+     "type": "select",
+     "options": [
+      "induce",
+      "knowingly permit"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Woman (name and ID)",
+     "placeholder": "Tan Mei Hua, NRIC No. S9012345A"
+    },
+    {
+     "id": "resort",
+     "label": "Resort to or be on",
+     "type": "select",
+     "options": [
+      "resort to",
+      "be on"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.144(4))"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "being {status} premises, namely {where}, did {act} one {victim}, a woman who had a mental impairment, to {resort} the said premises for the purpose of engaging in sexual penetration with a male person, otherwise than by way of marriage",
+   "notes": [
+    "s.144(1): the owner or occupier of any premises, or a person who has, or acts or assists in, the management or control of any premises, who induces or knowingly permits a woman who has a mental impairment to resort to or be on those premises for the purpose of engaging in sexual penetration except by way of marriage with any male person. 'Mental impairment' (s.144(5)): an impairment of or disturbance in the functioning of the mind or brain, from any disability or disorder of the mind or brain, that impairs the ability to make a proper judgment in giving consent to sexual penetration.",
+    "Defence (s.144(2)): not guilty if he or she did not know and had no reason to suspect her to have a mental impairment. Evidence of what the accused knew or should have suspected is therefore central.",
+    "Max (s.144(3)): fine up to $100,000, or up to 5 years, or both (s.144(3)(a)); repeat offender (an earlier conviction or finding of guilt under s.144(1)): fine up to $150,000, or up to 7 years, or both (s.144(3)(b), s.144(4)).",
+    "Prove the impairment with a psychiatric or psychological report addressing her ability to judge consent. The man: consider PC s.376F (sexual activity with a person with a mental disability whose consent was obtained by inducement, threat or deception) or s.375. A girl below 16: s.143(1).",
+    "Arrest: WC s.174(1) lets an authorised police officer of the rank of sergeant or above arrest a person reasonably believed liable for s.144(1). Record her account through a trained officer with an appropriate adult.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hostel manager who knew of her condition",
+     "scenario": "The accused managed a budget hostel. A man booked a room by the hour to bring a resident woman he knew attended a special-needs day centre. The accused had been told about her condition by her family weeks before.",
+     "values": {
+      "status": 2,
+      "where": "the hostel premises at 45 Hougang Avenue 3",
+      "act": 1,
+      "victim": "Lee Hui Fen, NRIC No. S9612783E",
+      "resort": 1,
+      "pen": 0
+     },
+     "tips": [
+      "Her family's warning to him rebuts the s.144(2) defence. Get a psychiatric report on her ability to judge consent."
+     ],
+     "accused": {
+      "name": "Soh Kim Huat",
+      "id": "NRIC No. S6812739G",
+      "age": "58"
+     },
+     "when": {
+      "date": "8th July 2026",
+      "time": "2.40 pm",
+      "place": "45 Hougang Avenue 3"
+     }
+    },
+    {
+     "title": "Flat occupier induces her to come to the flat",
+     "scenario": "The accused, the tenant of a flat, persuaded a woman with an intellectual disability whom he knew from the neighbourhood to come to the flat to meet his friend for that purpose.",
+     "values": {
+      "status": 1,
+      "where": "the flat at Blk 716 Ang Mo Kio Avenue 4 #10-3421",
+      "act": 0,
+      "victim": "Nurul Ain binte Mohamed, NRIC No. S9723486B",
+      "resort": 0,
+      "pen": 0
+     },
+     "changes": "'Induce' and 'resort to': he brought her to the premises, not merely let her stay.",
+     "accused": {
+      "name": "Rosli bin Ahmad",
+      "id": "NRIC No. S7612483C",
+      "age": "50"
+     },
+     "when": {
+      "date": "15th August 2026",
+      "time": "4.00 pm",
+      "place": "Blk 716 Ang Mo Kio Avenue 4 #10-3421"
      }
     }
    ]
