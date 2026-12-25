@@ -134,6 +134,63 @@ function search(query, filter = state.filter) {
   return out.map((x) => x[1]);
 }
 
+// Offence category emoji, shown before the title in result lists (decorative only; never in charge text).
+const CATEGORY_EMOJI = [
+  [/harass|disorderly|riotous/, '😠'],
+  [/child abuse material|obscene|indecent|outrag\w* (?:the )?modesty|sexual|rape|penetrat|voyeur|intimate image|prostitut|commercial sex|grooming|sexual exposure|incest|brothel/, '🛑'],
+  [/driving|riding on a public way|motor vehicle/, '🚗'],
+  [/rash|negligen|endanger|machinery|building\b/, '⚠️'],
+  [/theft|steal|stole|robbery|robbers|dacoit|extortion|snatch|misappropriat|breach of trust|stolen property|receiv\w* (?:stolen )?property|house-breaking|housebreaking|trespass|lurking|breaking open/, '💰'],
+  [/murder|culpable homicide|causing death|death by|suicide|corpse/, '⚰️'],
+  [/miscarriage|infanticide|concealment of birth|exposure of a child/, '🩺'],
+  [/drug|cannabis|psychoactive|controlled substance|syringe|utensil/, '💊'],
+  [/firearm|\bgun|explosive|bomb|ammunition|\barms\b|weapon|knife|blade|corrosive|parang|deadly/, '🔪'],
+  [/\bfire\b|by fire|arson|incendiar/, '🔥'],
+  [/riot|unlawful assembly|affray|public assembly|procession|special event|regulated place|assembly of 5/, '📢'],
+  [/slave|compulsory labour|trafficking in persons/, '⛓️'],
+  [/hurt|assault|criminal force|grievous|acid|wrongful(?:ly)? (?:restrain|confin)|confining|kidnap|abduct/, '👊'],
+  [/stalk|alarm|distress|intimidat|threat|insult|fear of harm|incitement to violence/, '😠'],
+  [/child|young person|juvenile|minor\b|girl below/, '🧒'],
+  [/cheat|fraud|scam|forg|counterfeit|false (?:document|instrument|record|light)|falsif|currency|\bstamp|personal information|\bidentity|\bseal|personation/, '🎭'],
+  [/mischief|vandal|damage|graffiti|destroy/, '🔨'],
+  [/computer|cyber|password|online|electronic/, '💻'],
+  [/defamat/, '🗞️'],
+  [/false (?:evidence|information|statement|declaration|certificate|charge)|perjur|fabricat|public servant|police officer|obstruct|resist|escape|rescue|bribe|gratification|\bcourt|warrant|summons|oath|harbour\w* (?:an )?offender|screen|omission to give information|legal order|disobe|apprehension|custody|assessor/, '⚖️'],
+  [/driv|vehicle|motor|\broad|traffic|speed|helmet|parking/, '🚗'],
+  [/\bvessel|\bship\b|\bboat|navigat|buoy/, '⚓'],
+  [/immigra|overstay|passport|visa|enter singapore|prohibited immigrant|marriage of convenience/, '🛂'],
+  [/gambl|\bbetting|lottery|gaming|bookmak/, '🎲'],
+  [/moneylend|loan|borrower/, '💸'],
+  [/liquor|alcohol|drunk|intoxicat/, '🍺'],
+  [/massage/, '💆'],
+  [/rac(?:e|ial)\b|religio|enmity|hatred/, '🤝'],
+  [/destitute|begging|\bbeg\b|alms|vagran/, '🥣'],
+  [/nuisance|public place|noise|spitting|litter|dog/, '🚯'],
+  [/food|drink|quarantine|infection|adulterat|poison|noxious|public health|water|harmful substance/, '🧪'],
+  [/\bstate\b|government|president|wag(?:es|ing) war|sedition|\bpiracy|piratical|genocide|armed forces|sailor|soldier|mutiny|desert|offences against authority/, '🏛️'],
+  [/abet|conspira|instigat|concealing a design/, '🧩'],
+  [/enhanced penalt/, '📈'],
+];
+const ACT_EMOJI = { RTA1961: '🚗', MDA1973: '💊', IA1959: '🛂', GCA2022: '🎲', MA2008: '💸', LCSCA2015: '🍺', MEA2017: '💆', MRHA2025: '🤝', CMA1993: '💻', GEWCA2021: '🔫', CESOWA1958: '🔪', VA1966: '🔨', PHA2014: '😠', POA2009: '📢', CYPA1993: '🧒', WC1961: '🛡️', DPA1989: '🥣', MOPONA1906: '🚯' };
+const THEMED_ACTS = new Set(['RTA1961', 'MDA1973', 'IA1959', 'GCA2022', 'MA2008', 'LCSCA2015', 'MEA2017', 'MRHA2025', 'CMA1993', 'GEWCA2021', 'CESOWA1958', 'DPA1989', 'VA1966', 'POA2009']);
+const emojiCache = new WeakMap();
+function categoryEmoji(r) {
+  if (emojiCache.has(r)) return emojiCache.get(r);
+  const t = String(r.offence || '').toLowerCase();
+  // Acts with one subject get the Act's emoji; general Acts (Penal Code, Women's Charter, CYPA, MOPONA…) go by keywords.
+  const hit = THEMED_ACTS.has(r.act && r.act.id) ? null : CATEGORY_EMOJI.find(([re]) => re.test(t));
+  let e = hit ? hit[1] : null;
+  // Punishment-only rows ("If committed against a person below 14") take the emoji of the main row for that section.
+  if (!e && !THEMED_ACTS.has(r.act && r.act.id) && typeof state !== 'undefined' && state.rows) {
+    const base = String(r.section).replace(/\(.*$/, '');
+    const sib = state.rows.find((x) => x !== r && x.act.id === r.act.id && String(x.section).replace(/\(.*$/, '') === base && CATEGORY_EMOJI.some(([re]) => re.test(String(x.offence || '').toLowerCase())));
+    if (sib) e = categoryEmoji(sib);
+  }
+  e = e || ACT_EMOJI[r.act && r.act.id] || '📘';
+  emojiCache.set(r, e);
+  return e;
+}
+const emojiSpan = (r) => `<span class="row-emoji" aria-hidden="true">${categoryEmoji(r)}</span>`;
 function renderResults() {
   const q = els.search.value;
   els.results.innerHTML = '';
@@ -156,7 +213,7 @@ function renderResults() {
     b.setAttribute('role', 'option');
     b.setAttribute('aria-selected', String(state.selected === r));
     b.innerHTML = `<span class="row-sec">${esc(r.section)}</span>
-      <span><div class="row-title">${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}</div></span>
+      <span><div class="row-title">${emojiSpan(r)}${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}</div></span>
       <span class="badge ${r.arrest}">${ARREST_LABEL[r.arrest]}</span>`;
     b.addEventListener('click', () => select(r, true));
     b.dataset.i = i;
@@ -440,7 +497,7 @@ function renderChargeResults(keepSelection) {
     b.setAttribute('aria-selected', String(chargeRow === r));
     const tpl = findTemplate(r.section, r.act.id);
     b.innerHTML = `<span class="row-sec">${esc(r.section)}</span>
-      <span><div class="row-title">${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}${tpl ? ' · full template' : ''}</div></span>
+      <span><div class="row-title">${emojiSpan(r)}${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}${tpl ? ' · full template' : ''}</div></span>
       <span class="badge ${r.arrest}">${ARREST_LABEL[r.arrest]}</span>`;
     b.addEventListener('click', () => { selectCharge(r); $('cResults').innerHTML = ''; $('cSearch').value = `${r.act.short} ${r.section}`; $('cStatus').textContent = ''; });
     $('cResults').appendChild(b);
