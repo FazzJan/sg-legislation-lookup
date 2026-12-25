@@ -25548,6 +25548,1999 @@
      }
     }
    ]
+  },
+  {
+   "act": "MDA1973",
+   "section": "7",
+   "title": "Importing or exporting a controlled drug",
+   "offenceUnder": "section 7 of the Misuse of Drugs Act 1973",
+   "punishable": "section 33(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "dir",
+     "label": "Import or export",
+     "type": "select",
+     "options": [
+      "import into",
+      "export from"
+     ]
+    },
+    {
+     "id": "cls",
+     "label": "Class (First Schedule)",
+     "type": "select",
+     "options": [
+      "Class A",
+      "Class B",
+      "Class C"
+     ]
+    },
+    {
+     "id": "drug",
+     "label": "Drug (as in the HSA report)",
+     "placeholder": "one packet containing not less than 498.6 grammes of granular/powdery substance, which was analysed and found to contain not less than 12.31 grammes of diamorphine"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "bringing the said drug into Singapore concealed in the spare tyre compartment of a car bearing Malaysian registration number JTR 4821"
+    }
+   ],
+   "particulars": "did {dir} Singapore a controlled drug specified in {cls} of the First Schedule to the Misuse of Drugs Act 1973, to wit, {drug}, without authorisation under the said Act or the regulations made thereunder, by {how}",
+   "notes": [
+    "s.7: except as authorised by the Act, it is an offence to import into or export from Singapore a controlled drug.",
+    "Punishment is set by the Second Schedule through s.33(1). General row for s.7 (item (1)): Class A or B: maximum 30 years or imprisonment for life and 15 strokes, minimum 5 years and 5 strokes; Class C: maximum 20 years and 15 strokes, minimum 3 years and 5 strokes. Higher bands for specified drugs and quantities (items (2) onwards, e.g. opium, cannabis, cannabis mixture, cannabis resin, methamphetamine), up to death. Check the Second Schedule row for the drug and the analysed quantity before charging.",
+    "Where the sixth column prescribes death, s.33B lets the court impose life imprisonment (and, under s.33B(1)(a), at least 15 strokes) if the accused's involvement was restricted to transporting, sending or delivering (or offering or preparing to) and the other conditions in s.33B(2) or (3) are met. Flag such cases to the DPP early.",
+    "Presumptions: a person proved to have had anything containing a controlled drug, or the keys to it, in his or her possession, custody or control is presumed to possess the drug (s.18(1)) and to know its nature (s.18(2)); a drug found in a vehicle is presumed to be in the possession of the owner and the person in charge of it (s.21).",
+    "Near misses: possession only, with no crossing of the border proved, is s.8(a); possession for the purpose of trafficking is s.5(1)(a) read with s.5(2).",
+    "Evidence: ICA or customs seizure records at the checkpoint, the vehicle or baggage search, HSA analysis certificate (gross and pure weight), phone extraction, and the accused's statements.",
+    "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ],
+   "examples": [
+    {
+     "title": "Diamorphine hidden in a car at the checkpoint",
+     "scenario": "At Woodlands Checkpoint, ICA officers found a packet hidden in the spare tyre compartment of the car the accused was driving in from Johor. HSA found it contained 12.31 g of diamorphine.",
+     "values": {
+      "dir": 0,
+      "cls": 0,
+      "drug": "one packet containing not less than 498.6 grammes of granular/powdery substance, which was analysed and found to contain not less than 12.31 grammes of diamorphine",
+      "how": "bringing the said drug into Singapore concealed in the spare tyre compartment of a car bearing Malaysian registration number JTR 4821"
+     },
+     "tips": [
+      "Diamorphine is Class A. Check the Second Schedule s.7 rows for the diamorphine quantity bands before charging, and whether s.33B could apply.",
+      "s.21 presumes possession by the person in charge of the car; s.18(2) then presumes knowledge."
+     ],
+     "accused": {
+      "name": "Kamal bin Hassan",
+      "id": "Malaysian NRIC No. 870914-01-5523",
+      "age": "39"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "6.40 am",
+      "place": "Woodlands Checkpoint, 21 Woodlands Crossing"
+     }
+    },
+    {
+     "title": "Cannabis posted out of Singapore",
+     "scenario": "The accused mailed a parcel to an overseas address. Airport cargo screening found a small block of vegetable matter inside, which HSA analysed as cannabis.",
+     "values": {
+      "dir": 1,
+      "cls": 0,
+      "drug": "one block of vegetable matter weighing not less than 52.4 grammes, which was analysed and found to be cannabis",
+      "how": "posting a parcel containing the said drug from the post office at Blk 712 Ang Mo Kio Avenue 6 for delivery to an address in Australia"
+     },
+     "changes": "Export rather than import. The charge is framed on the posting; confirm with the DPP that the date and place of lodging the parcel are the right ones for an export charge.",
+     "tips": [
+      "Cannabis is Class A. Check the cannabis quantity row in the Second Schedule. Get the post office's lodgement record and CCTV."
+     ],
+     "accused": {
+      "name": "Joel Ng Jun Kai",
+      "id": "NRIC No. S9811463F",
+      "age": "28"
+     },
+     "when": {
+      "date": "2nd June 2026",
+      "time": "11.15 am",
+      "place": "the post office at Blk 712 Ang Mo Kio Avenue 6"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MDA1973",
+   "section": "31(2)",
+   "title": "Failing to provide a urine specimen",
+   "offenceUnder": "section 31(2) of the Misuse of Drugs Act 1973",
+   "punishable": "section 33(3A) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "officer",
+     "label": "Officer who required it",
+     "placeholder": "Sergeant Lim Wei Ming, a police officer not below the rank of sergeant"
+    },
+    {
+     "id": "basis",
+     "label": "Power used",
+     "type": "select",
+     "options": [
+      "who reasonably suspected you of having committed an offence under section 8(b) of the Misuse of Drugs Act 1973, under section 31(1) of that Act",
+      "who reasonably suspected you of having committed an offence under section 11I(1)(b) of the Misuse of Drugs Act 1973, under section 31(1) of that Act",
+      "pursuant to an order made by the Director under section 31(1A) of the Misuse of Drugs Act 1973"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Time allowed",
+     "placeholder": "within 2 hours, by 11.30 pm"
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "repeatedly stating that you could not pass urine while refusing to drink the water offered, until the time allowed had expired"
+    }
+   ],
+   "particulars": "did, without reasonable excuse, fail to provide a specimen of your urine for urine tests within such time as was required by {officer}, {basis}, namely {time}, to wit, by {how}",
+   "notes": [
+    "s.31(1): an officer of the Bureau, an immigration officer, or a police officer not below the rank of sergeant who reasonably suspects a person of an offence under s.8(b) or 11I(1)(b) may require a urine specimen. s.31(1A): the Director may order a 'relevant person' to present himself or herself and provide a specimen. s.31(2): a person who, without reasonable excuse, fails to provide a specimen within the time required by such an officer (under s.31(1), (1A) or (1B)) commits an offence.",
+    "Max (s.33(3A), offences on or after 1 April 2019): imprisonment of not less than 1 year and not more than 10 years, and liable to a fine up to $20,000, unless punished under s.33(4), (4AA) or (4AB) or s.33A. Check the accused's record for previous drug convictions or DRC admissions and change 'punishable' if one of those applies.",
+    "The officer must be of the right rank (police: sergeant or above) and must have reasonably suspected a s.8(b) or s.11I(1)(b) offence; record the grounds of suspicion. Failing to present oneself as ordered by the Director under s.31(1A) is s.31(2A), a separate offence.",
+    "Evidence: the officer's statement of the requirement, the time allowed and the warning given; the urine collection log; any medical assessment of a claimed inability to pass urine (relevant to 'reasonable excuse'); CCTV of the collection area.",
+    "Source: Sources/Misuse of Drugs Act 1973.pdf, in force from 1/6/2026."
+   ],
+   "examples": [
+    {
+     "title": "Refusing to give urine after arrest",
+     "scenario": "Arrested near a suspected drug flat, the accused was told by a sergeant to provide urine within 2 hours. He refused the water offered and kept saying he could not pass urine; a doctor found no medical reason.",
+     "values": {
+      "officer": "Sergeant Lim Wei Ming, a police officer not below the rank of sergeant",
+      "basis": 0,
+      "time": "within 2 hours, by 11.30 pm",
+      "how": "repeatedly stating that you could not pass urine while refusing to drink the water offered to you, until the time allowed had expired"
+     },
+     "tips": [
+      "Record the sergeant's grounds of suspicion and the warning that refusal is an offence. The doctor's finding answers 'reasonable excuse'."
+     ],
+     "accused": {
+      "name": "Muhammad Danial bin Roslan",
+      "id": "NRIC No. S9211574H",
+      "age": "34"
+     },
+     "when": {
+      "date": "9th April 2026",
+      "time": "11.30 pm",
+      "place": "Ang Mo Kio Police Division Headquarters, 51 Ang Mo Kio Avenue 9"
+     }
+    },
+    {
+     "title": "Supervisee told to give urine under a Director's order",
+     "scenario": "Under drug supervision, the accused reported to a CNB officer as ordered but walked out of the station before giving the specimen required within the time set.",
+     "values": {
+      "officer": "Staff Sergeant Teo Kai Ming, an officer of the Central Narcotics Bureau",
+      "basis": 2,
+      "time": "within 1 hour, by 10.00 am",
+      "how": "leaving the said premises before providing the specimen"
+     },
+     "changes": "The requirement was made under a Director's order (s.31(1A)); the offence is still s.31(2) because he presented himself but did not provide the specimen. Not presenting himself at all would be s.31(2A).",
+     "accused": {
+      "name": "Lee Jun Hong",
+      "id": "NRIC No. S8811627C",
+      "age": "38"
+     },
+     "when": {
+      "date": "21st July 2026",
+      "time": "10.00 am",
+      "place": "the reporting centre at Blk 455 Hougang Avenue 10 #01-500"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "22",
+   "title": "Unauthorised storage or possession of an explosive or explosive precursor",
+   "offenceUnder": "section 22(1) of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 27{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Store or possess",
+     "type": "select",
+     "options": [
+      "store",
+      "have in your possession"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "an explosive, to wit, 24 boxes of fireworks"
+    },
+    {
+     "id": "where",
+     "label": "Where",
+     "placeholder": "in the storeroom of your flat"
+    },
+    {
+     "id": "pen",
+     "label": "Item type (sets s.27 limb)",
+     "type": "select",
+     "options": [
+      "a prohibited explosive",
+      "an explosive other than a prohibited explosive",
+      "an explosive precursor"
+     ],
+     "under": [
+      "(a)(i)",
+      "(b)(i)",
+      "(c)(i)"
+     ]
+    }
+   ],
+   "particulars": "did {act}, {where}, {item}, the storage or possession of which was not authorised under section 22(2) of the Guns, Explosives and Weapons Control Act 2021, you not being a person granted a licence, or a class licensee authorised under a class licence, to store or possess the same, nor a person exempt under section 87, 88 or 89 of the said Act",
+   "notes": [
+    "s.22(1): a person who stores or otherwise has possession of an explosive or explosive precursor, where the storage or possession is not authorised under s.22(2). For explosives other than unmarked plastic explosive, it is authorised only if the person holds a licence or is a class licensee for it, or is exempt under s.87, 88 or 89 (s.22(2)(b)). It applies even if not done in the course of business (s.22(4)).",
+    "Max (s.27, individual): prohibited explosive: up to 5 years and a fine up to $100,000 (s.27(a)(i)); other explosive: up to 36 months and a fine up to $50,000 (s.27(b)(i)); explosive precursor: fine up to $50,000, or up to 24 months, or both (s.27(c)(i)). For explosives, imprisonment and fine are both mandatory. A non-individual is fined only.",
+    "'Explosive' (s.2) means an explosive substance, ammunition, a firework or rocket firework, a sand cracker, or an explosive device. 'Explosive precursor' means a substance in the Second Schedule. Whether an explosive is 'prohibited' is prescribed by the Minister in regulations, which are not in Sources/; confirm before choosing the limb.",
+    "'Possession' (s.5) includes physical possession with knowledge or reason to believe the item is an explosive, care, control or management, having it in another's care, and operating a vehicle carrying it. 'Store' is defined in s.2. A licensee storing at an unapproved place is s.22(3).",
+    "Evidence: seizure list and photographs, an expert or HSA/SPF report that the items are explosives (fireworks, firecrackers), Licensing Officer's certificate of no licence, and how the accused came to have them.",
+    "Because imprisonment is mandatory for an explosive under s.27(a) or (b), confirm with your DPP how small quantities of fireworks or firecrackers are usually charged before using this template; these notes are based on GEWCA alone.",
+    "Source: Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025."
+   ],
+   "examples": [
+    {
+     "title": "Fireworks stored at home before Chinese New Year",
+     "scenario": "Acting on a tip-off, officers found 24 boxes of fireworks stacked in the storeroom of the accused's flat. He said he had bought them in Johor to sell to friends. He held no licence.",
+     "values": {
+      "act": 0,
+      "item": "an explosive, to wit, 24 boxes of fireworks",
+      "where": "in the storeroom of your flat at the said place",
+      "pen": 1
+     },
+     "tips": [
+      "Fireworks are 'explosives' under s.2. Get the Licensing Officer's no-licence certificate and an expert report on the items.",
+      "Bringing them in from Johor may also be an unlicensed import (s.24(1))."
+     ],
+     "accused": {
+      "name": "Tan Wei Liang",
+      "id": "NRIC No. S8511382E",
+      "age": "41"
+     },
+     "when": {
+      "date": "10th February 2026",
+      "time": "8.20 pm",
+      "place": "Blk 638 Hougang Avenue 8 #07-412"
+     }
+    },
+    {
+     "title": "Firecrackers carried in a backpack",
+     "scenario": "Stopped for a check at a void deck, the accused was found with 3 strings of firecrackers in his backpack, which he said he planned to set off at midnight.",
+     "values": {
+      "act": 1,
+      "item": "an explosive, to wit, 3 strings of firecrackers",
+      "where": "in your backpack",
+      "pen": 1
+     },
+     "changes": "'Have in your possession' (carrying on his person) rather than 'store'. He knew what they were, so s.5(1)(a) is met.",
+     "accused": {
+      "name": "Kelvin Ong Jia Hao",
+      "id": "NRIC No. S0011274B",
+      "age": "26"
+     },
+     "when": {
+      "date": "16th February 2026",
+      "time": "11.40 pm",
+      "place": "the void deck of Blk 846 Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GEWCA2021",
+   "section": "31",
+   "title": "Unauthorised import or export of a weapon or noxious substance",
+   "offenceUnder": "section 31 of the Guns, Explosives and Weapons Control Act 2021",
+   "punishable": "section 34{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Import / export / take part",
+     "type": "select",
+     "options": [
+      "import",
+      "export",
+      "take part in the import of",
+      "take part in the export of"
+     ]
+    },
+    {
+     "id": "item",
+     "label": "Item (what it is, to wit)",
+     "placeholder": "a weapon, to wit, one butterfly knife"
+    },
+    {
+     "id": "know",
+     "label": "Knew or reckless",
+     "type": "select",
+     "options": [
+      "knowing",
+      "being reckless as to whether"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "ordering it from an overseas online seller and having it delivered to your flat"
+    },
+    {
+     "id": "pen",
+     "label": "Item type (sets s.34 limb)",
+     "type": "select",
+     "options": [
+      "a prohibited weapon",
+      "a noxious substance, or a weapon other than a prohibited weapon"
+     ],
+     "under": [
+      "(a)(i)",
+      "(b)(i)"
+     ]
+    }
+   ],
+   "particulars": "did {act} {item}, {know} the same was a weapon or noxious substance, you not being a person granted a licence, or a class licensee authorised under a class licence, to import or export the same, nor a person exempt under section 87, 88 or 89 of the Guns, Explosives and Weapons Control Act 2021, to wit, by {how}",
+   "notes": [
+    "s.31: a person who imports or exports, or takes part in importing or exporting, a weapon or noxious substance, knowing or reckless as to whether it is one, and who is not licensed, a class licensee, or exempt under s.87, 88 or 89.",
+    "Max (s.34, individual): prohibited weapon: up to 36 months and a fine up to $40,000 (s.34(a)(i)); noxious substance or other weapon: up to 24 months and a fine up to $20,000 (s.34(b)(i)). Imprisonment and fine are both mandatory. A non-individual is fined only.",
+    "'Weapon' means an item in the First Schedule (e.g. swords, machetes and parangs, push daggers, karambits, butterfly and flick knives, throwing stars, knuckledusters, crossbows). 'Noxious substance' includes pepper spray and its canister (s.2). Whether a weapon is 'prohibited' is prescribed by regulations not in Sources/; confirm before choosing the limb.",
+    "'Import' means to bring or cause to be brought into Singapore by any means; 'export' means to take or cause to be taken out of Singapore, including placing goods in a conveyance for that purpose (s.9). Ordering an item from overseas for delivery to Singapore is causing it to be brought in.",
+    "Near misses: possession only is s.29(1); acquiring is s.33(1); supplying or conveying is s.32(1). Carrying it in a public place may also be CESOWA s.6(1) or 7(1).",
+    "Evidence: customs or ICA seizure records, the parcel and airway bill, the order and payment records, the item itself and a report classifying it under the First Schedule.",
+    "Source: Sources/Guns, Explosives and Weapons Control Act 2021.pdf, in force from 1/7/2025."
+   ],
+   "examples": [
+    {
+     "title": "Butterfly knife ordered online from overseas",
+     "scenario": "Customs intercepted a parcel addressed to the accused containing a butterfly knife, which he had ordered from an overseas online seller after watching videos of it.",
+     "values": {
+      "act": 0,
+      "item": "a weapon, to wit, one butterfly knife",
+      "know": 0,
+      "how": "ordering it from an overseas online seller and causing it to be delivered to your flat at Blk 522 Ang Mo Kio Avenue 5 #08-2311",
+      "pen": 1
+     },
+     "tips": [
+      "A butterfly knife is item 9 of the First Schedule. Get the order history and payment record to prove he caused the import and knew what it was."
+     ],
+     "accused": {
+      "name": "Ryan Chua Kai Jie",
+      "id": "NRIC No. T0211587A",
+      "age": "24"
+     },
+     "when": {
+      "date": "5th May 2026",
+      "time": "2.00 pm",
+      "place": "Blk 522 Ang Mo Kio Avenue 5 #08-2311"
+     }
+    },
+    {
+     "title": "Pepper spray in luggage leaving Singapore",
+     "scenario": "At the airport, screening found 2 canisters of pepper spray in the accused's checked luggage for a flight out. She said a friend asked her to carry them and she did not check what they were.",
+     "values": {
+      "act": 1,
+      "item": "a noxious substance, to wit, 2 canisters of pepper spray",
+      "know": 1,
+      "how": "placing the said canisters in your checked luggage for a flight to Bangkok",
+      "pen": 1
+     },
+     "changes": "Export, and 'reckless' rather than 'knowing': she did not check what she agreed to carry.",
+     "accused": {
+      "name": "Chloe Tan Hui Min",
+      "id": "NRIC No. S9711428G",
+      "age": "29"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "7.10 am",
+      "place": "Changi Airport Terminal 3, Airport Boulevard"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "27(5)",
+   "title": "Playing a game of chance on a prohibited or unapproved gaming machine",
+   "punishable": "section 27(5) of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "machine",
+     "label": "Machine",
+     "placeholder": "an electronic jackpot machine"
+    },
+    {
+     "id": "kind",
+     "label": "Prohibited or unapproved",
+     "type": "select",
+     "options": [
+      "a prohibited gaming machine, where you knew, or ought reasonably to have known, that it was a prohibited gaming machine",
+      "a gaming machine that was not approved under section 74 of the Gambling Control Act 2022, where you knew, or ought reasonably to have known, that it was not so approved"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "inserting cash into the said machine and playing it for cash prizes"
+    }
+   ],
+   "particulars": "did play a game of chance for a prize involving {machine}, being {kind}, to wit, by {how}",
+   "notes": [
+    "s.27(5): an individual who plays a game of chance for a prize involving a prohibited gaming machine or a gaming machine not approved under s.74, knowing or when he or she ought reasonably to know that it is prohibited or not approved.",
+    "Max (s.27(5)): fine up to $10,000, or up to 6 months, or both. The court takes into account the number of prohibited gaming machines involved (s.27(6)). Arrestable (s.27(7)). Not for conduct within a casino (s.27(8)).",
+    "Whether a machine is 'prohibited' depends on regulations not in Sources/; use the 'not approved under s.74' option unless the GRA confirms it is prohibited.",
+    "The operator or person who installs or makes the machine available is s.27(1) or (2) (see that template). Gambling at an unlawful gambling place is s.20(2); being found there is s.26.",
+    "Evidence: observation of the accused playing, credits and cash in the machine, payout records, GRA certificate on the machine's status, and how the place was set up (back room, lookout) to show he ought to have known.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Player at a coffee shop jackpot room",
+     "scenario": "During a raid on a back room of a coffee shop, the accused was found playing one of four unapproved jackpot machines, feeding in S$10 notes for credits.",
+     "values": {
+      "machine": "an electronic jackpot machine",
+      "kind": 1,
+      "how": "inserting cash into the said machine and playing it for cash prizes"
+     },
+     "tips": [
+      "The hidden back room and cash payouts support 'ought reasonably to have known'. The operator: s.27(2)(b)."
+     ],
+     "accused": {
+      "name": "Chan Ah Kow",
+      "id": "NRIC No. S6511392D",
+      "age": "61"
+     },
+     "when": {
+      "date": "3rd October 2026",
+      "time": "11.40 pm",
+      "place": "the coffee shop at Blk 210 Hougang Street 21 #01-201"
+     }
+    },
+    {
+     "title": "Regular player at an unlicensed club room",
+     "scenario": "The accused, a regular at a flat used as a gaming room, was found playing a jackpot machine there and admitted he knew it was not a licensed club.",
+     "values": {
+      "machine": "an electronic jackpot machine",
+      "kind": 1,
+      "how": "loading credits onto the said machine with cash paid to the attendant and playing it for cash prizes"
+     },
+     "changes": "Credits bought from an attendant rather than cash inserted. His admission shows knowledge outright.",
+     "accused": {
+      "name": "Goh Kim Seng",
+      "id": "NRIC No. S6811485J",
+      "age": "58"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "1.15 am",
+      "place": "Blk 848 Yishun Street 81 #01-142"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "65B",
+   "title": "Holding and operating a mobile phone while driving",
+   "punishable": "section 65B{rep:under} of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    },
+    {
+     "id": "where",
+     "label": "Road or public place",
+     "placeholder": "a road, namely Ang Mo Kio Avenue 3"
+    },
+    {
+     "id": "device",
+     "label": "Device",
+     "placeholder": "a mobile phone"
+    },
+    {
+     "id": "func",
+     "label": "Function operated",
+     "type": "select",
+     "options": [
+      "a communicative function of it",
+      "a function of it other than a communicative function"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What he did (to wit)",
+     "placeholder": "typing a WhatsApp message on the said mobile phone"
+    },
+    {
+     "id": "rep",
+     "label": "First or repeat offender",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender (s.65B(2))"
+     ],
+     "under": [
+      "(1)",
+      "(2)"
+     ]
+    }
+   ],
+   "particulars": "being the driver of {vehicle}, did, while the said vehicle was in motion on {where}, hold in your hand a mobile communication device, namely {device}, and operate {func}, to wit, by {how}",
+   "notes": [
+    "s.65B(1): a driver of a vehicle who holds in his or her hand a mobile communication device and operates any of its communicative or other functions while the vehicle is in motion on a road or in a public place. 'Driver' includes the rider of a bicycle and a person propelling a tricycle or trishaw (s.2), so the section is not limited to motor vehicles.",
+    "Max: fine up to $1,000, or up to 6 months, or both (s.65B(1)). Repeat offender (an earlier conviction under s.65B(1), or s.65B as in force before 1 Feb 2015 or before 1 Aug 2020): fine up to $2,000, or up to 12 months, or both (s.65B(2), (3)).",
+    "'Communicative function' (s.65B(3)): sending or receiving messages, audio or video calls, electronic documents, still or moving images, audio or video files, or providing access to the Internet. 'Mobile communication device': a mobile phone, or a wireless handheld or wearable device designed or capable of being used for a communicative function. Any other function (camera, games, settings) is 'other function'. A wearable device such as a smart watch worn as intended by its manufacturer is excluded (s.65B(1A)).",
+    "Both elements are needed: the device held in the hand, and a function operated, while the vehicle is in motion. A phone in a holder, or a phone held but not operated, is outside s.65B; consider careless driving (s.65) if the driving itself fell below standard.",
+    "Evidence: the officer's observation (what hand, what was on the screen, how long), in-car or traffic camera footage, and the phone's activity log for the time (messages sent, app use) if seized and examined.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Texting at the wheel in traffic",
+     "scenario": "A traffic officer on a motorcycle saw the accused typing on a phone held in his left hand while driving along Ang Mo Kio Avenue 3 in moving traffic.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMK2286T",
+      "where": "a road, namely Ang Mo Kio Avenue 3",
+      "device": "a mobile phone",
+      "func": 0,
+      "how": "typing a WhatsApp message on the said mobile phone held in your left hand",
+      "rep": 0
+     },
+     "tips": [
+      "Note how long the officer watched and what he could see on the screen. If the phone is examined, the WhatsApp log fixes the time of the message."
+     ],
+     "accused": {
+      "name": "Lim Jun Kiat",
+      "id": "NRIC No. S8922417H",
+      "age": "37"
+     },
+     "when": {
+      "date": "12th March 2026",
+      "time": "6.20 pm",
+      "place": "Ang Mo Kio Avenue 3, near Blk 233"
+     }
+    },
+    {
+     "title": "Filming the road while riding, repeat offender",
+     "scenario": "The accused held his phone in his hand and recorded a video of the road while riding his motorcycle along Yishun Avenue 2. He was convicted under s.65B(1) in 2024.",
+     "values": {
+      "vehicle": "a motorcycle bearing registration number FBQ4721L",
+      "where": "a road, namely Yishun Avenue 2",
+      "device": "a mobile phone",
+      "func": 1,
+      "how": "recording a video of the road with the camera of the said mobile phone held in your right hand",
+      "rep": 1
+     },
+     "changes": "Recording with the camera is an 'other function' (option 2), not a communicative one. A repeat offender is punished under s.65B(2).",
+     "accused": {
+      "name": "Muhammad Danial bin Hassan",
+      "id": "NRIC No. S9522608B",
+      "age": "31"
+     },
+     "when": {
+      "date": "4th July 2026",
+      "time": "10.40 pm",
+      "place": "Yishun Avenue 2, near Blk 360"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "47(5)",
+   "title": "Driving while the driving licence is suspended",
+   "offenceUnder": "section 47(5) of the Road Traffic Act 1961",
+   "punishable": "section 47E of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    },
+    {
+     "id": "period",
+     "label": "Suspension (period and start)",
+     "placeholder": "for a period of 12 months with effect from 3rd February 2026"
+    }
+   ],
+   "particulars": "did drive a motor vehicle, to wit, {vehicle}, on a road, when your driving licence was suspended under section 45 of the Road Traffic Act 1961 by the Deputy Commissioner of Police {period}",
+   "notes": [
+    "s.47(5): any person who drives a motor vehicle on a road when his or her driving licence is suspended under s.45. While suspended he or she must not drive under any other driving licence issued by any authority (s.47(4)).",
+    "Max (s.47E): fine up to $5,000, or up to 2 years, or both; second or subsequent conviction: fine up to $10,000, or up to 4 years, or both. The wording of the charge is the same for a second conviction; prove the earlier conviction.",
+    "s.45(1): the Deputy Commissioner of Police may suspend a licence for up to 5 years where the driver's record (e.g. demerit points), conduct or habits show it is not in the interests of public safety for him or her to hold one, or that he or she is not competent to drive. A suspension of one year or longer leaves the licence with no effect after the suspension until the holder passes the test of competence (s.47A): check this where the suspension period has already ended.",
+    "Near misses: driving while a licence is suspended under s.47C (immediate suspension during an investigation) is s.47C(7), also punished under s.47E. Driving while disqualified by a court is s.43(4). If the suspended driver causes death or serious injury, the suspension continues until that offence is tried (s.47B).",
+    "Evidence: the Traffic Police licence record showing the suspension, its period and the date notice was served, the officer's identification of the driver, and the vehicle's registration details.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Driving to work during a points suspension",
+     "scenario": "The accused's licence was suspended for 12 months after he reached the demerit points limit. Two months later he was stopped at a road block driving his car to work.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMK2286T",
+      "period": "for a period of 12 months with effect from 3rd February 2026"
+     },
+     "tips": [
+      "Get proof that the suspension notice was served on him before the date of driving."
+     ],
+     "accused": {
+      "name": "Tan Wei Hong",
+      "id": "NRIC No. S8722356E",
+      "age": "39"
+     },
+     "when": {
+      "date": "8th April 2026",
+      "time": "7.45 am",
+      "place": "Ang Mo Kio Avenue 6, near Blk 708"
+     }
+    },
+    {
+     "title": "Second conviction: riding a motorcycle while suspended",
+     "scenario": "The accused, convicted under s.47(5) in 2023, was again found riding his motorcycle while his licence was under a 2-year suspension.",
+     "values": {
+      "vehicle": "a motorcycle bearing registration number FBR6624M",
+      "period": "for a period of 2 years with effect from 15th October 2025"
+     },
+     "changes": "Same charge; as a second conviction, the higher s.47E range (fine up to $10,000, or up to 4 years, or both) applies.",
+     "accused": {
+      "name": "Raj Kumar s/o Ganesan",
+      "id": "NRIC No. S8122749J",
+      "age": "45"
+     },
+     "when": {
+      "date": "27th August 2026",
+      "time": "11.10 pm",
+      "place": "Hougang Avenue 7, near Blk 307"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "35(2)",
+   "title": "Employing or permitting an unlicensed person to drive",
+   "punishable": "section 35(3){rep:under} of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Employ or permit",
+     "type": "select",
+     "options": [
+      "employ",
+      "permit"
+     ]
+    },
+    {
+     "id": "person",
+     "label": "Driver (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "cls",
+     "label": "Class or description",
+     "placeholder": "Class 4"
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a heavy goods vehicle bearing registration number XD1234M"
+    },
+    {
+     "id": "rep",
+     "label": "First or repeat offender",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did {act} one {person}, to drive a motor vehicle of {cls}, to wit, {vehicle}, on a road, when the said {person} was not the holder of a driving licence authorising the said {person} to drive a motor vehicle of that class or description, in contravention of section 35(2) of the Road Traffic Act 1961",
+   "notes": [
+    "s.35(2): a person must not employ or permit another person to drive a motor vehicle on a road unless the person so employed or permitted holds a driving licence authorising him or her to drive a motor vehicle of that class or description.",
+    "Max (s.35(3)(a)): fine up to $10,000, or up to 3 years, or both. Repeat offender (s.35(3)(b)): fine up to $20,000, or up to 6 years, or both; a repeat offender has at least one earlier conviction under s.35(3) for contravening the same subsection, here s.35(2) (s.35(3A)).",
+    "The driver is charged separately under s.35(1). 'Employ' fits an employer who assigns the driving; 'permit' fits an owner or parent who lets someone drive. Show the accused knew or should have checked the licence position: what licence was asked for, whether a copy was kept.",
+    "Evidence: the driver's Traffic Police licence record, the employment record or job assignment, the vehicle's ownership, and statements on who gave the keys or the job.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Employer assigns a lorry to a Class 3 driver",
+     "scenario": "The accused, a logistics company director, assigned his new worker to drive a heavy lorry on deliveries without checking his licence. The worker held only a Class 3 licence.",
+     "values": {
+      "act": 0,
+      "person": "Selvam s/o Muthu, NRIC No. S7834561D",
+      "cls": "Class 5",
+      "vehicle": "a heavy goods vehicle bearing registration number XD1234M",
+      "rep": 0
+     },
+     "tips": [
+      "The worker is charged under s.35(1). Record whether the company ever asked to see his licence."
+     ],
+     "accused": {
+      "name": "Ng Chee Meng",
+      "id": "NRIC No. S7022814C",
+      "age": "56"
+     },
+     "when": {
+      "date": "19th October 2026",
+      "time": "9.15 am",
+      "place": "Yishun Avenue 7, near Blk 101"
+     }
+    },
+    {
+     "title": "Father lets his 17-year-old drive the family car",
+     "scenario": "The accused handed his car keys to his 17-year-old son, who has no licence, and sat beside him while the son drove around the estate.",
+     "values": {
+      "act": 1,
+      "person": "Lucas Tan Jun Yi, NRIC No. T0922563F",
+      "cls": "Class 3",
+      "vehicle": "a motor car bearing registration number SNB4419C",
+      "rep": 0
+     },
+     "changes": "'Permit' rather than 'employ'. Sitting beside him is no answer to s.35(2): the son held no driving licence of any kind.",
+     "accused": {
+      "name": "Tan Boon Chye",
+      "id": "NRIC No. S7522438A",
+      "age": "51"
+     },
+     "when": {
+      "date": "3rd January 2026",
+      "time": "9.30 pm",
+      "place": "Hougang Street 21, near Blk 211"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "116(7)",
+   "title": "Promoting or taking part in an unpermitted race or trial of speed",
+   "punishable": "section 116(7) of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "role",
+     "label": "Role",
+     "type": "select",
+     "options": [
+      "promote a competition or trial of speed involving the use of vehicles, namely {what}, on a road, namely {road}",
+      "take part in a competition or trial of speed involving the use of vehicles, namely {what}, on a road, namely {road}",
+      "drive {vehicle}, being a vehicle used in a competition or trial of speed, namely {what}, on a road, namely {road}",
+      "have charge of {vehicle}, being a vehicle used in a competition or trial of speed, namely {what}, on a road, namely {road}"
+     ]
+    },
+    {
+     "id": "what",
+     "label": "Competition or trial of speed",
+     "placeholder": "a race between 2 motor cars"
+    },
+    {
+     "id": "road",
+     "label": "Road",
+     "placeholder": "Yishun Avenue 1"
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle (drive / in charge)",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    }
+   ],
+   "particulars": "did {role}, the said competition or trial of speed not being held under a permit granted by the Deputy Commissioner of Police, in contravention of section 116(1) of the Road Traffic Act 1961",
+   "notes": [
+    "s.116(1): no competition or trial of speed involving the use of vehicles may take place on a road except under, and in accordance with the conditions of, a permit granted by the Deputy Commissioner of Police. s.116(7): an offence for any person who promotes or takes part in such a competition or trial of speed, and for any driver or person in charge of any vehicle used in or taking part in it.",
+    "Max (s.116(7)): imprisonment up to 12 months and a fine up to $5,000 (both are mandatory: 'shall be punished with imprisonment ... and shall also be punished with a fine'); second or subsequent conviction: imprisonment up to 2 years and a fine up to $10,000.",
+    "Disqualification (s.116(9)): the court must, unless for special reasons it orders none or less, disqualify for at least 12 months from conviction or release from prison. Forfeiture (s.117): on the Public Prosecutor's application the court must forfeit a seized vehicle used in the offence, even if no one is convicted; it need not if the offender was not the owner and used it without the owner's consent (s.117(7)). If there is no prosecution, a seized vehicle is forfeited after one month unless claimed (s.117(3)).",
+    "Arrest: any police officer may arrest without warrant a person committing a s.116(7) offence and seize the vehicles used (s.116(8)). Dangerous or careless driving during the race may be charged as well (ss.64, 65).",
+    "Evidence: videos and social media posts of the race, chats arranging it (time, place, stakes), speed evidence (cameras, in-car data), the vehicles' ownership, and witnesses at the start and finish.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Two cars racing side by side at night",
+     "scenario": "Police saw two cars line up at a traffic light on Yishun Avenue 1 and accelerate side by side at high speed to the next junction, while friends filmed from the pavement. The accused drove one of the cars.",
+     "values": {
+      "role": 2,
+      "what": "a race between 2 motor cars",
+      "road": "Yishun Avenue 1",
+      "vehicle": "a motor car bearing registration number SLA5521K"
+     },
+     "tips": [
+      "Seize both cars under s.116(8) and the friends' phones for the videos. Charge the other driver the same way."
+     ],
+     "accused": {
+      "name": "Jeremy Koh Zhi Hao",
+      "id": "NRIC No. S9822731G",
+      "age": "28"
+     },
+     "when": {
+      "date": "17th May 2026",
+      "time": "2.30 am",
+      "place": "Yishun Avenue 1"
+     }
+    },
+    {
+     "title": "Organiser of a motorcycle drag race",
+     "scenario": "The accused set up a Telegram group, fixed the time and route for a motorcycle drag race on an industrial road in Hougang, collected entry money and started the race by waving a flag.",
+     "values": {
+      "role": 0,
+      "what": "a drag race between 6 motorcycles",
+      "road": "Hougang Street 92",
+      "vehicle": "none"
+     },
+     "changes": "He promoted the race rather than rode in it, so option 1; the vehicle field is not printed.",
+     "accused": {
+      "name": "Alvin Goh Kok Wei",
+      "id": "NRIC No. S9122485D",
+      "age": "35"
+     },
+     "when": {
+      "date": "6th September 2026",
+      "time": "3.15 am",
+      "place": "Hougang Street 92"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "129(2)",
+   "title": "Forging, altering, lending or misusing a licence, plate or vehicle document",
+   "offenceUnder": "section 129(2){limb:under} of the Road Traffic Act 1961",
+   "punishable": "section 129(2){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "doc",
+     "label": "Licence, mark, plate or document",
+     "placeholder": "a pair of registration plates bearing the number SNB4419C"
+    },
+    {
+     "id": "limb",
+     "label": "What was done (s.129(2)(a) to (f))",
+     "type": "select",
+     "options": [
+      "forge {doc}",
+      "alter {doc}",
+      "lend {doc} to another person, namely {other}",
+      "allow {doc} to be used by another person, namely {other}",
+      "have in your possession {doc}, so closely resembling a licence, mark, plate or document required under the Road Traffic Act 1961 as to be calculated to deceive",
+      "exhibit upon {vehicle} {doc}, which had been forged or altered",
+      "affix to {vehicle}, for which it was not issued, {doc}",
+      "use a forged or altered driving licence, namely {doc}"
+     ],
+     "under": [
+      "(a)",
+      "(a)",
+      "(a)",
+      "(a)",
+      "(b)",
+      "(d)",
+      "(e)",
+      "(f)"
+     ]
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle (limbs (d), (e))",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    },
+    {
+     "id": "other",
+     "label": "Other person (limb (a) lend / allow)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "fixing the said plates to the front and rear of the said motor car and driving it on Ang Mo Kio Avenue 1"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment limb",
+     "type": "select",
+     "options": [
+      "any other case",
+      "alteration of a supplementary licence (s.11A), limb (a) or (d), first conviction",
+      "alteration of a supplementary licence (s.11A), limb (a) or (d), second or subsequent conviction"
+     ],
+     "under": [
+      "(i)",
+      "(g)",
+      "(h)"
+     ]
+    }
+   ],
+   "particulars": "did {limb}, to wit, by {how}",
+   "notes": [
+    "s.129(2): (a) forging, altering, defacing, mutilating, using, or lending to or allowing to be used by another person, any mark, plate or document required under the Act to be carried on a vehicle or trailer, or any licence issued under the Act; (b) making or possessing anything so closely resembling such a licence, mark, plate or document as to be calculated to deceive; (c) altering an entry in a record, register or document kept under the Act or rules; (d) exhibiting on a vehicle or trailer a forged, altered, defaced, mutilated or added-to licence, mark, plate or document, or a colourable imitation; (e) transferring or affixing to a vehicle or trailer for which it was not issued any licence, identification mark, plate or document; (f) using a forged, altered, defaced or mutilated driving licence, or one with an unauthorised addition. Edit the verb where 'deface', 'mutilate' or 'use' fits better; limb (c) is not offered as an option.",
+    "Defence: not guilty if the accused establishes to the court's satisfaction that he or she acted without intent to deceive.",
+    "Max: (i) in any case not below, fine up to $5,000, or up to 12 months, or both. For limb (a) or (d) in connection with the alteration of a supplementary licence issued under s.11A: (g) first conviction, fine up to $10,000; (h) second or subsequent, fine up to $20,000, or up to 12 months, or both. A District Court or Magistrate's Court may impose the maximum (s.129(3)).",
+    "Seizure (s.129(5), (8)): a police officer, the Registrar or an authorised officer who reasonably believes an offence under s.129 has been committed in relation to a document (including a plate) may seize it, and detach a plate from the vehicle. False statements in applications or registration particulars: s.129(1). Forged documents used to cheat: consider the Penal Code as well.",
+    "Evidence: the plates or document seized, LTA's registration records showing which vehicle the number belongs to, photographs of the vehicle with the plates, and the accused's statement on where the plates came from.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Another car's plates fixed to an unregistered car",
+     "scenario": "The accused fixed the registration plates of his friend's scrapped car to his own unregistered car and drove it. LTA records showed the number belonged to a different, deregistered car.",
+     "values": {
+      "doc": "a pair of registration plates bearing the number SJD8817R",
+      "limb": 6,
+      "vehicle": "a motor car with chassis number JTDKB20U183045127",
+      "other": "none",
+      "how": "fixing the said plates to the front and rear of the said motor car and driving it on Ang Mo Kio Avenue 1",
+      "pen": 0
+     },
+     "tips": [
+      "Seize and detach the plates under s.129(5), (8). Check insurance and road tax offences for the same car."
+     ],
+     "accused": {
+      "name": "Kelvin Chan Wai Leong",
+      "id": "NRIC No. S8622913F",
+      "age": "40"
+     },
+     "when": {
+      "date": "22nd June 2026",
+      "time": "4.10 pm",
+      "place": "Ang Mo Kio Avenue 1, near Blk 333"
+     }
+    },
+    {
+     "title": "Lending a driving licence to a friend",
+     "scenario": "The accused lent his driving licence to an unlicensed friend who looked like him, so the friend could produce it if stopped. The friend produced it at a road block and the officer saw the mismatch.",
+     "values": {
+      "doc": "your driving licence",
+      "limb": 2,
+      "vehicle": "none",
+      "other": "Wong Jia Jun, NRIC No. S9022174B",
+      "how": "handing your physical driving licence card to the said Wong Jia Jun for him to produce as his own if stopped by the police",
+      "pen": 0
+     },
+     "changes": "Limb (a), 'lend'. The friend can face s.35(1) for driving without a licence and s.129(2)(a) for using the licence.",
+     "accused": {
+      "name": "Wong Jia Hao",
+      "id": "NRIC No. S9022536H",
+      "age": "36"
+     },
+     "when": {
+      "date": "30th October 2026",
+      "time": "8.00 pm",
+      "place": "Blk 418 Hougang Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "84",
+   "title": "Failing to stop, give particulars, report or render assistance after an accident",
+   "offenceUnder": "section 84(7) read with section 84{limb:under} of the Road Traffic Act 1961",
+   "punishable": "section {pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "result",
+     "label": "Accident resulting in",
+     "placeholder": "damage to a motor car bearing registration number SJB5678C"
+    },
+    {
+     "id": "limb",
+     "label": "Duty not complied with",
+     "type": "select",
+     "options": [
+      "stop the said motor vehicle",
+      "provide your particulars to a person at the scene of the accident who, having reasonable grounds for doing so, requested them",
+      "take reasonable steps to inform the owner of the damaged vehicle or structure of the damage and provide that owner with your particulars, no person entitled to request your particulars being present at the scene",
+      "report the accident at a police station or to a police officer as soon as reasonably practicable within 24 hours after the accident",
+      "render the assistance that was reasonably in your power to render, no police officer being present"
+     ],
+     "under": [
+      "(1)",
+      "(1)(a)",
+      "(1)(b)",
+      "(2)",
+      "(3)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "driving away from the scene without stopping"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offence (general penalty)",
+      "second or subsequent offence (general penalty)",
+      "failing to render assistance (s.84(3)) after causing serious injury or death, first conviction",
+      "failing to render assistance (s.84(3)) after causing serious injury or death, second or subsequent conviction"
+     ],
+     "under": [
+      "131(2)(a)",
+      "131(2)(b)",
+      "84(8)(a)",
+      "84(8)(b)"
+     ]
+    }
+   ],
+   "particulars": "being the driver of a motor vehicle, to wit, {vehicle}, which owing to its presence on a road was involved in an accident resulting in {result}, did fail to {limb}, to wit, by {how}",
+   "notes": [
+    "s.84(1): where an accident occurs owing to the presence of a motor vehicle on a road and results in damage or injury to any person, vehicle or structure, the driver must stop and (a) give his particulars to any person at the scene who has reasonable grounds to ask for them, or (b) if no such person is there, take reasonable steps to inform the owner of the damaged vehicle or structure and give that owner his particulars. s.84(2): the driver must report the accident at a police station or to a police officer as soon as reasonably practicable within 24 hours, unless he gave his particulars under (1)(a) or the owner under (1)(b) has contacted him. s.84(3): where anyone is killed or any damage or injury is caused to any person, vehicle, structure or animal, the driver must render any assistance reasonably required by a police officer, or, with no police officer present, any assistance reasonably in his power. 'Particulars' (s.84(6)): the driver's name and address, the owner's name and address, and the vehicle's identification marks. Failing to comply with any provision of s.84 is an offence (s.84(7)).",
+    "Max: no special penalty for most s.84 failures, so the general penalty applies (s.131(2)): fine up to $1,000, or up to 3 months, or both; second or subsequent offence: fine up to $2,000, or up to 6 months, or both. Failing to render assistance (s.84(3)) where the accused, driving or attempting to drive, caused serious injury or death (s.84(8)): (a) fine up to $3,000, or up to 12 months, or both; (b) second or subsequent conviction: fine up to $5,000, or up to 2 years, or both.",
+    "For the s.84(8) case, the court must disqualify for at least 12 months (from conviction, or from release if imprisoned) unless there are special reasons (s.84(9), wef 14/4/2026), and where the driver is also jailed for the offence that caused the serious injury or death, the sentences run consecutively (s.84(10)). Any police officer may arrest without warrant a person reasonably suspected of failing to comply with s.84(3) (s.84(11)).",
+    "Animals: s.84(2A) and (2B) set separate duties (stop, give particulars, inform the owner, alert other road users and inform the police of a hazard); edit the duty wording for those. Moving or interfering with a vehicle or evidence after a fatal or serious accident is s.84(4), not a 'fail to' duty: edit the particulars to 'did move ...'. The driving itself may be a separate charge (e.g. s.64 or 65).",
+    "Evidence: CCTV and in-car camera footage, the damaged vehicles, witnesses at the scene, the vehicle's registration records and who was driving, and the time the accident was eventually reported, if at all.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hit a parked car and drove off",
+     "scenario": "Pulling out of a roadside parking lot, the accused scraped a parked car, then drove off without leaving his particulars or reporting it. No one else was at the scene. A camera in a nearby car captured his car's number.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SMB3317K",
+      "result": "damage to a motor car bearing registration number SGX4821D parked along the said road",
+      "limb": 2,
+      "how": "driving away from the scene without informing the owner of the damaged motor car and without leaving your particulars",
+      "pen": 0
+     },
+     "tips": [
+      "A second charge under s.84(2) (not reporting within 24 hours) may also lie, since he gave no particulars and the owner did not contact him.",
+      "The accident must occur owing to the presence of the vehicle on a 'road' (s.2: a public road or any other road to which the public has access). For a car park, check that the public has access to it."
+     ],
+     "accused": {
+      "name": "Lim Wei Kang",
+      "id": "NRIC No. S8833412F",
+      "age": "38"
+     },
+     "when": {
+      "date": "16th March 2026",
+      "time": "8.40 pm",
+      "place": "Ang Mo Kio Street 44, near Blk 445"
+     }
+    },
+    {
+     "title": "Knocked down a cyclist and left without helping",
+     "scenario": "The accused's van hit a cyclist, fracturing his leg. The accused stopped briefly, then drove off without helping or calling for help before police arrived.",
+     "values": {
+      "vehicle": "a van bearing registration number GBC5523M",
+      "result": "serious injury to one Tay Jun Ming, NRIC No. T0333164A, a cyclist, namely a fracture of his left leg, caused by your driving",
+      "limb": 4,
+      "how": "driving away from the scene, leaving the said cyclist lying injured on the road, without rendering or summoning any assistance",
+      "pen": 2
+     },
+     "changes": "Failing to render assistance (s.84(3)) after the accused's driving caused serious injury: s.84(8)(a). Mandatory disqualification of at least 12 months unless special reasons (s.84(9)).",
+     "tips": [
+      "Charge the careless or dangerous driving separately; if he is jailed for both, the sentences run consecutively (s.84(10)).",
+      "s.84(8) applies only where the driver, in driving, caused the serious injury or death. If that cannot be proved, the general penalty under s.131(2)(a) applies instead."
+     ],
+     "accused": {
+      "name": "Goh Teck Huat",
+      "id": "NRIC No. S7933508B",
+      "age": "47"
+     },
+     "when": {
+      "date": "9th October 2026",
+      "time": "6.20 am",
+      "place": "Hougang Avenue 3, near Blk 22"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "10(1)",
+   "title": "Owner of a dog that causes injury to a person",
+   "punishable": "section 10(1) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "dog",
+     "label": "Dog",
+     "placeholder": "a brown mongrel dog"
+    },
+    {
+     "id": "status",
+     "label": "Owner or deemed owner",
+     "type": "select",
+     "options": [
+      "the owner of {dog}",
+      "the occupier of the premises at which {dog} was kept or permitted to live or remain, and so deemed under section 10(5) of the Miscellaneous Offences (Public Order and Nuisance) Act 1906 to be its owner,"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person injured (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "how",
+     "label": "Injury (to wit)",
+     "placeholder": "biting his left calf"
+    }
+   ],
+   "particulars": "were {status} when the said dog caused injury to one {victim}, to wit, by {how}",
+   "notes": [
+    "s.10(1): any owner of a dog which causes injury to any person. It is not necessary to show the dog had a vicious propensity, that the owner knew of one, or that the injury was due to the owner's neglect (s.10(4)).",
+    "Max (s.10(1)): fine up to $5,000. Compensation up to $2,000 is payable to the injured person in addition, assessed by the Magistrate's Court (s.10(2), (3)).",
+    "Deemed owner (s.10(5), (6)): the occupier of the house or premises (or the part of it) where the dog was kept or permitted to live or remain is deemed the owner, unless he proves he was not the owner and the dog was there without his sanction or knowledge.",
+    "No liability for an injury inside a house or premises unless the person entered in the ordinary course of his duties or with the occupier's permission (s.10(8)), nor where the injury was due to the injured person's own wrongful act (s.10(9)). A ferocious dog at large unmuzzled: s.9.",
+    "Evidence: the medical report and photographs of the injury, witnesses, the dog's licence and microchip records (owner), and who occupies the premises where it is kept.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Dog bites a passer-by at a void deck",
+     "scenario": "The accused's unleashed dog ran at a passer-by at a void deck and bit his left calf, leaving puncture wounds treated at a polyclinic.",
+     "values": {
+      "dog": "a brown mongrel dog",
+      "status": 0,
+      "victim": "Arun s/o Pillai, NRIC No. S7133265D",
+      "how": "biting his left calf"
+     },
+     "tips": [
+      "The court can order up to $2,000 compensation for the victim: get his medical bills."
+     ],
+     "accused": {
+      "name": "Chew Siew Lan",
+      "id": "NRIC No. S6533147G",
+      "age": "61"
+     },
+     "when": {
+      "date": "4th April 2026",
+      "time": "7.15 am",
+      "place": "the void deck of Blk 461 Hougang Avenue 10"
+     }
+    },
+    {
+     "title": "Dog kept at a shophouse bites a delivery rider",
+     "scenario": "A dog kept at the accused's workshop bit a delivery rider who came in to deliver parts. The accused said the dog belonged to a worker, but he had let it stay there for months.",
+     "values": {
+      "dog": "a black Labrador dog",
+      "status": 1,
+      "victim": "Muhammad Danial bin Yusof, NRIC No. T0233478H",
+      "how": "biting his right forearm"
+     },
+     "changes": "Charged as the occupier deemed to be the owner (s.10(5)). The rider was there in the course of his duties, so s.10(8) does not bar the charge.",
+     "accused": {
+      "name": "Ong Boon Chye",
+      "id": "NRIC No. S7233681C",
+      "age": "54"
+     },
+     "when": {
+      "date": "22nd July 2026",
+      "time": "2.30 pm",
+      "place": "the workshop at 6 Yishun Industrial Street 1 #01-10"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "19",
+   "title": "Persistently loitering or soliciting in a public place for prostitution",
+   "punishable": "section 19 of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Loiter or solicit",
+     "type": "select",
+     "options": [
+      "loiter",
+      "solicit"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Public road or public place",
+     "type": "select",
+     "options": [
+      "a public road",
+      "a public place"
+     ]
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "prostitution",
+      "an immoral purpose"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What was done (to wit)",
+     "placeholder": "repeatedly approaching male passers-by and offering sexual services for payment"
+    }
+   ],
+   "particulars": "did, in {where}, persistently {act} for the purpose of {purpose}, to wit, by {how}",
+   "notes": [
+    "s.19: every person who in any public road or public place persistently loiters or solicits for the purpose of prostitution or for any other immoral purpose. 'Public place' (s.2): any place or premises to which at the material time the public or any section of the public has access, on payment or otherwise, as of right or by express or implied permission; 'public road' includes every road, street, passage, footway or square over which the public has a right of way.",
+    "Max (s.19): fine up to $1,000; second or subsequent conviction: fine up to $2,000, or up to 6 months, or both. The punishment is in s.19 itself.",
+    "'Persistently' needs more than a single approach: record each approach observed (times, persons approached) over the period of observation.",
+    "Arrest without warrant only if committed in a police officer's view (MOA s.40). Running or managing the activity: WC s.146, 146A, 147 or 148.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Soliciting along a back lane",
+     "scenario": "Over 40 minutes, officers watched the accused approach five different men walking along a back lane and offer sexual services for money.",
+     "values": {
+      "act": 1,
+      "where": 0,
+      "purpose": 0,
+      "how": "approaching 5 male passers-by one after another between 11.00 pm and 11.40 pm and offering sexual services to them for payment"
+     },
+     "tips": [
+      "Note the time of each approach in the observation log; get statements from any men approached."
+     ],
+     "accused": {
+      "name": "Lina Marlina",
+      "id": "Indonesian Passport No. C7133042",
+      "age": "33"
+     },
+     "when": {
+      "date": "13th June 2026",
+      "time": "11.40 pm",
+      "place": "the back lane behind Blk 104 Yishun Ring Road"
+     }
+    },
+    {
+     "title": "Loitering at a 24-hour coffee shop",
+     "scenario": "The accused lingered for over an hour at a 24-hour coffee shop, moving from table to table to speak to male customers, and told an officer posing as a customer her price.",
+     "values": {
+      "act": 0,
+      "where": 1,
+      "purpose": 0,
+      "how": "remaining at the said coffee shop for over an hour, going from table to table speaking to male customers and quoting a price for sexual services"
+     },
+     "changes": "'Loiter' in a public place (the coffee shop, open to the public) rather than soliciting on a road.",
+     "accused": {
+      "name": "Wang Mei",
+      "id": "FIN No. G7433219K",
+      "age": "31"
+     },
+     "when": {
+      "date": "29th August 2026",
+      "time": "2.10 am",
+      "place": "the coffee shop at Blk 709 Ang Mo Kio Avenue 8 #01-2595"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MOPONA1906",
+   "section": "32",
+   "title": "Touting for business in a public place",
+   "punishable": "section 32 of the Miscellaneous Offences (Public Order and Nuisance) Act 1906",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Where",
+     "type": "select",
+     "options": [
+      "a public road",
+      "a public place",
+      "a place of public resort",
+      "a vehicle on a public road"
+     ]
+    },
+    {
+     "id": "business",
+     "label": "Trade or business",
+     "placeholder": "a nearby seafood restaurant"
+    },
+    {
+     "id": "victim",
+     "label": "Person solicited (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "manner",
+     "label": "Persistently or so as to annoy",
+     "type": "select",
+     "options": [
+      "persistently",
+      "in a manner as to cause annoyance to the said {victim}",
+      "in a manner as to be likely to cause annoyance to the said {victim}"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What was done (to wit)",
+     "placeholder": "following him for about 50 metres and repeatedly urging him to dine at the said restaurant after he had declined"
+    }
+   ],
+   "particulars": "did, in {where}, in connection with the business of {business}, solicit one {victim}, {manner}, to wit, by {how}",
+   "notes": [
+    "s.32: any person in any public road, public place, place of public resort or vehicle on a public road who, in connection with any trade or business (whether or not carried on by that person), solicits any other person persistently or in any manner as to cause or be likely to cause annoyance to that other person.",
+    "Max (s.32): fine of $1,000 to $5,000, or up to 6 months, or both; second or subsequent conviction: fine of $2,000 to $10,000, or up to 1 year, or both. Every offence under Part 5 is deemed arrestable (s.34).",
+    "Touting in or near a court or Government office for services connected with it: s.33(1). Aggressive conduct beyond soliciting may also be MOPONA s.20 or POHA s.3 or 4.",
+    "Evidence: the person solicited (how many times, whether he declined, how he felt), other complaints against the same tout, CCTV, and who employs or pays the tout.",
+    "Source: Sources/Miscellaneous Offences (Public Order and Nuisance).pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Restaurant tout follows a passer-by",
+     "scenario": "The accused, paid to bring in customers for a restaurant, followed a man along the walkway, blocking his way and urging him to dine there even after he said no three times.",
+     "values": {
+      "where": 1,
+      "business": "a seafood restaurant at Blk 156 Ang Mo Kio Avenue 4",
+      "victim": "Kelvin Ng Jia Wei, NRIC No. S9033476E",
+      "manner": 0,
+      "how": "following him for about 50 metres along the walkway and repeatedly urging him to dine at the said restaurant after he had declined 3 times"
+     },
+     "accused": {
+      "name": "Raju s/o Muthiah",
+      "id": "NRIC No. S6833590J",
+      "age": "58"
+     },
+     "when": {
+      "date": "11th April 2026",
+      "time": "7.50 pm",
+      "place": "the walkway in front of Blk 156 Ang Mo Kio Avenue 4"
+     }
+    },
+    {
+     "title": "Phone-plan promoter blocks shoppers",
+     "scenario": "At a mall atrium, the accused stood in the path of an elderly shopper and kept pressing her to sign up for a mobile plan, raising his voice when she tried to walk away. She was upset.",
+     "values": {
+      "where": 2,
+      "business": "a mobile phone plan promotion booth",
+      "victim": "Lee Bee Hoon, NRIC No. S5533182B",
+      "manner": 1,
+      "how": "standing in her path and repeatedly pressing her in a raised voice to sign up for a mobile phone plan as she tried to walk away"
+     },
+     "changes": "Soliciting that caused annoyance, rather than 'persistently'. He did not run the business himself; s.32 covers that ('whether or not carried on by that person').",
+     "accused": {
+      "name": "Bryan Toh Wei Liang",
+      "id": "NRIC No. S9733125A",
+      "age": "29"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "3.15 pm",
+      "place": "the atrium of Hougang Mall, 90 Hougang Avenue 10"
+     }
+    }
+   ]
+  },
+  {
+   "act": "POA2009",
+   "section": "18",
+   "title": "Obstructing emergency vehicles or disrupting a permitted assembly or procession",
+   "offenceUnder": "section 18{limb:under} of the Public Order Act 2009",
+   "punishable": "section 18 of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "event",
+     "label": "Assembly or procession",
+     "placeholder": "a public assembly at Hong Lim Park"
+    },
+    {
+     "id": "kind",
+     "label": "Assembly or procession",
+     "type": "select",
+     "options": [
+      "an assembly",
+      "a procession"
+     ]
+    },
+    {
+     "id": "obj",
+     "label": "Vehicle or road (limbs (b), (c))",
+     "placeholder": "an ambulance belonging to the Singapore Civil Defence Force"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "act in a disorderly manner for the purpose of preventing the transaction of the business for which it assembled",
+      "obstruct the free passage of {obj}",
+      "impede the use by members of the public in general of {obj}, otherwise than in the manner and to the extent authorised by the permit relating to it",
+      "incite other persons to obstruct the free passage of {obj}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)",
+      "(c)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What was done (to wit)",
+     "placeholder": "standing in front of the said ambulance and refusing to move"
+    }
+   ],
+   "particulars": "being a person at {event}, {kind} conducted pursuant to a permit, did {limb}, to wit, by {how}",
+   "notes": [
+    "s.18: where a person at, or in relation to, an assembly or a procession conducted pursuant to a permit (a) acts in a disorderly manner to prevent the transaction of the business for which it assembled; (b) obstructs the free passage of any ambulance, fire engine or SPF or SCDF vehicle, or, otherwise than as authorised by the permit, impedes or disrupts the public's use of any road; or (c) incites other persons to do so.",
+    "Max (s.18): fine up to $10,000, or up to 6 months, or both.",
+    "s.18 applies only to an assembly or procession held under a permit. Without a permit: s.16(1) or (2). A participant in a peaceful permitted assembly held according to its conditions incurs no liability merely for obstructing a public place by taking part (s.19). For limb (b), 'disrupts' may be used instead of 'impedes' where it fits better.",
+    "Evidence: the permit and its conditions (authorised route or area), video of the obstruction, the emergency vehicle's crew and log, and witnesses.",
+    "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
+   ],
+   "examples": [
+    {
+     "title": "Participant blocks an ambulance during a permitted march",
+     "scenario": "During a permitted procession, the accused stood in front of an ambulance on an emergency call and refused to move for several minutes despite its siren and officers' instructions.",
+     "values": {
+      "event": "a commemorative march along Hougang Avenue 8",
+      "kind": 1,
+      "obj": "an ambulance belonging to the Singapore Civil Defence Force",
+      "limb": 1,
+      "how": "standing in front of the said ambulance and refusing to move for about 4 minutes while it was responding to an emergency call"
+     },
+     "accused": {
+      "name": "Jeremy Sim Kok Leong",
+      "id": "NRIC No. S8533827G",
+      "age": "41"
+     },
+     "when": {
+      "date": "15th August 2026",
+      "time": "9.30 am",
+      "place": "Hougang Avenue 8, near Blk 618"
+     }
+    },
+    {
+     "title": "Heckler disrupts a permitted talk",
+     "scenario": "At a permitted assembly in a park, the accused repeatedly shouted through a loudhailer over the speakers and pushed to the stage to stop the talk going on.",
+     "values": {
+      "event": "a permitted public talk at Yishun Park",
+      "kind": 0,
+      "obj": "none",
+      "limb": 0,
+      "how": "shouting repeatedly through a loudhailer over the speakers and pushing towards the stage to stop the talk"
+     },
+     "changes": "Limb (a): disorderly conduct aimed at preventing the assembly's business. The vehicle or road field does not print for this limb.",
+     "accused": {
+      "name": "Alvin Tan Chee Meng",
+      "id": "NRIC No. S7833964H",
+      "age": "48"
+     },
+     "when": {
+      "date": "12th September 2026",
+      "time": "5.10 pm",
+      "place": "Yishun Park, Yishun Avenue 11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "8(1)",
+   "title": "Obscene or indecent act with or by a child or young person below 16",
+   "offenceUnder": "section 8(1){limb:under} of the Children and Young Persons Act 1993",
+   "punishable": "section 8(10){cyp:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Hui, Birth Certificate No. T1312345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child (below 14) or young person (14 to below 16)",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "13"
+    },
+    {
+     "id": "other",
+     "label": "Other person (only for 'procure the commission by another person')",
+     "placeholder": "Lim Ah Seng, NRIC No. S7812345A"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "commit an indecent act with one {victim}, {cyp} then aged {age} years",
+      "abet the commission of an indecent act with one {victim}, {cyp} then aged {age} years",
+      "procure the commission by one {other}, of an indecent act with one {victim}, {cyp} then aged {age} years",
+      "procure the commission of an indecent act by one {victim}, {cyp} then aged {age} years",
+      "attempt to procure the commission of an indecent act by one {victim}, {cyp} then aged {age} years"
+     ],
+     "under": [
+      "(a)",
+      "(a)",
+      "(a)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "Act done (to wit)",
+     "placeholder": "touching her thigh in an indecent manner over her clothes"
+    }
+   ],
+   "particulars": "did {limb}, to wit, by {act}",
+   "notes": [
+    "s.8(1): a person who, in public or private, (a) commits or abets, or procures or attempts to procure the commission by another person of, any obscene or indecent act with any child or young person below 16; or (b) procures or attempts to procure the commission of any obscene or indecent act by any child or young person below 16. The options use 'indecent'; change to 'obscene' where that fits the evidence better. 'Child' is below 14; 'young person' is 14 or older (s.2), so a young person under s.8(1) is 14 or 15.",
+    "Max (s.8(10)): involving a child, fine up to $10,000, or up to 7 years, or both (s.8(10)(a)); involving a young person, fine up to $10,000, or up to 5 years, or both (s.8(10)(b)). A repeat offender (an earlier conviction or finding of guilt under s.8(1), (2) or (3), or the repealed s.6 or s.7 versions listed in s.8(12)) faces up to $20,000 and 10 years (child) or 7 years (young person) under the same paragraph.",
+    "A young person of 16 or 17 is s.8(2) (an act with them) or s.8(3) (an act by them), and only where B did not consent or A's relationship with B is exploitative (s.8(6) to (9) list the factors and presumed relationships, e.g. parent, teacher, coach, doctor). Those are punishable under s.8(11).",
+    "Choose the right charge: touching amounting to outrage of modesty may be PC s.354(2) (victim below 14) or s.354(1); sexual penetration is PC s.376A; online sexual communication or showing sexual images to a minor may fall under PC ss.376EA to 376EC. Check those templates.",
+    "Evidence: the child's account recorded by a trained officer (ideally video-recorded), the birth certificate for age, CCTV or messages, and medical evidence where relevant. Keep the particulars brief and neutral.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Neighbour touches a 13-year-old at a void deck",
+     "scenario": "The accused, a neighbour, sat beside a 13-year-old girl at a void deck and touched her thigh in an indecent manner over her clothes. She ran home and told her mother.",
+     "values": {
+      "victim": "Chloe Tan Xin Yi, Birth Certificate No. T1344918B",
+      "cyp": 0,
+      "age": "13",
+      "other": "none",
+      "limb": 0,
+      "act": "touching her thigh in an indecent manner over her clothes"
+     },
+     "tips": [
+      "Compare with PC s.354(2) (outrage of modesty, victim below 14), which carries caning; decide with the DPP which charge fits.",
+      "Get the void deck CCTV and the mother's account of what the girl told her straight away."
+     ],
+     "accused": {
+      "name": "Goh Kim Leng",
+      "id": "NRIC No. S7044613J",
+      "age": "56"
+     },
+     "when": {
+      "date": "14th March 2026",
+      "time": "6.20 pm",
+      "place": "the void deck of Blk 435 Ang Mo Kio Avenue 10"
+     }
+    },
+    {
+     "title": "Asking a 15-year-old to perform an indecent act on a video call (attempt to procure)",
+     "scenario": "The accused, an adult he met through a game chat, asked a 15-year-old boy during a video call to perform an indecent act on camera. The boy refused, ended the call and told his parents.",
+     "values": {
+      "victim": "Ethan Ng Jun Kai, Birth Certificate No. T1144523G",
+      "cyp": 1,
+      "age": "15",
+      "other": "none",
+      "limb": 4,
+      "act": "asking him during a video call to perform an indecent act on camera"
+     },
+     "changes": "An act by the young person, which the accused tried to get him to do: s.8(1)(b), 'attempt to procure'. A young person of 15, so punishable under s.8(10)(b).",
+     "tips": [
+      "Preserve the chat and call logs from both phones. Also consider PC s.376EB or 376EC; check those templates."
+     ],
+     "accused": {
+      "name": "Lee Jia Hao",
+      "id": "NRIC No. S9244735H",
+      "age": "34"
+     },
+     "when": {
+      "date": "2nd August 2026",
+      "time": "10.40 pm",
+      "place": "Blk 682 Hougang Avenue 8 #07-412"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "28(2)",
+   "title": "Removing a child or young person from the care they were committed to, or harbouring one who escaped",
+   "offenceUnder": "section 28(2){limb:under} of the Children and Young Persons Act 1993",
+   "punishable": "section 28(2) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Ming, Birth Certificate No. T1412345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child or young person",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "12"
+    },
+    {
+     "id": "carer",
+     "label": "Person the child was committed to",
+     "placeholder": "the person-in-charge of Sunrise Children's Home, a place of safety"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "without lawful authority remove one {victim}, {cyp} then aged {age} years, from the custody of {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993",
+      "knowingly assist one {victim}, {cyp} then aged {age} years, to escape from {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993",
+      "knowingly induce one {victim}, {cyp} then aged {age} years, to escape from {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993",
+      "knowingly harbour one {victim}, {cyp} then aged {age} years, who had escaped from {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993",
+      "knowingly conceal one {victim}, {cyp} then aged {age} years, who had escaped from {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993",
+      "knowingly prevent one {victim}, {cyp} then aged {age} years, who had escaped from {carer}, to whose care the said {victim} had been committed under the Children and Young Persons Act 1993, from returning to that person"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(b)",
+      "(c)(i)",
+      "(c)(i)",
+      "(c)(ii)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "taking him out of the said home during a supervised visit without the permission of the person-in-charge"
+    }
+   ],
+   "particulars": "did {limb}, to wit, by {how}",
+   "notes": [
+    "s.28(2): any person who (a) without lawful authority removes a child or young person from the custody of the person to whose care he or she has been committed under the Act; (b) knowingly assists or induces, directly or indirectly, a child or young person to escape from that person; or (c) knowingly (i) harbours or conceals an escaped child or young person, (ii) prevents him or her from returning, or (iii) assists another person in doing (i) or (ii). For (c)(iii), edit the particulars to 'knowingly assist one [name] in harbouring ...'.",
+    "Max (s.28(2)): fine up to $2,000, or up to 6 months, or both.",
+    "A child or young person committed or sent under the Act to a juvenile rehabilitation centre, place of safety, remand home, place of detention or place of temporary care and protection is deemed committed to the care of its person-in-charge (s.28(3)). While the committal order is in force the carer has the control of a parent, even if a parent or guardian claims the child (s.28(1)). A parent can therefore commit this offence.",
+    "Prove the committal order (court order or Director-General's order), who the carer was, and the date. Unlawful removal of a minor from a lawful guardian outside a CYPA committal: consider PC s.361/363 (kidnapping from lawful guardianship).",
+    "Evidence: the committal order, the home's records and CCTV, the visit log, phone records showing contact with the child, and where the child was found.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Mother takes her son out of a children's home during a visit",
+     "scenario": "The accused's 9-year-old son had been committed by the Youth Court to the care of a children's home. During a supervised visit she walked out with him and took him to her flat.",
+     "values": {
+      "victim": "Muhammad Danial bin Roslan, Birth Certificate No. T1744210E",
+      "cyp": 0,
+      "age": "9",
+      "carer": "the person-in-charge of Sunrise Children's Home, a place of safety",
+      "limb": 0,
+      "how": "taking him out of the said home during a supervised visit without the permission of the person-in-charge and bringing him to your flat"
+     },
+     "tips": [
+      "Her being his mother is no lawful authority while the committal order is in force (s.28(1)). Get the order and the visit log."
+     ],
+     "accused": {
+      "name": "Nur Aisyah binte Kamal",
+      "id": "NRIC No. S8844271B",
+      "age": "38"
+     },
+     "when": {
+      "date": "7th June 2026",
+      "time": "3.15 pm",
+      "place": "Sunrise Children's Home, 12 Yishun Street 21"
+     }
+    },
+    {
+     "title": "Friend shelters a teenager who ran from a juvenile home",
+     "scenario": "A 16-year-old ran away from the juvenile rehabilitation centre she had been committed to. The accused, a friend, knew this and let her stay in his room for five days.",
+     "values": {
+      "victim": "Siti Nadhirah binte Yusof, Birth Certificate No. T1044392A",
+      "cyp": 1,
+      "age": "16",
+      "carer": "the person-in-charge of Harbour Girls' Home, a juvenile rehabilitation centre",
+      "limb": 3,
+      "how": "letting her stay in your room at Blk 538 Hougang Street 52 #09-188 from 10th September 2026 to 15th September 2026"
+     },
+     "changes": "Harbouring an escaped young person: s.28(2)(c)(i). The juvenile rehabilitation centre counts as the carer under s.28(3).",
+     "accused": {
+      "name": "Ryan Tan Wei Jie",
+      "id": "NRIC No. S9744032H",
+      "age": "29"
+     },
+     "when": {
+      "date": "15th September 2026",
+      "time": "7.00 am",
+      "place": "Blk 538 Hougang Street 52 #09-188"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(j)",
+   "title": "Using another person's pass or permit as one's own",
+   "offenceUnder": "section 57(1)(j) of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(g) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "doc",
+     "label": "Permit, pass, visa or certificate",
+     "placeholder": "a Long-Term Visit Pass card"
+    },
+    {
+     "id": "holder",
+     "label": "Issued to (name and ID)",
+     "placeholder": "Tran Thi Mai, FIN No. G1234567X"
+    },
+    {
+     "id": "how",
+     "label": "How used (to wit)",
+     "placeholder": "producing it to a police officer as your own"
+    }
+   ],
+   "particulars": "did use {doc}, issued to one {holder}, as if it had been lawfully issued to you, to wit, by {how}",
+   "notes": [
+    "s.57(1)(j): using any entry or re-entry permit, pass, Singapore visa or certificate issued to any other person as if it had been lawfully issued to oneself.",
+    "Max (s.57(1AA)(g)): fine up to $4,000, or up to 12 months, or both.",
+    "The holder who gives, sells or parts with the document so that it may be used this way is s.57(1)(i). A forged, altered or irregular document is s.57(1)(l). The document must be one issued under the Immigration Act or its regulations (e.g. a visit pass, Long-Term Visit Pass, entry or re-entry permit); a work pass is issued under the Employment of Foreign Manpower Act 1990.",
+    "Also check the user's own status: an overstayer (s.15) or unlawful entrant (s.6(1)) faces a separate charge.",
+    "Evidence: the document seized, ICA's record of the true holder (photo and fingerprints), the user's identification by fingerprints, and how and to whom it was produced.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Producing her sister's LTVP card at a check",
+     "scenario": "Stopped in a spot check, the accused produced her sister's Long-Term Visit Pass card as her own. Her fingerprints showed she was the sister, whose visit pass had expired.",
+     "values": {
+      "doc": "a Long-Term Visit Pass card",
+      "holder": "Nguyen Thi Lan, FIN No. G5844172M",
+      "how": "producing it to a police officer as proof of your identity and immigration status"
+     },
+     "tips": [
+      "Charge the overstaying (s.15) separately. If the sister lent the card knowingly, consider s.57(1)(i) against her."
+     ],
+     "accused": {
+      "name": "Nguyen Thi Hong",
+      "id": "Vietnamese Passport No. C7144829",
+      "age": "33"
+     },
+     "when": {
+      "date": "9th April 2026",
+      "time": "11.10 pm",
+      "place": "the void deck of Blk 728 Yishun Street 71"
+     }
+    },
+    {
+     "title": "Using a friend's re-entry permit at the checkpoint",
+     "scenario": "The accused, a former permanent resident whose own re-entry permit had lapsed, tried to clear Woodlands Checkpoint using a friend's passport with the friend's re-entry permit. The biometric check failed.",
+     "values": {
+      "doc": "a Re-entry Permit",
+      "holder": "Lim Chee Keong, Malaysian Passport No. A44718260",
+      "how": "presenting it to an immigration officer at the departure hall as your own in order to clear immigration"
+     },
+     "changes": "A re-entry permit rather than a pass, used at the checkpoint.",
+     "accused": {
+      "name": "Wong Chee Meng",
+      "id": "Malaysian Passport No. A44702815",
+      "age": "47"
+     },
+     "when": {
+      "date": "21st November 2026",
+      "time": "6.30 am",
+      "place": "Woodlands Checkpoint, 21 Woodlands Crossing"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(g)",
+   "title": "Resisting or obstructing an immigration officer",
+   "offenceUnder": "section 57(1)(g) of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(g) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Resist or obstruct, actively or passively",
+     "type": "select",
+     "options": [
+      "actively resist",
+      "passively resist",
+      "actively obstruct",
+      "passively obstruct"
+     ]
+    },
+    {
+     "id": "officer",
+     "label": "Immigration officer",
+     "placeholder": "Sergeant Lim Wei Ming of the Immigration and Checkpoints Authority"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "pushing him away and running off when he tried to detain you for checks"
+    }
+   ],
+   "particulars": "did {mode} one {officer}, an immigration officer, in the execution of the immigration officer's duty, to wit, by {how}",
+   "notes": [
+    "s.57(1)(g): resisting or obstructing, actively or passively, any immigration officer in the execution of the immigration officer's duty. 'Immigration officer' means any person appointed under s.3 (s.2).",
+    "Max (s.57(1AA)(g)): fine up to $4,000, or up to 12 months, or both.",
+    "The officer must be an immigration officer acting in the execution of duty: record his or her appointment and what duty was being carried out. Obstructing a police officer is not this offence: use PC s.186 (obstructing a public servant), or s.332 or 353 if force was used.",
+    "Hindering a removal under the Act is s.57(1)(h). Assault causing hurt to the officer: also consider PC s.332.",
+    "Evidence: the officer's statement and body-worn camera footage, CCTV, witnesses, and the officer's authority card or appointment.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Pushing an ICA officer during an operation",
+     "scenario": "During a joint operation at a dormitory, an ICA officer asked the accused to stay for checks. He pushed the officer aside and ran, and was caught on the stairs.",
+     "values": {
+      "mode": 0,
+      "officer": "Sergeant Low Kah Hin of the Immigration and Checkpoints Authority",
+      "how": "pushing him aside and running away when he directed you to remain for checks"
+     },
+     "tips": [
+      "Body-worn camera footage is key. If the push caused hurt, consider PC s.332."
+     ],
+     "accused": {
+      "name": "Md Kamrul Hasan",
+      "id": "Bangladeshi Passport No. EH0447195",
+      "age": "31"
+     },
+     "when": {
+      "date": "16th May 2026",
+      "time": "5.45 am",
+      "place": "the dormitory at 9 Yishun Industrial Street 1"
+     }
+    },
+    {
+     "title": "Refusing to open the door during a check",
+     "scenario": "ICA officers with a lawful order to inspect a flat for an overstayer knocked and identified themselves. The accused, inside, refused to open the door for 40 minutes while the overstayer hid.",
+     "values": {
+      "mode": 3,
+      "officer": "Senior Officer Nur Hidayah binte Ahmad of the Immigration and Checkpoints Authority",
+      "how": "refusing to open the door of the said flat for about 40 minutes after she had identified herself and directed you to open it"
+     },
+     "changes": "Passive obstruction: no force, just refusing to let the officer in. Hiding the overstayer may also be harbouring (s.57(1)(d)).",
+     "accused": {
+      "name": "Tan Siew Lian",
+      "id": "NRIC No. S7944108F",
+      "age": "47"
+     },
+     "when": {
+      "date": "28th October 2026",
+      "time": "7.20 am",
+      "place": "Blk 317 Ang Mo Kio Street 31 #11-2210"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MRHA2025",
+   "section": "39",
+   "title": "Urging force or violence on the basis of race",
+   "offenceUnder": "section 39{limb:under} of the Maintenance of Racial Harmony Act 2025",
+   "punishable": "section 39(7) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "target",
+     "label": "Person (name and ID) or group targeted",
+     "placeholder": "persons of Malay race living in Hougang"
+    },
+    {
+     "id": "belief",
+     "label": "Belief about race (limbs (1), (2))",
+     "placeholder": "a belief about the race of the said persons"
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "engage in conduct urging one or more persons to use force or violence against one {target}, in Singapore, knowing that force or violence was likely to occur, and doing so because of {belief}",
+      "engage in conduct urging one or more persons to use force or violence against a group of persons in Singapore, namely {target}, knowing that force or violence was likely to occur, and doing so because of {belief}",
+      "engage in conduct urging one or more persons to use force or violence against a group of persons in Singapore, namely {target}, and in doing so identify the said group as being distinguished by race, knowing that force or violence was likely to occur"
+     ],
+     "under": [
+      "(1)",
+      "(2)",
+      "(3)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Conduct (to wit)",
+     "placeholder": "posting a message in a Telegram group of about 300 members calling on them to attack the said persons"
+    }
+   ],
+   "particulars": "did {limb}, to wit, by {how}",
+   "notes": [
+    "s.39: (1) urging one or more persons to use force or violence against a person in Singapore, knowing force or violence is likely to occur, because of any general or specific belief about race; (2) the same against a group of persons in Singapore; (3) urging force or violence against a group, identifying the group as distinguished by race (or by race and some other characteristic), knowing force or violence is likely to occur. Limb (3) does not need proof of the accused's belief.",
+    "For (1) and (2), it is enough that a belief about race is a substantial ground for the conduct; other grounds and whether the belief is correct do not matter (s.39(4)). Whether the identification in (3) is correct does not matter (s.39(5)). A group is distinguished by race if all belong to the same race, or all do not belong to a certain race (s.39(6)).",
+    "Max (s.39(7)): fine, or up to 10 years, or both. 'Conduct' includes acts, omissions and communicating to the public in Singapore from outside Singapore (s.38). Prosecution only by or with the consent of the Public Prosecutor (s.44).",
+    "Inciting enmity or contempt, without urging violence, is s.40(1); insulting or abusing one person on the basis of race is s.40(2). These replace PC ss.298 and 298A for conduct from 15 Sep 2026.",
+    "Evidence: preserve the post, message or recording with its date, URL, group size and account details; identify the account holder; record those who received it and any violence or plans that followed.",
+    "Source: Sources/Maintenance of Racial Harmony Act 2025.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Telegram post calling for attacks on a racial group",
+     "scenario": "After a neighbourhood dispute, the accused posted in a Telegram group of about 300 members calling on them to 'go and beat up' residents of a particular race in the estate. Several members replied that they would join.",
+     "values": {
+      "target": "persons of a particular race living in Hougang",
+      "belief": "a belief about the race of the said persons",
+      "limb": 2,
+      "how": "posting a message in a Telegram group of about 300 members calling on them to go and assault residents of that race in Hougang, and naming that race as the reason"
+     },
+     "tips": [
+      "Name the race in the charge as the evidence shows; it is left general here. Limb (3) needs no proof of the accused's belief, only that he identified the group by race.",
+      "Get the Public Prosecutor's consent before charging (s.44)."
+     ],
+     "accused": {
+      "name": "Darren Ong Kai Ming",
+      "id": "NRIC No. S9044217B",
+      "age": "36"
+     },
+     "when": {
+      "date": "19th October 2026",
+      "time": "11.50 pm",
+      "place": "Blk 941 Hougang Street 91 #05-318"
+     }
+    },
+    {
+     "title": "Urging friends to attack a neighbour because of his race",
+     "scenario": "In a group chat with three friends, the accused urged them to attack his neighbour, saying it was because of the neighbour's race. One friend reported the chat to the police.",
+     "values": {
+      "target": "Arun s/o Ganesan, NRIC No. S8644159K",
+      "belief": "a belief about the race of the said Arun s/o Ganesan",
+      "limb": 0,
+      "how": "sending messages in a WhatsApp group chat with three other persons urging them to assault the said Arun s/o Ganesan because of his race"
+     },
+     "changes": "One person targeted: s.39(1). The belief about his race must be a substantial ground for the conduct (s.39(4)).",
+     "accused": {
+      "name": "Kelvin Chua Wei Liang",
+      "id": "NRIC No. S8144960C",
+      "age": "45"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "9.30 pm",
+      "place": "Blk 112 Ang Mo Kio Avenue 4 #08-145"
+     }
+    }
+   ]
   }
  ]
 }
