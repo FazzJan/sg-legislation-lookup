@@ -1170,6 +1170,30 @@
       "id": "NRIC No. T0298765K",
       "age": "23"
      }
+    },
+    {
+     "title": "Two accused steal from a flat (s.34)",
+     "scenario": "Two cleaners hired for a day's cleaning took a gold chain and S$500 from a bedroom drawer, one keeping the owner busy while the other took the items.",
+     "values": {
+      "premises": "the residential unit at Blk 409 Hougang Avenue 10 #09-1088",
+      "use": 0,
+      "property": "one gold chain and S$500 in cash",
+      "value": "2,300",
+      "victim": "Koh Lay Peng, NRIC No. S6834127H"
+     },
+     "s34": true,
+     "changes": "Read with s.34: each played a part in the common plan, so both are charged with the theft. The co-accused's name goes after 'together with'.",
+     "accused": {
+      "name": "Siti Aminah binte Yusof",
+      "id": "NRIC No. S8834521F",
+      "age": "38",
+      "co": "Rosnah binte Ali, NRIC No. S8023416D"
+     },
+     "when": {
+      "date": "5th December 2026",
+      "time": "2.40 pm",
+      "place": "Blk 409 Hougang Avenue 10 #09-1088"
+     }
     }
    ]
   },
@@ -1273,6 +1297,30 @@
       "name": "Chen Jia Hui",
       "id": "NRIC No. T0298765K",
       "age": "23"
+     }
+    },
+    {
+     "title": "Storekeeper takes several items of stock",
+     "scenario": "A storekeeper took three laptops and two tablets from his employer's warehouse to sell online.",
+     "values": {
+      "role": 1,
+      "employer": "Brightway Electronics Pte Ltd (UEN 201834127W)",
+      "property": "three Lenovo laptops and two Samsung tablets",
+      "value": "5,400"
+     },
+     "changes": "Several items taken at one time go in one charge with their total value.",
+     "tips": [
+      "List each item, its serial number and value in the summary of facts, and seize the online sale records."
+     ],
+     "accused": {
+      "name": "Kumar s/o Ramasamy",
+      "id": "NRIC No. S8234176J",
+      "age": "42"
+     },
+     "when": {
+      "date": "26th November 2026",
+      "time": "6.30 pm",
+      "place": "the warehouse at 5 Ang Mo Kio Industrial Park 2"
      }
     }
    ]
@@ -8128,6 +8176,30 @@
       "time": "7.15 am",
       "place": "the void deck of Blk 712 Ang Mo Kio Avenue 6"
      }
+    },
+    {
+     "title": "Swinging a karambit at a rival (offensive weapon)",
+     "scenario": "During a quarrel at a void deck, the accused drew a karambit and slashed at the victim's arm, cutting him.",
+     "values": {
+      "limb": 2,
+      "item": "a karambit",
+      "victim": "Ravi s/o Muthu, NRIC No. S9134782K",
+      "act": "slashed at the said Ravi s/o Muthu with the said karambit, cutting his left forearm"
+     },
+     "changes": "The offensive weapon limb (option 3). Whether hurt was caused does not matter for s.4, but describe the injury.",
+     "tips": [
+      "Seize the weapon and get the medical report. Consider whether PC s.324 or s.326 is the better charge; consult your supervisor or DPP."
+     ],
+     "accused": {
+      "name": "Darren Koh Wei Ming",
+      "id": "NRIC No. T0134782B",
+      "age": "25"
+     },
+     "when": {
+      "date": "4th September 2026",
+      "time": "11.20 pm",
+      "place": "the void deck of Blk 318 Hougang Avenue 5"
+     }
     }
    ]
   },
@@ -8466,6 +8538,26 @@
       "date": "14th September 2026",
       "time": "3.00 pm",
       "place": "Blk 230 Ang Mo Kio Avenue 3 #10-1290"
+     }
+    },
+    {
+     "title": "Buying pepper spray online (noxious substance)",
+     "scenario": "Customs found two canisters of pepper spray in a parcel addressed to the accused, who had ordered them online.",
+     "values": {
+      "item": "a noxious substance, to wit, two canisters of pepper spray",
+      "from": "an overseas online seller via the Shopee platform",
+      "pen": 1
+     },
+     "changes": "Pepper spray is a noxious substance (s.2), so the s.34(b)(i) limb: up to 24 months and a fine up to $20,000.",
+     "accused": {
+      "name": "Nur Aisyah binte Rahmat",
+      "id": "NRIC No. T0023456E",
+      "age": "26"
+     },
+     "when": {
+      "date": "22nd October 2026",
+      "time": "2.30 pm",
+      "place": "Blk 653 Yishun Avenue 4 #06-412"
      }
     }
    ]
@@ -8922,6 +9014,28 @@
       "time": "8.10 am",
       "place": "Exit A of Ang Mo Kio MRT Station, 2450 Ang Mo Kio Avenue 8"
      }
+    },
+    {
+     "title": "Begging at a hawker centre (otherwise a nuisance)",
+     "scenario": "The accused, a habitual beggar twice placed in a welfare home, went from table to table at a hawker centre, tugging at diners' sleeves for money.",
+     "values": {
+      "how": 2,
+      "act": "going from table to table, tugging at the sleeves of diners and asking them for money"
+     },
+     "changes": "The 'otherwise created a nuisance' limb.",
+     "tips": [
+      "Get MSF's records of both earlier admissions to a welfare home; without them he is not a 'habitual beggar'."
+     ],
+     "accused": {
+      "name": "Sim Kah Huat",
+      "id": "NRIC No. S5034127A",
+      "age": "71"
+     },
+     "when": {
+      "date": "9th December 2026",
+      "time": "12.30 pm",
+      "place": "Chong Boon Market and Food Centre, 453A Ang Mo Kio Avenue 10"
+     }
     }
    ]
   },
@@ -8984,6 +9098,26 @@
      "when": {
       "date": "2nd November 2026",
       "time": "2.10 am",
+      "place": "Sunshine Welfare Home, 10 Buangkok Green"
+     }
+    },
+    {
+     "title": "Not returning after home leave",
+     "scenario": "The accused was given permission to leave the welfare home for the day to visit his sister and did not return that evening. He was found three days later.",
+     "values": {
+      "home": "Sunshine Welfare Home, 10 Buangkok Green",
+      "limb": 3,
+      "act": "by remaining away from the said welfare home after 6.00 pm on 12th December 2026, the end of the time permitted"
+     },
+     "changes": "Limb (c): leave was granted for a limited time and he did not come back at the end of it. The date and place are of the failure to return.",
+     "accused": {
+      "name": "Lim Teck Soon",
+      "id": "NRIC No. S5512873C",
+      "age": "67"
+     },
+     "when": {
+      "date": "12th December 2026",
+      "time": "6.00 pm",
       "place": "Sunshine Welfare Home, 10 Buangkok Green"
      }
     }
@@ -21909,6 +22043,666 @@
       "date": "30th August 2026",
       "time": "9.30 pm",
       "place": "Blk 975 Hougang Street 91 #11-305"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "68",
+   "title": "In charge of a motor vehicle (not driving) while under the influence of drink or drugs, or over the prescribed alcohol limit",
+   "offenceUnder": "section 68(1){limb:under} of the Road Traffic Act 1961",
+   "punishable": "section 68(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle (to wit)",
+     "placeholder": "a motor car bearing registration number SKA1234B"
+    },
+    {
+     "id": "where",
+     "label": "Road or public place",
+     "type": "select",
+     "options": [
+      "on a road",
+      "in a public place"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "you had so much alcohol in your body that the proportion of it in your {specimen}",
+      "you were unfit to drive in that you were under the influence of {subst}, to such an extent as to be incapable of having proper control of a vehicle"
+     ],
+     "under": [
+      "(b)",
+      "(a)"
+     ]
+    },
+    {
+     "id": "specimen",
+     "label": "Breath or blood (limb (b))",
+     "type": "select",
+     "options": [
+      "breath, to wit, {reading}, exceeded the prescribed limit of 35 microgrammes of alcohol in 100 millilitres of breath",
+      "blood, to wit, {reading}, exceeded the prescribed limit of 80 milligrammes of alcohol in 100 millilitres of blood"
+     ]
+    },
+    {
+     "id": "reading",
+     "label": "Reading (limb (b))",
+     "placeholder": "58 microgrammes of alcohol in 100 millilitres of breath"
+    },
+    {
+     "id": "subst",
+     "label": "Drink, drug or substance (limb (a))",
+     "placeholder": "drink"
+    }
+   ],
+   "particulars": "were in charge of a motor vehicle, to wit, {vehicle}, which was {where}, but were not driving the said vehicle, when {limb}",
+   "notes": [
+    "s.68(1): when in charge of a motor vehicle which is on a road or other public place, but not driving it, (a) being unfit to drive because under the influence of drink, a drug, a psychoactive substance or an intoxicating substance to the extent of being incapable of having proper control of a vehicle, or (b) having alcohol in breath or blood above the prescribed limit (s.72(1): 35 microgrammes per 100 ml of breath, or 80 milligrammes per 100 ml of blood).",
+    "Max (s.68(1)): fine of $500 to $2,000, or up to 3 months (the Act does not say 'or both'). Second or subsequent conviction: fine of $1,000 to $5,000 and up to 6 months (both mandatory). An earlier s.67 conviction counts as an earlier s.68 conviction (s.68(4)).",
+    "Disqualification (s.68(3)): on a second or subsequent conviction, at least 12 months unless special reasons. Any police officer may arrest without warrant (s.68(5)).",
+    "Defence (s.68(2)): he is deemed not in charge if he proves there was no likelihood of his driving while still unfit or over the limit, and that he had not driven on a road or public place since becoming unfit or over the limit. Evidence that he had driven there turns the case into s.67.",
+    "Evidence of being 'in charge': seated in the driver's seat, engine running or keys in the ignition or on him, lights on, ownership or hire records, and his own account of what he meant to do. Record it all in the first information and body-worn camera footage.",
+    "Use the reading from the evidential breath analysing device or blood analysis, not the preliminary breath test. Failing to provide a specimen after arrest: s.70 (punished as if under s.68 when only in charge).",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Asleep in the driver's seat, engine running",
+     "scenario": "A patrol found the accused asleep in the driver's seat of his car in an open-air carpark with the engine running and the air-conditioning on. He smelled of alcohol; the breath analysing device showed 58 microgrammes per 100 ml of breath.",
+     "values": {
+      "vehicle": "a motor car bearing registration number SJH2741C",
+      "where": 1,
+      "limb": 0,
+      "specimen": 0,
+      "reading": "58 microgrammes of alcohol in 100 millilitres of breath",
+      "subst": "drink"
+     },
+     "tips": [
+      "An open-air HDB carpark is usually a 'public place'; describe it in the summary of facts.",
+      "Ask him when he last drove and why he was in the car. If he drove there after drinking, consider s.67 instead."
+     ],
+     "accused": {
+      "name": "Tay Kok Wee",
+      "id": "NRIC No. S8512679H",
+      "age": "41"
+     },
+     "when": {
+      "date": "6th June 2026",
+      "time": "3.20 am",
+      "place": "the open-air carpark at Blk 335 Ang Mo Kio Avenue 1"
+     }
+    },
+    {
+     "title": "Unfit through drugs, parked by the roadside",
+     "scenario": "The accused was found slumped over the steering wheel of a van stopped on the road shoulder with the hazard lights on. He could not stand steadily; his urine later tested positive for methamphetamine.",
+     "values": {
+      "vehicle": "a van bearing registration number GBF8350T",
+      "where": 0,
+      "limb": 1,
+      "specimen": 0,
+      "reading": "",
+      "subst": "a drug, to wit, methamphetamine"
+     },
+     "changes": "Limb (a), unfit to drive, so the charge ends 'section 68(1)(a)'. No breath or blood reading is needed; the evidence is his condition and the drug test.",
+     "tips": [
+      "Consider a separate consumption charge under s.8(b) of the Misuse of Drugs Act 1973.",
+      "Record the officer's observations (balance, speech, pupils) and the doctor's findings, as limb (a) turns on his being incapable of proper control of a vehicle."
+     ],
+     "accused": {
+      "name": "Muhammad Iskandar bin Zainal",
+      "id": "NRIC No. S9078123G",
+      "age": "36"
+     },
+     "when": {
+      "date": "14th August 2026",
+      "time": "11.50 pm",
+      "place": "Hougang Avenue 7, along the road shoulder near Blk 302"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "21",
+   "title": "Having a financial interest in an unlawful gambling service",
+   "offenceUnder": "section 21(1) of the Gambling Control Act 2022",
+   "punishable": "section 21(4){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "service",
+     "label": "Gambling service (to wit)",
+     "placeholder": "an illegal football betting operation run through a WhatsApp group"
+    },
+    {
+     "id": "contra",
+     "label": "Provided in contravention of",
+     "type": "select",
+     "options": [
+      "section 18(1)",
+      "section 19(1)"
+     ]
+    },
+    {
+     "id": "interest",
+     "label": "Financial interest",
+     "type": "select",
+     "options": [
+      "any of the income from the said gambling service",
+      "a percentage or share of the amount of bets received, negotiated or accepted in the course of providing the said gambling service",
+      "a percentage or share of the amount wagered on games of chance conducted in the course of providing the said gambling service",
+      "a percentage or share of the money paid by the participants of a lottery conducted in the course of providing the said gambling service"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Details (to wit)",
+     "placeholder": "a 20% share of the weekly profits, paid to you in cash"
+    },
+    {
+     "id": "pen",
+     "label": "Penalty limb",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did have a financial interest in a gambling service, to wit, {service}, which was being provided in contravention of {contra} of the Gambling Control Act 2022, in that you were entitled to receive {interest}, to wit, {how}",
+   "notes": [
+    "s.21(1): having a financial interest in a gambling service that is being provided in contravention of s.18(1) (no licence or class licence) or s.19(1) (outside an approved gambling venue). 'Financial interest' (s.21(3)): an entitlement to receive any of the income of the service, or a percentage or share of bets, of amounts wagered on games of chance, or of money paid by lottery participants, in the course of providing the service.",
+    "Max (s.21(4)): (a) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (b) repeat offender: fine up to $700,000 and imprisonment up to 10 years. Earlier convictions under the repealed Betting Act s.3 or Common Gaming Houses Act s.6 count (s.21(5)). Strict liability (s.21(7)); arrestable (s.21(6)).",
+    "Defence (s.21(2)), on a balance of probabilities: when acquiring the interest he did not know and had no reasonable cause to suspect the unlawful provision, and he took all reasonable steps to divest as soon as practicable after becoming aware.",
+    "Use s.18 for the person who actually conducts the betting operation, gaming or lottery, s.24 for organising or managing a gambling place, and s.25 for financing one. s.21 fits the silent partner or investor who shares in the takings.",
+    "Evidence: chat messages and ledgers showing the profit split, bank or PayNow transfers, the operator's statement, and records linking the accused to the service.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Silent partner in a football betting syndicate",
+     "scenario": "The accused put money into an unlicensed football betting operation run by a friend through chat groups and received 20% of the weekly winnings by PayNow.",
+     "values": {
+      "service": "an illegal football betting operation run through WhatsApp and Telegram chat groups",
+      "contra": 0,
+      "interest": 0,
+      "how": "a 20% share of the weekly profits, transferred to you by PayNow",
+      "pen": 0
+     },
+     "tips": [
+      "The date is the day the interest is proved (e.g. the day of a payment); for a long period consider charging the dates of the payments or an amalgamated charge if the payments form a course of conduct."
+     ],
+     "accused": {
+      "name": "Goh Chee Keong",
+      "id": "NRIC No. S7323418J",
+      "age": "53"
+     },
+     "when": {
+      "date": "2nd May 2026",
+      "time": "9.00 pm",
+      "place": "Blk 419 Hougang Avenue 10 #05-1123"
+     }
+    },
+    {
+     "title": "Cut of the bets at a mahjong den (repeat offender)",
+     "scenario": "The accused, with an earlier conviction for the same offence, was entitled to 5% of every round's pot at a mahjong den in a shop unit run by another person without a licence.",
+     "values": {
+      "service": "unlicensed mahjong gaming conducted for money in a shop unit at Blk 846 Yishun Ring Road",
+      "contra": 0,
+      "interest": 2,
+      "how": "5% of the stakes wagered in every round of mahjong played, collected for you by the operator",
+      "pen": 1
+     },
+     "changes": "Repeat offender, so s.21(4)(b) (fine up to $700,000 and up to 10 years).",
+     "accused": {
+      "name": "Lim Ah Bah",
+      "id": "NRIC No. S5823176D",
+      "age": "68"
+     },
+     "when": {
+      "date": "19th November 2026",
+      "time": "11.40 pm",
+      "place": "#01-12, Blk 846 Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "23",
+   "title": "Owner or occupier using, or allowing a place to be used as, an unlawful gambling place",
+   "offenceUnder": "section 23(1) of the Gambling Control Act 2022",
+   "punishable": "section 23(3){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "status",
+     "label": "Owner or occupier",
+     "type": "select",
+     "options": [
+      "the owner",
+      "an occupier"
+     ]
+    },
+    {
+     "id": "premises",
+     "label": "Premises",
+     "placeholder": "the residential unit at the said place"
+    },
+    {
+     "id": "how",
+     "label": "Use or allow",
+     "type": "select",
+     "options": [
+      "use the said premises as an unlawful gambling place",
+      "allow the said premises to be used as an unlawful gambling place"
+     ]
+    },
+    {
+     "id": "use",
+     "label": "Used for (what made it unlawful)",
+     "placeholder": "unlawful gaming, to wit, games of mahjong conducted for money in contravention of section 18(1) of the Gambling Control Act 2022"
+    },
+    {
+     "id": "act",
+     "label": "What he did (to wit)",
+     "placeholder": "letting your friend hold mahjong sessions for money in the living room every weekend"
+    },
+    {
+     "id": "pen",
+     "label": "Penalty limb",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "being {status} of {premises}, did {how}, to wit, by {act}, the said premises being used for or in connection with {use}",
+   "notes": [
+    "s.23(1): an owner or occupier of a place or premises who uses, or allows it to be used, as an unlawful gambling place. 'Occupier' (s.2(3)): anyone with the charge, management or control of the place (on his own account or as agent) or the use of it, temporarily or otherwise; a lodger is not an occupier only because he lodges there. The owner of an owner-occupied flat, a tenant and a hirer of a function room are occupiers.",
+    "Max (s.23(3)): (a) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (b) repeat offender: fine up to $700,000 and imprisonment up to 10 years. Strict liability (s.23(5)); arrestable (s.23(4)).",
+    "Defence (s.23(2)), on a balance of probabilities: he had no knowledge and could not with reasonable diligence have found out that the place was to be used as an unlawful gambling place, and he took all reasonable steps to stop the use as soon as practicable after becoming aware.",
+    "An unlawful gambling place (s.2) is a place used for or in connection with an unlawful betting operation, unlawful gaming, an unlawful lottery or unlawful gambling, even on one occasion. Social gambling at home among people who know each other, with no one taking a cut (s.12), is not unlawful.",
+    "The person who runs the den: s.24 (consider it in the alternative where the occupier also runs it). Financing: s.25. Players: s.20(2). Others found there: s.26.",
+    "Evidence: tenancy agreement, title search or HDB records, who holds the keys, CCTV, players' statements on who let them in, and any rent or fee paid to the owner for the sessions.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Flat owner lets a friend run a mahjong den",
+     "scenario": "The accused owned and lived in an HDB flat and let a friend hold mahjong sessions for money in the living room every weekend, where the friend collected a fee from each player.",
+     "values": {
+      "status": 0,
+      "premises": "the residential unit at the said place",
+      "how": 1,
+      "use": "unlawful gaming, to wit, games of mahjong conducted for money in contravention of section 18(1) of the Gambling Control Act 2022",
+      "act": "letting one Wong Mei Fong hold mahjong sessions for money in the living room every weekend, at which she collected a fee from each player",
+      "pen": 0
+     },
+     "tips": [
+      "Charge the friend under s.24 (organising) or s.18 (conducting gaming). Get the accused's statement on what he knew of the fees collected."
+     ],
+     "accused": {
+      "name": "Teo Kim Hock",
+      "id": "NRIC No. S6234187B",
+      "age": "64"
+     },
+     "when": {
+      "date": "17th October 2026",
+      "time": "9.45 pm",
+      "place": "Blk 533 Ang Mo Kio Avenue 5 #07-2215"
+     }
+    },
+    {
+     "title": "Shop tenant uses the back room for card games",
+     "scenario": "The accused rented a provision shop and used its back room as a card den, where players paid him a table fee for each game.",
+     "values": {
+      "status": 1,
+      "premises": "the back room of the shop unit at the said place",
+      "how": 0,
+      "use": "unlawful gaming, to wit, card games conducted for money in contravention of section 18(1) of the Gambling Control Act 2022",
+      "act": "setting up card tables in the said back room and collecting a table fee of S$5 from each player for every game",
+      "pen": 0
+     },
+     "changes": "He is a tenant, so 'an occupier' (s.2(3)), and he used the place himself rather than allowing others to.",
+     "tips": [
+      "He also ran the den, so consider s.24 (organising) or s.18 (conducting gaming) as an additional or alternative charge."
+     ],
+     "accused": {
+      "name": "Chan Wing Kit",
+      "id": "NRIC No. S7034562Z",
+      "age": "56"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "10.15 pm",
+      "place": "#01-30, Blk 925 Yishun Central 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "25",
+   "title": "Financing an unlawful gambling place",
+   "offenceUnder": "section 25(1) of the Gambling Control Act 2022",
+   "punishable": "section 25{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "money",
+     "label": "Financing (money or money equivalent, to wit)",
+     "placeholder": "S$15,000 in cash"
+    },
+    {
+     "id": "person",
+     "label": "Given to (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "stage",
+     "label": "Organising or conducting",
+     "type": "select",
+     "options": [
+      "organising",
+      "conducting"
+     ]
+    },
+    {
+     "id": "premises",
+     "label": "Gambling place",
+     "placeholder": "the shop unit at #01-12, Blk 846 Yishun Ring Road"
+    },
+    {
+     "id": "step",
+     "label": "The step financed",
+     "placeholder": "the payment of the rent for the said shop unit and the purchase of gaming tables"
+    },
+    {
+     "id": "use",
+     "label": "Used for (what made it unlawful)",
+     "placeholder": "unlawful gaming, to wit, card games conducted for money in contravention of section 18(1) of the said Act"
+    },
+    {
+     "id": "pen",
+     "label": "Penalty limb (s.25(3), (4))",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender",
+      "acting for or under arrangements made by another (s.6(2), 8(3) or 10(2)), first offence",
+      "acting for or under arrangements made by another, repeat offender"
+     ],
+     "under": [
+      "(3)(a)",
+      "(3)(b)",
+      "(4)(a)",
+      "(4)(b)"
+     ]
+    }
+   ],
+   "particulars": "did provide financing, to wit, {money}, to one {person}, for a step taken in the process of {stage} an unlawful gambling place, to wit, {premises}, the said step being {step}, and the said place being used for or in connection with {use}",
+   "notes": [
+    "s.25(1): providing financing (money or a money equivalent) for any step taken in the process of organising or conducting an unlawful gambling place.",
+    "Max (s.25(3)): (a) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (b) repeat offender: fine up to $700,000 and up to 10 years. Where the conduct is only acting on behalf of, or under arrangements made by, another (s.6(2), 8(3) or 10(2)): s.25(4)(a) fine up to $200,000 and up to 5 years; (b) repeat offender up to $300,000 and up to 7 years. Earlier convictions under the repealed Betting Act s.3 or 4 or Common Gaming Houses Act s.4 or 6 count (s.25(5)). Strict liability (s.25(7)); arrestable (s.25(6)).",
+    "Defence (s.25(2)), on a balance of probabilities: when he provided the financing he did not know, and had no reasonable cause to suspect, that it was for a step in organising or conducting an unlawful gambling place.",
+    "Running the den: s.24. Sharing in the takings of an unlicensed gambling service: s.21. Owner or occupier allowing the use: s.23.",
+    "Evidence: bank transfers, loan notes or chat messages showing the money and what it was for, the operator's statement, and receipts for the rent or equipment it paid for.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Funding the rent and tables of a card den",
+     "scenario": "The accused gave the operator of a card den S$15,000 in cash to pay three months' rent for a shop unit and to buy card tables, in return for a share of the profits.",
+     "values": {
+      "money": "S$15,000 in cash",
+      "person": "Ng Boon Huat, NRIC No. S7834216B",
+      "stage": 0,
+      "premises": "the shop unit at #01-08, Blk 846 Yishun Ring Road",
+      "step": "the payment of three months' rent for the said shop unit and the purchase of card tables",
+      "use": "unlawful gaming, to wit, card games known as 'baccarat' conducted for money in contravention of section 18(1) of the Gambling Control Act 2022",
+      "pen": 0
+     },
+     "tips": [
+      "He was also promised a share of the profits; if the den was a gambling service provided in contravention of s.18(1), s.21 may also apply."
+     ],
+     "accused": {
+      "name": "Kwek Teck Seng",
+      "id": "NRIC No. S6823411C",
+      "age": "58"
+     },
+     "when": {
+      "date": "25th July 2026",
+      "time": "4.00 pm",
+      "place": "the coffee shop at Blk 101 Yishun Avenue 5"
+     }
+    },
+    {
+     "title": "Float for the cashier, under the boss's arrangements",
+     "scenario": "On the instructions of the den's boss, the accused transferred S$8,000 to the den's cashier as a cash float for paying out winnings.",
+     "values": {
+      "money": "S$8,000 transferred by PayNow",
+      "person": "Lee Bee Hoon, NRIC No. S6412378E",
+      "stage": 1,
+      "premises": "the residential unit at Blk 642 Hougang Avenue 8 #08-261",
+      "step": "the provision of a cash float for paying out winnings to the players",
+      "use": "unlawful gaming, to wit, games of mahjong conducted for money in contravention of section 18(1) of the Gambling Control Act 2022",
+      "pen": 2
+     },
+     "changes": "He acted under arrangements made by another, so s.25(4)(a) (the lower range) applies. Check that the facts fit s.6(2), 8(3) or 10(2).",
+     "accused": {
+      "name": "Yeo Jun Hao",
+      "id": "NRIC No. S9223417F",
+      "age": "34"
+     },
+     "when": {
+      "date": "20th October 2026",
+      "time": "8.15 pm",
+      "place": "Blk 216 Ang Mo Kio Avenue 1 #04-877"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "6(1)",
+   "title": "Entering Singapore without a valid pass (unlawful entry)",
+   "offenceUnder": "section 6(1) of the Immigration Act 1959",
+   "punishable": "section 6(3)(a) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Entered or attempted",
+     "type": "select",
+     "options": [
+      "enter",
+      "attempt to enter"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "landing from a boat at the shoreline without presenting yourself for immigration clearance"
+    }
+   ],
+   "particulars": "being a person other than a citizen of Singapore, did {mode} Singapore without being in possession of a valid entry permit or re-entry permit lawfully issued to you under section 10 or 11 of the Immigration Act 1959, without your name being endorsed upon a valid entry permit or re-entry permit in accordance with section 12 of the said Act, without being in possession of a valid pass lawfully issued to you to enter Singapore, and without being exempted from section 6(1) of the said Act by an order made under section 56 of the said Act, to wit, by {how}",
+   "notes": [
+    "s.6(1): a non-citizen must not enter or attempt to enter Singapore unless (a) holding a valid entry or re-entry permit issued under s.10 or 11, (b) named on such a permit under s.12 and in the company of its holder, (c) holding a valid pass lawfully issued to enter Singapore, or (d) exempted by an order under s.56.",
+    "Max (s.6(3)(a)): imprisonment up to 6 months and caning of at least 3 strokes (both mandatory). If he cannot be caned under CPC s.325(1)(a) or (b) (e.g. a woman, or a man aged 50 or above), a fine up to $6,000 instead of caning.",
+    "Presumptions: found within the waters of the port, with no valid passport or travel document, no visible means of subsistence, or having concealed his identity or presence, he is presumed to have attempted to enter in contravention of s.6(1)(c) (s.6(4)). Failing to produce a valid pass on demand raises a presumption of unlawful entry (s.57(5)).",
+    "Entering other than at an authorised place: s.5. Attempting to enter unlawfully in contravention of any other provision: s.57(1)(a). Overstaying after lawful entry: s.15. Re-entering after removal: s.36. Anyone who helped: s.57(1)(aa) (abetting), s.57(1)(c) (conveying), s.57(1)(d) (harbouring), s.57(1)(e) (employing).",
+    "Evidence: ICA's check that there is no entry record or pass, the accused's account of when, where and how he entered, the boat or vehicle used, and his nationality documents. If the date or place of entry is uncertain, use 'on or about' with the best date the evidence supports.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Landing by boat at the shoreline",
+     "scenario": "The accused crossed from Johor at night in a small boat with two others, landed at the shoreline and went to a friend's place in Hougang, where he was arrested three weeks later. ICA had no record of his entry.",
+     "values": {
+      "mode": 0,
+      "how": "landing from a sampan at the shoreline near Punggol Point Park without presenting yourself to an immigration officer for clearance"
+     },
+     "tips": [
+      "The date, time and place are of the entry, not the arrest. Use his statement and any phone location data to fix them.",
+      "Whoever gave him shelter in Hougang may be charged under s.57(1)(d)."
+     ],
+     "accused": {
+      "name": "Mohd Rizal bin Abdullah",
+      "id": "Malaysian NRIC No. 900314-01-5527",
+      "age": "36"
+     },
+     "when": {
+      "date": "8th March 2026",
+      "time": "2.30 am",
+      "place": "the shoreline near Punggol Point Park, Punggol Point Road"
+     }
+    },
+    {
+     "title": "Attempt: found hiding on a boat in port waters",
+     "scenario": "The Police Coast Guard intercepted a fishing boat in Singapore waters off Seletar and found the accused hiding in the hold. He had no passport or other travel document.",
+     "values": {
+      "mode": 1,
+      "how": "travelling on a fishing boat into the waters of the port of Singapore, while concealing yourself in the hold of the said boat, with intent to land in Singapore"
+     },
+     "changes": "He was stopped before landing, so the 'attempt to enter' option is used. The s.6(4) presumption applies: found within the port waters with no travel document and having concealed himself.",
+     "tips": [
+      "Record that he could not produce a passport when asked, and how he was hidden, to bring in the s.6(4) presumption."
+     ],
+     "accused": {
+      "name": "Arif Hossain",
+      "id": "a Bangladeshi national without any identification document",
+      "age": "27"
+     },
+     "when": {
+      "date": "11th September 2026",
+      "time": "4.10 am",
+      "place": "a position in the waters off Seletar Island"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(e)",
+   "title": "Employing an immigration offender",
+   "offenceUnder": "section 57(1)(e) of the Immigration Act 1959",
+   "punishable": "section 57{count:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "worker",
+     "label": "Person employed (name and ID)",
+     "placeholder": "Rina Wulandari, Indonesian Passport No. C4827319"
+    },
+    {
+     "id": "job",
+     "label": "Employed as",
+     "placeholder": "a kitchen helper at the said place"
+    },
+    {
+     "id": "contra",
+     "label": "Contravention by the person employed",
+     "type": "select",
+     "options": [
+      "section 6(1)",
+      "section 15",
+      "section 36(1)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How he or she contravened it (to wit)",
+     "placeholder": "remaining in Singapore after the expiration of her Visit Pass on 28th July 2026"
+    },
+    {
+     "id": "count",
+     "label": "Number employed at the same time",
+     "type": "select",
+     "options": [
+      "5 or fewer immigration offenders",
+      "more than 5 immigration offenders (caning, s.57(1A))"
+     ],
+     "under": [
+      "(1AA)(c)",
+      "(1AA)(c) read with section 57(1A)"
+     ]
+    }
+   ],
+   "particulars": "did employ one {worker}, as {job}, the said {worker} being a person who had acted in contravention of {contra} of the Immigration Act 1959, to wit, by {how}",
+   "notes": [
+    "s.57(1)(e): employing any person who has acted in contravention of s.6(1) (unlawful entry), s.15 (overstaying) or s.36(1) (returning after removal), or the regulations.",
+    "Max (s.57(1AA)(c)): imprisonment for a presumptive minimum of 6 months and up to 2 years, and a fine up to $6,000. If he employed more than 5 immigration offenders at the same time, caning as well (s.57(1A)); if he cannot be caned under CPC s.325(1)(a) or (b), a fine up to $10,000 instead (s.57(1B)). Choose the second option of 'Number employed' only where that is proved.",
+    "Company: the company is guilty, and so is a director, manager or similar officer with whose authority, consent or connivance the offence was committed (s.57(2)). A company is fined $100,000 to $200,000 in place of mandatory imprisonment (s.57(2A)).",
+    "Presumption (s.57(8)): if an immigration offender is found at premises other than premises used solely as a home, the occupier is presumed to have employed him or her knowing that he or she is an immigration offender. A pass or permit is no defence unless the employer proves due diligence: he inspected the pass, checked it against the passport and, for a visit pass holder, had reasonable grounds to believe the person held a work pass or ICA's written consent (s.57(9), (10)).",
+    "Frame one charge for each person employed. Giving shelter instead of work: s.57(1)(d). Owner or occupier knowingly letting premises be used to employ immigration offenders: s.57(11). The offence wording has no express mental element; confirm with your DPP how knowledge is to be dealt with.",
+    "Evidence: ICA's record of the worker's status, how long and as what he or she worked, wage records or payments, who hired and paid the worker, and the employer's checks of any pass.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Coffee shop stall owner hires an overstayer",
+     "scenario": "The accused ran a drinks stall and paid a woman S$60 a day to wash cups. She had overstayed her Visit Pass. He had not asked to see her passport.",
+     "values": {
+      "worker": "Rina Wulandari, Indonesian Passport No. C4827319",
+      "job": "a cup washer at your drinks stall at the said place",
+      "contra": 1,
+      "how": "remaining in Singapore after the expiration of her Visit Pass on 28th July 2026",
+      "count": 0
+     },
+     "tips": [
+      "The stall is not a home, so the s.57(8) presumption applies. Get his statement on what checks he made."
+     ],
+     "accused": {
+      "name": "Lau Chin Fatt",
+      "id": "NRIC No. S6612843E",
+      "age": "60"
+     },
+     "when": {
+      "date": "14th September 2026",
+      "time": "3.20 pm",
+      "place": "the coffee shop at Blk 726 Ang Mo Kio Avenue 6 #01-4150"
+     }
+    },
+    {
+     "title": "Contractor employing seven unlawful entrants",
+     "scenario": "At a renovation worksite, seven workers employed and paid by the accused's company were found to have entered Singapore unlawfully by boat. The accused was the director who hired them.",
+     "values": {
+      "worker": "Mohd Rizal bin Abdullah, Malaysian NRIC No. 900314-01-5527",
+      "job": "a renovation worker at the said place",
+      "contra": 0,
+      "how": "entering Singapore on or about 8th March 2026 without a valid pass",
+      "count": 1
+     },
+     "changes": "More than 5 immigration offenders were employed at the same time, so the punishment is under s.57(1AA)(c) read with s.57(1A) (caning as well). One charge for each worker; this one names one of the seven.",
+     "tips": [
+      "If the employer is the company, consider charging the company and the director under s.57(2). Prove that all seven were employed at the same time."
+     ],
+     "accused": {
+      "name": "Ong Kah Wai",
+      "id": "NRIC No. S7712349A",
+      "age": "49"
+     },
+     "when": {
+      "date": "2nd April 2026",
+      "time": "10.00 am",
+      "place": "the worksite at 26 Hougang Avenue 2"
      }
     }
    ]
