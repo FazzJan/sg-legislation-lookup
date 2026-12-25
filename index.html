@@ -212,8 +212,37 @@
     </div>
     <p class="footnote" id="exStatus"></p>
 
+    <p class="group-label">Exhibits</p>
+    <div class="ex-toolbar">
+      <label class="ex-prefix">Mark prefix <input type="text" id="exPrefix" value="A" maxlength="4" autocomplete="off" spellcheck="false" aria-label="Exhibit mark prefix"></label>
+      <button type="button" class="btn tinted" id="exCopyAll">Copy exhibit list</button>
+      <button type="button" class="btn plain" id="exClear">Clear all</button>
+    </div>
+    <p class="footnote">Pick a type and fill in what you can see; the description is written for you. Nothing you type here is saved or sent; it is cleared when you reload.</p>
+    <div id="exList"></div>
+    <p class="footnote" id="exEmpty" hidden>No exhibits yet.</p>
+    <button type="button" class="btn filled ex-add" id="exAdd">Add exhibit</button>
+
+    <details class="group disclosure" open>
+      <summary>Draft report to court (s.370)</summary>
+      <div class="disclosure-body">
+        <p class="secondary small">Built from the exhibits above. A drafting aid for your notes, not the prescribed form: use your agency's template for the actual report.</p>
+        <div class="form-grid">
+          <label>Case / IP reference <input type="text" id="rCase" placeholder="AM/20260312/1234" autocomplete="off" spellcheck="false"></label>
+          <label>Offence(s) investigated <input type="text" id="rOffence" placeholder="Theft, s.379 Penal Code 1871" autocomplete="off"></label>
+          <label>Reporting officer <input type="text" id="rOfficer" placeholder="Insp Tan Wei Ming, Ang Mo Kio Division" autocomplete="off"></label>
+          <label>Relevant court <input type="text" id="rCourt" placeholder="Magistrate's Court" autocomplete="off"></label>
+          <label>Date of report <input type="date" id="rDate"></label>
+          <label>Attachments <input type="text" id="rAttach" placeholder="photographs, receipts, owner's statement" autocomplete="off"></label>
+        </div>
+        <div class="deadline" id="rDeadline" hidden></div>
+        <pre class="charge-text report-text" id="rOut" aria-live="polite"></pre>
+        <button type="button" class="btn filled" id="rCopy">Copy report draft</button>
+      </div>
+    </details>
+
     <details class="group disclosure">
-      <summary>Application helper</summary>
+      <summary>Which order applies</summary>
       <div class="disclosure-body" id="helper">
         <p class="secondary" id="hIntro"></p>
         <div class="form-grid">
@@ -222,12 +251,6 @@
         </div>
         <div class="deadline" id="hDeadline" hidden></div>
         <ol class="steps" id="hSteps"></ol>
-        <details class="inner-disclosure">
-          <summary>Notes template for the report</summary>
-          <p class="secondary small">Not an official form. A checklist of what to gather before you draft.</p>
-          <pre id="hTemplate"></pre>
-          <button type="button" class="btn tinted" id="hCopy">Copy template</button>
-        </details>
       </div>
     </details>
 
@@ -351,6 +374,7 @@
   <script src="js/osint-phone.js" defer></script>
   <script src="js/osint.js" defer></script>
   <script src="js/app.js" defer></script>
+  <script src="js/exhibits.js" defer></script>
   <script src="js/motion.js" defer></script>
 </body>
 </html>

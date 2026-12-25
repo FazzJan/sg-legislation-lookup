@@ -543,3 +543,19 @@ body {
 @media (prefers-color-scheme: dark) { :root[data-palette='contrast']:not([data-theme='light']) { --bg: #000000; --card: #0a0a0a; --label: #ffffff; --secondary: #e6e6e6; --sep: rgba(255, 255, 255, 0.7); --blue: #66b3ff; --blue-tint: rgba(102, 179, 255, 0.2); --aura-1: transparent; --aura-2: transparent; --on-accent: #000; --tertiary: #cccccc; --red: #ff6b6b; --green: #5dff8a; --orange: #ffb347; --fill: rgba(255, 255, 255, 0.14); --fill-2: rgba(255, 255, 255, 0.24); --glass: #000000; --glass-strong: #0a0a0a; --glass-edge: rgba(255, 255, 255, 0.7); --nav: #000000; --card-shadow: 0 0 0 1px rgba(255, 255, 255, 0.7); } }
 :root[data-palette='contrast'] a:not(.tab):not(.brand):not(.tabbar-item):not(.btn):not(.chip), :root[data-palette='contrast'] .text-btn { text-decoration: underline; }
 :root[data-palette='contrast'] :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+/* ---------- case property: exhibit drafting (js/exhibits.js) ---------- */
+.ex-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.ex-prefix { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--secondary); }
+.ex-toolbar .ex-prefix input { width: 90px; max-width: 90px; }
+.ex-card { margin-top: 12px; }
+.ex-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+.ex-mark { font-size: 17px; letter-spacing: -0.01em; }
+.ex-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.ex-actions .text-btn { font-size: 14px; }
+.text-btn.danger { color: var(--red); }
+.ex-desc { margin: 10px 0 14px; padding: 10px 12px; border-radius: 10px; background: var(--blue-tint); font: 400 15px/1.6 var(--charge-font, 'Times New Roman', Times, Georgia, serif); overflow-wrap: anywhere; }
+.ex-note { margin: -6px 0 14px; font-size: 13px; color: var(--secondary); }
+.ex-more { margin-top: 14px; }
+.ex-more > summary { margin-bottom: 12px; }
+.ex-add { margin-top: 12px; }
+.report-text { margin: 14px 0 12px; padding: 14px; border-radius: 12px; background: var(--fill); font-size: 14px; line-height: 1.6; }

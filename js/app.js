@@ -791,10 +791,13 @@ function renderHelper(h) {
   };
   $('hScenario').addEventListener('change', steps);
   $('hDate').addEventListener('input', deadline);
-  $('hTemplate').textContent = h.template.map((f) => `${f}:\n`).join('\n');
-  $('hCopy').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText($('hTemplate').textContent); toast('Template copied'); } catch (_) { toast('Copy failed'); }
-  });
+  // The notes template was replaced by the report draft in js/exhibits.js; keep this working if an older page still has it.
+  if ($('hTemplate')) {
+    $('hTemplate').textContent = h.template.map((f) => `${f}:\n`).join('\n');
+    $('hCopy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText($('hTemplate').textContent); toast('Template copied'); } catch (_) { toast('Copy failed'); }
+    });
+  }
   steps();
 }
 
