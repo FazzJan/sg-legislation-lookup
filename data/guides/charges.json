@@ -24580,6 +24580,743 @@
    ]
   },
   {
+   "act": "IA1959",
+   "section": "36",
+   "title": "Returning to Singapore after removal without permission",
+   "offenceUnder": "section 36(1) of the Immigration Act 1959",
+   "punishable": "section 36(2) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "removed",
+     "label": "Removed or sent out (when and how)",
+     "placeholder": "removed from Singapore by order of the Controller on 14th February 2025"
+    },
+    {
+     "id": "enter",
+     "label": "Enter or reside",
+     "type": "select",
+     "options": [
+      "enter",
+      "reside in"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "entering Singapore by sea on or about 2nd May 2026 at an unknown point along the coast of Pulau Ubin"
+    }
+   ],
+   "particulars": "being a person who had been {removed}, did {enter} Singapore without the prior written permission of the Controller of Immigration, to wit, by {how}",
+   "notes": [
+    "s.36(1): a person who is removed from or otherwise lawfully sent out of Singapore must not enter or reside in Singapore without the prior written permission of the Controller.",
+    "Max (s.36(2)): imprisonment for a presumptive minimum of 1 year and up to 3 years, and a fine up to $6,000. On conviction the person is liable to be removed again (s.36(3)).",
+    "Prove the earlier removal or lawful sending out (ICA's removal order and departure record) and that no written permission was given. If the person entered without a pass, a s.6(1) charge may also lie; if he or she was refused entry rather than removed, s.36 does not apply.",
+    "An employer of the person: s.57(1)(e) (s.36(1) is a listed contravention). A person harbouring him or her: s.57(1)(d).",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Removed overstayer returns by boat",
+     "scenario": "The accused was removed to Malaysia in 2025 after serving a sentence for overstaying. He came back by boat in May 2026 and was arrested at a worksite.",
+     "values": {
+      "removed": "removed from Singapore by order of the Controller of Immigration on 14th February 2025",
+      "enter": 0,
+      "how": "entering Singapore by sea on or about 2nd May 2026 at an unknown point along the northern coastline"
+     },
+     "tips": [
+      "Date, time and place: those of the entry if known; otherwise frame the charge for the day and place he was found residing and use 'reside in'."
+     ],
+     "accused": {
+      "name": "Muhammad Hafiz bin Rosli",
+      "id": "Malaysian NRIC No. 920716-14-5387",
+      "age": "34"
+     },
+     "when": {
+      "date": "2nd May 2026",
+      "time": "11.00 pm",
+      "place": "the northern coastline near Yishun"
+     }
+    },
+    {
+     "title": "Re-entered on a new passport and stayed",
+     "scenario": "After being removed in 2024, the accused returned on a new passport in a different name, was let in on a visit pass and stayed at a flat until ICA matched her biometrics.",
+     "values": {
+      "removed": "removed from Singapore by order of the Controller of Immigration on 3rd September 2024",
+      "enter": 1,
+      "how": "residing at the said place from about 10th January 2026 to 18th June 2026"
+     },
+     "changes": "'Reside in' rather than 'enter': the charge is for living here after coming back. Consider also s.57(1)(k) for the false information used to get the visit pass.",
+     "accused": {
+      "name": "Nguyen Thi Hoa",
+      "id": "Vietnamese Passport No. C9182736",
+      "age": "37"
+     },
+     "when": {
+      "date": "18th June 2026",
+      "time": "7.00 am",
+      "place": "Blk 524 Ang Mo Kio Avenue 5 #04-2219"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(aa)",
+   "title": "Abetting a person to enter Singapore unlawfully",
+   "offenceUnder": "section 57(1)(aa) of the Immigration Act 1959",
+   "punishable": "section 57{pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "person",
+     "label": "Person abetted (name and ID)",
+     "placeholder": "Hasan bin Abdul Karim, Malaysian NRIC No. 880521-01-6643"
+    },
+    {
+     "id": "contra",
+     "label": "Contravention",
+     "placeholder": "section 6(1) of the Immigration Act 1959"
+    },
+    {
+     "id": "how",
+     "label": "How abetted (to wit)",
+     "placeholder": "arranging for him to be ferried by sampan to Singapore and meeting him at the landing point"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "abetment by conspiracy or intentional aiding (PC s.107(1)(b), (c)) of an offence punishable with caning",
+      "any other abetment"
+     ],
+     "under": [
+      "(1AA)(b)(i)",
+      "(1AA)(b)(ii)"
+     ]
+    }
+   ],
+   "particulars": "did abet one {person}, to enter Singapore in contravention of {contra}, to wit, by {how}",
+   "notes": [
+    "s.57(1)(aa): abetting any person to enter Singapore in contravention of the Act or the regulations.",
+    "Max (s.57(1AA)(b)): imprisonment for a presumptive minimum of 6 months and up to 2 years, and (i) where the abetment is within PC s.107(1)(b) or (c) (conspiracy or intentional aiding) and the offence abetted is punishable with caning, caning of at least 3 strokes; or (ii) in any other case, a fine up to $6,000. Unlawful entry under s.6(1) is punishable with caning (s.6(3)(a)), so arranging or helping such an entry usually falls under (i).",
+    "Abetting a person to leave Singapore unlawfully is s.57(1)(b). Conveying prohibited immigrants as a business is s.57(1)(c). Harbouring after entry: s.57(1)(d).",
+    "Evidence: messages and calls arranging the trip, payments, the boat or vehicle used, the person's statement on who arranged and met him, and ICA's record that he had no valid pass.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Arranging a sampan crossing for a friend",
+     "scenario": "The accused arranged with a boatman for his friend, who had no pass, to be ferried across the Strait at night, and waited at the landing point with a car.",
+     "values": {
+      "person": "Hasan bin Abdul Karim, Malaysian NRIC No. 880521-01-6643",
+      "contra": "section 6(1) of the Immigration Act 1959",
+      "how": "arranging for him to be ferried by sampan to Singapore without a valid pass and waiting at the landing point to drive him away",
+      "pen": 0
+     },
+     "tips": [
+      "Arranging with the boatman is conspiracy and waiting with the car is intentional aiding, so the caning limb (i) applies."
+     ],
+     "accused": {
+      "name": "Azlan bin Hamid",
+      "id": "NRIC No. S8723169B",
+      "age": "39"
+     },
+     "when": {
+      "date": "27th March 2026",
+      "time": "3.40 am",
+      "place": "the shoreline off Yishun Dam"
+     }
+    },
+    {
+     "title": "Telling a cousin how to slip in without a pass",
+     "scenario": "Over messages, the accused told his cousin which stretch of coast was unwatched and urged him to come over without a pass. The cousin did so on his own and was arrested.",
+     "values": {
+      "person": "Rizal bin Osman, Malaysian NRIC No. 900814-01-5529",
+      "contra": "section 6(1) of the Immigration Act 1959",
+      "how": "instigating him through WhatsApp messages to enter Singapore without a valid pass and telling him where to land",
+      "pen": 1
+     },
+     "changes": "Instigation (PC s.107(1)(a)) rather than conspiracy or aiding, so limb (ii): a fine up to $6,000 instead of caning, with the mandatory imprisonment.",
+     "accused": {
+      "name": "Faizal bin Osman",
+      "id": "NRIC No. S9012637H",
+      "age": "36"
+     },
+     "when": {
+      "date": "8th June 2026",
+      "time": "10.15 pm",
+      "place": "Blk 211 Ang Mo Kio Avenue 3 #09-1520"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(c)",
+   "title": "Conveying prohibited immigrants to or out of Singapore as a business",
+   "offenceUnder": "section 57(1)(c) of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(d) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "dir",
+     "label": "To or out of Singapore",
+     "type": "select",
+     "options": [
+      "to",
+      "out of"
+     ]
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle, vessel, aircraft or train",
+     "placeholder": "a sampan"
+    },
+    {
+     "id": "person",
+     "label": "Person conveyed (name and ID)",
+     "placeholder": "Hasan bin Abdul Karim, Malaysian NRIC No. 880521-01-6643"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "ferrying him from Johor to the shoreline off Yishun Dam for a fee of RM800"
+    }
+   ],
+   "particulars": "did engage in the business or trade of conveying {dir} Singapore in {vehicle} one {person}, whom you knew or had reasonable grounds for believing was a prohibited immigrant, to wit, by {how}",
+   "notes": [
+    "s.57(1)(c): engaging in the business or trade of conveying to or out of Singapore in or on any vehicle, vessel, aircraft or train any person whom one knows or has reasonable grounds for believing is a prohibited immigrant. 'Prohibited immigrant' is defined in s.8 (a non-citizen who is a member of a prohibited class in s.8(3), or whom the Controller considers to be one).",
+    "Max (s.57(1AA)(d)): imprisonment of not less than 2 years and not more than 5 years, and caning of at least 3 strokes (both mandatory).",
+    "Presumption (s.57(6)): once it is proved the accused conveyed a prohibited immigrant in a vehicle, vessel, aircraft or train, he or she is presumed to be engaged in the business of conveying that person, knowing or having reasonable grounds to believe the person was a prohibited immigrant, until the contrary is proved.",
+    "Get ICA's confirmation that the person conveyed is a prohibited immigrant within s.8 (which class). One charge for each person conveyed. A one-off favour with no business element, where the presumption is rebutted: s.57(1)(aa) (abetting entry).",
+    "Evidence: the vessel or vehicle seized, GPS or phone location data, fee payments, the passengers' statements, and coast guard or checkpoint records.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Boatman ferrying passengers at night",
+     "scenario": "The Police Coast Guard intercepted the accused's sampan near the shoreline with two passengers who were prohibited immigrants. Each had paid him RM800.",
+     "values": {
+      "dir": 0,
+      "vehicle": "a sampan",
+      "person": "Hasan bin Abdul Karim, Malaysian NRIC No. 880521-01-6643",
+      "how": "ferrying him by sea from Johor to the shoreline off Yishun Dam for a fee of RM800"
+     },
+     "tips": [
+      "Frame a second charge for the other passenger. The fee supports the business element; s.57(6) presumes it anyway."
+     ],
+     "accused": {
+      "name": "Ahmad bin Sulaiman",
+      "id": "Malaysian NRIC No. 750312-01-6127",
+      "age": "51"
+     },
+     "when": {
+      "date": "27th March 2026",
+      "time": "3.40 am",
+      "place": "the waters off Yishun Dam"
+     }
+    },
+    {
+     "title": "Driver smuggling a person out in a lorry",
+     "scenario": "At Woodlands Checkpoint, officers found a man hidden behind boxes in the accused's lorry. ICA confirmed he was a prohibited immigrant. The accused had been paid S$500 to take him to Johor.",
+     "values": {
+      "dir": 1,
+      "vehicle": "a lorry bearing registration number YN4821K",
+      "person": "Tan Ah Seng, Malaysian NRIC No. 830214-01-5531",
+      "how": "concealing him behind boxes in the cargo compartment of the said lorry to take him to Johor for a fee of S$500"
+     },
+     "changes": "Conveying out of Singapore rather than to it.",
+     "accused": {
+      "name": "Lee Kok Wai",
+      "id": "NRIC No. S7634129E",
+      "age": "50"
+     },
+     "when": {
+      "date": "19th September 2026",
+      "time": "5.20 am",
+      "place": "Woodlands Checkpoint, 21 Woodlands Crossing"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57B",
+   "title": "For reward, assisting or inducing another to shelter an immigration offender",
+   "punishable": "section 57B(1) of the Immigration Act 1959",
+   "named": false,
+   "fields": [
+    {
+     "id": "reward",
+     "label": "Fee, gain or reward",
+     "placeholder": "a commission of S$200"
+    },
+    {
+     "id": "act",
+     "label": "Assist, encourage or induce",
+     "type": "select",
+     "options": [
+      "assist",
+      "encourage",
+      "induce"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Person who gave shelter (name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "offender",
+     "label": "Immigration offender (name and ID)",
+     "placeholder": "Nguyen Van Hai, Vietnamese Passport No. C4718263"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "introducing the said immigration offender to him as a tenant for a room in his flat"
+    }
+   ],
+   "particulars": "did, for {reward}, {act} one {other}, to give shelter to one {offender}, an immigration offender, and the said {other} did in consequence give shelter to the said {offender}, to wit, by {how}",
+   "notes": [
+    "s.57B(1): any person who, for or in expectation of any fee, gain or reward, assists, encourages or induces any other person to give shelter to any immigration offender, if that other person gives shelter in consequence. Write 'for' or 'in expectation of' in the reward field to fit the facts (e.g. 'in expectation of a commission of S$200').",
+    "Max (s.57B(1)): imprisonment for a presumptive minimum of 6 months and up to 2 years, and a fine up to $6,000.",
+    "No prosecution unless the other person in fact gave shelter in consequence (s.57B(4)). A pass held by the offender is no defence unless the accused proves due diligence: inspecting the pass, checking it against the passport, and checking with ICA or MOM, or with the named employer (s.57B(2), (3)).",
+    "Typical cases: room agents and property agents who place immigration offenders as tenants. The landlord who gives shelter: s.57(1)(d).",
+    "Evidence: the agent's advertisements and chats, commission payments, the tenancy or room agreement, the landlord's statement and ICA's record of the tenant's status.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Room agent places an overstayer for a commission",
+     "scenario": "The accused, a room-rental agent, introduced an overstayer to a flat owner as a tenant, telling the owner the man's papers were in order, and took S$200 commission. The owner let him the room.",
+     "values": {
+      "reward": "a commission of S$200",
+      "act": 2,
+      "other": "Chua Beng Huat, NRIC No. S6812374F",
+      "offender": "Nguyen Van Hai, Vietnamese Passport No. C4718263",
+      "how": "introducing the said Nguyen Van Hai to him as a tenant for a room in his flat at Blk 724 Yishun Street 71 #04-1588 and telling him that the said Nguyen Van Hai held a valid pass"
+     },
+     "tips": [
+      "Seize the agent's phone for the listing and chats; the commission transfer proves the reward."
+     ],
+     "accused": {
+      "name": "Kenneth Yap Wei Ming",
+      "id": "NRIC No. S8634172D",
+      "age": "40"
+     },
+     "when": {
+      "date": "20th July 2026",
+      "time": "6.00 pm",
+      "place": "Blk 724 Yishun Street 71 #04-1588"
+     }
+    },
+    {
+     "title": "Paid to persuade a relative to put up a worker",
+     "scenario": "Paid S$300 by an unlawful entrant's employer, the accused persuaded his aunt to let the worker sleep in her storeroom. She did so for three weeks.",
+     "values": {
+      "reward": "a payment of S$300",
+      "act": 1,
+      "other": "Lim Ah Lian, NRIC No. S5823176C",
+      "offender": "Arif Hidayat, Indonesian national, no travel document",
+      "how": "persuading her to let the said Arif Hidayat sleep in the storeroom of her flat at Blk 346 Hougang Avenue 7 #03-221"
+     },
+     "changes": "'Encourage' rather than 'induce', and the reward came from a third party.",
+     "accused": {
+      "name": "Desmond Lim Kok Hua",
+      "id": "NRIC No. S8123749A",
+      "age": "45"
+     },
+     "when": {
+      "date": "11th August 2026",
+      "time": "8.30 pm",
+      "place": "Blk 346 Hougang Avenue 7 #03-221"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "19(4)",
+   "title": "Failing to vacate and lock premises, or to hand over the key, under a premises closure order",
+   "punishable": "section 19(4) of the Massage Establishments Act 2017",
+   "named": false,
+   "fields": [
+    {
+     "id": "order",
+     "label": "Order (date)",
+     "placeholder": "a premises closure order dated 2nd March 2026"
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+    },
+    {
+     "id": "limb",
+     "label": "Requirement not complied with",
+     "type": "select",
+     "options": [
+      "vacate the said premises within the time specified in the said order and secure with a lock every point of entry into, or exit from, the said premises",
+      "give the key to the lock, including any copy of the key, to the Licensing Officer within 24 hours after the said premises had been secured with the lock"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "continuing to operate a massage business at the said premises after the time specified in the said order"
+    }
+   ],
+   "particulars": "being a person issued with {order} in respect of {where}, did fail to {limb}, as required by section 19(2){limb:under} of the Massage Establishments Act 2017, to wit, by {how}",
+   "notes": [
+    "s.19(1): the Commissioner may issue a premises closure order to a person charged with a s.5(1) offence (or s.9(a) of the repealed Act) whom he reasonably suspects is still providing massage services at the premises while the charge is pending. s.19(2): the defendant must (a) vacate the premises within the time in the order and lock every point of entry and exit, and (b) give the key and any copies to the Licensing Officer within 24 hours of locking.",
+    "Max (s.19(4)): fine up to $15,000, or up to 3 years, or both. The Licensing Officer may enforce the order and recover the costs (s.19(5), (6)).",
+    "Breaking or removing the lock is s.20(1); entering the closed premises is s.21(1); those apply to anyone, not just the defendant.",
+    "Evidence: the order and proof of service on the defendant, the time it specified, the Licensing Officer's record of whether the premises were locked and keys handed over, and observations of continued business.",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Spa keeps operating past the closure deadline",
+     "scenario": "Charged under s.5(1), the accused was served a premises closure order giving her until 5 pm on 4th March to vacate and lock the unit. On 6th March officers found the spa still open with customers inside.",
+     "values": {
+      "order": "a premises closure order dated 2nd March 2026",
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "limb": 0,
+      "how": "continuing to operate a massage business at the said premises after 5.00 pm on 4th March 2026, the time specified in the said order"
+     },
+     "accused": {
+      "name": "Wang Li Na",
+      "id": "NRIC No. S8234716E",
+      "age": "44"
+     },
+     "when": {
+      "date": "6th March 2026",
+      "time": "9.10 pm",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Locked up but kept the key",
+     "scenario": "The accused vacated and padlocked the unit as ordered but did not hand over the key to the Licensing Officer, despite reminders, for a week.",
+     "values": {
+      "order": "a premises closure order dated 20th October 2026",
+      "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
+      "limb": 1,
+      "how": "failing to give the key to the padlock securing the said premises to the Licensing Officer after securing the said premises on 22nd October 2026"
+     },
+     "changes": "s.19(2)(b): the key requirement, not vacating.",
+     "accused": {
+      "name": "Tan Mei Ling",
+      "id": "NRIC No. S7612839C",
+      "age": "50"
+     },
+     "when": {
+      "date": "24th October 2026",
+      "time": "12.00 pm",
+      "place": "15 Yishun Industrial Street 1 #02-11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "20(1)",
+   "title": "Tampering with, opening, breaking, replacing or removing the lock of premises under a premises closure order",
+   "offenceUnder": "section 20(1) of the Massage Establishments Act 2017",
+   "punishable": "section 20(2) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "What was done to the lock",
+     "type": "select",
+     "options": [
+      "tamper with",
+      "open",
+      "break",
+      "replace",
+      "remove"
+     ]
+    },
+    {
+     "id": "lock",
+     "label": "Lock (to wit)",
+     "placeholder": "the padlock securing the front door"
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+    },
+    {
+     "id": "pco",
+     "label": "Date of the premises closure order",
+     "placeholder": "3rd March 2026"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "cutting the padlock with a bolt cutter"
+    }
+   ],
+   "particulars": "did, without the prior permission of the Commissioner of Police, {act} a lock used to secure a point of entry into {where}, namely {lock}, the said premises being subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco}, to wit, by {how}",
+   "notes": [
+    "s.20(1): a person must not, without the prior permission of the Commissioner, tamper with, open, break, replace or remove any lock used to secure every point of entry into, or exit from, the premises subject to the premises closure order. 'Commissioner' is the Commissioner of Police (s.2).",
+    "Max (s.20(2)): fine up to $15,000, or up to 3 years, or both.",
+    "Background: the Commissioner may issue a premises closure order (s.19(1)) to a person charged with s.5(1) (unlicensed massage establishment) who is reasonably suspected of continuing to provide massage services at the premises while proceedings are pending. The defendant must vacate and lock the premises and hand the keys to the Licensing Officer (s.19(2)); failing to do so is s.19(4). The order stays in force until the case ends, the lease is terminated, or the Commissioner is satisfied the premises will be used lawfully (s.19(3)).",
+    "Anyone can commit s.20(1), not only the defendant named in the order. Entering the premises is a separate offence under s.21(1).",
+    "Evidence: the order and proof of service, photos of the lock when fitted and after, the Licensing Officer's records of the lock and keys, CCTV, and the tool used.",
+    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
+    "The defendant who never locked up or handed over the key: s.19(4). Damage to the lock may also be mischief (PC s.426). Get the Commissioner's confirmation that no permission was given.",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Padlock cut to reopen the shop",
+     "scenario": "Two weeks after a premises closure order was issued for an unlicensed massage shop, the operator cut the padlock on the shutter with a bolt cutter so the shop could reopen.",
+     "values": {
+      "act": 2,
+      "lock": "the padlock securing the front roller shutter",
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "how": "cutting the said padlock with a bolt cutter"
+     },
+     "tips": [
+      "Charge s.21(1) as well if she then went in. Seize the bolt cutter and the cut padlock."
+     ],
+     "accused": {
+      "name": "Chen Li Na",
+      "id": "FIN No. G5823417N",
+      "age": "41"
+     },
+     "when": {
+      "date": "17th March 2026",
+      "time": "11.20 am",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Lock replaced with his own",
+     "scenario": "The landlord's agent removed the lock fitted under the closure order and put on his own padlock so that he could show the unit to new tenants, without asking the Commissioner for permission.",
+     "values": {
+      "act": 3,
+      "lock": "the padlock securing the rear service door",
+      "where": "the unit at Blk 211 Hougang Street 21 #01-77",
+      "pco": "10th June 2026",
+      "how": "removing the said padlock and fitting your own padlock in its place"
+     },
+     "changes": "'Replace': the accused is not the defendant named in the order. If the lease has been terminated, check first whether the order was still in force (s.19(3)(b)).",
+     "accused": {
+      "name": "Teo Chin Huat",
+      "id": "NRIC No. S7023864A",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "3.00 pm",
+      "place": "Blk 211 Hougang Street 21 #01-77"
+     }
+    },
+    {
+     "title": "Cutting the padlock to reopen",
+     "scenario": "Two days after the unit was locked under a closure order, CCTV showed the accused cutting the padlock with bolt cutters and opening the shop.",
+     "values": {
+      "act": 2,
+      "lock": "the padlock securing the front gate",
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "how": "cutting the said padlock with a pair of bolt cutters"
+     },
+     "tips": [
+      "Seize the bolt cutters. If she then went in, add s.21(1)."
+     ],
+     "accused": {
+      "name": "Wang Li Na",
+      "id": "NRIC No. S8234716E",
+      "age": "44"
+     },
+     "when": {
+      "date": "8th March 2026",
+      "time": "10.30 am",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Swapping the lock for his own",
+     "scenario": "The landlord's caretaker removed the Licensing Officer's padlock and put on his own so the unit could be shown to new tenants, without asking the police.",
+     "values": {
+      "act": 3,
+      "lock": "the padlock securing the main door",
+      "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
+      "pco": "20th October 2026",
+      "how": "removing the said padlock and replacing it with your own padlock"
+     },
+     "changes": "'Replace': the order was still in force, so permission was needed even though he did not run the business.",
+     "accused": {
+      "name": "Seah Boon Kiat",
+      "id": "NRIC No. S7034618G",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd November 2026",
+      "time": "3.00 pm",
+      "place": "15 Yishun Industrial Street 1 #02-11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "21(1)",
+   "title": "Entering premises subject to a premises closure order",
+   "offenceUnder": "section 21(1) of the Massage Establishments Act 2017",
+   "punishable": "section 21(2) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+    },
+    {
+     "id": "pco",
+     "label": "Date of the premises closure order",
+     "placeholder": "3rd March 2026"
+    },
+    {
+     "id": "perm",
+     "label": "Permission",
+     "type": "select",
+     "options": [
+      "without the permission of the Commissioner of Police",
+      "without complying with a condition of entry imposed by the Commissioner of Police when granting permission to enter, namely, {cond}"
+     ]
+    },
+    {
+     "id": "cond",
+     "label": "Condition breached (second option only)",
+     "placeholder": "that you enter only in the presence of a police officer"
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "going into the said premises and providing a massage to a customer there"
+    }
+   ],
+   "particulars": "did enter {where}, being premises subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco} which was then in force, {perm}, to wit, by {how}",
+   "notes": [
+    "s.21(1): a person must not enter any premises that are subject to a premises closure order which is in force unless the person (a) is permitted by the Commissioner to enter the premises; and (b) complies with any condition of entry that the Commissioner may impose when granting that permission. 'Commissioner' is the Commissioner of Police (s.2).",
+    "Max (s.21(2)): fine up to $15,000, or up to 3 years, or both.",
+    "Prove the order was in force on the date: s.19(3) ends it when the case is decided (or the appeal determined), the charge is withdrawn, the lease is terminated, or the Commissioner is satisfied the premises will be used only lawfully.",
+    "Breaking or replacing the lock to get in is a separate offence under s.20(1). Carrying on the massage business inside is s.5(1) again.",
+    "Evidence: the order and proof of service, any permission letter and its conditions, CCTV or a stake-out record of the entry, and anything showing what was done inside.",
+    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
+    "It applies to anyone who enters: staff, customers and the operator.",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Operator goes back in to resume business",
+     "scenario": "After cutting the padlock, the operator went into the closed shop with two workers and switched on the lights and signboard.",
+     "values": {
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "perm": 0,
+      "cond": "-",
+      "how": "going into the said premises with two workers and switching on the lights and the signboard"
+     },
+     "tips": [
+      "Charge with s.20(1) for the padlock. If massages were given, add s.5(1)."
+     ],
+     "accused": {
+      "name": "Chen Li Na",
+      "id": "FIN No. G5823417N",
+      "age": "41"
+     },
+     "when": {
+      "date": "17th March 2026",
+      "time": "11.30 am",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Permitted entry, but condition breached",
+     "scenario": "The Commissioner allowed the defendant to enter once to collect personal belongings in the presence of a police officer. She went in alone the night before the arranged time.",
+     "values": {
+      "where": "the unit at Blk 849 Yishun Ring Road #01-3601",
+      "pco": "12th May 2026",
+      "perm": 1,
+      "cond": "that you enter only in the presence of a police officer",
+      "how": "going into the said premises alone on the night before the arranged time"
+     },
+     "changes": "Second option: permission was given, but the condition of entry was not complied with.",
+     "tips": [
+      "Exhibit the permission letter showing the condition and the arranged date."
+     ],
+     "accused": {
+      "name": "Liu Yan",
+      "id": "FIN No. G6134728Q",
+      "age": "38"
+     },
+     "when": {
+      "date": "1st June 2026",
+      "time": "10.40 pm",
+      "place": "Blk 849 Yishun Ring Road #01-3601"
+     }
+    },
+    {
+     "title": "Masseuse found inside the closed shop",
+     "scenario": "Officers checking a closed unit found the accused inside giving a massage to a customer. No permission had been given.",
+     "values": {
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "perm": 0,
+      "cond": "-",
+      "how": "going into the said premises and providing a massage to a customer there"
+     },
+     "accused": {
+      "name": "Liu Xiao Yan",
+      "id": "FIN No. G7134829M",
+      "age": "33"
+     },
+     "when": {
+      "date": "8th March 2026",
+      "time": "8.45 pm",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Allowed in to collect belongings, but alone and at night",
+     "scenario": "The operator was permitted to enter only to remove her belongings in an officer's presence. She went in alone at night instead.",
+     "values": {
+      "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
+      "pco": "20th October 2026",
+      "perm": 1,
+      "cond": "that you enter only to remove your personal belongings in the presence of a police officer",
+      "how": "going into the said premises alone at night"
+     },
+     "changes": "She had permission, so the limb is breach of a condition of entry; the condition is quoted.",
+     "accused": {
+      "name": "Tan Mei Ling",
+      "id": "NRIC No. S7612839C",
+      "age": "50"
+     },
+     "when": {
+      "date": "27th October 2026",
+      "time": "11.20 pm",
+      "place": "15 Yishun Industrial Street 1 #02-11"
+     }
+    }
+   ]
+  },
+  {
    "act": "POA2009",
    "section": "16(1)",
    "title": "Organising a public assembly or procession without a permit, or not as notified or permitted",
@@ -24598,7 +25335,7 @@
     },
     {
      "id": "desc",
-     "label": "Description (to wit)",
+     "label": "Description",
      "placeholder": "a gathering of about 15 persons holding placards to publicise a campaign against the proposed redevelopment of a neighbourhood park"
     },
     {
@@ -24626,6 +25363,11 @@
      "placeholder": "the condition in the permit that the assembly end by 6.00 pm"
     },
     {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "posting a call on Instagram for people to gather and leading the group in chanting"
+    },
+    {
      "id": "pen",
      "label": "Punishment",
      "type": "select",
@@ -24639,7 +25381,7 @@
      ]
     }
    ],
-   "particulars": "did organise {kind}, to wit, {desc}, {limb}",
+   "particulars": "did organise {kind}, namely {desc}, {limb}, to wit, by {how}",
    "notes": [
     "s.16(1): each person who organises a public assembly or public procession (a) in respect of which no permit has been granted under s.7 or no such permit is in force, where a permit is required by the Act; (b) which is held (i) on a date or at a time different from that in the s.6 notice, or (ii) for a procession, along a different route; or (c) which is not in compliance with any condition imposed under s.8(2) on persons organising it. A permit is required by s.5(1) for every public assembly and public procession, unless exempted under s.46 or held within an unrestricted area not falling within a special event area of an enhanced security special event (s.5(2), s.16(6)).",
     "'Assembly' (s.2): a gathering or meeting of persons whose purpose (or one purpose) is to demonstrate support for or opposition to the views or actions of any person, group or government, to publicise a cause or campaign, or to mark or commemorate an event; it includes a demonstration by a person alone. 'Public assembly': one held in a public place or to which members of the public are invited, induced or permitted to attend. 'Procession': 2 or more persons moving substantially as a body along a common route for such a purpose, including a march by a person alone. A gathering without one of these purposes is not an 'assembly'.",
@@ -24648,6 +25390,8 @@
     "Near misses: holding a prohibited assembly (an order under s.12(1) or 13(1), or a notification under s.13(2)) is s.15(1); failing to comply with a senior police officer's direction under s.8(4) is s.16(4)(a); a participant (not organiser) is s.16(2). Disorderly conduct at a permitted assembly: s.18.",
     "Evidence: the purpose of the gathering (placards, banners, speeches, social media posts, invitations), who organised it (posts, messages, who brought materials or directed people), the permit search result from the Licensing Division, video and photographs, and the number of persons present.",
     "Arrest: any police officer may arrest without warrant a person offending in the officer's view against any provision of the Act (s.40). Offences may be compounded where prescribed (s.41).",
+    "Unrestricted areas (s.5(2), s.16(6)): Speakers' Corner is the usual example; check the current order designating unrestricted areas, which is not in Sources/, before relying on it.",
+    "Also useful: police records that no notice was given and no permit granted, the reach of any social media call to attend, and statements identifying the organisers.",
     "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
    ],
    "examples": [
@@ -24659,7 +25403,8 @@
       "desc": "a gathering of about 15 persons holding placards at the void deck of the said block to publicise a campaign against the proposed redevelopment of a neighbourhood park",
       "limb": 0,
       "cond": "-",
-      "pen": 0
+      "pen": 0,
+      "how": "posting the invitation in a residents' chat group, bringing the placards and leading the said gathering"
      },
      "tips": [
       "Get the chat group invitation and the photos of the placards: they prove both the purpose (to publicise a campaign) and that the accused organised it.",
@@ -24684,7 +25429,8 @@
       "desc": "a demonstration by yourself alone outside the said shopping mall, holding a placard and distributing flyers to demonstrate opposition to a government policy",
       "limb": 0,
       "cond": "-",
-      "pen": 1
+      "pen": 1,
+      "how": "standing alone at the said place holding the placard and handing out the flyers"
      },
      "changes": "A demonstration by one person is an 'assembly' (s.2). Repeat offender within 5 years: punishable under s.16(3)(a).",
      "tips": [
@@ -24700,6 +25446,54 @@
       "date": "6th June 2026",
       "time": "1.30 pm",
       "place": "the public walkway outside AMK Hub, 53 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Organising a protest outside a company's office",
+     "scenario": "The accused posted a call online for people to protest outside a company's office over its labour practices, then led about 15 people there with placards and a loudhailer. No notice was given and no permit granted.",
+     "values": {
+      "kind": 0,
+      "desc": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
+      "limb": 0,
+      "cond": "-",
+      "how": "posting a call on Instagram for persons to attend, bringing placards and a loudhailer, and leading the group in chanting slogans",
+      "pen": 0
+     },
+     "tips": [
+      "Preserve the post and its reach. Participants can be charged under s.16(2)."
+     ],
+     "accused": {
+      "name": "Sharon Chia Hui Wen",
+      "id": "NRIC No. S9134782F",
+      "age": "35"
+     },
+     "when": {
+      "date": "1st May 2026",
+      "time": "12.30 pm",
+      "place": "the open area outside 5 Ang Mo Kio Industrial Park 2A"
+     }
+    },
+    {
+     "title": "Permit granted, but the march took a different route",
+     "scenario": "The accused organised a commemorative march with a permit, but led it along a route through a housing estate that differed from the one in the notice. He had an earlier s.16(1) conviction in 2023.",
+     "values": {
+      "kind": 1,
+      "desc": "a march of about 40 persons to commemorate an anniversary of a community association",
+      "limb": 3,
+      "cond": "-",
+      "how": "leading the said procession along Hougang Avenue 8 and Hougang Street 61 instead of the notified route along Upper Serangoon Road",
+      "pen": 1
+     },
+     "changes": "Limb (b)(ii) (route differed from the notice) and a repeat offender: punishable under s.16(3)(a).",
+     "accused": {
+      "name": "Gopal s/o Rajan",
+      "id": "NRIC No. S7423168J",
+      "age": "52"
+     },
+     "when": {
+      "date": "15th August 2026",
+      "time": "9.00 am",
+      "place": "Hougang Avenue 8"
      }
     }
    ]
@@ -24723,7 +25517,7 @@
     },
     {
      "id": "desc",
-     "label": "Description (to wit)",
+     "label": "Description",
      "placeholder": "a gathering of about 15 persons holding placards to publicise a campaign against the proposed redevelopment of a neighbourhood park"
     },
     {
@@ -24753,6 +25547,11 @@
      "placeholder": "the condition in the permit that no loudhailer be used"
     },
     {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "standing with the group holding a placard reading \"Boycott XYZ\""
+    },
+    {
      "id": "pen",
      "label": "Punishment",
      "type": "select",
@@ -24766,7 +25565,7 @@
      ]
     }
    ],
-   "particulars": "did take part in {kind}, to wit, {desc}, {limb}",
+   "particulars": "did take part in {kind}, namely {desc}, {limb}, to wit, by {how}",
    "notes": [
     "s.16(2): each person who takes part in a public assembly or public procession (a) in respect of which no permit has been granted under s.7 or no such permit is in force, where a permit is required by the Act; (b) which is held (i) on a date or at a time different from that in the s.6 notice, or (ii) for a procession, along a different route; or (c) which is not in compliance with any requirement imposed by s.8(1)(b) (good order and public safety maintained throughout) or any condition imposed under s.8(2) on persons taking part in it. Exempted assemblies (s.46) and those within an unrestricted area not falling within a special event area of an enhanced security special event are outside s.16 (s.16(6)).",
     "See the s.16(1) template for what counts as an 'assembly', 'public assembly' and 'procession' (s.2). The gathering must have one of the listed purposes (support or opposition, publicising a cause or campaign, or commemoration).",
@@ -24774,6 +25573,8 @@
     "Defences (s.17): for limb (a), did not know and neither suspected nor had reason to suspect that no permit had been granted or was in force; for limb (b), did not know of the difference, or it arose from circumstances beyond his or her control, s.8(2) conditions, or a police officer's agreement or the senior police officer's direction; for limb (c), did not know and had no reason to suspect the non-compliance. So record what each participant was told (e.g. a police warning that there was no permit, and that he or she stayed on).",
     "Near misses: a prohibited assembly (s.12(1), 13(1) order or s.13(2) notification) is s.15(2); failing to comply with a senior police officer's direction under s.8(4) is s.16(4)(b); the organiser is s.16(1). Disorderly conduct, obstructing emergency vehicles or impeding road use at a permitted assembly: s.18.",
     "Arrest: s.40 (offending in the officer's view). Offences may be compounded where prescribed (s.41).",
+    "Unrestricted areas (s.5(2), s.16(6)): Speakers' Corner is the usual example; check the current order designating unrestricted areas, which is not in Sources/, before relying on it.",
+    "Also useful: police records that no notice was given and no permit granted, and statements identifying who took part and who organised it.",
     "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
    ],
    "examples": [
@@ -24785,7 +25586,8 @@
       "desc": "a gathering of about 15 persons holding placards at the void deck of the said block to publicise a campaign against the proposed redevelopment of a neighbourhood park",
       "limb": 0,
       "cond": "-",
-      "pen": 0
+      "pen": 0,
+      "how": "holding a placard with the said gathering and remaining there after a police officer had told the group that no permit had been granted"
      },
      "tips": [
       "The officer's warning, recorded on body-worn camera, defeats the s.17(1) defence that the accused had no reason to suspect there was no permit."
@@ -24809,7 +25611,8 @@
       "desc": "a procession of about 40 persons from Yishun Park to Yishun Town Square to publicise a campaign on animal welfare",
       "limb": 5,
       "cond": "the condition specified in the permit that persons taking part must not use any loudhailer or other sound-amplifying device",
-      "pen": 0
+      "pen": 0,
+      "how": "using a loudhailer to lead chants along the route"
      },
      "changes": "Limb (c): the procession had a permit, but a s.8(2) condition on participants was breached. Quote the condition as written in the permit.",
      "tips": [
@@ -24817,13 +25620,300 @@
      ],
      "accused": {
       "name": "Muhammad Firdaus bin Ismail",
-      "id": "NRIC No. S9134782A",
+      "id": "NRIC No. S9136482A",
       "age": "35"
      },
      "when": {
       "date": "4th October 2026",
       "time": "4.15 pm",
       "place": "Yishun Avenue 2, near Yishun Park"
+     }
+    },
+    {
+     "title": "Taking part in the unpermitted protest",
+     "scenario": "The accused joined the protest outside the company's office, holding a placard and chanting with the group.",
+     "values": {
+      "kind": 0,
+      "desc": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
+      "limb": 0,
+      "cond": "-",
+      "how": "standing with the said group holding a placard and chanting slogans",
+      "pen": 0
+     },
+     "accused": {
+      "name": "Ivan Teo Jun Hong",
+      "id": "NRIC No. T0134286C",
+      "age": "25"
+     },
+     "when": {
+      "date": "1st May 2026",
+      "time": "12.30 pm",
+      "place": "the open area outside 5 Ang Mo Kio Industrial Park 2A"
+     }
+    },
+    {
+     "title": "Staying on past the permitted end time",
+     "scenario": "A permitted assembly had a condition that it end by 6 pm. The accused and others stayed on, holding a banner, until police dispersed them at 7.15 pm.",
+     "values": {
+      "kind": 0,
+      "desc": "a gathering of about 30 persons holding banners in support of a cause",
+      "limb": 5,
+      "cond": "that the assembly end by 6.00 pm",
+      "how": "remaining with the said gathering and holding a banner until about 7.15 pm",
+      "pen": 0
+     },
+     "changes": "Limb (c): breach of a s.8(2) condition on participants, quoted in the charge.",
+     "accused": {
+      "name": "Nadia binte Ismail",
+      "id": "NRIC No. S9823417E",
+      "age": "28"
+     },
+     "when": {
+      "date": "13th September 2026",
+      "time": "7.15 pm",
+      "place": "Yishun Park, Yishun Avenue 11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "14(2)",
+   "title": "Causing or allowing a child or young person to take part in an improper public entertainment",
+   "punishable": "section 14(2) of the Children and Young Persons Act 1993",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Ming, Birth Certificate No. T1912345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child or young person",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "10"
+    },
+    {
+     "id": "role",
+     "label": "Cause, procure or allow",
+     "type": "select",
+     "options": [
+      "cause one {victim}, {cyp} then aged {age} years,",
+      "procure one {victim}, {cyp} then aged {age} years,",
+      "being the parent or guardian of one {victim}, {cyp} then aged {age} years, allow the said {victim}"
+     ]
+    },
+    {
+     "id": "ent",
+     "label": "Public entertainment",
+     "placeholder": "a fire-eating act at a street performance"
+    },
+    {
+     "id": "limb",
+     "label": "Contravention (s.14(1))",
+     "type": "select",
+     "options": [
+      "which was of an immoral nature",
+      "which was dangerous to life or prejudicial to the health, physical fitness and kind treatment of the said {victim}",
+      "without the consent of the parent or guardian of the said {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "having him perform the said act before an audience for payment"
+    }
+   ],
+   "particulars": "did {role} to take part in a public entertainment, namely {ent}, {limb}, in contravention of section 14(1){limb:under} of the Children and Young Persons Act 1993, to wit, by {how}",
+   "notes": [
+    "s.14(1): no child or young person may take part in any public entertainment (a) of an immoral nature; (b) dangerous to life or prejudicial to his or her health, physical fitness and kind treatment; or (c) without the consent of his or her parent or guardian. s.14(2): an offence for any person who causes or procures such a child or young person, or, being the parent or guardian, allows him or her, to take part in contravention of s.14(1). 'Child' is below 14; 'young person' is 14 or older but below 18 (s.2).",
+    "Max (s.14(2)): fine up to $2,000, or up to 12 months, or both. If the person convicted holds a Public Entertainments Act licence, the court may also cancel or suspend it (s.14(3)).",
+    "'Public entertainment' (s.14(4)): an entertainment (including an exhibition or performance) to which the public or any section of it is admitted, or for which a charge is made. Private family events usually fall outside it.",
+    "Begging or hawking: s.7. Ill-treatment of the child in the course of the act: s.6.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Child made to do a fire act at a street show",
+     "scenario": "The accused, a street performer, had his 10-year-old nephew perform a fire-eating act for a paying crowd at a pasar malam.",
+     "values": {
+      "victim": "Jordan Lee Kai Wen, Birth Certificate No. T1612743B",
+      "cyp": 0,
+      "age": "10",
+      "role": 0,
+      "ent": "a fire-eating act at a street performance held at a pasar malam",
+      "limb": 1,
+      "how": "having him perform the said act before an audience and collecting money from the audience"
+     },
+     "accused": {
+      "name": "Lee Boon Hock",
+      "id": "NRIC No. S7712648C",
+      "age": "49"
+     },
+     "when": {
+      "date": "21st February 2026",
+      "time": "8.30 pm",
+      "place": "the open field beside Blk 802 Yishun Ring Road"
+     }
+    },
+    {
+     "title": "Teenager signed up for a paid stage show without parental consent",
+     "scenario": "The accused, an event organiser, booked a 15-year-old to dance at a ticketed night event without the consent of her parents.",
+     "values": {
+      "victim": "Rachel Ong Si Hui, Birth Certificate No. T1112638E",
+      "cyp": 1,
+      "age": "15",
+      "role": 1,
+      "ent": "a dance performance at a ticketed event",
+      "limb": 2,
+      "how": "engaging her to perform at the said event and arranging her transport there"
+     },
+     "changes": "A young person, and limb (c): no parental consent. 'Procure' because he arranged her taking part.",
+     "accused": {
+      "name": "Bryan Koh Wei Jie",
+      "id": "NRIC No. S8812476G",
+      "age": "38"
+     },
+     "when": {
+      "date": "19th December 2026",
+      "time": "10.00 pm",
+      "place": "the event hall at 3 Ang Mo Kio Street 62"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MRHA2025",
+   "section": "40",
+   "title": "Inciting enmity against a racial group, or insulting a person on the basis of race",
+   "offenceUnder": "section 40{sub:under} of the Maintenance of Racial Harmony Act 2025",
+   "punishable": "section 40(7) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "sub",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "engage in conduct that incited {feeling} a group of persons in Singapore distinguished by race, namely {group}, knowing that the said conduct was likely to incite {feeling} the said group",
+      "engage in conduct that did {verb} one {victim}, in Singapore, on the basis of the race of the said {victim}, knowing that the said conduct was likely to {verb} the said {victim} on that basis"
+     ],
+     "under": [
+      "(1)",
+      "(2)"
+     ]
+    },
+    {
+     "id": "feeling",
+     "label": "Feelings (limb (1))",
+     "type": "select",
+     "options": [
+      "feelings of enmity against",
+      "feelings of hatred against",
+      "feelings of ill-will against",
+      "feelings of hostility against",
+      "feelings of contempt for",
+      "feelings of ridicule of"
+     ]
+    },
+    {
+     "id": "group",
+     "label": "Group (limb (1))",
+     "placeholder": "persons of Indian race"
+    },
+    {
+     "id": "verb",
+     "label": "Insult, vilify, etc. (limb (2))",
+     "type": "select",
+     "options": [
+      "insult",
+      "vilify",
+      "denigrate",
+      "threaten",
+      "abuse"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Person (limb (2), name and ID)",
+     "placeholder": "Tan Ah Kow, NRIC No. S1234567A"
+    },
+    {
+     "id": "how",
+     "label": "Conduct (to wit)",
+     "placeholder": "posting on TikTok a video in which you made derogatory remarks about persons of Indian race"
+    }
+   ],
+   "particulars": "did {sub}, to wit, by {how}",
+   "notes": [
+    "s.40(1): engaging in conduct that incites feelings of enmity, hatred, ill-will or hostility against, or contempt for or ridicule of, a group of persons in Singapore distinguished by race, knowing the conduct is likely to do so. A group is distinguished by race if all belong to the same race, or all do not belong to a certain race (s.40(3)). s.40(2): engaging in conduct that insults, vilifies, denigrates, threatens or abuses a person in Singapore on the basis of his or her race (alone or with some other characteristic), knowing it is likely to do so. Choose the single feeling or verb that fits the evidence.",
+    "Max (s.40(7)): fine, or up to 5 years, or both. Motive is irrelevant (s.40(4)). 'Conduct' includes acts and omissions, a single instance or a course of conduct, and communicating to the public in Singapore from outside Singapore (s.38). Prosecution only by or with the consent of the Public Prosecutor (s.44); the PP may consider a community remedial programme (s.41).",
+    "Defences, on a balance of probabilities: the conduct was private or domestic, the accused reasonably expected only the parties to perceive it, and (for s.40(2)) could not reasonably have expected the victim to perceive it (s.40(5)); or it was pointing out, in good faith and to bring about their removal, matters tending to produce enmity or contempt or that insult a race (s.40(6)).",
+    "Urging force or violence on the basis of race: s.39. These sections replace PC ss.298 and 298A (deleted from 15 Sep 2026; savings for earlier offences). Insults with no racial basis: POHA s.3 or 4.",
+    "Evidence: the post or recording preserved with date, URL and account details (subscriber records), its reach (views, shares), witnesses to spoken words, and the accused's statement on what he knew about how it would be received.",
+    "Source: Sources/Maintenance of Racial Harmony Act 2025.pdf, in force from 15/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Video post mocking a racial group",
+     "scenario": "The accused posted a public TikTok video in which he made derogatory remarks about persons of a particular race and called on viewers to avoid them. It drew thousands of views and hostile comments.",
+     "values": {
+      "sub": 0,
+      "feeling": 1,
+      "group": "persons of Indian race",
+      "verb": 0,
+      "victim": "none",
+      "how": "posting on your public TikTok account a video in which you made derogatory remarks about persons of Indian race and called on viewers to avoid them"
+     },
+     "tips": [
+      "Preserve the video, comments and view count before it is taken down. PP's consent is required before charging (s.44)."
+     ],
+     "accused": {
+      "name": "Marcus Ho Jun Jie",
+      "id": "NRIC No. S9612847D",
+      "age": "30"
+     },
+     "when": {
+      "date": "2nd October 2026",
+      "time": "11.30 pm",
+      "place": "Blk 563 Ang Mo Kio Avenue 3 #10-2953"
+     }
+    },
+    {
+     "title": "Racial abuse of a taxi driver",
+     "scenario": "In a dispute over a fare, the accused hurled racial slurs at the taxi driver in front of passers-by.",
+     "values": {
+      "sub": 1,
+      "feeling": 0,
+      "group": "none",
+      "verb": 4,
+      "victim": "Rajendran s/o Muthu, NRIC No. S6834721B",
+      "how": "shouting racial slurs at him in the presence of members of the public"
+     },
+     "changes": "Limb (2): abuse of one person on the basis of his race. The offence row lists s.40(2) as compoundable by the person insulted (CPC Fourth Schedule); confirm before offering composition.",
+     "accused": {
+      "name": "Jason Lim Kai Wei",
+      "id": "NRIC No. S8923614J",
+      "age": "37"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "1.40 am",
+      "place": "the taxi stand at Hougang Central, Blk 805 Hougang Central"
      }
     }
    ]
@@ -25220,199 +26310,6 @@
       "date": "26th July 2026",
       "time": "11.00 pm",
       "place": "Blk 336 Hougang Avenue 7 #05-412"
-     }
-    }
-   ]
-  },
-  {
-   "act": "MEA2017",
-   "section": "20(1)",
-   "title": "Tampering with, opening, breaking, replacing or removing the lock of premises under a premises closure order",
-   "offenceUnder": "section 20(1) of the Massage Establishments Act 2017",
-   "punishable": "section 20(2) of the said Act",
-   "named": false,
-   "fields": [
-    {
-     "id": "act",
-     "label": "What was done to the lock",
-     "type": "select",
-     "options": [
-      "tamper with",
-      "open",
-      "break",
-      "replace",
-      "remove"
-     ]
-    },
-    {
-     "id": "lock",
-     "label": "Lock (to wit)",
-     "placeholder": "the padlock securing the front door"
-    },
-    {
-     "id": "where",
-     "label": "Premises",
-     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
-    },
-    {
-     "id": "pco",
-     "label": "Date of the premises closure order",
-     "placeholder": "3rd March 2026"
-    },
-    {
-     "id": "how",
-     "label": "How (to wit)",
-     "placeholder": "cutting the padlock with a bolt cutter"
-    }
-   ],
-   "particulars": "did, without the prior permission of the Commissioner of Police, {act} a lock used to secure a point of entry into {where}, namely {lock}, the said premises being subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco}, to wit, by {how}",
-   "notes": [
-    "s.20(1): a person must not, without the prior permission of the Commissioner, tamper with, open, break, replace or remove any lock used to secure every point of entry into, or exit from, the premises subject to the premises closure order. 'Commissioner' is the Commissioner of Police (s.2).",
-    "Max (s.20(2)): fine up to $15,000, or up to 3 years, or both.",
-    "Background: the Commissioner may issue a premises closure order (s.19(1)) to a person charged with s.5(1) (unlicensed massage establishment) who is reasonably suspected of continuing to provide massage services at the premises while proceedings are pending. The defendant must vacate and lock the premises and hand the keys to the Licensing Officer (s.19(2)); failing to do so is s.19(4). The order stays in force until the case ends, the lease is terminated, or the Commissioner is satisfied the premises will be used lawfully (s.19(3)).",
-    "Anyone can commit s.20(1), not only the defendant named in the order. Entering the premises is a separate offence under s.21(1).",
-    "Evidence: the order and proof of service, photos of the lock when fitted and after, the Licensing Officer's records of the lock and keys, CCTV, and the tool used.",
-    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
-    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
-   ],
-   "examples": [
-    {
-     "title": "Padlock cut to reopen the shop",
-     "scenario": "Two weeks after a premises closure order was issued for an unlicensed massage shop, the operator cut the padlock on the shutter with a bolt cutter so the shop could reopen.",
-     "values": {
-      "act": 2,
-      "lock": "the padlock securing the front roller shutter",
-      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
-      "pco": "3rd March 2026",
-      "how": "cutting the said padlock with a bolt cutter"
-     },
-     "tips": [
-      "Charge s.21(1) as well if she then went in. Seize the bolt cutter and the cut padlock."
-     ],
-     "accused": {
-      "name": "Chen Li Na",
-      "id": "FIN No. G5823417N",
-      "age": "41"
-     },
-     "when": {
-      "date": "17th March 2026",
-      "time": "11.20 am",
-      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
-     }
-    },
-    {
-     "title": "Lock replaced with his own",
-     "scenario": "The landlord's agent removed the lock fitted under the closure order and put on his own padlock so that he could show the unit to new tenants, without asking the Commissioner for permission.",
-     "values": {
-      "act": 3,
-      "lock": "the padlock securing the rear service door",
-      "where": "the unit at Blk 211 Hougang Street 21 #01-77",
-      "pco": "10th June 2026",
-      "how": "removing the said padlock and fitting your own padlock in its place"
-     },
-     "changes": "'Replace': the accused is not the defendant named in the order. If the lease has been terminated, check first whether the order was still in force (s.19(3)(b)).",
-     "accused": {
-      "name": "Teo Chin Huat",
-      "id": "NRIC No. S7023864A",
-      "age": "56"
-     },
-     "when": {
-      "date": "2nd July 2026",
-      "time": "3.00 pm",
-      "place": "Blk 211 Hougang Street 21 #01-77"
-     }
-    }
-   ]
-  },
-  {
-   "act": "MEA2017",
-   "section": "21(1)",
-   "title": "Entering premises subject to a premises closure order",
-   "offenceUnder": "section 21(1) of the Massage Establishments Act 2017",
-   "punishable": "section 21(2) of the said Act",
-   "named": false,
-   "fields": [
-    {
-     "id": "where",
-     "label": "Premises",
-     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
-    },
-    {
-     "id": "pco",
-     "label": "Date of the premises closure order",
-     "placeholder": "3rd March 2026"
-    },
-    {
-     "id": "perm",
-     "label": "Permission",
-     "type": "select",
-     "options": [
-      "without the permission of the Commissioner of Police",
-      "without complying with a condition of entry imposed by the Commissioner of Police when granting permission to enter, namely, {cond}"
-     ]
-    },
-    {
-     "id": "cond",
-     "label": "Condition breached (second option only)",
-     "placeholder": "that you enter only in the presence of a police officer"
-    }
-   ],
-   "particulars": "did enter {where}, being premises subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco} which was then in force, {perm}",
-   "notes": [
-    "s.21(1): a person must not enter any premises that are subject to a premises closure order which is in force unless the person (a) is permitted by the Commissioner to enter the premises; and (b) complies with any condition of entry that the Commissioner may impose when granting that permission. 'Commissioner' is the Commissioner of Police (s.2).",
-    "Max (s.21(2)): fine up to $15,000, or up to 3 years, or both.",
-    "Prove the order was in force on the date: s.19(3) ends it when the case is decided (or the appeal determined), the charge is withdrawn, the lease is terminated, or the Commissioner is satisfied the premises will be used only lawfully.",
-    "Breaking or replacing the lock to get in is a separate offence under s.20(1). Carrying on the massage business inside is s.5(1) again.",
-    "Evidence: the order and proof of service, any permission letter and its conditions, CCTV or a stake-out record of the entry, and anything showing what was done inside.",
-    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
-    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
-   ],
-   "examples": [
-    {
-     "title": "Operator goes back in to resume business",
-     "scenario": "After cutting the padlock, the operator went into the closed shop with two workers and switched on the lights and signboard.",
-     "values": {
-      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
-      "pco": "3rd March 2026",
-      "perm": 0,
-      "cond": "-"
-     },
-     "tips": [
-      "Charge with s.20(1) for the padlock. If massages were given, add s.5(1)."
-     ],
-     "accused": {
-      "name": "Chen Li Na",
-      "id": "FIN No. G5823417N",
-      "age": "41"
-     },
-     "when": {
-      "date": "17th March 2026",
-      "time": "11.30 am",
-      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
-     }
-    },
-    {
-     "title": "Permitted entry, but condition breached",
-     "scenario": "The Commissioner allowed the defendant to enter once to collect personal belongings in the presence of a police officer. She went in alone the night before the arranged time.",
-     "values": {
-      "where": "the unit at Blk 849 Yishun Ring Road #01-3601",
-      "pco": "12th May 2026",
-      "perm": 1,
-      "cond": "that you enter only in the presence of a police officer"
-     },
-     "changes": "Second option: permission was given, but the condition of entry was not complied with.",
-     "tips": [
-      "Exhibit the permission letter showing the condition and the arranged date."
-     ],
-     "accused": {
-      "name": "Liu Yan",
-      "id": "FIN No. G6134728Q",
-      "age": "38"
-     },
-     "when": {
-      "date": "1st June 2026",
-      "time": "10.40 pm",
-      "place": "Blk 849 Yishun Ring Road #01-3601"
      }
     }
    ]
