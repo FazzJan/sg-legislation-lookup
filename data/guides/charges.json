@@ -368,6 +368,30 @@
       "time": "7.30 am",
       "place": "Blk 106 Ang Mo Kio Avenue 4 #05-321"
      }
+    },
+    {
+     "title": "Scissors used on his wife (intimate relationship)",
+     "scenario": "During a quarrel at home, the accused stabbed his wife on the forearm with a pair of scissors, causing a cut that needed stitches.",
+     "values": {
+      "victim": "Priya d/o Raman, NRIC No. S8841736F",
+      "means": "a pair of scissors, an instrument for stabbing",
+      "act": "stabbing her left forearm with the said pair of scissors"
+     },
+     "readWith": "74C(2)",
+     "changes": "The victim is his wife, so the punishment is read with s.74C(2): up to twice the maximum if he knew or ought reasonably to have known of the intimate relationship. s.74C applies to Chapter 16 offences not punishable with death or life imprisonment.",
+     "tips": [
+      "Record the marriage and their living arrangements (s.74C(5) factors). Check for a PPO: breach is a separate WC s.60A(6) charge."
+     ],
+     "accused": {
+      "name": "Suresh s/o Gopal",
+      "id": "NRIC No. S8512736D",
+      "age": "41"
+     },
+     "when": {
+      "date": "11th July 2026",
+      "time": "11.15 pm",
+      "place": "Blk 406 Ang Mo Kio Avenue 10 #06-1113"
+     }
     }
    ]
   },
@@ -649,6 +673,29 @@
       "date": "13th March 2026",
       "time": "7.20 pm",
       "place": "the lift lobby of Blk 345 Ang Mo Kio Avenue 3"
+     }
+    },
+    {
+     "title": "Reaching towards her chest in a lift (assault)",
+     "scenario": "Alone with the victim in a lift, the accused reached towards her chest while making a lewd remark. She stepped back and he did not touch her.",
+     "values": {
+      "victim": "Jasmine Koh Pei Shan, NRIC No. T0234176B",
+      "force": 1,
+      "act": "reaching your right hand towards her chest while making a sexual remark to her"
+     },
+     "changes": "No contact, so 'assault' (s.351: a gesture making her apprehend criminal force) instead of 'use criminal force on'. Words alone are not an assault, but they give the gesture its meaning.",
+     "tips": [
+      "Lift CCTV is key evidence of the gesture. Record her account of what she thought he was about to do."
+     ],
+     "accused": {
+      "name": "Lee Wei Jie",
+      "id": "NRIC No. S9134628E",
+      "age": "35"
+     },
+     "when": {
+      "date": "23rd March 2026",
+      "time": "10.50 pm",
+      "place": "the lift of Blk 668 Hougang Avenue 8"
      }
     }
    ]
@@ -1400,6 +1447,32 @@
       "time": "7.30 pm",
       "place": "the tuition centre at Blk 721 Ang Mo Kio Avenue 8 #01-2815"
      }
+    },
+    {
+     "title": "Two men demand money from a delivery rider (s.34)",
+     "scenario": "The accused and his friend cornered a delivery rider at a void deck and told him they would smash his motorcycle unless he paid them. Afraid, the rider handed over S$150.",
+     "values": {
+      "victim": "Daniel Ong Jia Le, NRIC No. T0034817C",
+      "harm": "injury to his property, namely his motorcycle",
+      "property": "S$150 in cash",
+      "recipient": "you"
+     },
+     "s34": true,
+     "accused": {
+      "name": "Shaun Lim Kai Xiang",
+      "id": "NRIC No. T0112847F",
+      "age": "25",
+      "co": "Marcus Tan Wei Lun, NRIC No. T0123948A"
+     },
+     "changes": "Read with s.34: both acted in furtherance of a common intention, so each is charged with the whole extortion. Frame a matching charge for the co-accused.",
+     "tips": [
+      "If they threatened to hurt him instead, consider s.386 (fear of death or grievous hurt) or s.384 with 'injury to his body'."
+     ],
+     "when": {
+      "date": "7th May 2026",
+      "time": "9.20 pm",
+      "place": "the void deck of Blk 846 Yishun Ring Road"
+     }
     }
    ]
   },
@@ -1663,6 +1736,30 @@
       "time": "8.00 pm",
       "place": "Blk 517 Hougang Avenue 10 #03-118"
      }
+    },
+    {
+     "title": "Borrowed motorcycle sold",
+     "scenario": "A friend lent the accused his motorcycle for a week to go to work. The accused sold it to a used-motorcycle dealer and kept the money.",
+     "values": {
+      "property": "one Honda motorcycle bearing registration number FBR1234K",
+      "value": "4,500",
+      "entrustedBy": "Faisal bin Rahim, NRIC No. S9612847H",
+      "mode": "selling the said property to a motorcycle dealer and keeping the proceeds"
+     },
+     "changes": "The motorcycle was entrusted for a set purpose and disposed of: 'dishonestly' selling it is misappropriation.",
+     "tips": [
+      "Get the dealer's purchase record and the LTA transfer record. If he never meant to return it when he borrowed it, consider cheating (s.420(1)) instead."
+     ],
+     "accused": {
+      "name": "Amirul bin Jamal",
+      "id": "NRIC No. S9734162C",
+      "age": "29"
+     },
+     "when": {
+      "date": "15th August 2026",
+      "time": "2.00 pm",
+      "place": "Blk 182 Ang Mo Kio Avenue 5"
+     }
     }
    ]
   },
@@ -1756,6 +1853,32 @@
       "date": "16th October 2026",
       "time": "2.40 pm",
       "place": "Blk 345 Yishun Avenue 11"
+     }
+    },
+    {
+     "title": "Cashier voids sales over three months (amalgamated)",
+     "scenario": "On at least 41 occasions over three months, a cashier voided cash sales after customers paid and kept the cash, totalling S$6,230.",
+     "values": {
+      "employer": "FreshMart Pte Ltd (UEN 201812345K)",
+      "role": "cashier",
+      "property": "cash sales takings",
+      "value": "6,230",
+      "mode": "voiding the cash transactions after receiving payment and misappropriating the said property"
+     },
+     "amalgamated": {
+      "count": "41",
+      "from": "1st June 2026",
+      "to": "31st August 2026",
+      "places": "the FreshMart outlet at Blk 712 Ang Mo Kio Avenue 6"
+     },
+     "changes": "One amalgamated charge under CPC s.124(4) for a course of conduct: state the number of occasions and the total value misappropriated.",
+     "tips": [
+      "Match each void in the till records to CCTV for a sample of the occasions, and get the store's loss calculation."
+     ],
+     "accused": {
+      "name": "Chong Mei Yee",
+      "id": "NRIC No. S9823164A",
+      "age": "28"
      }
     }
    ]
@@ -2464,6 +2587,30 @@
       "date": "3rd November 2026",
       "time": "9.00 pm",
       "place": "Blk 520 Hougang Avenue 6 #07-15"
+     }
+    },
+    {
+     "title": "Threat to damage a neighbour's car over a parking lot",
+     "scenario": "The accused left a note on his neighbour's car saying he would scratch and smash it if she parked in the lot outside his block again. She stopped parking there for weeks.",
+     "values": {
+      "victim": "Grace Teo Hui Ling, NRIC No. S8746213B",
+      "injury": 2,
+      "threat": "leaving a note on her car stating that you would scratch and smash her car if she parked there again",
+      "intent": 2
+     },
+     "changes": "Injury to property, intending her to omit to do an act she was legally entitled to do (parking in a public lot). A threat to damage a car is not one of the aggravated kinds, so the 2-year limb applies.",
+     "tips": [
+      "Seize the note for handwriting or fingerprint comparison. If he signed it with a false name or hid his identity, add s.507."
+     ],
+     "accused": {
+      "name": "Yeo Kim Hock",
+      "id": "NRIC No. S6534917C",
+      "age": "61"
+     },
+     "when": {
+      "date": "30th April 2026",
+      "time": "7.00 am",
+      "place": "the car park of Blk 974 Hougang Street 91"
      }
     }
    ]
@@ -22703,6 +22850,807 @@
       "date": "2nd April 2026",
       "time": "10.00 am",
       "place": "the worksite at 26 Hougang Avenue 2"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "6",
+   "title": "Ill-treatment of a child or young person",
+   "offenceUnder": "section 6(1) read with section 6(3){limb:under} of the Children and Young Persons Act 1993",
+   "punishable": "section 6(6){death:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Ming, Birth Certificate No. T1912345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child or young person",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "6"
+    },
+    {
+     "id": "custody",
+     "label": "Custody, charge or care",
+     "type": "select",
+     "options": [
+      "custody",
+      "charge",
+      "care"
+     ]
+    },
+    {
+     "id": "act",
+     "label": "What the accused did (to wit)",
+     "placeholder": "slapping his face and hitting his back and arms repeatedly with a plastic clothes hanger"
+    },
+    {
+     "id": "mental",
+     "label": "Wilfully or unreasonably",
+     "type": "select",
+     "options": [
+      "wilfully",
+      "unreasonably"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "Form of ill-treatment (s.6(3))",
+     "type": "select",
+     "options": [
+      "thereby subjecting the said {victim} to physical abuse",
+      "being an act which you {mental} did and which caused the said {victim} unnecessary physical pain, suffering or injury",
+      "being an act which you {mental} did and which was likely to cause the said {victim} emotional harm",
+      "being an act which you {mental} did and which endangered or was likely to endanger the safety of the said {victim}",
+      "thereby {mental} neglecting the said {victim} in circumstances likely to endanger the safety of the said {victim}"
+     ],
+     "under": [
+      "(a)",
+      "(b)(i)",
+      "(b)(ii)",
+      "(b)",
+      "(c)"
+     ]
+    },
+    {
+     "id": "death",
+     "label": "Result",
+     "type": "select",
+     "options": [
+      "death was not caused",
+      "death was caused (s.6(6)(a))"
+     ],
+     "under": [
+      "(b)",
+      "(a)"
+     ]
+    }
+   ],
+   "particulars": "did ill-treat one {victim}, {cyp} then aged {age} years who was in your {custody}, to wit, by {act}, {limb}",
+   "notes": [
+    "s.6(1): a person having the custody, charge or care of a child or young person who ill-treats the child or young person, or causes, procures or knowingly permits the child or young person to be ill-treated by any other person. 'Child' is a person below 14; 'young person' is 14 or older but below 18 (s.2, as amended wef 30/12/2025).",
+    "Ill-treats (s.6(3)): (a) subjects the child or young person to physical or sexual abuse; (b) wilfully or unreasonably does, or causes the child or young person to do, any act which endangers or is likely to endanger his or her safety, or which causes or is likely to cause (i) unnecessary physical pain, suffering or injury, (ii) emotional harm, or (iii) injury to health or development; (c) wilfully or unreasonably neglects, abandons or exposes the child or young person with full intention of abandoning, or in circumstances likely to endanger safety or to cause (i) to (iii). A parent or guardian who wilfully or unreasonably neglects to provide adequate food, clothing, medical aid, lodging, care or other necessities is deemed to have neglected in that way (s.6(4)).",
+    "Max (s.6(6)): where death is caused, fine up to $40,000, or up to 14 years, or both (s.6(6)(a)); in any other case, fine up to $8,000, or up to 8 years, or both (s.6(6)(b)). The court may instead of or as well as punishment order a good-behaviour bond, with counselling or another programme (s.6(7)). Actual suffering need not be proved where another person's action prevented it, and the child's death is no bar (s.6(5)).",
+    "Knowingly permitting ill-treatment by another (s.6(2)): the accused knew or had reason to believe the child was at risk of ill-treatment by that person and failed to take reasonable steps to protect the child; the accused's own experience of being ill-treated by that person is part of the circumstances. Edit the particulars to 'did knowingly permit one ..., to be ill-treated by one ...' for that limb.",
+    "Choosing the limb: hitting or beating that leaves marks fits s.6(3)(a) (physical abuse); a dangerous act or punishment (locking a young child out on a corridor at night, forcing a child to stand in the sun) fits s.6(3)(b); leaving a young child alone at home or failing to get medical help fits s.6(3)(c). Use 'unreasonably' where the evidence shows the act was unreasonable rather than deliberate. Where the hurt is the main harm and the accused had no custody, charge or care, use PC s.323 or 324 instead (read with s.74B(2) if the victim is below 14).",
+    "Evidence: medical report and photographs of injuries, the child's account (recorded by a trained officer, ideally on video), school or childcare reports, CPS or MSF records, and who had custody, charge or care at the time. Arrest: CYPA s.22 also lets the Director-General or a protector arrest after an inquiry under s.9, 18 or 21.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Mother beats her son with a hanger",
+     "scenario": "Angry that her 6-year-old son had lost his school bag, the accused hit him repeatedly on his back and arms with a plastic clothes hanger, leaving bruises seen by his teacher the next day.",
+     "values": {
+      "victim": "Ng Jun Hao, Birth Certificate No. T1912345A",
+      "cyp": 0,
+      "age": "6",
+      "custody": 0,
+      "act": "hitting his back and arms repeatedly with a plastic clothes hanger, causing bruises",
+      "mental": 0,
+      "limb": 0,
+      "death": 0
+     },
+     "tips": [
+      "Photograph the bruises with a scale and get a medical report the same day.",
+      "Record the teacher who noticed the bruises; school records can fix the date."
+     ],
+     "accused": {
+      "name": "Lim Hui Min",
+      "id": "NRIC No. S8712463C",
+      "age": "38"
+     },
+     "when": {
+      "date": "9th March 2026",
+      "time": "8.30 pm",
+      "place": "Blk 613 Ang Mo Kio Avenue 4 #08-1221"
+     }
+    },
+    {
+     "title": "Toddler left alone at home",
+     "scenario": "The accused left her 2-year-old daughter alone in the flat for about five hours while she went to work a shift, with the windows open. Neighbours heard the child crying and called the police.",
+     "values": {
+      "victim": "Siti Aisyah binte Rahmat, Birth Certificate No. T2412873F",
+      "cyp": 0,
+      "age": "2",
+      "custody": 0,
+      "act": "leaving her alone and unattended in the said flat from about 2.00 pm to 7.00 pm with the windows open",
+      "mental": 1,
+      "limb": 4,
+      "death": 0
+     },
+     "changes": "Neglect rather than physical abuse: s.6(3)(c), 'unreasonably' because the accused says she had no one to look after the child. The offence is under s.6(1) read with s.6(3)(c).",
+     "tips": [
+      "Note the condition of the flat (open windows, height of the unit, access to the kitchen) in photographs.",
+      "Record the neighbours, and check the accused's work roster to fix how long she was away."
+     ],
+     "accused": {
+      "name": "Nurul Huda binte Salleh",
+      "id": "NRIC No. S9523718B",
+      "age": "31"
+     },
+     "when": {
+      "date": "21st May 2026",
+      "time": "7.00 pm",
+      "place": "Blk 452 Hougang Avenue 10 #11-344"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "7",
+   "title": "Causing or allowing a child or young person to beg, hawk illegally or gamble",
+   "offenceUnder": "section 7(1){purpose:under} of the Children and Young Persons Act 1993",
+   "punishable": "section 7(1) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Ming, Birth Certificate No. T1912345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child or young person",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "9"
+    },
+    {
+     "id": "custody",
+     "label": "Custody, charge or care (for 'allow')",
+     "type": "select",
+     "options": [
+      "custody",
+      "charge",
+      "care"
+     ]
+    },
+    {
+     "id": "role",
+     "label": "Cause, procure or allow",
+     "type": "select",
+     "options": [
+      "cause one {victim}, {cyp} then aged {age} years,",
+      "procure one {victim}, {cyp} then aged {age} years,",
+      "allow one {victim}, {cyp} then aged {age} years who was in your {custody},"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Place",
+     "placeholder": "the walkway outside Ang Mo Kio MRT Station Exit A"
+    },
+    {
+     "id": "purpose",
+     "label": "Purpose",
+     "type": "select",
+     "options": [
+      "begging or receiving alms",
+      "inducing the giving of alms",
+      "carrying out illegal hawking",
+      "carrying out an illegal lottery",
+      "gambling"
+     ],
+     "under": [
+      "(a)",
+      "(a)",
+      "(b)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "bringing him to the said place and making him hold out a cup to passers-by for money"
+    }
+   ],
+   "particulars": "did {role} to be in a place, namely {where}, for the purpose of {purpose}, to wit, by {how}",
+   "notes": [
+    "s.7(1): any person who causes or procures any child or young person, or, having the custody, charge or care of one, allows that child or young person to be in any place for the purpose of (a) begging or receiving alms, or inducing the giving of alms (whether or not there is any pretence of singing, playing, performing or offering anything for sale); or (b) carrying out illegal hawking, illegal lotteries, gambling or other illegal activities or activities detrimental to the health or welfare of the child or young person. 'Child' is below 14; 'young person' is 14 or older but below 18 (s.2).",
+    "Max (s.7(1)): fine up to $2,000, or up to 12 months, or both.",
+    "'Allow' is only for a person having the custody, charge or care of the child or young person. If that person is charged and it is proved the child was in the place for the purpose and the person allowed the child to be there, the person is presumed to have allowed it for that purpose unless the contrary is proved (s.7(2)).",
+    "For 'other illegal activities' or activities detrimental to the child's health or welfare, edit the purpose to name the activity (e.g. 'carrying out the sale of contraband cigarettes, being an illegal activity'); it is s.7(1)(b). Hurt or neglect of the child: s.6. The adult's own illegal hawking or gambling is charged separately under the relevant law.",
+    "Evidence: observation or video of the child at the place, the money or goods recovered, who brought the child and who collected the money, the child's age (birth certificate) and who has custody, charge or care.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Father makes his son beg outside an MRT station",
+     "scenario": "Over an evening, the accused had his 9-year-old son stand at an MRT exit holding a cup for money while he watched from a nearby bench and took the coins collected.",
+     "values": {
+      "victim": "Muhammad Irfan bin Zulkifli, Birth Certificate No. T1734528J",
+      "cyp": 0,
+      "age": "9",
+      "custody": 0,
+      "role": 2,
+      "where": "the walkway outside Ang Mo Kio MRT Station Exit A",
+      "purpose": 0,
+      "how": "bringing him to the said place, having him hold out a cup to passers-by for money and collecting the money from him"
+     },
+     "tips": [
+      "The father has custody, so 'allow' with the s.7(2) presumption fits; if he told the boy to beg, 'cause' also fits.",
+      "Seize the cup and the coins, and get the station's CCTV."
+     ],
+     "accused": {
+      "name": "Zulkifli bin Hashim",
+      "id": "NRIC No. S7834126D",
+      "age": "48"
+     },
+     "when": {
+      "date": "14th February 2026",
+      "time": "7.45 pm",
+      "place": "Ang Mo Kio MRT Station"
+     }
+    },
+    {
+     "title": "Hawker uses a teenager to sell tissue packets door to door",
+     "scenario": "The accused, not the boy's parent, paid a 13-year-old to sell packets of tissue paper door to door at HDB blocks, without a hawker licence, and kept most of the takings.",
+     "values": {
+      "victim": "Ryan Tay Zhi Wei, Birth Certificate No. T1312846G",
+      "cyp": 0,
+      "age": "13",
+      "custody": 0,
+      "role": 0,
+      "where": "the common corridors of Blk 236 Yishun Ring Road",
+      "purpose": 2,
+      "how": "giving him packets of tissue paper and instructing him to sell them door to door for S$1 each"
+     },
+     "changes": "The accused had no custody, charge or care, so the limb is 'cause'; illegal hawking is s.7(1)(b). The custody value is still filled in but does not print for 'cause'.",
+     "accused": {
+      "name": "Koh Boon Kiat",
+      "id": "NRIC No. S6923471E",
+      "age": "57"
+     },
+     "when": {
+      "date": "6th June 2026",
+      "time": "4.15 pm",
+      "place": "Blk 236 Yishun Ring Road"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(d)(i)/(ii)",
+   "title": "Harbouring an immigration offender, knowingly or recklessly",
+   "offenceUnder": "section 57(1)(d){limb:under} of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(e) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "person",
+     "label": "Person harboured (name and ID)",
+     "placeholder": "Nguyen Van Hai, Vietnamese Passport No. C4718263"
+    },
+    {
+     "id": "limb",
+     "label": "Knowing or reckless",
+     "type": "select",
+     "options": [
+      "knowing that the said {person} had acted in contravention of {contra}",
+      "with reckless disregard as to whether the said {person} had acted in contravention of {contra}"
+     ],
+     "under": [
+      "(i)",
+      "(ii)"
+     ]
+    },
+    {
+     "id": "contra",
+     "label": "Contravention (section, and how)",
+     "placeholder": "section 15(1) of the Immigration Act 1959, by remaining in Singapore after the expiration of his Visit Pass on 3rd May 2026"
+    },
+    {
+     "id": "how",
+     "label": "How harboured (to wit)",
+     "placeholder": "giving him shelter at the said flat"
+    }
+   ],
+   "particulars": "did harbour one {person}, {limb}, to wit, by {how}",
+   "notes": [
+    "s.57(1)(d): harbouring a person (i) whom the accused knows has acted in contravention of the Act or regulations; (ii) with reckless disregard as to whether he or she has; or (iii) negligently failing to ascertain whether he or she has. 'Harbour' means to give food or shelter, and includes assisting a person in any way to evade apprehension (s.2).",
+    "Max (s.57(1AA)(e)): for (i) or (ii), imprisonment for a presumptive minimum of 6 months and up to 2 years, and a fine up to $6,000. Negligent harbouring under (iii) is a separate, lower offence (s.57(1AA)(f)); see that template.",
+    "Presumption (s.57(7)): once it is proved the accused gave shelter to an immigration offender, he or she is presumed to have harboured with reckless disregard (for a (ii) charge) or negligently (for a (iii) charge) until the contrary is proved. If the accused rebuts the (ii) presumption, he or she may be charged under (iii) instead (s.57(7B)). A pass is no defence unless he or she exercised due diligence: for (ii), at least 2 of the checks in s.57(7D) (inspect the pass; check it against the passport; check with ICA or MOM, or with the named employer); for (iii), all of them (s.57(7A), (7C)). No presumption helps a (i) charge: knowledge must be proved.",
+    "State the contravention in full: unlawful entry is s.6(1); overstaying is s.15(1); returning after removal is s.36(1). Frame one charge for each person harboured. Employing the person is s.57(1)(e).",
+    "Evidence: ICA's record of the person's status, how long and where he or she stayed, any rent paid, the accused's statement on what he or she knew and what checks were made, and the tenancy or ownership of the place.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Letting a known overstayer stay in a rented room",
+     "scenario": "The accused, the tenant of a flat, let a man stay in a spare room for S$400 a month. In his statement he admitted the man had told him his Visit Pass had expired months before.",
+     "values": {
+      "person": "Nguyen Van Hai, Vietnamese Passport No. C4718263",
+      "limb": 0,
+      "contra": "section 15(1) of the Immigration Act 1959, by remaining in Singapore after the expiration of his Visit Pass on 3rd May 2026",
+      "how": "giving him shelter in a room of the said flat from about 1st August 2026 for a monthly rent of S$400"
+     },
+     "tips": [
+      "The admission proves knowledge, so charge limb (i). Without it, charge limb (ii) and rely on the s.57(7) presumption."
+     ],
+     "accused": {
+      "name": "Teo Kok Leong",
+      "id": "NRIC No. S7123846H",
+      "age": "55"
+     },
+     "when": {
+      "date": "12th October 2026",
+      "time": "6.40 am",
+      "place": "Blk 108 Hougang Avenue 1 #07-1132"
+     }
+    },
+    {
+     "title": "Worksite supervisor shelters an unlawful entrant in a container",
+     "scenario": "The accused let a man sleep in a site container and brought him food for two weeks without asking for any pass. The man had entered Singapore unlawfully by boat.",
+     "values": {
+      "person": "Arif Hidayat, Indonesian national, no travel document",
+      "limb": 1,
+      "contra": "section 6(1) of the Immigration Act 1959, by entering Singapore on or about 20th August 2026 without a valid pass",
+      "how": "giving him food and shelter in a site container at the said place from about 25th August 2026"
+     },
+     "changes": "No admission of knowledge, so limb (ii) (reckless disregard), relying on the s.57(7) presumption. He made none of the s.57(7D) checks, so no due-diligence defence.",
+     "tips": [
+      "If the person has no document, describe him by nationality and any identifier on ICA's record. If the accused rebuts recklessness, charge s.57(1)(d)(iii) instead."
+     ],
+     "accused": {
+      "name": "Ramesh s/o Krishnan",
+      "id": "NRIC No. S7612943B",
+      "age": "50"
+     },
+     "when": {
+      "date": "8th September 2026",
+      "time": "5.30 am",
+      "place": "the worksite at 51 Yishun Industrial Park A"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(d)(iii)",
+   "title": "Harbouring an immigration offender, negligently",
+   "offenceUnder": "section 57(1)(d)(iii) of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(f) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "person",
+     "label": "Person harboured (name and ID)",
+     "placeholder": "Nguyen Van Hai, Vietnamese Passport No. C4718263"
+    },
+    {
+     "id": "contra",
+     "label": "Contravention (section, and how)",
+     "placeholder": "section 15(1) of the Immigration Act 1959, by remaining in Singapore after the expiration of his Visit Pass on 3rd May 2026"
+    },
+    {
+     "id": "how",
+     "label": "How harboured (to wit)",
+     "placeholder": "giving him shelter at the said flat"
+    }
+   ],
+   "particulars": "did harbour one {person}, negligently failing to ascertain whether the said {person} had acted in contravention of {contra}, to wit, by {how}",
+   "notes": [
+    "s.57(1)(d)(iii): harbouring a person, negligently failing to ascertain whether he or she has acted in contravention of the Act or regulations. 'Harbour' means to give food or shelter, and includes assisting a person in any way to evade apprehension (s.2).",
+    "Max (s.57(1AA)(f)): fine up to $6,000, or up to 12 months, or both. No mandatory imprisonment, unlike (i) and (ii).",
+    "Presumption (s.57(7)): proof that the accused gave shelter to an immigration offender raises a presumption of negligence until the contrary is proved. A pass is no defence unless the accused proves due diligence, which for (iii) means all the checks in s.57(7D): (a) inspected the pass; (b) checked its particulars against the passport; and (c) checked with ICA or MOM that it was valid, or with the employer named on it (s.57(7A), (7C)(b)).",
+    "Use (iii) where the accused made some checks but not all, or where a (ii) charge's presumption of recklessness has been rebutted (s.57(7B)). Knowledge or reckless disregard: s.57(1)(d)(i) or (ii).",
+    "Evidence: what pass or document the accused saw, which of the s.57(7D) checks were done, the tenancy or room agreement, rent receipts and ICA's record of the person's status.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Landlord sees a work permit card but checks no further",
+     "scenario": "The accused rented a room to a man who showed him a work permit card. He did not check it with MOM or the employer named on it. The permit had been cancelled and the man was overstaying.",
+     "values": {
+      "person": "Md Rubel Hossain, Bangladeshi Passport No. EB0718364",
+      "contra": "section 15(1) of the Immigration Act 1959, by remaining in Singapore after the notification to him of the cancellation of his Work Permit on 2nd June 2026",
+      "how": "letting a room in the said flat to him and giving him shelter there from about 15th July 2026"
+     },
+     "tips": [
+      "He did check (a), and arguably (b), but not (c), so no due-diligence defence for (iii).",
+      "Get MOM's record of when the cancellation was notified."
+     ],
+     "accused": {
+      "name": "Chua Beng Huat",
+      "id": "NRIC No. S6812374F",
+      "age": "58"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "7.10 am",
+      "place": "Blk 724 Yishun Street 71 #04-1588"
+     }
+    },
+    {
+     "title": "Relative lets a cousin stay without checking his pass",
+     "scenario": "The accused let her cousin's husband stay on her sofa for a month, assuming he was on a valid visit pass. He had in fact overstayed by four months.",
+     "values": {
+      "person": "Joel Reyes Santos, Philippine Passport No. P7213846B",
+      "contra": "section 15(1) of the Immigration Act 1959, by remaining in Singapore after the expiration of his Visit Pass on 11th April 2026",
+      "how": "giving him food and shelter at the said flat from about 1st August 2026"
+     },
+     "changes": "No pass seen at all, so plainly negligent; a home, not a workplace, so s.57(8) and s.57(1)(e) do not arise.",
+     "accused": {
+      "name": "Maria Cristina Lim",
+      "id": "NRIC No. S7934182A",
+      "age": "47"
+     },
+     "when": {
+      "date": "2nd September 2026",
+      "time": "6.30 am",
+      "place": "Blk 537 Ang Mo Kio Avenue 5 #09-2214"
+     }
+    }
+   ]
+  },
+  {
+   "act": "IA1959",
+   "section": "57(1)(k)",
+   "title": "Obtaining a pass or permit by knowingly false information",
+   "offenceUnder": "section 57(1)(k){limb:under} of the Immigration Act 1959",
+   "punishable": "section 57(1AA)(ga) of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "obtain",
+     "label": "Obtained or attempted",
+     "type": "select",
+     "options": [
+      "obtain",
+      "attempt to obtain"
+     ]
+    },
+    {
+     "id": "pass",
+     "label": "Permit, pass, visa or certificate",
+     "placeholder": "a Long-Term Visit Pass"
+    },
+    {
+     "id": "whom",
+     "label": "For whom",
+     "placeholder": "yourself"
+    },
+    {
+     "id": "to",
+     "label": "Information given to",
+     "placeholder": "the Immigration and Checkpoints Authority"
+    },
+    {
+     "id": "info",
+     "label": "Information given",
+     "placeholder": "a declaration in the online application form that you had never been refused entry into Singapore"
+    },
+    {
+     "id": "limb",
+     "label": "False or misleading by omission",
+     "type": "select",
+     "options": [
+      "was false or misleading in a material particular",
+      "omitted a matter without which the said information was misleading in a material particular"
+     ],
+     "under": [
+      "(i)",
+      "(ii)"
+     ]
+    }
+   ],
+   "particulars": "did {obtain} {pass} for {whom}, by giving to {to} information, namely {info}, which you knew {limb}",
+   "notes": [
+    "s.57(1)(k): obtaining or attempting to obtain any entry permit, re-entry permit, pass, Singapore visa or certificate, for oneself or another, by giving information (in or outside Singapore) which the person knows (i) is false or misleading in a material particular, or (ii) omits any matter without which it is misleading in a material particular.",
+    "Max (s.57(1AA)(ga)): fine up to $8,000, or up to 12 months, or both.",
+    "Knowledge is an element. Where knowledge cannot be proved, s.57(1)(ka) is the same act as a strict liability offence (s.57(1AAA)), punishable with a fine up to $4,000 only (s.57(1AA)(gb)). A false statement in connection with an obligation under the Act, not to obtain a pass, is s.57(1)(f).",
+    "Name the document exactly as issued (e.g. 'a Visit Pass', 'a Long-Term Visit Pass', 'an Entry Permit'), and quote or summarise the false answer and the question it answered. 'For whom': 'yourself', or 'one [name], [ID]' for another person.",
+    "Evidence: the application form or e-service record from ICA with the declaration, proof of the true facts (earlier refusal, previous names, marriage records), and evidence the accused filled in or authorised the form.",
+    "Source: Sources/Immigration Act 1959.pdf, in force from 30/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Hiding a previous refusal of entry",
+     "scenario": "In her online application for a Long-Term Visit Pass, the accused answered 'No' to whether she had ever been refused entry into Singapore. ICA's records showed she had been refused entry at Woodlands Checkpoint in 2024. The pass was issued.",
+     "values": {
+      "obtain": 0,
+      "pass": "a Long-Term Visit Pass",
+      "whom": "yourself",
+      "to": "the Immigration and Checkpoints Authority",
+      "info": "the answer 'No' in your online application form to the question whether you had ever been refused entry into Singapore",
+      "limb": 0
+     },
+     "tips": [
+      "Place: where she submitted the application (her home, if done online). Date: the day it was submitted."
+     ],
+     "accused": {
+      "name": "Pham Thi Thu",
+      "id": "Vietnamese Passport No. C8214637",
+      "age": "31"
+     },
+     "when": {
+      "date": "16th January 2026",
+      "time": "10.20 pm",
+      "place": "Blk 319 Hougang Avenue 5 #06-109"
+     }
+    },
+    {
+     "title": "Sponsor omits that the applicant was his employee",
+     "scenario": "The accused applied for a visit pass for a woman, giving her as a family friend visiting for a holiday and leaving out that he had hired her to work at his stall. ICA refused the pass after checks.",
+     "values": {
+      "obtain": 1,
+      "pass": "a Visit Pass",
+      "whom": "one Sari Wulandari, Indonesian Passport No. C5137264",
+      "to": "the Immigration and Checkpoints Authority",
+      "info": "a statement in the letter of introduction that the said Sari Wulandari was a family friend visiting Singapore for a holiday",
+      "limb": 1
+     },
+     "changes": "An attempt (the pass was refused), for another person, and limb (ii): the statement left out that she was coming to work, without which it was misleading.",
+     "tips": [
+      "Place: where the application was made; here the accused filled it in online at home."
+     ],
+     "accused": {
+      "name": "Goh Seng Huat",
+      "id": "NRIC No. S6734182G",
+      "age": "59"
+     },
+     "when": {
+      "date": "4th August 2026",
+      "time": "11.00 am",
+      "place": "Blk 651 Yishun Avenue 4 #05-212"
+     }
+    }
+   ]
+  },
+  {
+   "act": "MEA2017",
+   "section": "5(1)",
+   "title": "Providing massage services in an unlicensed massage establishment",
+   "offenceUnder": "section 5(1) of the Massage Establishments Act 2017",
+   "punishable": "section 5(4){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "operating the said premises as a massage parlour under the name \"Relax Foot Spa\" and providing body massages to customers for payment"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.5(5)(a))"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did carry on the business of providing massage services in an establishment for massage, namely {where}, without being authorised to do so at the said premises by a licence under the Massage Establishments Act 2017, to wit, by {how}",
+   "notes": [
+    "s.5(1): a person must not carry on the business of providing massage services in an establishment for massage unless authorised to do so at those premises by a licence. 'Establishment for massage' means any premises used, represented as being used, or intended to be used, for the reception or treatment of persons seeking massage; 'massage' means rubbing, kneading or manipulating the body or any part of it, with or without hand-held equipment, to relax muscle tension, stimulate circulation, increase suppleness or otherwise (s.2(1)). A person carries on the business if he or she provides massage services in the course of business, whether or not with other services or goods (s.2(2)).",
+    "Max (s.5(4)): fine up to $10,000, or up to 2 years, or both (s.5(4)(a)); repeat offender (an earlier conviction for contravening s.5(1), or s.9(a) of the repealed Act): fine up to $20,000, or up to 5 years, or both (s.5(4)(b), s.5(5)(a)).",
+    "Exempt premises (Massage Establishments (Exemption) Order 2018): licensed healthcare premises; premises where massage is given only by registered TCM practitioners, allied health professionals or doctors; massage only to the head or scalp; massage only to customers below 12; and premises where massage is in full public view and meet the other conditions in para 6. Rule these out before charging.",
+    "Near misses: advertising or holding out an unlicensed business is s.5(2); an owner or occupier knowingly allowing premises to be used by an unlicensed operator is s.5(3) (both punishable under s.5(4)). A licensee breaching licence conditions is dealt with under the licensing provisions. If sexual services are provided, consider WC s.146A, 147 or 148.",
+    "Evidence: decoy or customer statements describing the massage and payment, price list, signboard and online listings, the tenancy, business registration (ACRA), and a Licensing Officer's certificate that no licence was held for the premises.",
+    "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026; Sources/Massage Establishments (Exemption) Order 2018.pdf, in force from 9/3/2026."
+   ],
+   "examples": [
+    {
+     "title": "Unlicensed spa in an HDB shop unit",
+     "scenario": "The accused ran a 'foot reflexology' shop that also offered full-body massages behind curtained cubicles for S$58 an hour. No massage establishment licence had been issued for the unit.",
+     "values": {
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "how": "operating the said premises as a massage parlour under the name \"Relax Foot Spa\" and providing body massages to customers for payment through her employees",
+      "pen": 0
+     },
+     "tips": [
+      "The curtained cubicles take it out of the 'full public view' exemption. Ask the Licensing Officer for a no-licence certificate.",
+      "Foot massage alone is still massage under s.2(1); only head or scalp massage is exempt."
+     ],
+     "accused": {
+      "name": "Wang Li Na",
+      "id": "NRIC No. S8234716E",
+      "age": "44"
+     },
+     "when": {
+      "date": "18th April 2026",
+      "time": "9.40 pm",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Repeat offender reopens under a new name",
+     "scenario": "Convicted under s.5(1) in 2024, the accused reopened a massage business at a different shophouse under a new name, again without a licence.",
+     "values": {
+      "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
+      "how": "operating the said premises under the name \"Golden Touch Wellness\" and personally providing body massages to customers for payment",
+      "pen": 1
+     },
+     "changes": "Repeat offender under s.5(5)(a): the punishment is under s.5(4)(b). Prove the earlier conviction with the certified record.",
+     "accused": {
+      "name": "Tan Mei Ling",
+      "id": "NRIC No. S7612839C",
+      "age": "50"
+     },
+     "when": {
+      "date": "27th October 2026",
+      "time": "10.15 pm",
+      "place": "15 Yishun Industrial Street 1 #02-11"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "143(1)",
+   "title": "Owner or occupier permitting a girl below 16 to use premises for sexual penetration",
+   "offenceUnder": "section 143(1) of the Women's Charter 1961",
+   "punishable": "section 143(2){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "status",
+     "label": "Owner, occupier or manager",
+     "type": "select",
+     "options": [
+      "the owner of",
+      "the occupier of",
+      "a person having the management or control of",
+      "a person assisting in the management or control of"
+     ]
+    },
+    {
+     "id": "where",
+     "label": "Premises",
+     "placeholder": "the premises at 12 Hougang Street 21"
+    },
+    {
+     "id": "act",
+     "label": "Induce or knowingly permit",
+     "type": "select",
+     "options": [
+      "induce",
+      "knowingly permit"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Girl (name and ID)",
+     "placeholder": "Tan Xiao Hui, Birth Certificate No. T1112345A"
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "15"
+    },
+    {
+     "id": "resort",
+     "label": "Resort to or be on",
+     "type": "select",
+     "options": [
+      "resort to",
+      "be on"
+     ]
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.143(3))"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "being {status} premises, namely {where}, did {act} one {victim}, a girl then aged {age} years, to {resort} the said premises for the purpose of engaging in sexual penetration with a male person, otherwise than by way of marriage",
+   "notes": [
+    "s.143(1): the owner or occupier of any premises, or a person who has, or acts or assists in, the management or control of any premises, who induces or knowingly permits a girl below 16 years of age to resort to or be on those premises for the purpose of engaging in sexual penetration except by way of marriage with any male person. 'Sexual penetration' is defined in s.2(1).",
+    "Max (s.143(2)): fine up to $100,000, or up to 5 years, or both (s.143(2)(a)); repeat offender (an earlier conviction or finding of guilt under s.143(1)): fine up to $150,000, or up to 7 years, or both (s.143(2)(b), s.143(3)).",
+    "Prove the girl's age with her birth certificate. s.143 has no age presumption of its own (the presumption in s.145(5) applies only to s.145); confirm with your DPP how knowledge of age is to be dealt with. The purpose is the element, so the evidence must show the accused knew the premises were to be used for that purpose (booking records, what was said at check-in, earlier visits).",
+    "Near misses: a woman with a mental impairment is s.144(1). The person responsible for the girl who causes or encourages her prostitution or sexual penetration is s.145. The man himself: PC s.376A (sexual penetration of a minor below 16) or s.375. Running the place as a brothel: s.148.",
+    "Arrest: WC s.174(1) lets an authorised police officer of the rank of sergeant or above arrest any person reasonably believed liable for s.143(1). Handle the girl as a victim: record her account through a trained officer and refer to CPS or MSF as needed.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Budget hotel night manager",
+     "scenario": "The night manager of a budget hotel let a man book a room by the hour for himself and a girl in school uniform. The man told him she was 15 and asked for a room 'for a couple of hours'. CCTV showed both entering the room.",
+     "values": {
+      "status": 2,
+      "where": "the hotel premises at 12 Hougang Street 21",
+      "act": 1,
+      "victim": "Chloe Lim Xin Yi, Birth Certificate No. T1112874D",
+      "age": "15",
+      "resort": 1,
+      "pen": 0
+     },
+     "tips": [
+      "The check-in record, the hourly rate and what the man told him show knowledge of the purpose.",
+      "Charge the man separately under PC s.376A."
+     ],
+     "accused": {
+      "name": "Ho Kian Seng",
+      "id": "NRIC No. S7034816A",
+      "age": "56"
+     },
+     "when": {
+      "date": "19th August 2026",
+      "time": "4.30 pm",
+      "place": "12 Hougang Street 21"
+     }
+    },
+    {
+     "title": "Flat tenant lets a friend bring a girl to his room",
+     "scenario": "The tenant of a flat let his friend use a bedroom with a 14-year-old girl, having been told what they were going there for. He had an earlier conviction under s.143(1).",
+     "values": {
+      "status": 1,
+      "where": "the flat at Blk 322 Yishun Central #08-77",
+      "act": 1,
+      "victim": "Nur Syafiqah binte Azman, Birth Certificate No. T1213648H",
+      "age": "14",
+      "resort": 0,
+      "pen": 1
+     },
+     "changes": "The accused is the occupier (tenant), and a repeat offender: punishable under s.143(2)(b).",
+     "accused": {
+      "name": "Ismail bin Kassim",
+      "id": "NRIC No. S8312947J",
+      "age": "43"
+     },
+     "when": {
+      "date": "2nd October 2026",
+      "time": "3.00 pm",
+      "place": "Blk 322 Yishun Central #08-77"
      }
     }
    ]
