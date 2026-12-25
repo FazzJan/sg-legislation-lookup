@@ -2435,6 +2435,28 @@
       "time": "1.40 am",
       "place": "Blk 672 Hougang Avenue 8 #04-519"
      }
+    },
+    {
+     "title": "Kicking in a neighbour's flat door",
+     "scenario": "After a dispute over noise, the accused kicked his neighbour's wooden main door several times, cracking a panel and breaking the lock.",
+     "values": {
+      "act": "kicking the main door of the flat at Blk 279 Yishun Street 22 #04-198 several times, cracking a door panel and breaking the lock",
+      "victim": "Chia Siew Hong, NRIC No. S6823519F",
+      "value": "850"
+     },
+     "tips": [
+      "Get the contractor's quotation or invoice to prove the value. If he also threatened the neighbour, consider s.506."
+     ],
+     "accused": {
+      "name": "Yeo Kim Swee",
+      "id": "NRIC No. S6912487C",
+      "age": "61"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "1.15 am",
+      "place": "Blk 279 Yishun Street 22 #04-198"
+     }
     }
    ]
   },
@@ -3620,6 +3642,31 @@
       "date": "9th August 2026",
       "time": "11.45 pm",
       "place": "the lift lobby on the 1st floor of Blk 731 Yishun Avenue 5"
+     }
+    },
+    {
+     "title": "Punched to stop her resisting",
+     "scenario": "In a stairwell, the accused punched the victim on her arm when she pushed him away, then touched her breast over her clothes before she escaped.",
+     "values": {
+      "victim": "Tan Hui Min, NRIC No. S9823574B",
+      "caused": 0,
+      "harm": 0,
+      "means": "punching her on her left arm",
+      "act": "touching her breast over her clothes with your hand"
+     },
+     "changes": "Harm caused is 'hurt', by a punch, instead of restraint or fear.",
+     "tips": [
+      "Get a medical report of the bruise. In a lift, or a victim below 14, use s.354A(2) instead (minimum 3 years)."
+     ],
+     "accused": {
+      "name": "Mohamed Rizal bin Ahmad",
+      "id": "NRIC No. S8734261G",
+      "age": "38"
+     },
+     "when": {
+      "date": "19th October 2026",
+      "time": "7.05 am",
+      "place": "the staircase landing of Blk 503 Ang Mo Kio Avenue 8"
      }
     }
    ]
@@ -6089,6 +6136,27 @@
       "date": "1st August 2026",
       "time": "6.10 pm",
       "place": "Ang Mo Kio Avenue 3, on board bus service 72"
+     }
+    },
+    {
+     "title": "Pushing a security officer at a condominium gate",
+     "scenario": "Angry at being stopped from driving in without registering, the accused got out of his car and pushed the condominium security officer's shoulder, then drove off. No injury.",
+     "values": {
+      "victim": "Ramasamy s/o Krishnan, NRIC No. S6234817D",
+      "act": "pushing him on his shoulder with your hand"
+     },
+     "tips": [
+      "No hurt: s.352, not s.323. Get the gate CCTV and the visitor log."
+     ],
+     "accused": {
+      "name": "Leong Choon Wah",
+      "id": "NRIC No. S7834251H",
+      "age": "47"
+     },
+     "when": {
+      "date": "8th September 2026",
+      "time": "9.20 pm",
+      "place": "the main gate of 12 Yishun Street 51"
      }
     }
    ]
@@ -10445,6 +10513,29 @@
       "time": "9.40 pm",
       "place": "the shop at Blk 682 Hougang Avenue 4 #01-310"
      }
+    },
+    {
+     "title": "Group surrounds enforcement officers to stop a seizure",
+     "scenario": "When officers seized an illegal hawker's goods, the accused and five friends surrounded them, shouting and pressing close so the officers would give up the seizure.",
+     "values": {
+      "mode": 0,
+      "others": "Koh Ah Lek, NRIC No. S6512348C, Png Wee Seng, NRIC No. S7023156D, Lim Boon Chye, NRIC No. S6834512E, and at least two other persons",
+      "object": "to overawe by show of criminal force public servants, namely officers of the Singapore Food Agency, in the exercise of their lawful power to seize goods"
+     },
+     "changes": "s.141(a) limb: to overawe a public servant by show of criminal force, instead of committing an offence.",
+     "tips": [
+      "Body-worn camera footage of the group closing in and the threats shouted proves the show of criminal force and the common object."
+     ],
+     "accused": {
+      "name": "Sim Kok Leong",
+      "id": "NRIC No. S6723481J",
+      "age": "59"
+     },
+     "when": {
+      "date": "11th April 2026",
+      "time": "8.15 pm",
+      "place": "the open area outside Blk 409 Ang Mo Kio Avenue 10"
+     }
     }
    ]
   },
@@ -10530,6 +10621,30 @@
       "date": "9th September 2026",
       "time": "8.30 pm",
       "place": "Blk 745 Yishun Street 72 #06-211"
+     }
+    },
+    {
+     "title": "Group smashes up a shop over a dispute",
+     "scenario": "After a quarrel with a mobile phone shop owner, the accused returned with four friends and they overturned display stands and smashed glass counters.",
+     "values": {
+      "others": "Darren Ho Wei Ming, NRIC No. T0123874A, Faris bin Jamal, NRIC No. T0234871B, Kenneth Lee Jun Hao, NRIC No. T0187264C, and Sean Tan Yi Xiang, NRIC No. T0245187D",
+      "object": "to commit an offence, to wit, to commit mischief by damaging property in the shop of one Goh Teck Huat, NRIC No. S7134286E",
+      "force": 1,
+      "violence": "by overturning display stands and smashing the glass counters in the said shop"
+     },
+     "changes": "Force used against property, not a person: 'force' with a common object of committing mischief.",
+     "tips": [
+      "Get a repair quotation for the damage; consider whether a separate mischief charge (s.426) is also needed; the value is relevant to sentence either way."
+     ],
+     "accused": {
+      "name": "Justin Ng Kai Wen",
+      "id": "NRIC No. T0134728F",
+      "age": "24"
+     },
+     "when": {
+      "date": "23rd May 2026",
+      "time": "10.50 pm",
+      "place": "Blk 925 Yishun Central 1 #01-213"
      }
     }
    ]
@@ -10631,6 +10746,29 @@
       "date": "17th October 2026",
       "time": "3.10 am",
       "place": "the pavement outside 22 Yishun Industrial Street 1"
+     }
+    },
+    {
+     "title": "Armed with a sharpened wooden pole",
+     "scenario": "In a fight between two groups at a basketball court, the accused carried a wooden pole sharpened at one end and swung it at a member of the other group while his friends punched him.",
+     "values": {
+      "wtype": 1,
+      "weapon": "a wooden pole of about 1 m sharpened at one end",
+      "others": "Arif bin Hassan, NRIC No. T0312874H, Lucas Chia Wen Jie, NRIC No. T0318265J, and at least two other persons",
+      "object": "to commit an offence, to wit, to voluntarily cause hurt to one Ethan Lim Jun Kai, NRIC No. T0327418A",
+      "force": 0,
+      "violence": "by punching the said Ethan Lim Jun Kai and swinging the said wooden pole at him"
+     },
+     "changes": "A wooden pole sharpened at the end is the Code's own illustration (s.144) of a thing likely to cause death used as a weapon of offence.",
+     "accused": {
+      "name": "Bryan Toh Zhi Wei",
+      "id": "NRIC No. T0324187B",
+      "age": "21"
+     },
+     "when": {
+      "date": "5th August 2026",
+      "time": "11.40 pm",
+      "place": "the basketball court near Blk 683 Hougang Avenue 8"
      }
     }
    ]
@@ -24890,7 +25028,7 @@
   {
    "act": "MEA2017",
    "section": "20(1)",
-   "title": "Tampering with or removing the lock of premises under a closure order",
+   "title": "Tampering with, opening, breaking, replacing or removing the lock of premises under a premises closure order",
    "offenceUnder": "section 20(1) of the Massage Establishments Act 2017",
    "punishable": "section 20(2) of the said Act",
    "named": false,
@@ -24908,32 +25046,93 @@
      ]
     },
     {
+     "id": "lock",
+     "label": "Lock (to wit)",
+     "placeholder": "the padlock securing the front door"
+    },
+    {
      "id": "where",
      "label": "Premises",
      "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
     },
     {
+     "id": "pco",
+     "label": "Date of the premises closure order",
+     "placeholder": "3rd March 2026"
+    },
+    {
      "id": "how",
      "label": "How (to wit)",
-     "placeholder": "cutting the padlock on the front gate with a pair of bolt cutters"
+     "placeholder": "cutting the padlock with a bolt cutter"
     }
    ],
-   "particulars": "did, without the prior permission of the Commissioner of Police, {act} a lock used to secure a point of entry into, or exit from, premises subject to a premises closure order, namely {where}, to wit, by {how}",
+   "particulars": "did, without the prior permission of the Commissioner of Police, {act} a lock used to secure a point of entry into {where}, namely {lock}, the said premises being subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco}, to wit, by {how}",
    "notes": [
-    "s.20(1): a person must not, without the Commissioner's prior permission, tamper with, open, break, replace or remove any lock used to secure every point of entry into or exit from premises subject to a premises closure order. It applies to anyone, not only the person issued the order.",
+    "s.20(1): a person must not, without the prior permission of the Commissioner, tamper with, open, break, replace or remove any lock used to secure every point of entry into, or exit from, the premises subject to the premises closure order. 'Commissioner' is the Commissioner of Police (s.2).",
     "Max (s.20(2)): fine up to $15,000, or up to 3 years, or both.",
-    "Going in afterwards is a separate s.21(1) offence. The defendant who never locked up: s.19(4). Damage to the lock may also be mischief (PC s.426).",
-    "Evidence: the closure order, photographs of the lock before and after, CCTV, the tools found, and the Commissioner's confirmation that no permission was given.",
+    "Background: the Commissioner may issue a premises closure order (s.19(1)) to a person charged with s.5(1) (unlicensed massage establishment) who is reasonably suspected of continuing to provide massage services at the premises while proceedings are pending. The defendant must vacate and lock the premises and hand the keys to the Licensing Officer (s.19(2)); failing to do so is s.19(4). The order stays in force until the case ends, the lease is terminated, or the Commissioner is satisfied the premises will be used lawfully (s.19(3)).",
+    "Anyone can commit s.20(1), not only the defendant named in the order. Entering the premises is a separate offence under s.21(1).",
+    "Evidence: the order and proof of service, photos of the lock when fitted and after, the Licensing Officer's records of the lock and keys, CCTV, and the tool used.",
+    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
+    "The defendant who never locked up or handed over the key: s.19(4). Damage to the lock may also be mischief (PC s.426). Get the Commissioner's confirmation that no permission was given.",
     "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
    ],
    "examples": [
+    {
+     "title": "Padlock cut to reopen the shop",
+     "scenario": "Two weeks after a premises closure order was issued for an unlicensed massage shop, the operator cut the padlock on the shutter with a bolt cutter so the shop could reopen.",
+     "values": {
+      "act": 2,
+      "lock": "the padlock securing the front roller shutter",
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "how": "cutting the said padlock with a bolt cutter"
+     },
+     "tips": [
+      "Charge s.21(1) as well if she then went in. Seize the bolt cutter and the cut padlock."
+     ],
+     "accused": {
+      "name": "Chen Li Na",
+      "id": "FIN No. G5823417N",
+      "age": "41"
+     },
+     "when": {
+      "date": "17th March 2026",
+      "time": "11.20 am",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Lock replaced with his own",
+     "scenario": "The landlord's agent removed the lock fitted under the closure order and put on his own padlock so that he could show the unit to new tenants, without asking the Commissioner for permission.",
+     "values": {
+      "act": 3,
+      "lock": "the padlock securing the rear service door",
+      "where": "the unit at Blk 211 Hougang Street 21 #01-77",
+      "pco": "10th June 2026",
+      "how": "removing the said padlock and fitting your own padlock in its place"
+     },
+     "changes": "'Replace': the accused is not the defendant named in the order. If the lease has been terminated, check first whether the order was still in force (s.19(3)(b)).",
+     "accused": {
+      "name": "Teo Chin Huat",
+      "id": "NRIC No. S7023864A",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "3.00 pm",
+      "place": "Blk 211 Hougang Street 21 #01-77"
+     }
+    },
     {
      "title": "Cutting the padlock to reopen",
      "scenario": "Two days after the unit was locked under a closure order, CCTV showed the accused cutting the padlock with bolt cutters and opening the shop.",
      "values": {
       "act": 2,
+      "lock": "the padlock securing the front gate",
       "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
-      "how": "cutting the padlock on the front gate of the said premises with a pair of bolt cutters"
+      "pco": "3rd March 2026",
+      "how": "cutting the said padlock with a pair of bolt cutters"
      },
      "tips": [
       "Seize the bolt cutters. If she then went in, add s.21(1)."
@@ -24954,8 +25153,10 @@
      "scenario": "The landlord's caretaker removed the Licensing Officer's padlock and put on his own so the unit could be shown to new tenants, without asking the police.",
      "values": {
       "act": 3,
+      "lock": "the padlock securing the main door",
       "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
-      "how": "removing the padlock on the main door of the said premises and replacing it with your own padlock"
+      "pco": "20th October 2026",
+      "how": "removing the said padlock and replacing it with your own padlock"
      },
      "changes": "'Replace': the order was still in force, so permission was needed even though he did not run the business.",
      "accused": {
@@ -24974,7 +25175,7 @@
   {
    "act": "MEA2017",
    "section": "21(1)",
-   "title": "Entering premises under a closure order",
+   "title": "Entering premises subject to a premises closure order",
    "offenceUnder": "section 21(1) of the Massage Establishments Act 2017",
    "punishable": "section 21(2) of the said Act",
    "named": false,
@@ -24985,42 +25186,100 @@
      "placeholder": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158"
     },
     {
-     "id": "limb",
-     "label": "Without permission or breaching a condition",
+     "id": "pco",
+     "label": "Date of the premises closure order",
+     "placeholder": "3rd March 2026"
+    },
+    {
+     "id": "perm",
+     "label": "Permission",
      "type": "select",
      "options": [
       "without the permission of the Commissioner of Police",
-      "without complying with a condition of entry imposed by the Commissioner of Police, namely {cond}"
+      "without complying with a condition of entry imposed by the Commissioner of Police when granting permission to enter, namely, {cond}"
      ]
     },
     {
      "id": "cond",
-     "label": "Condition of entry (if any)",
-     "placeholder": "that you enter only to remove your personal belongings in the presence of a police officer"
+     "label": "Condition breached (second option only)",
+     "placeholder": "that you enter only in the presence of a police officer"
     },
     {
      "id": "how",
      "label": "What happened (to wit)",
-     "placeholder": "entering the said premises and providing a massage to a customer there"
+     "placeholder": "going into the said premises and providing a massage to a customer there"
     }
    ],
-   "particulars": "did enter premises subject to a premises closure order then in force, namely {where}, {limb}, to wit, by {how}",
+   "particulars": "did enter {where}, being premises subject to a premises closure order issued under section 19(1) of the Massage Establishments Act 2017 on {pco} which was then in force, {perm}, to wit, by {how}",
    "notes": [
-    "s.21(1): a person must not enter premises subject to a premises closure order in force unless (a) permitted by the Commissioner and (b) complying with any condition of entry the Commissioner imposes. It applies to anyone: staff, customers and the operator.",
+    "s.21(1): a person must not enter any premises that are subject to a premises closure order which is in force unless the person (a) is permitted by the Commissioner to enter the premises; and (b) complies with any condition of entry that the Commissioner may impose when granting that permission. 'Commissioner' is the Commissioner of Police (s.2).",
     "Max (s.21(2)): fine up to $15,000, or up to 3 years, or both.",
-    "Check the order was still in force on the date (s.19(3): it ends on acquittal or conviction or withdrawal of the charge, termination of the lease by the landlord, or when the Commissioner is satisfied the premises will be used lawfully).",
-    "Breaking the lock to get in is also s.20(1). Continuing the business inside may support a fresh s.5(1) charge.",
+    "Prove the order was in force on the date: s.19(3) ends it when the case is decided (or the appeal determined), the charge is withdrawn, the lease is terminated, or the Commissioner is satisfied the premises will be used only lawfully.",
+    "Breaking or replacing the lock to get in is a separate offence under s.20(1). Carrying on the massage business inside is s.5(1) again.",
+    "Evidence: the order and proof of service, any permission letter and its conditions, CCTV or a stake-out record of the entry, and anything showing what was done inside.",
+    "Arrest: arrestable (maximum 3 years). The Act has no separate arrest provision.",
+    "It applies to anyone who enters: staff, customers and the operator.",
     "Source: Sources/Massage Establishments Act 2017.pdf, in force from 17/8/2026."
    ],
    "examples": [
+    {
+     "title": "Operator goes back in to resume business",
+     "scenario": "After cutting the padlock, the operator went into the closed shop with two workers and switched on the lights and signboard.",
+     "values": {
+      "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
+      "pco": "3rd March 2026",
+      "perm": 0,
+      "cond": "-",
+      "how": "going into the said premises with two workers and switching on the lights and the signboard"
+     },
+     "tips": [
+      "Charge with s.20(1) for the padlock. If massages were given, add s.5(1)."
+     ],
+     "accused": {
+      "name": "Chen Li Na",
+      "id": "FIN No. G5823417N",
+      "age": "41"
+     },
+     "when": {
+      "date": "17th March 2026",
+      "time": "11.30 am",
+      "place": "Blk 726 Ang Mo Kio Avenue 6 #01-4158"
+     }
+    },
+    {
+     "title": "Permitted entry, but condition breached",
+     "scenario": "The Commissioner allowed the defendant to enter once to collect personal belongings in the presence of a police officer. She went in alone the night before the arranged time.",
+     "values": {
+      "where": "the unit at Blk 849 Yishun Ring Road #01-3601",
+      "pco": "12th May 2026",
+      "perm": 1,
+      "cond": "that you enter only in the presence of a police officer",
+      "how": "going into the said premises alone on the night before the arranged time"
+     },
+     "changes": "Second option: permission was given, but the condition of entry was not complied with.",
+     "tips": [
+      "Exhibit the permission letter showing the condition and the arranged date."
+     ],
+     "accused": {
+      "name": "Liu Yan",
+      "id": "FIN No. G6134728Q",
+      "age": "38"
+     },
+     "when": {
+      "date": "1st June 2026",
+      "time": "10.40 pm",
+      "place": "Blk 849 Yishun Ring Road #01-3601"
+     }
+    },
     {
      "title": "Masseuse found inside the closed shop",
      "scenario": "Officers checking a closed unit found the accused inside giving a massage to a customer. No permission had been given.",
      "values": {
       "where": "the unit at Blk 726 Ang Mo Kio Avenue 6 #01-4158",
-      "limb": 0,
-      "cond": "none",
-      "how": "entering the said premises and providing a massage to a customer there"
+      "pco": "3rd March 2026",
+      "perm": 0,
+      "cond": "-",
+      "how": "going into the said premises and providing a massage to a customer there"
      },
      "accused": {
       "name": "Liu Xiao Yan",
@@ -25038,9 +25297,10 @@
      "scenario": "The operator was permitted to enter only to remove her belongings in an officer's presence. She went in alone at night instead.",
      "values": {
       "where": "the second-floor unit at 15 Yishun Industrial Street 1 #02-11",
-      "limb": 1,
+      "pco": "20th October 2026",
+      "perm": 1,
       "cond": "that you enter only to remove your personal belongings in the presence of a police officer",
-      "how": "entering the said premises alone at night"
+      "how": "going into the said premises alone at night"
      },
      "changes": "She had permission, so the limb is breach of a condition of entry; the condition is quoted.",
      "accused": {
@@ -25059,7 +25319,7 @@
   {
    "act": "POA2009",
    "section": "16(1)",
-   "title": "Organising a public assembly or procession without a permit, or not as notified",
+   "title": "Organising a public assembly or procession without a permit, or not as notified or permitted",
    "offenceUnder": "section 16(1){limb:under} of the Public Order Act 2009",
    "punishable": "section {pen:under} of the said Act",
    "named": false,
@@ -25074,20 +25334,20 @@
      ]
     },
     {
-     "id": "what",
+     "id": "desc",
      "label": "Description",
-     "placeholder": "a gathering of about 15 persons holding placards calling for a boycott of a company"
+     "placeholder": "a gathering of about 15 persons holding placards to publicise a campaign against the proposed redevelopment of a neighbourhood park"
     },
     {
      "id": "limb",
-     "label": "Limb",
+     "label": "Limb (s.16(1))",
      "type": "select",
      "options": [
-      "in respect of which no permit had been granted under section 7 of the Public Order Act 2009, a permit being required by that Act",
-      "in respect of which no permit granted under section 7 of the Public Order Act 2009 was in force, a permit being required by that Act",
-      "which was held on a date or at a time which differed from that specified in the notice given under section 6 of the Public Order Act 2009",
-      "which, being a procession, was held along a route which differed from that specified in the notice given under section 6 of the Public Order Act 2009",
-      "which was not in compliance with a condition imposed under section 8(2) of the Public Order Act 2009 on persons organising it, namely {cond}"
+      "in respect of which no permit had been granted under section 7 of the Public Order Act 2009, where a permit was required by the said Act",
+      "in respect of which no permit granted under section 7 of the Public Order Act 2009 was in force, where a permit was required by the said Act",
+      "which was held on a date or at a time which differed from the date or time specified in the notice given under section 6 of the Public Order Act 2009",
+      "which, being a procession, was held along a route which differed from the route specified in the notice given under section 6 of the Public Order Act 2009",
+      "which was not in compliance with a condition imposed under section 8(2) of the Public Order Act 2009 on persons organising it, namely, {cond}"
      ],
      "under": [
       "(a)",
@@ -25099,8 +25359,8 @@
     },
     {
      "id": "cond",
-     "label": "Condition (if limb (c))",
-     "placeholder": "that the assembly end by 6.00 pm"
+     "label": "Condition breached (limb (c) only)",
+     "placeholder": "the condition in the permit that the assembly end by 6.00 pm"
     },
     {
      "id": "how",
@@ -25121,26 +25381,81 @@
      ]
     }
    ],
-   "particulars": "did organise {kind}, namely {what}, {limb}, to wit, by {how}",
+   "particulars": "did organise {kind}, namely {desc}, {limb}, to wit, by {how}",
    "notes": [
-    "s.16(1): each person who organises a public assembly or public procession (a) for which no permit has been granted under s.7 or none is in force, where one is required; (b) held on a date or at a time, or (for a procession) along a route, differing from that in the s.6 notice; or (c) not complying with a condition imposed under s.8(2).",
-    "Max: fine up to $5,000 (s.16(1)); repeat offender: fine up to $10,000, or up to 6 months, or both (s.16(3)(a)).",
-    "'Assembly' and 'procession' (s.2): a gathering, meeting or march whose purpose (or one purpose) is to demonstrate support for or opposition to the views or actions of any person, group or government, to publicise a cause or campaign, or to mark or commemorate an event; a demonstration or march by one person alone counts. 'Public' means in a public place, or one to which the public are invited or permitted.",
-    "A public assembly or procession needs notice under s.6 and a permit under s.7 (s.5(1)), except one exempted under s.46 or held in an unrestricted area (e.g. Speakers' Corner) outside an enhanced security special event area (s.5(2)). Check this before charging.",
-    "Repeat offender (s.16(5)): a conviction or finding of guilt under s.16(1) or (2) (or the old MOPONA s.5(4) and rules) within the 5 years before the current conviction.",
-    "Knowingly not complying with a senior police officer's direction under s.8(4) is s.16(4). Organising or taking part knowing it is likely to cause public disorder etc.: s.15.",
-    "Evidence: videos and photographs, social media posts calling people to attend, the placards or banners seized, police records that no notice or permit was given, and statements identifying the organisers.",
+    "s.16(1): each person who organises a public assembly or public procession (a) in respect of which no permit has been granted under s.7 or no such permit is in force, where a permit is required by the Act; (b) which is held (i) on a date or at a time different from that in the s.6 notice, or (ii) for a procession, along a different route; or (c) which is not in compliance with any condition imposed under s.8(2) on persons organising it. A permit is required by s.5(1) for every public assembly and public procession, unless exempted under s.46 or held within an unrestricted area not falling within a special event area of an enhanced security special event (s.5(2), s.16(6)).",
+    "'Assembly' (s.2): a gathering or meeting of persons whose purpose (or one purpose) is to demonstrate support for or opposition to the views or actions of any person, group or government, to publicise a cause or campaign, or to mark or commemorate an event; it includes a demonstration by a person alone. 'Public assembly': one held in a public place or to which members of the public are invited, induced or permitted to attend. 'Procession': 2 or more persons moving substantially as a body along a common route for such a purpose, including a march by a person alone. A gathering without one of these purposes is not an 'assembly'.",
+    "Max: fine up to $5,000 (s.16(1)); repeat offender (an earlier conviction or finding of guilt under s.16(1) or (2), or the old MOPONA provisions, within the 5 years before the current conviction, s.16(5)): fine up to $10,000, or up to 6 months, or both (s.16(3)(a)).",
+    "Defences (s.17): for limb (a), the accused did not know and neither suspected nor had reason to suspect that no permit had been granted or was in force; for limb (b), did not know of the difference in date, time or route, or the difference arose from circumstances beyond his or her control, compliance with s.8(2) conditions, or the agreement of a police officer not below the rank of sergeant or the senior police officer's direction; for limb (c), did not know and had no reason to suspect the non-compliance.",
+    "Near misses: holding a prohibited assembly (an order under s.12(1) or 13(1), or a notification under s.13(2)) is s.15(1); failing to comply with a senior police officer's direction under s.8(4) is s.16(4)(a); a participant (not organiser) is s.16(2). Disorderly conduct at a permitted assembly: s.18.",
+    "Evidence: the purpose of the gathering (placards, banners, speeches, social media posts, invitations), who organised it (posts, messages, who brought materials or directed people), the permit search result from the Licensing Division, video and photographs, and the number of persons present.",
+    "Arrest: any police officer may arrest without warrant a person offending in the officer's view against any provision of the Act (s.40). Offences may be compounded where prescribed (s.41).",
+    "Unrestricted areas (s.5(2), s.16(6)): Speakers' Corner is the usual example; check the current order designating unrestricted areas, which is not in Sources/, before relying on it.",
+    "Also useful: police records that no notice was given and no permit granted, the reach of any social media call to attend, and statements identifying the organisers.",
     "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
    ],
    "examples": [
+    {
+     "title": "Placard gathering at a void deck, no permit",
+     "scenario": "The accused posted an invitation in a residents' chat group and brought placards for a gathering of about 15 persons at a void deck to publicise their campaign against a proposed redevelopment. No permit had been applied for.",
+     "values": {
+      "kind": 0,
+      "desc": "a gathering of about 15 persons holding placards at the void deck of the said block to publicise a campaign against the proposed redevelopment of a neighbourhood park",
+      "limb": 0,
+      "cond": "-",
+      "pen": 0,
+      "how": "posting the invitation in a residents' chat group, bringing the placards and leading the said gathering"
+     },
+     "tips": [
+      "Get the chat group invitation and the photos of the placards: they prove both the purpose (to publicise a campaign) and that the accused organised it.",
+      "Obtain the Licensing Division's confirmation that no notice or permit was received."
+     ],
+     "accused": {
+      "name": "Lim Kok Wah",
+      "id": "NRIC No. S6823471B",
+      "age": "58"
+     },
+     "when": {
+      "date": "17th May 2026",
+      "time": "10.00 am",
+      "place": "the void deck of Blk 642 Hougang Avenue 8"
+     }
+    },
+    {
+     "title": "Lone demonstrator, repeat offender",
+     "scenario": "The accused stood alone outside a shopping mall holding a placard criticising a government policy and handed out flyers. He had been convicted under s.16(1) three years earlier.",
+     "values": {
+      "kind": 0,
+      "desc": "a demonstration by yourself alone outside the said shopping mall, holding a placard and distributing flyers to demonstrate opposition to a government policy",
+      "limb": 0,
+      "cond": "-",
+      "pen": 1,
+      "how": "standing alone at the said place holding the placard and handing out the flyers"
+     },
+     "changes": "A demonstration by one person is an 'assembly' (s.2). Repeat offender within 5 years: punishable under s.16(3)(a).",
+     "tips": [
+      "Prove the earlier conviction and its date: the 5 years run back from the date of the current conviction (s.16(5)).",
+      "Seize the placard and a sample flyer."
+     ],
+     "accused": {
+      "name": "Gan Teck Soon",
+      "id": "NRIC No. S7134628F",
+      "age": "55"
+     },
+     "when": {
+      "date": "6th June 2026",
+      "time": "1.30 pm",
+      "place": "the public walkway outside AMK Hub, 53 Ang Mo Kio Avenue 3"
+     }
+    },
     {
      "title": "Organising a protest outside a company's office",
      "scenario": "The accused posted a call online for people to protest outside a company's office over its labour practices, then led about 15 people there with placards and a loudhailer. No notice was given and no permit granted.",
      "values": {
       "kind": 0,
-      "what": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
+      "desc": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
       "limb": 0,
-      "cond": "none",
+      "cond": "-",
       "how": "posting a call on Instagram for persons to attend, bringing placards and a loudhailer, and leading the group in chanting slogans",
       "pen": 0
      },
@@ -25163,9 +25478,9 @@
      "scenario": "The accused organised a commemorative march with a permit, but led it along a route through a housing estate that differed from the one in the notice. He had an earlier s.16(1) conviction in 2023.",
      "values": {
       "kind": 1,
-      "what": "a march of about 40 persons to commemorate an anniversary of a community association",
+      "desc": "a march of about 40 persons to commemorate an anniversary of a community association",
       "limb": 3,
-      "cond": "none",
+      "cond": "-",
       "how": "leading the said procession along Hougang Avenue 8 and Hougang Street 61 instead of the notified route along Upper Serangoon Road",
       "pen": 1
      },
@@ -25186,7 +25501,7 @@
   {
    "act": "POA2009",
    "section": "16(2)",
-   "title": "Taking part in a public assembly or procession without a permit, or not as notified",
+   "title": "Taking part in a public assembly or procession without a permit, or not as notified or permitted",
    "offenceUnder": "section 16(2){limb:under} of the Public Order Act 2009",
    "punishable": "section {pen:under} of the said Act",
    "named": false,
@@ -25201,33 +25516,35 @@
      ]
     },
     {
-     "id": "what",
+     "id": "desc",
      "label": "Description",
-     "placeholder": "a gathering of about 15 persons holding placards calling for a boycott of a company"
+     "placeholder": "a gathering of about 15 persons holding placards to publicise a campaign against the proposed redevelopment of a neighbourhood park"
     },
     {
      "id": "limb",
-     "label": "Limb",
+     "label": "Limb (s.16(2))",
      "type": "select",
      "options": [
-      "in respect of which no permit had been granted under section 7 of the Public Order Act 2009, a permit being required by that Act",
-      "in respect of which no permit granted under section 7 of the Public Order Act 2009 was in force, a permit being required by that Act",
-      "which was held on a date or at a time which differed from that specified in the notice given under section 6 of the Public Order Act 2009",
-      "which, being a procession, was held along a route which differed from that specified in the notice given under section 6 of the Public Order Act 2009",
-      "which was not in compliance with a condition imposed under section 8(2) of the Public Order Act 2009 on persons taking part in it, namely {cond}"
+      "in respect of which no permit had been granted under section 7 of the Public Order Act 2009, where a permit was required by the said Act",
+      "in respect of which no permit granted under section 7 of the Public Order Act 2009 was in force, where a permit was required by the said Act",
+      "which was held on a date or at a time which differed from the date or time specified in the notice given under section 6 of the Public Order Act 2009",
+      "which, being a procession, was held along a route which differed from the route specified in the notice given under section 6 of the Public Order Act 2009",
+      "which was not in compliance with the requirement imposed by section 8(1)(b) of the Public Order Act 2009 that good order and public safety be maintained throughout it",
+      "which was not in compliance with a condition imposed under section 8(2) of the Public Order Act 2009 on persons taking part in it, namely, {cond}"
      ],
      "under": [
       "(a)",
       "(a)",
       "(b)(i)",
       "(b)(ii)",
+      "(c)",
       "(c)"
      ]
     },
     {
      "id": "cond",
-     "label": "Condition (if limb (c))",
-     "placeholder": "that the assembly end by 6.00 pm"
+     "label": "Condition breached (s.8(2) limb only)",
+     "placeholder": "the condition in the permit that no loudhailer be used"
     },
     {
      "id": "how",
@@ -25248,26 +25565,78 @@
      ]
     }
    ],
-   "particulars": "did take part in {kind}, namely {what}, {limb}, to wit, by {how}",
+   "particulars": "did take part in {kind}, namely {desc}, {limb}, to wit, by {how}",
    "notes": [
-    "s.16(2): each person who takes part in a public assembly or public procession (a) for which no permit has been granted under s.7 or none is in force, where one is required; (b) held on a date or at a time, or (for a procession) along a route, differing from that in the s.6 notice; or (c) not complying with a condition imposed under s.8(2) (or, for participants, a requirement under s.8(1)(b)).",
-    "Max: fine up to $3,000 (s.16(2)); repeat offender: fine up to $5,000 (s.16(3)(b)).",
-    "'Assembly' and 'procession' (s.2): a gathering, meeting or march whose purpose (or one purpose) is to demonstrate support for or opposition to the views or actions of any person, group or government, to publicise a cause or campaign, or to mark or commemorate an event; a demonstration or march by one person alone counts. 'Public' means in a public place, or one to which the public are invited or permitted.",
-    "A public assembly or procession needs notice under s.6 and a permit under s.7 (s.5(1)), except one exempted under s.46 or held in an unrestricted area (e.g. Speakers' Corner) outside an enhanced security special event area (s.5(2)). Check this before charging.",
-    "Repeat offender (s.16(5)): a conviction or finding of guilt under s.16(1) or (2) (or the old MOPONA s.5(4) and rules) within the 5 years before the current conviction.",
-    "Knowingly not complying with a senior police officer's direction under s.8(4) is s.16(4). Organising or taking part knowing it is likely to cause public disorder etc.: s.15.",
-    "Evidence: videos and photographs, social media posts calling people to attend, the placards or banners seized, police records that no notice or permit was given, and statements identifying the organisers.",
+    "s.16(2): each person who takes part in a public assembly or public procession (a) in respect of which no permit has been granted under s.7 or no such permit is in force, where a permit is required by the Act; (b) which is held (i) on a date or at a time different from that in the s.6 notice, or (ii) for a procession, along a different route; or (c) which is not in compliance with any requirement imposed by s.8(1)(b) (good order and public safety maintained throughout) or any condition imposed under s.8(2) on persons taking part in it. Exempted assemblies (s.46) and those within an unrestricted area not falling within a special event area of an enhanced security special event are outside s.16 (s.16(6)).",
+    "See the s.16(1) template for what counts as an 'assembly', 'public assembly' and 'procession' (s.2). The gathering must have one of the listed purposes (support or opposition, publicising a cause or campaign, or commemoration).",
+    "Max: fine up to $3,000 (s.16(2)); repeat offender (an earlier conviction or finding of guilt under s.16(1) or (2), or the old MOPONA provisions, within the 5 years before the current conviction, s.16(5)): fine up to $5,000 (s.16(3)(b)). Fine only.",
+    "Defences (s.17): for limb (a), did not know and neither suspected nor had reason to suspect that no permit had been granted or was in force; for limb (b), did not know of the difference, or it arose from circumstances beyond his or her control, s.8(2) conditions, or a police officer's agreement or the senior police officer's direction; for limb (c), did not know and had no reason to suspect the non-compliance. So record what each participant was told (e.g. a police warning that there was no permit, and that he or she stayed on).",
+    "Near misses: a prohibited assembly (s.12(1), 13(1) order or s.13(2) notification) is s.15(2); failing to comply with a senior police officer's direction under s.8(4) is s.16(4)(b); the organiser is s.16(1). Disorderly conduct, obstructing emergency vehicles or impeding road use at a permitted assembly: s.18.",
+    "Arrest: s.40 (offending in the officer's view). Offences may be compounded where prescribed (s.41).",
+    "Unrestricted areas (s.5(2), s.16(6)): Speakers' Corner is the usual example; check the current order designating unrestricted areas, which is not in Sources/, before relying on it.",
+    "Also useful: police records that no notice was given and no permit granted, and statements identifying who took part and who organised it.",
     "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
    ],
    "examples": [
+    {
+     "title": "Stayed on after being told there was no permit",
+     "scenario": "The accused joined the void-deck placard gathering. An officer told the group that no permit had been granted and asked them to disperse, but the accused carried on holding a placard for another 20 minutes.",
+     "values": {
+      "kind": 0,
+      "desc": "a gathering of about 15 persons holding placards at the void deck of the said block to publicise a campaign against the proposed redevelopment of a neighbourhood park",
+      "limb": 0,
+      "cond": "-",
+      "pen": 0,
+      "how": "holding a placard with the said gathering and remaining there after a police officer had told the group that no permit had been granted"
+     },
+     "tips": [
+      "The officer's warning, recorded on body-worn camera, defeats the s.17(1) defence that the accused had no reason to suspect there was no permit."
+     ],
+     "accused": {
+      "name": "Ng Siew Lan",
+      "id": "NRIC No. S7245813C",
+      "age": "52"
+     },
+     "when": {
+      "date": "17th May 2026",
+      "time": "10.20 am",
+      "place": "the void deck of Blk 642 Hougang Avenue 8"
+     }
+    },
+    {
+     "title": "Loudhailer used despite a permit condition",
+     "scenario": "A permitted procession's permit said participants must not use loudhailers. The accused, a participant, used one to lead chants along the route.",
+     "values": {
+      "kind": 1,
+      "desc": "a procession of about 40 persons from Yishun Park to Yishun Town Square to publicise a campaign on animal welfare",
+      "limb": 5,
+      "cond": "the condition specified in the permit that persons taking part must not use any loudhailer or other sound-amplifying device",
+      "pen": 0,
+      "how": "using a loudhailer to lead chants along the route"
+     },
+     "changes": "Limb (c): the procession had a permit, but a s.8(2) condition on participants was breached. Quote the condition as written in the permit.",
+     "tips": [
+      "Exhibit the permit with its conditions, and the loudhailer. Show the condition was announced or circulated to participants (s.17(3) defence)."
+     ],
+     "accused": {
+      "name": "Muhammad Firdaus bin Ismail",
+      "id": "NRIC No. S9136482A",
+      "age": "35"
+     },
+     "when": {
+      "date": "4th October 2026",
+      "time": "4.15 pm",
+      "place": "Yishun Avenue 2, near Yishun Park"
+     }
+    },
     {
      "title": "Taking part in the unpermitted protest",
      "scenario": "The accused joined the protest outside the company's office, holding a placard and chanting with the group.",
      "values": {
       "kind": 0,
-      "what": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
+      "desc": "a gathering of about 15 persons holding placards and chanting slogans in opposition to the labour practices of a company",
       "limb": 0,
-      "cond": "none",
+      "cond": "-",
       "how": "standing with the said group holding a placard and chanting slogans",
       "pen": 0
      },
@@ -25287,8 +25656,8 @@
      "scenario": "A permitted assembly had a condition that it end by 6 pm. The accused and others stayed on, holding a banner, until police dispersed them at 7.15 pm.",
      "values": {
       "kind": 0,
-      "what": "a gathering of about 30 persons holding banners in support of a cause",
-      "limb": 4,
+      "desc": "a gathering of about 30 persons holding banners in support of a cause",
+      "limb": 5,
       "cond": "that the assembly end by 6.00 pm",
       "how": "remaining with the said gathering and holding a banner until about 7.15 pm",
       "pen": 0
@@ -25545,6 +25914,402 @@
       "date": "14th November 2026",
       "time": "1.40 am",
       "place": "the taxi stand at Hougang Central, Blk 805 Hougang Central"
+     }
+    }
+   ]
+  },
+  {
+   "act": "POA2009",
+   "section": "18",
+   "title": "Disorderly conduct, obstructing emergency vehicles or impeding road use at a permitted assembly or procession",
+   "punishable": "section 18 of the Public Order Act 2009",
+   "named": false,
+   "fields": [
+    {
+     "id": "rel",
+     "label": "At, or in relation to",
+     "type": "select",
+     "options": [
+      "at",
+      "in relation to"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Assembly or procession",
+     "type": "select",
+     "options": [
+      "an assembly",
+      "a procession"
+     ]
+    },
+    {
+     "id": "desc",
+     "label": "Description",
+     "placeholder": "a public assembly to commemorate a community event held at Ang Mo Kio Town Garden West"
+    },
+    {
+     "id": "limb",
+     "label": "What the accused did (s.18)",
+     "type": "select",
+     "options": [
+      "act in a disorderly manner for the purpose of preventing the transaction of the business for which it had assembled",
+      "obstruct the free passage of an ambulance",
+      "obstruct the free passage of a fire engine",
+      "obstruct the free passage of a vehicle belonging to the Singapore Police Force",
+      "obstruct the free passage of a vehicle belonging to the Singapore Civil Defence Force",
+      "otherwise than in the manner and to the extent authorised by the permit relating to it, impede the use by members of the public in general of a road, namely {road}",
+      "otherwise than in the manner and to the extent authorised by the permit relating to it, disrupt the use by members of the public in general of a road, namely {road}",
+      "incite other persons to act in a disorderly manner for the purpose of preventing the transaction of the business for which it had assembled"
+     ]
+    },
+    {
+     "id": "road",
+     "label": "Road (road limbs only)",
+     "placeholder": "Ang Mo Kio Avenue 6"
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "shouting over the speakers and pulling the microphone cable out of the amplifier"
+    }
+   ],
+   "particulars": "did, {rel} {kind} conducted pursuant to a permit granted under section 7 of the Public Order Act 2009, namely {desc}, {limb}, to wit, by {how}",
+   "notes": [
+    "s.18: where a person at, or in relation to, an assembly or a procession conducted pursuant to a permit (a) acts in a disorderly manner for the purpose of preventing the transaction of the business for which the assembly or procession assembled; (b) obstructs the free passage of any ambulance, fire engine or vehicle belonging to the Singapore Police Force or the Singapore Civil Defence Force or, otherwise than in the manner and to the extent authorised by the permit, impedes or disrupts the use by members of the public in general of any road; or (c) incites other persons to do so.",
+    "Max (s.18): fine up to $10,000, or up to 6 months, or both.",
+    "s.18 applies only to an assembly or procession conducted pursuant to a permit. The accused can be a participant or an outsider (e.g. a heckler trying to break up the event). For an assembly without a permit, consider s.16(1) or (2); for general disorderly behaviour in public, MOPONA s.20; for obstructing a public servant, PC s.186.",
+    "For limb (c), edit the incitement option to the conduct incited (e.g. 'incite other persons to obstruct the free passage of an ambulance').",
+    "Evidence: the permit and its conditions (route, roads authorised), video of the conduct, the emergency vehicle crew's statements and the vehicle number, and LTA or traffic police records of the road disruption.",
+    "Arrest: s.40 (offending in the officer's view).",
+    "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
+   ],
+   "examples": [
+    {
+     "title": "Heckler tries to break up a permitted assembly",
+     "scenario": "During a permitted commemorative assembly, the accused, who was not a participant, walked up to the stage, shouted over the speakers and pulled out the microphone cable to stop the speeches.",
+     "values": {
+      "rel": 0,
+      "kind": 0,
+      "desc": "a public assembly to commemorate a community event held at Ang Mo Kio Town Garden West",
+      "limb": 0,
+      "road": "-",
+      "how": "shouting over the speakers and pulling the microphone cable out of the amplifier to stop the speeches"
+     },
+     "tips": [
+      "The purpose (to prevent the business of the assembly) is an element: record what he shouted and that he went for the sound system."
+     ],
+     "accused": {
+      "name": "Tan Hock Seng",
+      "id": "NRIC No. S6934827H",
+      "age": "57"
+     },
+     "when": {
+      "date": "9th August 2026",
+      "time": "7.40 pm",
+      "place": "Ang Mo Kio Town Garden West, Ang Mo Kio Avenue 6"
+     }
+    },
+    {
+     "title": "Participant blocks an ambulance on the route",
+     "scenario": "During a permitted procession, the accused stood in front of an ambulance with its siren on and refused to move for about two minutes, blocking it from passing the procession.",
+     "values": {
+      "rel": 0,
+      "kind": 1,
+      "desc": "a public procession from Hougang Central to Hougang Stadium to publicise a road safety campaign",
+      "limb": 1,
+      "road": "-",
+      "how": "standing in front of ambulance SCDF 1234 and refusing to move out of its way"
+     },
+     "changes": "Limb (b): obstructing an ambulance. No need to prove a purpose to prevent the business of the procession.",
+     "tips": [
+      "Record the ambulance crew's account and its log of the delay, and get dashcam footage."
+     ],
+     "accused": {
+      "name": "Chong Wei Jie",
+      "id": "NRIC No. S9823476D",
+      "age": "28"
+     },
+     "when": {
+      "date": "13th September 2026",
+      "time": "5.10 pm",
+      "place": "Hougang Avenue 10, near Blk 318"
+     }
+    }
+   ]
+  },
+  {
+   "act": "CYPA1993",
+   "section": "8(1)",
+   "title": "Obscene or indecent act with, or procured from, a child or young person below 16",
+   "offenceUnder": "section 8(1){limb:under} of the Children and Young Persons Act 1993",
+   "punishable": "section 8(10){cyp:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "pp",
+     "label": "In public or private",
+     "type": "select",
+     "options": [
+      "private",
+      "public"
+     ]
+    },
+    {
+     "id": "limb",
+     "label": "What the accused did (s.8(1))",
+     "type": "select",
+     "options": [
+      "commit an indecent act with",
+      "commit an obscene act with",
+      "abet the commission by {other} of an indecent act with",
+      "procure the commission by another person, namely {other}, of an indecent act with",
+      "attempt to procure the commission by another person, namely {other}, of an indecent act with",
+      "procure the commission of an indecent act by",
+      "attempt to procure the commission of an indecent act by"
+     ],
+     "under": [
+      "(a)(i)",
+      "(a)(i)",
+      "(a)(i)",
+      "(a)(ii)",
+      "(a)(ii)",
+      "(b)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "other",
+     "label": "Other person (abet or procure by another only)",
+     "placeholder": "one Lee Ah Kow, NRIC No. S7123456A"
+    },
+    {
+     "id": "victim",
+     "label": "Child or young person (name and ID)",
+     "placeholder": "Tan Xiao Ming, Birth Certificate No. T1312345A"
+    },
+    {
+     "id": "cyp",
+     "label": "Child or young person",
+     "type": "select",
+     "options": [
+      "a child",
+      "a young person"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "age",
+     "label": "Age (years, below 16)",
+     "placeholder": "12"
+    },
+    {
+     "id": "how",
+     "label": "What was done (to wit)",
+     "placeholder": "stroking her thigh over her clothes"
+    }
+   ],
+   "particulars": "did, in {pp}, {limb} one {victim}, {cyp} below 16 years of age, then aged {age} years, to wit, by {how}",
+   "notes": [
+    "s.8(1): a person is guilty of an offence if (a) the person, in public or private, (i) commits or abets the commission of, or (ii) procures or attempts to procure the commission by another person of, any obscene or indecent act with any child or young person below 16 years of age; or (b) the person, in public or private, procures or attempts to procure the commission of any obscene or indecent act by any child or young person below 16 years of age. 'Child' is below 14; 'young person' is 14 or older but below 18 (s.2), so a 'young person' here is 14 or 15.",
+    "Max (s.8(10)): involving a child (below 14): fine up to $10,000, or up to 7 years, or both; repeat offender: fine up to $20,000, or up to 10 years, or both (s.8(10)(a)). Involving a young person (14 or 15): fine up to $10,000, or up to 5 years, or both; repeat offender: fine up to $20,000, or up to 7 years, or both (s.8(10)(b)). 'Repeat offender' (s.8(12)): previously convicted or found guilty of an offence under s.8(1)(a) or (b), (2) or (3), or the repealed s.7 or older s.6; add 'being a repeat offender' to the charge where it applies.",
+    "Consent is not a defence under s.8(1). For a young person aged 16 or 17, use s.8(2) (act with B) or s.8(3) (procuring an act by B), which need either no consent or an exploitative relationship (presumed for parents, teachers, coaches and others listed in s.8(8)).",
+    "Near misses: where criminal force was used with intent to outrage modesty, PC s.354(1), or s.354(2) for a person below 14 (up to 5 years, fine, caning), is usually the main charge. Sexual penetration of a minor below 16: PC s.376A. Sexual communication with a minor below 16 is PC s.376EB; sexual activity or an image in the presence of a minor below 16 is s.376ED; using a child to produce child abuse material is s.377BG; check which fits best.",
+    "'Abet' and 'procure by another person': name the other person in the 'Other person' field; for the other limbs it is not printed. The procure limbs cover getting the child to do the act (limb (b)), e.g. by offering money, even if the act did not happen (attempt).",
+    "Evidence: the child's age (birth certificate), a video-recorded interview by trained officers, messages or call records showing the request, CCTV, and the accused's relationship to the child. Keep the charge wording factual and non-graphic.",
+    "Arrest: arrestable (maximum 3 years and above). CYPA s.22 also gives the Director-General or a protector powers of arrest during or after an inquiry.",
+    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
+   ],
+   "examples": [
+    {
+     "title": "Tutor and a 12-year-old pupil",
+     "scenario": "During a home tuition lesson, the accused, a private tutor, repeatedly stroked his 12-year-old pupil's thigh over her school skirt and told her to keep it secret. There was no force beyond the touching.",
+     "values": {
+      "pp": 0,
+      "limb": 0,
+      "other": "-",
+      "victim": "Chloe Tan Yu Xuan, Birth Certificate No. T1423587C",
+      "cyp": 0,
+      "age": "12",
+      "how": "stroking her thigh over her clothes several times during a tuition lesson"
+     },
+     "tips": [
+      "Consider PC s.354(2) (outrage of modesty, victim below 14) as the main or an alternative charge.",
+      "Record the 'keep it secret' remark: it shows awareness and supports the indecency."
+     ],
+     "accused": {
+      "name": "Ong Boon Kiat",
+      "id": "NRIC No. S7612385E",
+      "age": "50"
+     },
+     "when": {
+      "date": "21st March 2026",
+      "time": "4.30 pm",
+      "place": "Blk 152 Yishun Street 11 #06-210"
+     }
+    },
+    {
+     "title": "Offering a 15-year-old money to expose himself",
+     "scenario": "At a void deck, the accused offered a 15-year-old boy $50 to expose his private parts to him. The boy refused, walked away and told his mother.",
+     "values": {
+      "pp": 1,
+      "limb": 6,
+      "other": "-",
+      "victim": "Ryan Koh Jun Wei, Birth Certificate No. T1132654H",
+      "cyp": 1,
+      "age": "15",
+      "how": "offering him $50 to expose his private parts to you"
+     },
+     "changes": "Limb (b): attempting to procure an indecent act by the young person (no act took place). A young person (14 or 15) is punishable under s.8(10)(b).",
+     "tips": [
+      "The attempt is complete once the offer was made; get CCTV of the void deck and the boy's prompt complaint to his mother."
+     ],
+     "accused": {
+      "name": "Seah Kim Leong",
+      "id": "NRIC No. S7034816J",
+      "age": "56"
+     },
+     "when": {
+      "date": "2nd July 2026",
+      "time": "6.15 pm",
+      "place": "the void deck of Blk 219 Ang Mo Kio Avenue 1"
+     }
+    }
+   ]
+  },
+  {
+   "act": "WC1961",
+   "section": "145",
+   "title": "Causing or encouraging prostitution of a girl below 18, or unlawful sexual penetration of or indecent assault on a girl below 16, by a person responsible for her",
+   "offenceUnder": "section 145(1) of the Women's Charter 1961",
+   "punishable": "section 145(1A){pen:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "act",
+     "label": "Cause or encourage",
+     "type": "select",
+     "options": [
+      "cause",
+      "encourage"
+     ]
+    },
+    {
+     "id": "what",
+     "label": "What was caused or encouraged",
+     "type": "select",
+     "options": [
+      "the prostitution of one {victim}, a girl below 18 years of age, then aged {age} years,",
+      "the commission of unlawful sexual penetration of one {victim}, a girl below 16 years of age, then aged {age} years,",
+      "the commission of an indecent assault on one {victim}, a girl below 16 years of age, then aged {age} years,"
+     ]
+    },
+    {
+     "id": "victim",
+     "label": "Girl (name and ID)",
+     "placeholder": "Tan Mei Ling, Birth Certificate No. T0912345A"
+    },
+    {
+     "id": "age",
+     "label": "Age (years)",
+     "placeholder": "15"
+    },
+    {
+     "id": "resp",
+     "label": "Why responsible for her (s.145(3))",
+     "type": "select",
+     "options": [
+      "her parent",
+      "her legal guardian",
+      "a person having actual possession or control of her",
+      "a person to whose charge she had been committed by her parent or legal guardian",
+      "a person having the custody, charge or care of her"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "How (to wit)",
+     "placeholder": "arranging for her to meet men for sexual services in return for payment, which you collected"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offender",
+      "repeat offender (s.145(1B))"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did {act} {what} being a girl for whom you were responsible as {resp}, to wit, by {how}",
+   "notes": [
+    "s.145(1): any person who causes or encourages the prostitution of a girl below 18 years of age, or the commission of unlawful sexual penetration of or an indecent assault on a girl below 16 years of age, being in either case a girl for whom that person is responsible. A person is deemed to have caused or encouraged it if he or she knowingly allowed her to consort with, or to enter or continue in the employment of, any prostitute or person of known immoral character (s.145(2)).",
+    "Responsible persons (s.145(3)): (a) her parent or legal guardian; (b) any person who has actual possession or control of her, or to whose charge she has been committed by her parent or legal guardian or by a person having custody of her; and (c) any other person who has the custody, charge or care of her. 'Parent' excludes a person deprived of custody by court order and includes adopters (s.145(4)).",
+    "Max (s.145(1A)): fine up to $100,000, or up to 5 years, or both (s.145(1A)(a)); repeat offender (at least one earlier conviction or finding of guilt under s.145(1), s.145(1B)): fine up to $150,000, or up to 7 years, or both (s.145(1A)(b)).",
+    "Age: if the girl appears to the court to have been below 16 or 18 (as the case may be) at the time, she is presumed to have been so unless the contrary is proved (s.145(5)). Still exhibit her birth certificate.",
+    "Near misses: a person not responsible for her who procures or traffics a woman or girl for prostitution: s.140 or 141; living on her earnings: s.146; the man who pays for sexual services of a person below 18: PC s.376B; sexual penetration of a minor below 16: PC s.376A.",
+    "Arrest: WC s.174(1) (a police officer not below the rank of sergeant authorised in writing by the Director-General). Interview the girl through trained officers; keep the charge wording factual and non-graphic.",
+    "Source: Sources/Women’s Charter 1961.pdf, in force from 17/8/2026."
+   ],
+   "examples": [
+    {
+     "title": "Aunt arranges paid meetings for a 17-year-old niece",
+     "scenario": "The accused, whose 17-year-old niece lived with her under an arrangement with the girl's mother, arranged for the girl to meet men at a hotel for sexual services and collected the payments.",
+     "values": {
+      "act": 0,
+      "what": 0,
+      "victim": "Nurul Huda binte Rahim, NRIC No. T0923481F",
+      "age": "17",
+      "resp": 3,
+      "how": "arranging for her to meet men for sexual services in return for payment, which you collected",
+      "pen": 0
+     },
+     "tips": [
+      "Prove the girl's mother placed her in the accused's charge (s.145(3)(b)). Consider s.146 (living on the earnings) as an additional charge."
+     ],
+     "accused": {
+      "name": "Rosnah binte Salleh",
+      "id": "NRIC No. S7423865B",
+      "age": "49"
+     },
+     "when": {
+      "date": "18th April 2026",
+      "time": "9.00 pm",
+      "place": "Blk 764 Yishun Street 72 #08-155"
+     }
+    },
+    {
+     "title": "Father encourages an adult man's relationship with his 14-year-old daughter",
+     "scenario": "The accused let a 30-year-old family friend stay overnight in his 14-year-old daughter's room and encouraged her to have sexual relations with him, in return for the friend paying the family's rent arrears.",
+     "values": {
+      "act": 1,
+      "what": 1,
+      "victim": "Wong Jia Hui, Birth Certificate No. T1234875D",
+      "age": "14",
+      "resp": 0,
+      "how": "allowing one Lau Chee Meng, NRIC No. S9634278G, an adult man, to stay overnight in her bedroom and encouraging her to have sexual relations with him",
+      "pen": 0
+     },
+     "changes": "Unlawful sexual penetration limb (girl below 16), with 'encourage' instead of 'cause'.",
+     "tips": [
+      "Charge the man separately under PC s.376A. Get a medical examination and a video-recorded interview."
+     ],
+     "accused": {
+      "name": "Wong Kah Meng",
+      "id": "NRIC No. S7634182C",
+      "age": "44"
+     },
+     "when": {
+      "date": "26th July 2026",
+      "time": "11.00 pm",
+      "place": "Blk 336 Hougang Avenue 7 #05-412"
      }
     }
    ]
@@ -26932,235 +27697,6 @@
       "date": "5th December 2026",
       "time": "3.15 pm",
       "place": "the atrium of Hougang Mall, 90 Hougang Avenue 10"
-     }
-    }
-   ]
-  },
-  {
-   "act": "POA2009",
-   "section": "18",
-   "title": "Obstructing emergency vehicles or disrupting a permitted assembly or procession",
-   "offenceUnder": "section 18{limb:under} of the Public Order Act 2009",
-   "punishable": "section 18 of the said Act",
-   "named": false,
-   "fields": [
-    {
-     "id": "event",
-     "label": "Assembly or procession",
-     "placeholder": "a public assembly at Hong Lim Park"
-    },
-    {
-     "id": "kind",
-     "label": "Assembly or procession",
-     "type": "select",
-     "options": [
-      "an assembly",
-      "a procession"
-     ]
-    },
-    {
-     "id": "obj",
-     "label": "Vehicle or road (limbs (b), (c))",
-     "placeholder": "an ambulance belonging to the Singapore Civil Defence Force"
-    },
-    {
-     "id": "limb",
-     "label": "Limb",
-     "type": "select",
-     "options": [
-      "act in a disorderly manner for the purpose of preventing the transaction of the business for which it assembled",
-      "obstruct the free passage of {obj}",
-      "impede the use by members of the public in general of {obj}, otherwise than in the manner and to the extent authorised by the permit relating to it",
-      "incite other persons to obstruct the free passage of {obj}"
-     ],
-     "under": [
-      "(a)",
-      "(b)",
-      "(b)",
-      "(c)"
-     ]
-    },
-    {
-     "id": "how",
-     "label": "What was done (to wit)",
-     "placeholder": "standing in front of the said ambulance and refusing to move"
-    }
-   ],
-   "particulars": "being a person at {event}, {kind} conducted pursuant to a permit, did {limb}, to wit, by {how}",
-   "notes": [
-    "s.18: where a person at, or in relation to, an assembly or a procession conducted pursuant to a permit (a) acts in a disorderly manner to prevent the transaction of the business for which it assembled; (b) obstructs the free passage of any ambulance, fire engine or SPF or SCDF vehicle, or, otherwise than as authorised by the permit, impedes or disrupts the public's use of any road; or (c) incites other persons to do so.",
-    "Max (s.18): fine up to $10,000, or up to 6 months, or both.",
-    "s.18 applies only to an assembly or procession held under a permit. Without a permit: s.16(1) or (2). A participant in a peaceful permitted assembly held according to its conditions incurs no liability merely for obstructing a public place by taking part (s.19). For limb (b), 'disrupts' may be used instead of 'impedes' where it fits better.",
-    "Evidence: the permit and its conditions (authorised route or area), video of the obstruction, the emergency vehicle's crew and log, and witnesses.",
-    "Source: Sources/Public Order Act 2009.pdf, in force from 1/10/2025."
-   ],
-   "examples": [
-    {
-     "title": "Participant blocks an ambulance during a permitted march",
-     "scenario": "During a permitted procession, the accused stood in front of an ambulance on an emergency call and refused to move for several minutes despite its siren and officers' instructions.",
-     "values": {
-      "event": "a commemorative march along Hougang Avenue 8",
-      "kind": 1,
-      "obj": "an ambulance belonging to the Singapore Civil Defence Force",
-      "limb": 1,
-      "how": "standing in front of the said ambulance and refusing to move for about 4 minutes while it was responding to an emergency call"
-     },
-     "accused": {
-      "name": "Jeremy Sim Kok Leong",
-      "id": "NRIC No. S8533827G",
-      "age": "41"
-     },
-     "when": {
-      "date": "15th August 2026",
-      "time": "9.30 am",
-      "place": "Hougang Avenue 8, near Blk 618"
-     }
-    },
-    {
-     "title": "Heckler disrupts a permitted talk",
-     "scenario": "At a permitted assembly in a park, the accused repeatedly shouted through a loudhailer over the speakers and pushed to the stage to stop the talk going on.",
-     "values": {
-      "event": "a permitted public talk at Yishun Park",
-      "kind": 0,
-      "obj": "none",
-      "limb": 0,
-      "how": "shouting repeatedly through a loudhailer over the speakers and pushing towards the stage to stop the talk"
-     },
-     "changes": "Limb (a): disorderly conduct aimed at preventing the assembly's business. The vehicle or road field does not print for this limb.",
-     "accused": {
-      "name": "Alvin Tan Chee Meng",
-      "id": "NRIC No. S7833964H",
-      "age": "48"
-     },
-     "when": {
-      "date": "12th September 2026",
-      "time": "5.10 pm",
-      "place": "Yishun Park, Yishun Avenue 11"
-     }
-    }
-   ]
-  },
-  {
-   "act": "CYPA1993",
-   "section": "8(1)",
-   "title": "Obscene or indecent act with or by a child or young person below 16",
-   "offenceUnder": "section 8(1){limb:under} of the Children and Young Persons Act 1993",
-   "punishable": "section 8(10){cyp:under} of the said Act",
-   "named": false,
-   "fields": [
-    {
-     "id": "victim",
-     "label": "Child or young person (name and ID)",
-     "placeholder": "Tan Xiao Hui, Birth Certificate No. T1312345A"
-    },
-    {
-     "id": "cyp",
-     "label": "Child (below 14) or young person (14 to below 16)",
-     "type": "select",
-     "options": [
-      "a child",
-      "a young person"
-     ],
-     "under": [
-      "(a)",
-      "(b)"
-     ]
-    },
-    {
-     "id": "age",
-     "label": "Age (years)",
-     "placeholder": "13"
-    },
-    {
-     "id": "other",
-     "label": "Other person (only for 'procure the commission by another person')",
-     "placeholder": "Lim Ah Seng, NRIC No. S7812345A"
-    },
-    {
-     "id": "limb",
-     "label": "Limb",
-     "type": "select",
-     "options": [
-      "commit an indecent act with one {victim}, {cyp} then aged {age} years",
-      "abet the commission of an indecent act with one {victim}, {cyp} then aged {age} years",
-      "procure the commission by one {other}, of an indecent act with one {victim}, {cyp} then aged {age} years",
-      "procure the commission of an indecent act by one {victim}, {cyp} then aged {age} years",
-      "attempt to procure the commission of an indecent act by one {victim}, {cyp} then aged {age} years"
-     ],
-     "under": [
-      "(a)",
-      "(a)",
-      "(a)",
-      "(b)",
-      "(b)"
-     ]
-    },
-    {
-     "id": "act",
-     "label": "Act done (to wit)",
-     "placeholder": "touching her thigh in an indecent manner over her clothes"
-    }
-   ],
-   "particulars": "did {limb}, to wit, by {act}",
-   "notes": [
-    "s.8(1): a person who, in public or private, (a) commits or abets, or procures or attempts to procure the commission by another person of, any obscene or indecent act with any child or young person below 16; or (b) procures or attempts to procure the commission of any obscene or indecent act by any child or young person below 16. The options use 'indecent'; change to 'obscene' where that fits the evidence better. 'Child' is below 14; 'young person' is 14 or older (s.2), so a young person under s.8(1) is 14 or 15.",
-    "Max (s.8(10)): involving a child, fine up to $10,000, or up to 7 years, or both (s.8(10)(a)); involving a young person, fine up to $10,000, or up to 5 years, or both (s.8(10)(b)). A repeat offender (an earlier conviction or finding of guilt under s.8(1), (2) or (3), or the repealed s.6 or s.7 versions listed in s.8(12)) faces up to $20,000 and 10 years (child) or 7 years (young person) under the same paragraph.",
-    "A young person of 16 or 17 is s.8(2) (an act with them) or s.8(3) (an act by them), and only where B did not consent or A's relationship with B is exploitative (s.8(6) to (9) list the factors and presumed relationships, e.g. parent, teacher, coach, doctor). Those are punishable under s.8(11).",
-    "Choose the right charge: touching amounting to outrage of modesty may be PC s.354(2) (victim below 14) or s.354(1); sexual penetration is PC s.376A; online sexual communication or showing sexual images to a minor may fall under PC ss.376EA to 376EC. Check those templates.",
-    "Evidence: the child's account recorded by a trained officer (ideally video-recorded), the birth certificate for age, CCTV or messages, and medical evidence where relevant. Keep the particulars brief and neutral.",
-    "Source: Sources/Children and Young Persons Act 1993.pdf, in force from 1/7/2026."
-   ],
-   "examples": [
-    {
-     "title": "Neighbour touches a 13-year-old at a void deck",
-     "scenario": "The accused, a neighbour, sat beside a 13-year-old girl at a void deck and touched her thigh in an indecent manner over her clothes. She ran home and told her mother.",
-     "values": {
-      "victim": "Chloe Tan Xin Yi, Birth Certificate No. T1344918B",
-      "cyp": 0,
-      "age": "13",
-      "other": "none",
-      "limb": 0,
-      "act": "touching her thigh in an indecent manner over her clothes"
-     },
-     "tips": [
-      "Compare with PC s.354(2) (outrage of modesty, victim below 14), which carries caning; decide with the DPP which charge fits.",
-      "Get the void deck CCTV and the mother's account of what the girl told her straight away."
-     ],
-     "accused": {
-      "name": "Goh Kim Leng",
-      "id": "NRIC No. S7044613J",
-      "age": "56"
-     },
-     "when": {
-      "date": "14th March 2026",
-      "time": "6.20 pm",
-      "place": "the void deck of Blk 435 Ang Mo Kio Avenue 10"
-     }
-    },
-    {
-     "title": "Asking a 15-year-old to perform an indecent act on a video call (attempt to procure)",
-     "scenario": "The accused, an adult he met through a game chat, asked a 15-year-old boy during a video call to perform an indecent act on camera. The boy refused, ended the call and told his parents.",
-     "values": {
-      "victim": "Ethan Ng Jun Kai, Birth Certificate No. T1144523G",
-      "cyp": 1,
-      "age": "15",
-      "other": "none",
-      "limb": 4,
-      "act": "asking him during a video call to perform an indecent act on camera"
-     },
-     "changes": "An act by the young person, which the accused tried to get him to do: s.8(1)(b), 'attempt to procure'. A young person of 15, so punishable under s.8(10)(b).",
-     "tips": [
-      "Preserve the chat and call logs from both phones. Also consider PC s.376EB or 376EC; check those templates."
-     ],
-     "accused": {
-      "name": "Lee Jia Hao",
-      "id": "NRIC No. S9244735H",
-      "age": "34"
-     },
-     "when": {
-      "date": "2nd August 2026",
-      "time": "10.40 pm",
-      "place": "Blk 682 Hougang Avenue 8 #07-412"
      }
     }
    ]
