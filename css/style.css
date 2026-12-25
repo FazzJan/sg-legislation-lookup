@@ -511,3 +511,20 @@ body {
 @keyframes m-gulp { 0% { transform: scale(1); } 30% { transform: scale(1.14, .88); } 55% { transform: scale(.94, 1.06); } 100% { transform: scale(1); } }
 @keyframes m-tick { to { transform: rotate(45deg) scale(1); } }
 @keyframes m-refresh { 0% { opacity: .45; transform: translateY(3px); } 100% { opacity: 1; transform: none; } }
+
+/* ---------- case property: exhibit drafting (js/exhibits.js) ---------- */
+.ex-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.ex-prefix { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--secondary); }
+.ex-toolbar .ex-prefix input { width: 90px; max-width: 90px; }
+.ex-card { margin-top: 12px; }
+.ex-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+.ex-mark { font-size: 17px; letter-spacing: -0.01em; }
+.ex-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.ex-actions .text-btn { font-size: 14px; }
+.text-btn.danger { color: var(--red); }
+.ex-desc { margin: 10px 0 14px; padding: 10px 12px; border-radius: 10px; background: var(--blue-tint); font: 400 15px/1.6 var(--charge-font, 'Times New Roman', Times, Georgia, serif); overflow-wrap: anywhere; }
+.ex-note { margin: -6px 0 14px; font-size: 13px; color: var(--secondary); }
+.ex-more { margin-top: 14px; }
+.ex-more > summary { margin-bottom: 12px; }
+.ex-add { margin-top: 12px; }
+.report-text { margin: 14px 0 12px; padding: 14px; border-radius: 12px; background: var(--fill); font-size: 14px; line-height: 1.6; }

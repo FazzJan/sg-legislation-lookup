@@ -6,6 +6,7 @@ Singapore offence lookup: arrestable, bailable, process and maximum punishment, 
 - **Other Acts:** the Act's own arrest power where one exists, otherwise the CPC First Schedule default for offences against other laws (≥3 years → arrestable, not bailable).
 - **Quick arrest check:** for offences not yet indexed, pick the Act and maximum punishment.
 - **Charge:** type an offence code (`379`, `PC 420`, `POHA 3`) for a draft charge with `[placeholders]` and a filled-in sample, both copyable.
+- **Property:** an exhibit list that writes standard descriptions (phones, cash with totals, cards by last 4 digits, jewellery, vehicles, suspected drugs, weapons, computers, documents) and a draft s.370(1) report to court with the one-year date, the matching s.370(2) order and the s.371/372 value thresholds. Runs on the device; nothing typed is saved.
 - **OSINT:** phone, IP / VPN / Tor, domain, email, username, image and UEN / ACRA checks.
 
 ## OSINT tab
