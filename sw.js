@@ -1,7 +1,7 @@
 // Offline support. Online: always fetch the latest files (revalidated with the
 // server, so it's fast). Offline: fall back to the last saved copy.
 // Bump VERSION whenever the app shell changes.
-const VERSION = 'v19';
+const VERSION = 'v20';
 const CACHE = `hambalang-${VERSION}`;
 const PRECACHE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/osint.js', 'js/osint-phone.js', 'js/motion.js', 'js/exhibits.js', 'js/polish.js', 'js/display.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'fonts/fonts.css', 'data/vault.json', 'data/geo/postal.json'];
@@ -25,8 +25,9 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // e.g. OneMap: straight to the network
 
-  // Fonts and icons never change under the same name: cache first.
-  if (/\/(fonts|icons)\//.test(url.pathname)) {
+  // Binary font/icon files never change under the same name: cache first.
+  // Keep fonts/fonts.css network-first so newly added fonts always update.
+  if (/\.(?:woff2?|png|svg|ico)$/i.test(url.pathname)) {
     e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
       return res;
