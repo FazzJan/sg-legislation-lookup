@@ -13,3 +13,7 @@ All fonts are from Google Fonts via the Fontsource npm packages and are licensed
 - Merriweather
 - Lora
 - JetBrains Mono
+- Playfair Display
+- Cormorant Garamond
+- Space Grotesk
+- Manrope

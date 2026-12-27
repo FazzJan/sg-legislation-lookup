@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-layout="split" data-motion="lively" data-icons="realistic">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -7,7 +7,7 @@
   <meta name="description" content="Singapore offences — arrestable, bailable and punishment; charge drafting; case property (CPC Part 19); NPC finder; OSINT checks.">
   <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0a0a0d" media="(prefers-color-scheme: dark)">
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="fonts/fonts.css">
   <link rel="stylesheet" href="css/style.css">
@@ -19,11 +19,24 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <script>
     try {
+      // Apply the saved look before first paint (no flash). js/display.js owns the settings sheet.
       const d = document.documentElement, s = localStorage;
-      if (s.getItem('legis-theme')) d.dataset.theme = s.getItem('legis-theme');
-      if (s.getItem('legis-palette')) d.dataset.palette = s.getItem('legis-palette');
+      const pick = (v, ok) => (ok.indexOf(v) >= 0 ? v : null);
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const theme = pick(s.getItem('legis-theme'), ['light', 'dark']);
+      if (theme) d.dataset.theme = theme;
+      const palette = pick(s.getItem('legis-palette'), ['luxury', 'ivory', 'swiss', 'emerald', 'porcelain', 'glass', 'champagne', 'outlook', 'navy', 'forest', 'sepia', 'contrast']);
+      if (palette) d.dataset.palette = palette;
       if (s.getItem('legis-font')) d.style.setProperty('--sans', s.getItem('legis-font'));
-      if (s.getItem('legis-zoom')) d.style.setProperty('--zoom', s.getItem('legis-zoom'));
+      const savedFs = s.getItem('legis-fs') || s.getItem('legis-zoom');
+      if (savedFs) d.style.setProperty('--fs', String(Math.min(1.5, Math.max(0.85, parseFloat(savedFs) || 1))));
+      let layout = s.getItem('legis-layout');
+      if (layout === 'modern') layout = 'split'; // name used by the first draft of this redesign
+      layout = pick(layout, ['split', 'editorial', 'compact', 'omni', 'classic']);
+      if (layout) d.dataset.layout = layout;
+      d.dataset.motion = pick(s.getItem('legis-motion'), ['lively', 'medium', 'subtle', 'none']) || (reduce ? 'none' : 'lively');
+      const icons = pick(s.getItem('legis-icons'), ['realistic', 'emoji', 'minimal', 'none']);
+      if (icons) d.dataset.icons = icons;
     } catch (_) {}
   </script>
 </head>
@@ -41,7 +54,10 @@
 
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="./" data-view-link="offences">Hambalang</a>
+      <a class="brand" href="./" data-view-link="offences">
+        <span class="brand-mark" id="brandMark" aria-hidden="true"></span>
+        <span>Hambalang</span>
+      </a>
       <nav class="segmented top-tabs" aria-label="Sections">
         <a class="tab" href="#" data-view="offences">Offences</a>
         <a class="tab" href="#charge" data-view="charge">Charge</a>
@@ -49,47 +65,151 @@
         <a class="tab" href="#npc" data-view="npc">NPC</a>
         <a class="tab" href="#osint" data-view="osint">OSINT</a>
       </nav>
-      <details class="settings" id="settings">
-        <summary class="nav-btn" aria-label="Display settings" title="Display settings">
-          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-        </summary>
-        <div class="sheet">
-          <div class="sheet-row">
-            <span>Text size</span>
-            <div class="stepper">
-              <button type="button" id="zoomOut" aria-label="Smaller text"><span style="font-size:12px">A</span></button>
-              <output id="zoomVal">100%</output>
-              <button type="button" id="zoomIn" aria-label="Larger text"><span style="font-size:17px">A</span></button>
-            </div>
-          </div>
-          <label class="sheet-row"><span>Font</span><select id="fontSelect"></select></label>
-          <div class="sheet-row">
-            <span>Appearance</span>
-            <div class="segmented small" id="themeSeg">
-              <button type="button" data-theme-val="auto">Auto</button>
-              <button type="button" data-theme-val="light">Light</button>
-              <button type="button" data-theme-val="dark">Dark</button>
-            </div>
-          </div>
-          <label class="sheet-row"><span>Colours</span><select id="paletteSelect" aria-label="Colour theme"></select></label>
-          <button type="button" class="text-btn" id="resetDisplay">Reset</button>
-          <button type="button" class="text-btn" id="reloadLatest">Reload latest version</button>
-        </div>
-      </details>
+      <button type="button" class="nav-btn" id="settingsBtn" aria-label="Display settings" aria-haspopup="dialog" aria-expanded="false" aria-controls="settingsSheet" title="Display settings">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+      </button>
     </div>
   </header>
+
+  <!-- Display Settings Sheet (frosted slide-up on mobile, sleek popover panel on desktop) -->
+  <div class="sheet-backdrop" id="settingsBackdrop" hidden></div>
+  <section class="display-sheet" id="settingsSheet" role="dialog" aria-modal="true" aria-labelledby="settingsHeading" hidden>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <header class="sheet-header">
+      <div>
+        <h2 id="settingsHeading">Display</h2>
+        <p class="secondary small">Layout, theme, motion &amp; typography</p>
+      </div>
+      <button type="button" class="btn tinted small-btn" id="settingsClose">Done</button>
+    </header>
+    <div class="sheet-scroll">
+      <div class="classic-card">
+        <div class="classic-copy">
+          <b id="classicTitle">Classic UI</b>
+          <span class="secondary small" id="classicHint">The original look. One tap, any time.</span>
+        </div>
+        <button type="button" class="btn filled small-btn" id="classicBtn">Restore Classic</button>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">
+          <span>Layout</span>
+          <small class="secondary" id="layoutHint"></small>
+        </div>
+        <div class="layout-grid" id="layoutGrid" role="group" aria-label="Layout"></div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label"><span>Appearance</span></div>
+        <div class="segmented seg-3" id="themeSeg" role="group" aria-label="Appearance">
+          <button type="button" data-theme-val="auto">Auto</button>
+          <button type="button" data-theme-val="light">Light</button>
+          <button type="button" data-theme-val="dark">Dark</button>
+        </div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label"><span>Luxury &amp; minimalist themes</span></div>
+        <div class="swatch-grid" id="luxurySwatches" role="group" aria-label="Luxury and minimalist themes"></div>
+        <div class="sheet-label sheet-label-gap"><span>Classic &amp; reading themes</span></div>
+        <div class="swatch-grid" id="classicSwatches" role="group" aria-label="Classic themes"></div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">
+          <span>Animation</span>
+          <small class="secondary" id="motionHint"></small>
+        </div>
+        <div class="segmented seg-4" id="motionSeg" role="group" aria-label="Animation level">
+          <button type="button" data-motion-val="lively">Lively</button>
+          <button type="button" data-motion-val="medium">Medium</button>
+          <button type="button" data-motion-val="subtle">Subtle</button>
+          <button type="button" data-motion-val="none">None</button>
+        </div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">
+          <span>Icon style</span>
+          <small class="secondary" id="iconHint"></small>
+        </div>
+        <div class="segmented seg-4" id="iconSeg" role="group" aria-label="Icon style">
+          <button type="button" data-icons-val="realistic">Realistic</button>
+          <button type="button" data-icons-val="emoji">Emoji</button>
+          <button type="button" data-icons-val="minimal">Minimal</button>
+          <button type="button" data-icons-val="none">None</button>
+        </div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label">
+          <span>Text size</span>
+          <output class="num" id="zoomVal">100%</output>
+        </div>
+        <div class="size-pills" id="sizePills" role="group" aria-label="Text size presets"></div>
+        <div class="fs-controls">
+          <button type="button" class="fs-btn" id="zoomOut" aria-label="Smaller text">A−</button>
+          <input type="range" id="fsRange" min="85" max="150" step="5" value="100" aria-label="Text size percentage">
+          <button type="button" class="fs-btn" id="zoomIn" aria-label="Larger text">A+</button>
+        </div>
+      </div>
+
+      <div class="sheet-block">
+        <div class="sheet-label"><span>Font family</span></div>
+        <div class="font-grid" id="fontGrid" role="group" aria-label="Font family"></div>
+      </div>
+
+      <div class="sheet-footer">
+        <button type="button" class="btn plain small-btn" id="resetDisplay">Reset defaults</button>
+        <button type="button" class="btn tinted small-btn" id="reloadLatest">Reload latest</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SMART OMNI-HUB BAR (visible in Omni-Hub layout) ===================== -->
+  <section class="wrap omni-hub" id="omniHub" aria-label="Unified smart lookup">
+    <div class="group omni-card">
+      <div class="omni-top">
+        <span class="omni-kicker">Smart Omni-Hub · Auto-detect</span>
+        <span class="badge tip omni-intent" id="omniIntent">Ready</span>
+      </div>
+      <form class="searchbar with-btn omni-form" id="omniForm" autocomplete="off">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" d="m20 20-4.2-4.2M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13Z"/></svg>
+        <input type="search" id="omniInput" placeholder="Section (PC 379), postal (560123), NRIC, phone, plate, IP, link…" spellcheck="false" aria-label="Smart auto-detect lookup">
+        <button type="submit" class="btn filled" id="omniGo">Go</button>
+      </form>
+      <div class="omni-actions" id="omniActions">
+        <button type="button" class="qjump" data-omni-sample="PC 379">PC 379</button>
+        <button type="button" class="qjump" data-omni-sample="POHA 3">POHA 3</button>
+        <button type="button" class="qjump" data-omni-sample="560123">Postal 560123</button>
+        <button type="button" class="qjump" data-omni-sample="S9012345D">NRIC check</button>
+        <button type="button" class="qjump" data-omni-sample="SBA 1234 Z">Plate check</button>
+      </div>
+    </div>
+  </section>
 
   <!-- ===================== OFFENCES ===================== -->
   <main class="wrap view" id="viewOffences">
     <div class="large-title">
-      <h1>Offences</h1>
+      <h1 data-title-view="offences">Offences</h1>
       <p class="secondary">Arrest, bail and punishment</p>
     </div>
 
     <div class="searchbar">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m20 20-4.2-4.2M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13Z"/></svg>
-      <input type="search" id="searchBox" placeholder="Search section or keyword" autocomplete="off" spellcheck="false" aria-label="Section or keyword">
+      <input type="search" id="searchBox" placeholder="Search section or keyword (e.g. PC 379, theft)" autocomplete="off" spellcheck="false" aria-label="Section or keyword">
+      <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>×</button>
     </div>
+
+    <div class="quickjump" id="quickJump" aria-label="Quick jump offences">
+      <span class="qj-label">Quick jump</span>
+      <button type="button" class="qjump" data-qjump="PC 379">PC 379</button>
+      <button type="button" class="qjump" data-qjump="PC 323">PC 323</button>
+      <button type="button" class="qjump" data-qjump="PC 420">PC 420</button>
+      <button type="button" class="qjump" data-qjump="POHA 3">POHA 3</button>
+      <button type="button" class="qjump" data-qjump="MOA 14D">MOA 14D</button>
+    </div>
+
     <div class="chips" id="statuteChips" role="tablist" aria-label="Filter by statute"></div>
 
     <p class="footnote" id="resultCount">Loading…</p>
@@ -98,15 +218,19 @@
       <div class="group list" id="results" role="listbox" aria-label="Matching offences"></div>
 
       <article class="detail group" id="detail" hidden>
+        <div class="detail-backbar" id="detailBackBar">
+          <button type="button" class="back-btn" id="detailBackBtn">← Results</button>
+          <span class="back-meta" id="detailBackMeta"></span>
+        </div>
         <header class="detail-head">
           <p class="caption" id="dStatute"></p>
           <h2 id="dSectionTitle">Section <span id="dSection"></span></h2>
           <p class="detail-offence" id="dOffence"></p>
         </header>
         <div class="status">
-          <div class="stat" id="tArrest"><span class="stat-label">Arrest without warrant</span><span class="stat-value" id="vArrest"></span></div>
-          <div class="stat" id="tBail"><span class="stat-label">Bailable</span><span class="stat-value" id="vBail"></span></div>
-          <div class="stat" id="tProcess"><span class="stat-label">Process</span><span class="stat-value" id="vProcess"></span></div>
+          <div class="stat" id="tArrest"><span class="stat-top"><span class="stat-ico" id="iArrest" aria-hidden="true"></span><span class="stat-label">Arrest without warrant</span></span><span class="stat-value" id="vArrest"></span></div>
+          <div class="stat" id="tBail"><span class="stat-top"><span class="stat-ico" id="iBail" aria-hidden="true"></span><span class="stat-label">Bailable</span></span><span class="stat-value" id="vBail"></span></div>
+          <div class="stat" id="tProcess"><span class="stat-top"><span class="stat-ico" id="iProcess" aria-hidden="true"></span><span class="stat-label">Process</span></span><span class="stat-value" id="vProcess"></span></div>
         </div>
         <dl class="facts">
           <div><dt>Maximum punishment</dt><dd id="dPunishment"></dd></div>
@@ -160,13 +284,21 @@
   <!-- ===================== CHARGE ===================== -->
   <main class="wrap view" id="viewCharge" hidden>
     <div class="large-title">
-      <h1>Charge</h1>
+      <h1 data-title-view="charge">Charge</h1>
       <p class="secondary">Type an offence code for a draft charge · CPC ss.123–124</p>
     </div>
 
     <div class="searchbar">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m20 20-4.2-4.2M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13Z"/></svg>
       <input type="search" id="cSearch" placeholder="Offence code, e.g. 379, PC 420, POHA 3" autocomplete="off" spellcheck="false" aria-label="Offence code or keyword">
+    </div>
+    <div class="quickjump" id="cQuickJump" aria-label="Quick charge templates">
+      <span class="qj-label">Quick draft</span>
+      <button type="button" class="qjump" data-cqjump="PC 379">PC 379</button>
+      <button type="button" class="qjump" data-cqjump="PC 323">PC 323</button>
+      <button type="button" class="qjump" data-cqjump="PC 420">PC 420</button>
+      <button type="button" class="qjump" data-cqjump="POHA 3">POHA 3</button>
+      <button type="button" class="qjump" data-cqjump="MOA 14D">MOA 14D</button>
     </div>
     <p class="footnote" id="cStatus">Loading…</p>
     <div class="group list" id="cResults" role="listbox" aria-label="Matching offences"></div>
@@ -182,8 +314,26 @@
         </div>
       </div>
 
-      <p class="group-label row-between"><span>Draft</span><span class="legend"><span class="fill">[ ]</span> to fill in</span></p>
+      <p class="group-label row-between">
+        <span>Draft</span>
+        <span class="legend">
+          <span class="fill">[tap to fill]</span>
+          <button type="button" class="text-btn small-link" id="cResetFills" hidden>Clear fills</button>
+        </span>
+      </p>
       <div class="group pad">
+        <div class="fill-editor" id="cFillBar" hidden>
+          <div class="fill-editor-head">
+            <label for="cFillInput" id="cFillLabel">Fill placeholder</label>
+            <button type="button" class="text-btn small-link" id="cFillClose">Done</button>
+          </div>
+          <div class="fill-editor-row">
+            <input type="text" id="cFillInput" placeholder="Type value…" autocomplete="off">
+            <button type="button" class="btn filled small-btn" id="cFillApply">Apply</button>
+            <button type="button" class="btn plain small-btn" id="cFillClearOne">Clear</button>
+          </div>
+          <div class="fill-opts" id="cFillOpts" hidden></div>
+        </div>
         <div class="charge-text" id="cOut" aria-live="polite"></div>
         <div class="actions tight"><button type="button" class="btn filled" id="cCopy">Copy draft</button></div>
       </div>
@@ -207,7 +357,7 @@
   <!-- ===================== CASE PROPERTY ===================== -->
   <main class="wrap view" id="viewExhibits" hidden>
     <div class="large-title">
-      <h1>Case property</h1>
+      <h1 data-title-view="exhibits">Case property</h1>
       <p class="secondary">CPC 2010 Part 19 · ss.364–372</p>
     </div>
     <p class="footnote" id="exStatus"></p>
@@ -269,7 +419,7 @@
   <!-- ===================== NPC ===================== -->
   <main class="wrap view" id="viewNpc" hidden>
     <div class="large-title">
-      <h1>NPC finder</h1>
+      <h1 data-title-view="npc">NPC finder</h1>
       <p class="secondary">Which Neighbourhood Police Centre covers an address</p>
     </div>
 
@@ -297,10 +447,10 @@
     </details>
   </main>
 
-<!-- ===================== OSINT ===================== -->
+  <!-- ===================== OSINT ===================== -->
   <main class="wrap view" id="viewOsint" hidden>
     <div class="large-title">
-      <h1>OSINT</h1>
+      <h1 data-title-view="osint">OSINT</h1>
       <p class="secondary">Phone, IP, domain, email, username, image, business, link, crypto, vehicle, IMEI and NRIC checks</p>
     </div>
     <div class="chips osint-tabs" id="osintTabs" role="tablist" aria-label="OSINT tools"></div>
@@ -350,32 +500,33 @@
 
   <nav class="tabbar" aria-label="Sections">
     <a class="tabbar-item" href="#" data-view="offences">
-      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m20 20-4.2-4.2M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13Z"/></svg>
+      <span class="tab-ico" data-tab-ico="offences" aria-hidden="true"></span>
       <span>Offences</span>
     </a>
     <a class="tabbar-item" href="#charge" data-view="charge">
-      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+      <span class="tab-ico" data-tab-ico="charge" aria-hidden="true"></span>
       <span>Charge</span>
     </a>
     <a class="tabbar-item" href="#exhibits" data-view="exhibits">
-      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m3 7.5 9 4.5 9-4.5M12 12v9"/></svg>
+      <span class="tab-ico" data-tab-ico="exhibits" aria-hidden="true"></span>
       <span>Property</span>
     </a>
     <a class="tabbar-item" href="#npc" data-view="npc">
-      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span class="tab-ico" data-tab-ico="npc" aria-hidden="true"></span>
       <span>NPC</span>
     </a>
     <a class="tabbar-item" href="#osint" data-view="osint">
-      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>
+      <span class="tab-ico" data-tab-ico="osint" aria-hidden="true"></span>
       <span>OSINT</span>
     </a>
   </nav>
 
   <script src="js/osint-phone.js" defer></script>
   <script src="js/osint.js" defer></script>
+  <script src="js/polish.js" defer></script>
+  <script src="js/display.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/exhibits.js" defer></script>
-  <script src="js/polish.js" defer></script>
   <script src="js/motion.js" defer></script>
 </body>
 </html>
