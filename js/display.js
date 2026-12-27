@@ -30,9 +30,8 @@
     ['none', 'None', 'No motion at all'],
   ];
   const ICONS = [
-    ['realistic', 'Realistic', 'Shaded metal and enamel badges'],
+    ['minimal', 'Minimal', 'Simple flat single-colour line icons'],
     ['emoji', 'Emoji', 'Playful emoji that move with the Animation level'],
-    ['minimal', 'Minimal', 'Crisp line icons'],
     ['none', 'None', 'Type and monograms only'],
   ];
   // id, name, light bg, light accent, dark bg, dark accent, scheme used when Appearance is Auto
@@ -87,25 +86,27 @@
   /* ---------------------------------------------------------------- state */
   const norm = (s) => String(s || '').replace(/\s+/g, ' ').trim();
   const reduced = () => reduceMq.matches;
+  const normIcons = (v) => (ICONS.some((x) => x[0] === v) ? v : 'minimal');
   const look = () => ({
     layout: root.dataset.layout || 'split',
     theme: root.dataset.theme || 'auto',
     palette: root.dataset.palette || 'default',
     motion: root.dataset.motion || 'lively',
-    icons: root.dataset.icons || 'realistic',
+    icons: normIcons(root.dataset.icons),
     font: norm(root.style.getPropertyValue('--sans')) || norm(SYS),
     fs: parseFloat(root.style.getPropertyValue('--fs')) || 1,
   });
-  const DEFAULT_LOOK = () => ({ layout: 'split', theme: 'auto', palette: 'default', motion: reduced() ? 'none' : 'lively', icons: 'realistic', font: norm(SYS), fs: 1 });
-  // Classic restores the original layout, colours, icons and motion. Text size, font and light/dark stay as the person set them.
-  const CLASSIC_LOOK = () => ({ ...look(), layout: 'classic', palette: 'default', motion: reduced() ? 'none' : 'lively', icons: 'emoji' });
-  const isClassic = (l = look()) => l.layout === 'classic' && l.palette === 'default' && l.icons === 'emoji';
+  const DEFAULT_LOOK = () => ({ layout: 'split', theme: 'auto', palette: 'default', motion: reduced() ? 'none' : 'lively', icons: 'minimal', font: norm(SYS), fs: 1 });
+  // Classic restores the original layout, colours, minimal line icons and motion. Text size, font and light/dark stay as the person set them.
+  const CLASSIC_LOOK = () => ({ ...look(), layout: 'classic', palette: 'default', motion: reduced() ? 'none' : 'lively', icons: 'minimal' });
+  const isClassic = (l = look()) => l.layout === 'classic' && l.palette === 'default' && l.icons === 'minimal';
 
   const clampFs = (v) => Math.round(Math.min(FS_MAX, Math.max(FS_MIN, v)) * 100) / 100;
   function put(l, persist) {
+    const ic = normIcons(l.icons);
     root.dataset.layout = l.layout;
     root.dataset.motion = l.motion;
-    root.dataset.icons = l.icons;
+    root.dataset.icons = ic;
     if (l.theme === 'auto') delete root.dataset.theme; else root.dataset.theme = l.theme;
     if (l.palette === 'default') delete root.dataset.palette; else root.dataset.palette = l.palette;
     if (l.font === norm(SYS)) root.style.removeProperty('--sans'); else root.style.setProperty('--sans', l.font);
@@ -113,7 +114,7 @@
     if (!persist) return;
     store.set('legis-layout', l.layout);
     store.set('legis-motion', l.motion);
-    store.set('legis-icons', l.icons);
+    store.set('legis-icons', ic);
     store.set('legis-theme', l.theme === 'auto' ? null : l.theme);
     store.set('legis-palette', l.palette === 'default' ? null : l.palette);
     store.set('legis-font', l.font === norm(SYS) ? null : l.font);
@@ -209,6 +210,7 @@
   const announce = () => window.dispatchEvent(new CustomEvent('hambalang:displaychange', { detail: look() }));
   function commit(l, persist = true) {
     put(l, persist);
+    if (store.get('legis-icons') === 'realistic') store.set('legis-icons', 'minimal');
     sync();
     announce();
   }
@@ -325,6 +327,7 @@
       }
     } catch (_) { /* file:// or odd URL */ }
 
+    if (store.get('legis-icons') === 'realistic') store.set('legis-icons', 'minimal');
     sync();
     announce();
   }

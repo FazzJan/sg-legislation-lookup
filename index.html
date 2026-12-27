@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-layout="split" data-motion="lively" data-icons="realistic">
+<html lang="en" data-layout="split" data-motion="lively" data-icons="minimal">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -35,7 +35,7 @@
       layout = pick(layout, ['split', 'editorial', 'compact', 'omni', 'classic']);
       if (layout) d.dataset.layout = layout;
       d.dataset.motion = pick(s.getItem('legis-motion'), ['lively', 'medium', 'subtle', 'none']) || (reduce ? 'none' : 'lively');
-      const icons = pick(s.getItem('legis-icons'), ['realistic', 'emoji', 'minimal', 'none']);
+      const icons = pick(s.getItem('legis-icons'), ['minimal', 'emoji', 'none']);
       if (icons) d.dataset.icons = icons;
     } catch (_) {}
   </script>
@@ -133,10 +133,9 @@
           <span>Icon style</span>
           <small class="secondary" id="iconHint"></small>
         </div>
-        <div class="segmented seg-4" id="iconSeg" role="group" aria-label="Icon style">
-          <button type="button" data-icons-val="realistic">Realistic</button>
-          <button type="button" data-icons-val="emoji">Emoji</button>
+        <div class="segmented seg-3" id="iconSeg" role="group" aria-label="Icon style">
           <button type="button" data-icons-val="minimal">Minimal</button>
+          <button type="button" data-icons-val="emoji">Emoji</button>
           <button type="button" data-icons-val="none">None</button>
         </div>
       </div>
@@ -197,7 +196,7 @@
 
     <div class="searchbar">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="m20 20-4.2-4.2M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13Z"/></svg>
-      <input type="search" id="searchBox" placeholder="Search section or keyword (e.g. PC 379, theft)" autocomplete="off" spellcheck="false" aria-label="Section or keyword">
+      <input type="search" id="searchBox" placeholder="Section or keyword (e.g. PC 379)" autocomplete="off" spellcheck="false" aria-label="Section or keyword">
       <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>×</button>
     </div>
 
