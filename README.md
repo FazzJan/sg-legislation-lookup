@@ -48,3 +48,14 @@ A scheduled Claude review runs every Monday and Thursday (2:37pm SGT) and pushes
 3. The encrypted build succeeds.
 
 If any check fails, the branch is left unmerged and the failed run shows in the Actions tab. To stop auto-merging, delete `.github/workflows/auto-merge.yml` or disable it under Actions.
+
+## Display settings
+
+The slider icon in the top bar opens the Appearance Studio (`js/display.js`). Everything is saved on the device and applies live.
+
+- **Classic UI:** one tap restores the original look (layout, colours, icons, motion). It keeps your text size and font, and the same button brings your own look back.
+- **Layouts:** Modern Split (sticky search, list and detail side by side), Atelier Editorial (serif reading column), Compact Reference (dense rows), Omni-Hub (one smart box for sections, postcodes, IDs, phones, plates), Classic Original.
+- **Themes:** Atelier Noir Gold, Quiet Luxury Ivory, Swiss Minimal, Velvet Emerald, Porcelain Silk, Daylight Frost, Champagne Frost, plus Default, Outlook blue, Navy, Forest, Sepia, High contrast. All have light and dark.
+- **Animation:** Lively, Medium, Subtle, None. Only `transform` and `opacity` are animated, and the OS reduced-motion setting starts it at None.
+- **Icons:** Realistic, Emoji, Minimal, None. Arrest, bail and process symbols stay in every style.
+- **Font and size:** system, modern sans, editorial serif, architectural grotesk, monospace and accessible fonts; S / M / L / XL, a slider or A− / A+ (the root rem is scaled, no CSS zoom). `?classic` in the address opens the Classic UI.

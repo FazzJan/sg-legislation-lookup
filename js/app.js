@@ -17,81 +17,12 @@ const BAIL_LABEL = { yes: 'Bailable', no: 'Not bailable', depends: 'Depends', ch
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-/* ---------- display settings: theme, font, text size ---------- */
-const FONTS = [
-  ['System font', "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Roboto, system-ui, sans-serif"],
-  ['Inter', "'Inter', system-ui, sans-serif"],
-  ['Roboto', "'Roboto', system-ui, sans-serif"],
-  ['Open Sans', "'Open Sans', system-ui, sans-serif"],
-  ['Lato', "'Lato', system-ui, sans-serif"],
-  ['Source Sans 3', "'Source Sans 3', system-ui, sans-serif"],
-  ['IBM Plex Sans', "'IBM Plex Sans', system-ui, sans-serif"],
-  ['Atkinson Hyperlegible', "'Atkinson Hyperlegible', system-ui, sans-serif"],
-  ['Nunito', "'Nunito', system-ui, sans-serif"],
-  ['Merriweather (serif)', "'Merriweather', Georgia, serif"],
-  ['Lora (serif)', "'Lora', Georgia, serif"],
-];
-const ZOOMS = [0.85, 0.9, 1, 1.1, 1.2, 1.35, 1.5];
-// Colour themes (css/style.css, "colour themes"): each has a light and a dark version, so Appearance still applies.
-const PALETTES = [['default', 'Default (iOS)'], ['outlook', 'Outlook blue'], ['navy', 'Navy'], ['forest', 'Forest green'], ['sepia', 'Sepia (reading)'], ['contrast', 'High contrast']];
+/* ---------- display settings (theme, layout, motion, icons, font, size) live in js/display.js ---------- */
 const root = document.documentElement;
-const store = {
-  get: (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } },
-  set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (_) {} },
-};
-function applyTheme(t) {
-  if (t === 'auto') { delete root.dataset.theme; store.set('legis-theme', null); }
-  else { root.dataset.theme = t; store.set('legis-theme', t); }
-  document.querySelectorAll('#themeSeg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeVal === t)));
-  syncThemeColor();
-}
-function applyPalette(p) {
-  if (!PALETTES.some(([k]) => k === p)) p = 'default';
-  if (p === 'default') { delete root.dataset.palette; store.set('legis-palette', null); }
-  else { root.dataset.palette = p; store.set('legis-palette', p); }
-  $('paletteSelect').value = p;
-  syncThemeColor();
-}
-// Browser / status bar colour: the stock values for the default look, the theme's background otherwise.
-function syncThemeColor() {
-  const metas = document.querySelectorAll('meta[name="theme-color"]');
-  metas.forEach((m) => { if (!m.dataset.orig) m.dataset.orig = m.getAttribute('content'); });
-  const bg = root.dataset.palette ? getComputedStyle(root).getPropertyValue('--bg').trim() : '';
-  metas.forEach((m) => m.setAttribute('content', bg || m.dataset.orig));
-}
-function applyFont(stack) {
-  root.style.setProperty('--sans', stack); store.set('legis-font', stack);
-  $('fontSelect').value = stack;
-}
-function applyZoom(z) {
-  root.style.setProperty('--zoom', z); store.set('legis-zoom', String(z));
-  $('zoomVal').textContent = `${Math.round(z * 100)}%`;
-}
-function initSettings() {
-  $('fontSelect').innerHTML = FONTS.map(([n, st]) => `<option value="${esc(st)}" style="font-family:${esc(st)}">${esc(n)}</option>`).join('');
-  $('fontSelect').value = store.get('legis-font') || FONTS[0][1];
-  $('fontSelect').addEventListener('change', (e) => applyFont(e.target.value));
-  let z = parseFloat(store.get('legis-zoom')) || 1;
-  applyZoom(z);
-  const step = (d) => {
-    const i = ZOOMS.findIndex((x) => Math.abs(x - z) < 0.001);
-    z = ZOOMS[Math.min(ZOOMS.length - 1, Math.max(0, (i < 0 ? 2 : i) + d))];
-    applyZoom(z);
-  };
-  $('zoomIn').addEventListener('click', () => step(1));
-  $('zoomOut').addEventListener('click', () => step(-1));
-  document.querySelectorAll('#themeSeg button').forEach((b) => b.addEventListener('click', () => applyTheme(b.dataset.themeVal)));
-  applyTheme(store.get('legis-theme') || 'auto');
-  $('paletteSelect').innerHTML = PALETTES.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join('');
-  $('paletteSelect').addEventListener('change', (e) => applyPalette(e.target.value));
-  applyPalette(store.get('legis-palette') || 'default');
-  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncThemeColor); } catch (_) {}
-  $('resetDisplay').addEventListener('click', () => {
-    z = 1; applyZoom(1); applyFont(FONTS[0][1]); applyTheme('auto'); applyPalette('default');
-  });
-  document.addEventListener('click', (e) => { if (!e.target.closest('#settings')) $('settings').open = false; });
-}
-initSettings();
+// Icon style comes from js/polish.js (Realistic / Emoji / Minimal / None); fall back to the plain emoji if it is missing.
+const rowIco = (r) => (window.HambalangIcons ? window.HambalangIcons.rowBadgeHtml(r, categoryEmoji(r)) : emojiSpan(r));
+// Arrest / bail / process symbols stay in every icon style, so the colour is never the only signal.
+const statIco = (kind, role) => (window.HambalangIcons ? window.HambalangIcons.statusIconHtml(kind, role) : '');
 $('reloadLatest').addEventListener('click', () => forceUpdate());
 
 /* ---------- links ---------- */
@@ -193,6 +124,7 @@ function categoryEmoji(r) {
 const emojiSpan = (r) => `<span class="row-emoji" aria-hidden="true">${categoryEmoji(r)}</span>`;
 function renderResults() {
   const q = els.search.value;
+  $('searchClear').hidden = !q;
   els.results.innerHTML = '';
   state.active = -1;
   if (!q.trim()) {
@@ -213,7 +145,7 @@ function renderResults() {
     b.setAttribute('role', 'option');
     b.setAttribute('aria-selected', String(state.selected === r));
     b.innerHTML = `<span class="row-sec">${esc(r.section)}</span>
-      <span><div class="row-title">${emojiSpan(r)}${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}</div></span>
+      <span><div class="row-title">${rowIco(r)}<span class="row-title-text">${esc(r.offence)}</span></div><div class="row-act">${esc(r.act.short)}</div></span>
       <span class="badge ${r.arrest}">${ARREST_LABEL[r.arrest]}</span>`;
     b.addEventListener('click', () => select(r, true));
     b.dataset.i = i;
@@ -270,6 +202,10 @@ function select(r, fromClick) {
   setTile('tBail', 'vBail', bailKind, BAIL_LABEL[r.bail]);
   const proc = /^(warrant|summons)$/i.test(r.process || '') ? r.process : (r.process ? 'See detail' : '—');
   setTile('tProcess', 'vProcess', '', proc);
+  $('iArrest').innerHTML = statIco(r.arrest, 'arrest');
+  $('iBail').innerHTML = statIco(bailKind, 'bail');
+  $('iProcess').innerHTML = statIco(r.process, 'process');
+  $('detailBackMeta').textContent = `${r.act.short} s.${r.section}`;
   $('dPunishment').textContent = r.punishment || '—';
   $('dArrestText').textContent = r.arrestText || ARREST_LABEL[r.arrest];
   const showBail = r.bailText && !/^(not )?bailable$/i.test(r.bailText);
@@ -335,9 +271,9 @@ function renderQuick() {
   const bailKind = { yes: 'no', no: 'yes' }[bail] || bail;
   els.quickOut.innerHTML = `
     <div class="status">
-      <div class="stat ${arrest}"><span class="stat-label">Arrest without warrant</span><span class="stat-value">${ARREST_LABEL[arrest]}</span></div>
-      <div class="stat ${bailKind}"><span class="stat-label">Bailable</span><span class="stat-value">${BAIL_LABEL[bail]}</span></div>
-      <div class="stat"><span class="stat-label">Process (CPC default)</span><span class="stat-value">${cpc.process}</span></div>
+      <div class="stat ${arrest}"><span class="stat-top"><span class="stat-ico" aria-hidden="true">${statIco(arrest, 'arrest')}</span><span class="stat-label">Arrest without warrant</span></span><span class="stat-value">${ARREST_LABEL[arrest]}</span></div>
+      <div class="stat ${bailKind}"><span class="stat-top"><span class="stat-ico" aria-hidden="true">${statIco(bailKind, 'bail')}</span><span class="stat-label">Bailable</span></span><span class="stat-value">${BAIL_LABEL[bail]}</span></div>
+      <div class="stat"><span class="stat-top"><span class="stat-ico" aria-hidden="true">${statIco(cpc.process, 'process')}</span><span class="stat-label">Process (CPC default)</span></span><span class="stat-value">${cpc.process}</span></div>
     </div>
     <p class="secondary">CPC 2010 First Schedule, offences against other laws: ${serious
       ? 'punishable with death or imprisonment for 3 years and upwards → may arrest without warrant, warrant, not bailable.'
@@ -369,6 +305,101 @@ document.addEventListener('keydown', (e) => {
 });
 els.qAct.addEventListener('change', renderQuick);
 els.qTerm.addEventListener('change', renderQuick);
+
+/* ---------- search helpers: clear, quick jump, back to results, Omni-Hub ---------- */
+function setFilterAll() {
+  state.filter = 'all';
+  els.chips.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-selected', String(x.dataset.id === 'all')));
+}
+$('searchClear').addEventListener('click', () => { els.search.value = ''; renderResults(); els.search.focus(); });
+$('quickJump').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-qjump]');
+  if (!b) return;
+  setFilterAll();
+  els.search.value = b.dataset.qjump;
+  renderResults();
+  if (state.matches[0]) select(state.matches[0], true);
+});
+$('cQuickJump').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-cqjump]');
+  if (!b) return;
+  await rowsReady;
+  $('cSearch').value = b.dataset.cqjump;
+  renderChargeResults();
+  const first = $('cResults').querySelector('.row');
+  if (first) first.click();
+});
+$('detailBackBtn').addEventListener('click', () => {
+  els.detail.hidden = true;
+  els.layout.classList.remove('has-detail');
+  state.selected = null;
+  history.replaceState(null, '', location.pathname + location.search);
+  els.results.querySelectorAll('.row').forEach((b) => b.setAttribute('aria-selected', 'false'));
+  els.results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+// Row icons depend on the icon style, so redraw the lists when it changes (not on every size or colour tweak).
+let lastIconStyle = root.dataset.icons;
+window.addEventListener('hambalang:displaychange', () => {
+  if (root.dataset.icons === lastIconStyle) return;
+  lastIconStyle = root.dataset.icons;
+  if (state.rows.length) renderResults();
+});
+
+// Omni-Hub: one box that works out whether you typed a section, a postal code, an address or an OSINT target.
+const OMNI_TOOL = { phone: 'Phone', ip: 'IP · VPN · Tor', domain: 'Domain', email: 'Email', uen: 'UEN · ACRA', link: 'Link check', crypto: 'Crypto wallet', vehicle: 'Vehicle plate', imei: 'IMEI', nric: 'NRIC · FIN', mykad: 'Malaysian IC' };
+function omniIntent(q) {
+  const s = q.trim();
+  if (!s) return { kind: 'idle', label: 'Ready' };
+  if (/^(?:s(?:ingapore)?\s*)?\d{6}$/i.test(s)) return { kind: 'npc', label: 'Postal code → NPC' };
+  if (/^(?:[a-z]{1,8}\s+)?\d{1,4}[a-z]{0,2}(?:\([^)]*\))*$/i.test(s)) return { kind: 'offence', label: 'Offence section' };
+  const tool = window.__osint && window.__osint.detect ? window.__osint.detect(s) : null;
+  if (tool) return { kind: 'osint', tool, label: `OSINT · ${OMNI_TOOL[tool] || tool}` };
+  // A plate-shaped entry goes to the vehicle check even when its check letter is wrong (that tool lists the likely misreads).
+  if (/^[A-Z]{1,3}\s?\d{1,4}\s?[A-Z]$/i.test(s) && !/^(?:PC|POHA|MOA)\s/i.test(s)) return { kind: 'osint', tool: 'vehicle', label: `OSINT · ${OMNI_TOOL.vehicle}` };
+  if (state.rows.length && search(s, 'all').length) return { kind: 'offence', label: 'Offence search' };
+  if (/\d/.test(s) && /[a-z]/i.test(s) && s.length > 5) return { kind: 'npc', label: 'Address → NPC' };
+  return { kind: 'offence', label: 'Offence search' };
+}
+function goView(v, hash) {
+  history.pushState(null, '', v === 'offences' ? location.pathname : `#${hash || v}`);
+  showView();
+  window.scrollTo({ top: 0 });
+}
+async function omniRun(q) {
+  const it = omniIntent(q);
+  const s = q.trim();
+  if (it.kind === 'idle') return;
+  if (it.kind === 'npc') {
+    goView('npc');
+    $('npcInput').value = s;
+    await loadNpc();
+    npcSearch(s);
+  } else if (it.kind === 'osint') {
+    goView('osint', `osint/${it.tool}`);
+    $('osintInput').value = s;
+    $('osintGo').click();
+  } else {
+    goView('offences');
+    setFilterAll();
+    els.search.value = s;
+    renderResults();
+    if (state.matches[0]) select(state.matches[0], false);
+  }
+}
+$('omniInput').addEventListener('input', () => {
+  const it = omniIntent($('omniInput').value);
+  $('omniIntent').textContent = it.label;
+  // On the Offences tab the list follows the box as you type.
+  if (it.kind === 'offence' && currentView() === 'offences') { setFilterAll(); els.search.value = $('omniInput').value.trim(); renderResults(); }
+});
+$('omniForm').addEventListener('submit', (e) => { e.preventDefault(); omniRun($('omniInput').value); });
+$('omniActions').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-omni-sample]');
+  if (!b) return;
+  $('omniInput').value = b.dataset.omniSample;
+  $('omniInput').dispatchEvent(new Event('input'));
+  omniRun(b.dataset.omniSample);
+});
 
 /* ---------- views ---------- */
 let guideLoaded = false;
@@ -453,6 +484,8 @@ function actFromToken(tok) {
 function chargeSearch(q) { return search(q, 'all'); }
 
 let chargeRow = null;
+let chargeFills = {};   // placeholder label -> what the officer typed
+let fillLabel = null;   // placeholder currently open in the fill editor
 async function loadCharge() {
   if (!chargeLoaded) {
     chargeLoaded = true;
@@ -497,7 +530,7 @@ function renderChargeResults(keepSelection) {
     b.setAttribute('aria-selected', String(chargeRow === r));
     const tpl = findTemplate(r.section, r.act.id);
     b.innerHTML = `<span class="row-sec">${esc(r.section)}</span>
-      <span><div class="row-title">${emojiSpan(r)}${esc(r.offence)}</div><div class="row-act">${esc(r.act.short)}${tpl ? ' · full template' : ''}</div></span>
+      <span><div class="row-title">${rowIco(r)}<span class="row-title-text">${esc(r.offence)}</span></div><div class="row-act">${esc(r.act.short)}${tpl ? ' · full template' : ''}</div></span>
       <span class="badge ${r.arrest}">${ARREST_LABEL[r.arrest]}</span>`;
     b.addEventListener('click', () => { selectCharge(r); $('cResults').innerHTML = ''; $('cSearch').value = `${r.act.short} ${r.section}`; $('cStatus').textContent = ''; });
     $('cResults').appendChild(b);
@@ -515,6 +548,7 @@ function selectCharge(r) {
   $('cAmalg').disabled = death;
   $('amalgHint').textContent = death ? 'Not allowed: punishable with death · CPC s.124(4)(a)(iii)' : 'Several incidents in one charge · CPC s.124(4)';
   $('cS34').checked = false; $('cAttempt').checked = false; $('cAmalg').checked = false;
+  chargeFills = {}; closeFill();
   history.replaceState(null, '', `#charge/${r.act.id}/${encodeURIComponent(r.section)}`);
   renderCharge();
   $('cDraftWrap').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -528,7 +562,14 @@ function buildCharge(r, sample, ex) {
   // ex: a worked example from the template ({values, accused, when, s34, attempt, amalgamated}); implies sample.
   if (ex) sample = true;
   const S = ex ? { ...SAMPLE, ...(ex.accused || {}), ...(ex.when || {}), ...(ex.amalgamated && typeof ex.amalgamated === 'object' ? ex.amalgamated : {}) } : SAMPLE;
-  const ph = (label) => `<span class="fill">[${esc(label)}]</span>`;
+  // In the editable draft each placeholder is a tappable pill (see the fill editor); samples and worked examples stay plain.
+  const ph = (label) => {
+    if (sample) return `<span class="fill">[${esc(label)}]</span>`;
+    const v = chargeFills[label];
+    return v
+      ? `<button type="button" class="fill-pill filled" data-fill="${esc(label)}">${esc(v)}</button>`
+      : `<button type="button" class="fill-pill" data-fill="${esc(label)}">[${esc(label)}]</button>`;
+  };
   const F = (label, v) => (sample ? esc(v) : ph(label));
   const flag = (k, id) => (ex ? !!ex[k] : $(id).checked);
   const t = findTemplate(r.section, r.act.id);
@@ -627,10 +668,52 @@ function renderCharge() {
   if (!chargeRow) return;
   const d = buildCharge(chargeRow, false);
   $('cOut').innerHTML = d.html;
+  $('cResetFills').hidden = !Object.keys(chargeFills).length;
+  markEditing();
   $('cSample').innerHTML = buildCharge(chargeRow, true).html;
   $('cNotes').innerHTML = d.notes.map((n) => `<li>${esc(n)}</li>`).join('');
   renderExamples();
 }
+/* ---------- fill editor: tap a [placeholder] in the draft to type its value ---------- */
+const longDate = (d) => `${ORD(d.getDate())} ${d.toLocaleDateString('en-GB', { month: 'long' })} ${d.getFullYear()}`;
+function markEditing() {
+  $('cOut').querySelectorAll('.fill-pill').forEach((b) => b.classList.toggle('editing', b.dataset.fill === fillLabel));
+}
+function openFill(label) {
+  fillLabel = label;
+  $('cFillBar').hidden = false;
+  $('cFillLabel').textContent = `Fill in: ${label.length > 60 ? `${label.slice(0, 58)}…` : label}`;
+  $('cFillInput').value = chargeFills[label] || '';
+  const opts = label.includes(' / ') ? label.split(' / ') : [];
+  if (/date/i.test(label)) opts.push(longDate(new Date()));
+  $('cFillOpts').hidden = !opts.length;
+  $('cFillOpts').innerHTML = opts.map((o) => `<button type="button" class="fill-opt-btn" data-v="${esc(o)}">${esc(o)}</button>`).join('');
+  markEditing();
+  $('cFillInput').focus({ preventScroll: true });
+}
+function closeFill() {
+  fillLabel = null;
+  $('cFillBar').hidden = true;
+  markEditing();
+}
+function applyFill(value) {
+  if (fillLabel == null) return;
+  const v = String(value).trim();
+  if (v) chargeFills[fillLabel] = v; else delete chargeFills[fillLabel];
+  closeFill();
+  renderCharge();
+}
+$('cOut').addEventListener('click', (e) => { const b = e.target.closest('.fill-pill'); if (b) openFill(b.dataset.fill); });
+$('cFillApply').addEventListener('click', () => applyFill($('cFillInput').value));
+$('cFillInput').addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') { e.preventDefault(); applyFill($('cFillInput').value); }
+  else if (e.key === 'Escape') closeFill();
+});
+$('cFillClearOne').addEventListener('click', () => applyFill(''));
+$('cFillClose').addEventListener('click', closeFill);
+$('cFillOpts').addEventListener('click', (e) => { const b = e.target.closest('[data-v]'); if (b) applyFill(b.dataset.v); });
+$('cResetFills').addEventListener('click', () => { chargeFills = {}; closeFill(); renderCharge(); });
+
 function renderExamples() {
   const t = findTemplate(chargeRow.section, chargeRow.act.id);
   const list = (t && t.examples) || [];

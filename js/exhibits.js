@@ -122,7 +122,7 @@
 
   let seq = 0;
   const exhibits = [];
-  const blank = () => ({ uid: ++seq, type: 'phone', qty: 1, v: {}, mark: '', seal: '', date: '', place: '', officer: '', power: '35c', value: '', owner: '', basis: '', status: 'relevant', order: '', reason: '' });
+  const blank = () => ({ uid: ++seq, type: 'phone', qty: 1, v: {}, mark: '', seal: '', date: '', place: '', officer: '', power: '35c', value: '', owner: '', basis: '', status: 'relevant', order: '', reason: '', _open: false });
 
   const describe = (x) => {
     const t = TYPES[x.type] || TYPES.other;
@@ -149,7 +149,14 @@
     return due;
   };
 
-  /* ---------- exhibit cards ---------- */
+  /* ---------- exhibit cards (preserves open details on every re-render) ---------- */
+  function snapshotOpenStates() {
+    el('exList').querySelectorAll('.ex-card').forEach((node) => {
+      const x = exhibits.find((y) => y.uid === +node.dataset.uid);
+      const det = node.querySelector('details.ex-more');
+      if (x && det) x._open = det.open;
+    });
+  }
   function fieldInput(x, key, label, ph, kind = 'text') {
     const val = key.startsWith('v.') ? x.v[key.slice(2)] : x[key];
     return `<label>${h(label)}<input type="${kind}" data-k="${h(key)}" value="${h(val ?? '')}" placeholder="${h(ph || '')}" autocomplete="off" spellcheck="false"></label>`;
@@ -159,6 +166,7 @@
   }
   function card(x, i) {
     const t = TYPES[x.type];
+    const isOpen = x._open || !!x.date;
     return `<article class="ex-card group pad" data-uid="${x.uid}">
       <header class="ex-head">
         <b class="ex-mark">Exhibit ${h(markOf(x, i))}</b>
@@ -177,7 +185,7 @@
         ${fieldInput(x, 'mark', 'Exhibit mark (blank = automatic)', markOf(x, i))}
         ${fieldInput(x, 'seal', 'Bag or seal number', 'SPF 1234567')}
       </div>
-      <details class="inner-disclosure ex-more"${x.date ? ' open' : ''}>
+      <details class="inner-disclosure ex-more"${isOpen ? ' open' : ''}>
         <summary>Seizure and disposal details</summary>
         <div class="form-grid">
           <label>Date of seizure<input type="date" data-k="date" value="${h(x.date)}"></label>
@@ -195,6 +203,7 @@
     </article>`;
   }
   function renderCards() {
+    snapshotOpenStates();
     el('exList').innerHTML = exhibits.map(card).join('');
     el('exEmpty').hidden = exhibits.length > 0;
     renderReport();
@@ -316,14 +325,21 @@
     const x = exhibits.find((y) => y.uid === +node.dataset.uid);
     const i = exhibits.indexOf(x);
     if (b.dataset.act === 'copy') copy(describe(x), 'Description copied');
-    if (b.dataset.act === 'dup') { exhibits.splice(i + 1, 0, { ...x, uid: ++seq, v: { ...x.v }, mark: '' }); renderCards(); }
-    if (b.dataset.act === 'del') { exhibits.splice(i, 1); renderCards(); }
+    if (b.dataset.act === 'dup') { snapshotOpenStates(); exhibits.splice(i + 1, 0, { ...x, uid: ++seq, v: { ...x.v }, mark: '', _open: x._open }); renderCards(); }
+    if (b.dataset.act === 'del') { snapshotOpenStates(); exhibits.splice(i, 1); renderCards(); }
   }
   function init() {
     if (!el('exList')) return;
     el('exList').addEventListener('input', onInput);
     el('exList').addEventListener('change', onInput);
     el('exList').addEventListener('click', onClick);
+    el('exList').addEventListener('toggle', (e) => {
+      if (e.target && e.target.matches('details.ex-more')) {
+        const node = e.target.closest('[data-uid]');
+        const x = node && exhibits.find((y) => y.uid === +node.dataset.uid);
+        if (x) x._open = e.target.open;
+      }
+    }, true);
     el('exAdd').addEventListener('click', () => {
       const x = blank();
       const last = exhibits[exhibits.length - 1];
@@ -334,7 +350,19 @@
       const sel = cards[cards.length - 1] && cards[cards.length - 1].querySelector('select');
       if (sel) sel.focus();
     });
-    el('exPrefix').addEventListener('input', renderCards);
+    el('exPrefix').addEventListener('input', () => {
+      // Update marks & report without collapsing cards or losing prefix focus
+      el('exList').querySelectorAll('.ex-card').forEach((node, i) => {
+        const x = exhibits[i];
+        if (!x) return;
+        const m = markOf(x, i);
+        const mk = node.querySelector('.ex-mark');
+        if (mk) mk.textContent = `Exhibit ${m}`;
+        const minp = node.querySelector('[data-k="mark"]');
+        if (minp) minp.placeholder = m;
+      });
+      renderReport();
+    });
     el('exCopyAll').addEventListener('click', () => copy(exhibits.map((x, i) => `${markOf(x, i)}  ${describe(x)}`).join('\n'), 'Exhibit list copied'));
     ['rCase', 'rOffence', 'rOfficer', 'rCourt', 'rDate', 'rAttach'].forEach((id) => el(id).addEventListener('input', renderReport));
     el('rCopy').addEventListener('click', () => copy(el('rOut').textContent, 'Report draft copied'));
