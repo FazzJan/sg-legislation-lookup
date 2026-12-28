@@ -66689,6 +66689,416 @@
      }
     }
    ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "29(1)",
+   "title": "Supplying an unapproved gaming machine",
+   "punishable": "section 29(2){pen:under} of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "thing",
+     "label": "Object supplied",
+     "placeholder": "one jackpot machine"
+    },
+    {
+     "id": "to",
+     "label": "Supplied to",
+     "placeholder": "one Lim Ah Seng"
+    },
+    {
+     "id": "use",
+     "label": "Gambling service it was to be used in",
+     "placeholder": "the provision of a jackpot machine gaming service at the back room of a coffee shop"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did supply to {to} {thing}, being a gaming machine that is not an approved gaming machine, when you knew or ought reasonably to have known that the said object was to be used in the provision of a gambling service outside of a casino, namely {use}, and you knew that, or were reckless as to whether, the said object was not an approved gaming machine",
+   "notes": [
+    "s.29(1): (a) supplies or takes part in the supply of any object or thing to another; (b) it is a gaming machine that is not an approved gaming machine; (c) the person knows or ought reasonably to have known it is to be used in providing a gambling service outside a casino; and (d) knows that, or is reckless as to whether, it is not approved.",
+    "'Supply' (s.29(4)) includes selling, bartering, offering for sale, giving away for advertisement or trade, and doing so as an agent or broker. Exceptions in s.29(3) cover certain supplies to or by licensees and pending applications.",
+    "Max (s.29(2)): (a) fine up to $500,000 and imprisonment up to 7 years (imprisonment mandatory); (b) repeat offender: fine up to $700,000 and imprisonment up to 10 years. Arrestable (s.29(5)).",
+    "Evidence: the machines and their examination, delivery records, payments, chats with the recipient and confirmation that the machine is not approved.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Jackpot machine delivered to a coffee shop back room",
+     "scenario": "The accused delivered and installed an unapproved jackpot machine for the operator of a coffee shop and was paid by PayNow.",
+     "values": {
+      "thing": "one jackpot machine",
+      "to": "one Lim Ah Seng",
+      "use": "the provision of a jackpot machine gaming service in the back room of the said coffee shop",
+      "pen": 0
+     },
+     "tips": [
+      "Seize the machine and have it examined; the operator may be charged under s.18."
+     ],
+     "accused": {
+      "name": "Tan Boon Kiat",
+      "id": "NRIC No. S7412563D",
+      "age": "52"
+     },
+     "when": {
+      "date": "3rd November 2026",
+      "time": "4.20 pm",
+      "place": "the coffee shop at Blk 85 Bedok North Street 4 #01-119"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "30(1)",
+   "title": "Gambling with an underaged individual",
+   "punishable": "section 30(3) of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Limb",
+     "type": "select",
+     "options": [
+      "gambling with an underaged individual, namely {who}",
+      "gambling with another person, namely {other}, on behalf of an underaged individual, namely {who}"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "who",
+     "label": "Underaged individual (name and age)",
+     "placeholder": "one Muhammad Aiman, aged 17 years"
+    },
+    {
+     "id": "other",
+     "label": "Other gambler (limb (b) only; otherwise type 'not applicable')",
+     "placeholder": "not applicable"
+    },
+    {
+     "id": "how",
+     "label": "What happened (to wit)",
+     "placeholder": "accepting a bet of S$20 on a football match from him"
+    }
+   ],
+   "particulars": "did engage in {mode}, such gambling not being social gambling, to wit, by {how}",
+   "notes": [
+    "s.30(1): engaging in gambling (not social gambling) (a) with an underaged individual, or (b) with another person on behalf of an underaged individual. The statutory illustrations include accepting a bet, letting the person play a gaming machine, and selling a lottery ticket. Strict liability (s.30(5)).",
+    "Defences, on a balance of probabilities (s.30(2)): reasonable grounds to believe, with reasonable inquiries, that the gambler was not underaged; or reasonable acceptance of evidence purporting to show it.",
+    "'Underaged individual' depends on the type of gambling (s.13 and the table there: 18 or 21 years). Check the table before charging. Limb (b) does not apply to playing a gaming machine (s.30(4)).",
+    "Max (s.30(3)): fine up to $300,000 or imprisonment up to 6 years or both. Arrest without warrant under the CPC term default.",
+    "Evidence: proof of age, betting records or tickets, and what proof of age was asked for.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Bookie accepting a schoolboy's football bet",
+     "scenario": "The accused, an illegal bookmaker, accepted a S$20 football bet from a 16-year-old and asked for no proof of age.",
+     "values": {
+      "mode": 0,
+      "who": "one Muhammad Aiman, aged 16 years",
+      "other": "not applicable",
+      "how": "accepting a bet of S$20 on an English Premier League football match from the said Muhammad Aiman through a WhatsApp message"
+     },
+     "tips": [
+      "Also consider s.18 for conducting the betting operation."
+     ],
+     "accused": {
+      "name": "Teo Kian Hwee",
+      "id": "NRIC No. S6834125C",
+      "age": "58"
+     },
+     "when": {
+      "date": "10th October 2026",
+      "time": "8.30 pm",
+      "place": "Blk 406 Ang Mo Kio Avenue 10 #05-1163"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "34(1)",
+   "title": "Sending a gambling inducement to an underaged individual",
+   "punishable": "section 34(2) of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Sent or caused to be sent",
+     "type": "select",
+     "options": [
+      "send",
+      "cause to be sent"
+     ]
+    },
+    {
+     "id": "who",
+     "label": "Underaged individual (name and age)",
+     "placeholder": "one Muhammad Aiman, aged 17 years"
+    },
+    {
+     "id": "what",
+     "label": "The inducement (to wit)",
+     "placeholder": "a WhatsApp message inviting him to place bets on football matches with you"
+    }
+   ],
+   "particulars": "did {mode} to an underaged individual, namely {who}, an inducement to gamble that is not social gambling, to wit, {what}",
+   "notes": [
+    "s.34(1): sending, or causing to be sent, to an underaged individual any inducement to gamble that is not social gambling. Strict liability (s.34(5)). See s.16 for the meaning of 'inducement to gamble'.",
+    "Defences: s.86(1), and s.34(3) (no direct or indirect benefit and not sent in the course of business). It does not matter if the gambling actually done differs from what was invited, if it was a probable consequence (s.34(4)).",
+    "Max (s.34(2)): fine up to $300,000 or imprisonment up to 6 years or both. Arrest without warrant under the CPC term default.",
+    "Evidence: the message and sender number, subscriber records, proof of the recipient's age, and any commission or benefit.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Recruiter messaging a student",
+     "scenario": "The accused, who earned commission for signing up punters, messaged a 17-year-old an invitation to bet on football with a link and odds.",
+     "values": {
+      "mode": 0,
+      "who": "one Muhammad Aiman, aged 17 years",
+      "what": "a WhatsApp message containing a link and odds inviting him to place bets on football matches"
+     },
+     "tips": [
+      "Get the recipient's phone and the accused's commission records."
+     ],
+     "accused": {
+      "name": "Goh Chee Keong",
+      "id": "NRIC No. S9234821D",
+      "age": "34"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "3.15 pm",
+      "place": "Blk 152 Yishun Street 11 #04-210"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "35(1)",
+   "title": "Employing a person below 21 to conduct unlawful gambling",
+   "punishable": "section 35(1) of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "who",
+     "label": "Young person (name and age)",
+     "placeholder": "one Lee Jia Hao, aged 19 years"
+    },
+    {
+     "id": "what",
+     "label": "Conducting",
+     "type": "select",
+     "options": [
+      "a betting operation",
+      "gaming",
+      "a lottery"
+     ]
+    },
+    {
+     "id": "how",
+     "label": "Work done (to wit)",
+     "placeholder": "collecting bets from punters at your instruction"
+    }
+   ],
+   "particulars": "did employ in Singapore an individual below 21 years of age, namely {who}, to conduct {what} in or from Singapore in accordance with arrangements made by you, to wit, by {how}",
+   "notes": [
+    "s.35(1): employing an individual below 21 (a 'young person') to conduct a betting operation, gaming or a lottery in or from Singapore under arrangements made by the employer. 'Employ' includes engaging without a contract and causing or permitting the person to be employed or engaged (s.35(2)).",
+    "Defences, on a balance of probabilities (s.35(3)): reasonable grounds to believe, with reasonable inquiries, that the person was not a young person; or reasonable acceptance of evidence purporting to show it. Licensees may employ young persons for certain office work inside enclosed premises (s.35(4)).",
+    "Max (s.35(1)): fine up to $300,000 or imprisonment up to 6 years or both. Arrest without warrant under the CPC term default.",
+    "Evidence: proof of age, chats giving instructions, payments to the young person and the betting records.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Syndicate using a 19-year-old as a runner",
+     "scenario": "The accused paid a 19-year-old S$50 a day to collect number-lottery bets at a coffee shop.",
+     "values": {
+      "who": "one Lee Jia Hao, aged 19 years",
+      "what": 2,
+      "how": "collecting bets on an unlicensed number lottery from members of the public at your instruction, for payment of S$50 a day"
+     },
+     "tips": [
+      "Charge the conduct of the lottery separately under s.18."
+     ],
+     "accused": {
+      "name": "Ong Ah Kow",
+      "id": "NRIC No. S5923418H",
+      "age": "67"
+     },
+     "when": {
+      "date": "6th November 2026",
+      "time": "1.00 pm",
+      "place": "the coffee shop at Blk 101 Yishun Avenue 5 #01-51"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "37(1)",
+   "title": "Providing credit for unlawful gambling",
+   "punishable": "section 37(2){pen:under} of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Offered or provided",
+     "type": "select",
+     "options": [
+      "offer",
+      "provide"
+     ]
+    },
+    {
+     "id": "to",
+     "label": "To whom",
+     "placeholder": "one Lim Wei Ming"
+    },
+    {
+     "id": "credit",
+     "label": "Credit",
+     "placeholder": "credit of S$5,000"
+    },
+    {
+     "id": "gambling",
+     "label": "Unlawful gambling",
+     "placeholder": "betting with an unlicensed bookmaker on football matches"
+    },
+    {
+     "id": "pen",
+     "label": "Punishment",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did {mode} to {to} {credit}, when you knew or ought reasonably to have known that the said credit was intended to be used for unlawful gambling, namely {gambling}",
+   "notes": [
+    "s.37(1): a person offers or provides credit to another and knows, or ought reasonably to have known, that the credit is intended to be used for unlawful gambling.",
+    "Max (s.37(2)): (a) fine up to $200,000 and imprisonment up to 4 years (imprisonment mandatory); (b) repeat offender: fine up to $300,000 and imprisonment up to 7 years. Arrestable (s.37(3)).",
+    "If the lending is by an unlicensed moneylender, also consider the Moneylenders Act 2008.",
+    "Evidence: credit records and ledgers, chats about the bets, transfers and the borrower's statement.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Bookie extending betting credit",
+     "scenario": "The accused let a punter bet up to S$5,000 on credit with an unlicensed bookmaker and recorded the debt in a chat.",
+     "values": {
+      "mode": 1,
+      "to": "one Lim Wei Ming",
+      "credit": "betting credit of S$5,000",
+      "gambling": "betting with an unlicensed bookmaker on football matches",
+      "pen": 0
+     },
+     "tips": [
+      "Extract the chats and tally the credit and repayments."
+     ],
+     "accused": {
+      "name": "Ng Kok Wah",
+      "id": "NRIC No. S7023681J",
+      "age": "56"
+     },
+     "when": {
+      "date": "21st October 2026",
+      "time": "10.45 pm",
+      "place": "Blk 634 Ang Mo Kio Avenue 6 #03-5122"
+     }
+    }
+   ]
+  },
+  {
+   "act": "GCA2022",
+   "section": "113(2)",
+   "title": "Obstructing an officer in the discharge of duties under the Gambling Control Act",
+   "punishable": "section 113(2) of the Gambling Control Act 2022",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "How obstructed",
+     "type": "select",
+     "options": [
+      "refuse to give access to",
+      "obstruct",
+      "hinder",
+      "delay"
+     ]
+    },
+    {
+     "id": "officer",
+     "label": "Officer",
+     "placeholder": "Staff Sergeant Ravi s/o Kumar of the Singapore Police Force"
+    },
+    {
+     "id": "duty",
+     "label": "Duty being discharged",
+     "placeholder": "searching the said premises for unlawful gambling articles"
+    },
+    {
+     "id": "how",
+     "label": "What the accused did (to wit)",
+     "placeholder": "standing in the doorway and pushing the door shut"
+    }
+   ],
+   "particulars": "did intentionally {mode} {officer} in the discharge of the officer's duties under the Gambling Control Act 2022, namely {duty}, to wit, by {how}",
+   "notes": [
+    "s.113(2): intentionally refusing access to, or intentionally obstructing, hindering or delaying, a police officer or an authorised officer in the discharge of duties under any provision of the Act.",
+    "Preventing or delaying entry to premises, or giving an alarm, is s.113(1).",
+    "Max (s.113(2)): fine up to $50,000 or imprisonment up to 2 years or both. Not arrestable without warrant under the CPC term default; consider the facts for any other offence.",
+    "Evidence: the officers' statements, body-worn camera footage and the provision under which the officers were acting.",
+    "Source: Sources/Gambling Control Act 2022.pdf, in force from 21/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Occupier blocking a search",
+     "scenario": "During a search of a flat for betting records, the occupier stood in the bedroom doorway and pushed the door shut on the officer.",
+     "values": {
+      "mode": 1,
+      "officer": "Staff Sergeant Ravi s/o Kumar of the Singapore Police Force",
+      "duty": "searching the bedroom of the said flat for unlawful gambling articles",
+      "how": "standing in the doorway of the bedroom and pushing the door shut"
+     },
+     "tips": [
+      "Preserve the body-worn camera footage."
+     ],
+     "accused": {
+      "name": "Teo Kian Hwee",
+      "id": "NRIC No. S6834125C",
+      "age": "58"
+     },
+     "when": {
+      "date": "18th December 2026",
+      "time": "7.10 pm",
+      "place": "Blk 406 Ang Mo Kio Avenue 10 #05-1163"
+     }
+    }
+   ]
   }
  ]
 }
