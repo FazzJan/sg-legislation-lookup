@@ -67099,6 +67099,310 @@
      }
     }
    ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "69(4)",
+   "title": "Failing to provide a breath specimen for a preliminary breath test",
+   "punishable": "section 69(4) of the Road Traffic Act 1961",
+   "named": false,
+   "fields": [
+    {
+     "id": "officer",
+     "label": "Officer who required the specimen",
+     "placeholder": "Sergeant Muhammad Faizal of the Singapore Police Force"
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle",
+     "placeholder": "a motor car bearing registration number SMK2286T"
+    },
+    {
+     "id": "ground",
+     "label": "Ground for the requirement (s.69(1))",
+     "type": "select",
+     "options": [
+      "you were driving the vehicle and were reasonably suspected to have alcohol in your body",
+      "you had been driving the vehicle with alcohol in your body and were reasonably suspected to still have alcohol in your body",
+      "you had been driving the vehicle and had committed a traffic offence while it was in motion",
+      "you had been driving the vehicle when an accident occurred"
+     ]
+    }
+   ],
+   "particulars": "did, without reasonable excuse, fail to provide a specimen of your breath for a preliminary breath test when required to do so by {officer} pursuant to section 69 of the Road Traffic Act 1961, in relation to {vehicle}, in circumstances where {ground}",
+   "notes": [
+    "s.69(1): a police officer with reasonable cause to suspect one of the listed matters (driving, attempting to drive or in charge with alcohol in the body; or a traffic offence or accident) may require a preliminary breath test. Edit the ground if the accused was attempting to drive or was in charge of the vehicle.",
+    "An accident ground (s.69(1)(d)) requires an accident with another motor vehicle, or one causing injury or death to another person.",
+    "Max (s.69(4)): first offence, fine of $1,000 to $5,000 or up to 6 months; second or subsequent, fine of $3,000 to $10,000 and up to 12 months.",
+    "Arrest (s.69(5)(b), (c)): after a failure, if there is reasonable cause to suspect alcohol in the body, or influence of a drug or intoxicating substance. Failure to give a specimen for analysis after arrest is s.70(4), not this section.",
+    "Evidence: the officer's statement recording the grounds, the requirement and the response, body-worn camera footage and any medical reason offered.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Refusal at a road block",
+     "scenario": "Stopped at a road block smelling of alcohol, the accused refused several times to blow into the breathalyser and gave no medical reason.",
+     "values": {
+      "officer": "Sergeant Muhammad Faizal of the Singapore Police Force",
+      "vehicle": "a motor car bearing registration number SNB4471K",
+      "ground": 0
+     },
+     "tips": [
+      "Record each request and each refusal with the time."
+     ],
+     "accused": {
+      "name": "Lee Chee Keong",
+      "id": "NRIC No. S8023417F",
+      "age": "46"
+     },
+     "when": {
+      "date": "14th November 2026",
+      "time": "1.35 am",
+      "place": "Upper Thomson Road, near Lentor Avenue"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "127(5)",
+   "title": "Failing to stop when required by a police officer in uniform",
+   "offenceUnder": "section 127(5) of the Road Traffic Act 1961",
+   "punishable": "section 131(2){rep:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "vehicle",
+     "label": "Vehicle",
+     "placeholder": "a motor cycle bearing registration number FBK1234X"
+    },
+    {
+     "id": "officer",
+     "label": "Officer in uniform",
+     "placeholder": "Corporal Lim Jun Hao of the Singapore Police Force"
+    },
+    {
+     "id": "how",
+     "label": "How the accused was required to stop",
+     "placeholder": "signalling you to stop with a raised hand at a road block"
+    },
+    {
+     "id": "rep",
+     "label": "First or subsequent offence",
+     "type": "select",
+     "options": [
+      "first offence",
+      "second or subsequent offence"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did, while driving a motor vehicle, to wit, {vehicle}, fail to stop the said motor vehicle on being so required by a police officer in uniform, namely {officer}, the said officer having required you to stop by {how}",
+   "notes": [
+    "s.127(5): any person driving a motor vehicle must stop it on being required to by a police officer in uniform.",
+    "s.127 has no special penalty, so the general penalty applies (s.131(2)): first offence, fine up to $1,000, or up to 3 months, or both; second or subsequent, fine up to $2,000, or up to 6 months, or both.",
+    "If the manner of driving while fleeing was reckless or dangerous, consider s.64; for obstructing a public servant, consider the Penal Code.",
+    "Evidence: identification of the driver, the officer's uniform and signal, camera footage and the vehicle's registration (s.81 notice to the owner where needed).",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Motorcyclist rides past a road block",
+     "scenario": "A uniformed officer signalled the accused to stop at a road block. The accused swerved around the cones and rode off, and was traced through the registration number.",
+     "values": {
+      "vehicle": "a motor cycle bearing registration number FBR8820M",
+      "officer": "Corporal Lim Jun Hao of the Singapore Police Force",
+      "how": "signalling you to stop with a raised hand at a road block",
+      "rep": 0
+     },
+     "tips": [
+      "Secure the camera footage showing the signal and the rider."
+     ],
+     "accused": {
+      "name": "Muhammad Irfan bin Rahman",
+      "id": "NRIC No. S9912386D",
+      "age": "27"
+     },
+     "when": {
+      "date": "6th December 2026",
+      "time": "11.50 pm",
+      "place": "Woodlands Avenue 3"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "5(6)",
+   "title": "Using or supplying a non-compliant (illegally modified) vehicle",
+   "offenceUnder": "section 5(6) of the Road Traffic Act 1961",
+   "punishable": "section 5(7){who:under}{rep:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "What the accused did",
+     "type": "select",
+     "options": [
+      "use",
+      "cause to be used",
+      "permit to be used",
+      "sell",
+      "supply",
+      "offer for sale"
+     ]
+    },
+    {
+     "id": "vehicle",
+     "label": "Vehicle or trailer",
+     "placeholder": "a motor cycle bearing registration number FBK1234X"
+    },
+    {
+     "id": "defect",
+     "label": "How it did not comply (to wit)",
+     "placeholder": "it was fitted with an exhaust system not permitted by the rules"
+    },
+    {
+     "id": "who",
+     "label": "Offender",
+     "type": "select",
+     "options": [
+      "individual",
+      "not an individual"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    },
+    {
+     "id": "rep",
+     "label": "First or repeat offender",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(i)",
+      "(ii)"
+     ]
+    }
+   ],
+   "particulars": "did {mode} a vehicle, to wit, {vehicle}, which did not comply with the rules as to construction, weight and equipment applicable to the class or description of vehicles to which it belongs, in that {defect}",
+   "notes": [
+    "s.5(6): using, selling, supplying, offering or altering a vehicle or trailer in contravention of s.5, or causing or permitting it. Altering is also s.5(5). Identify the rule that the vehicle breaches; the rules are not in Sources/.",
+    "Max (s.5(7)): individual, fine up to $20,000 or up to 2 years or both; repeat offender, $40,000 or 4 years or both. Others, fine up to $40,000; repeat, $80,000. The s.5(10) definition of repeat offender is worded for power-assisted bicycle offences; check it against the previous conviction.",
+    "Defences for sale or supply for export, or to a buyer not intending road use, are in s.5(8), (9). The court may order detention of the vehicle for up to 3 months on the Public Prosecutor's application (s.5(7A)).",
+    "Evidence: inspection report identifying the breach, photographs, registration details and, for sales, payment and chat records.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "Motorcycle with an unapproved exhaust",
+     "scenario": "An inspection after a noise complaint found the accused's motorcycle fitted with an exhaust not permitted by the rules.",
+     "values": {
+      "mode": 0,
+      "vehicle": "a motor cycle bearing registration number FBN5532C",
+      "defect": "it was fitted with an exhaust system not permitted by the said rules",
+      "who": 0,
+      "rep": 0
+     },
+     "tips": [
+      "Name the rule breached and attach the inspection report."
+     ],
+     "accused": {
+      "name": "Tan Wei Sheng",
+      "id": "NRIC No. S9534128H",
+      "age": "31"
+     },
+     "when": {
+      "date": "22nd November 2026",
+      "time": "9.15 pm",
+      "place": "Sembawang Road, near Blk 355"
+     }
+    }
+   ]
+  },
+  {
+   "act": "RTA1961",
+   "section": "5A(1)",
+   "title": "Riding a personal mobility device or mobility vehicle on a road",
+   "offenceUnder": "section 5A(1) of the Road Traffic Act 1961",
+   "punishable": "section 5A(3){rep:under} of the said Act",
+   "named": false,
+   "fields": [
+    {
+     "id": "mode",
+     "label": "Ridden or driven",
+     "type": "select",
+     "options": [
+      "ride a personal mobility device, to wit,",
+      "drive a mobility vehicle, to wit,",
+      "ride a mobility vehicle, to wit,"
+     ]
+    },
+    {
+     "id": "device",
+     "label": "Device",
+     "placeholder": "one black electric scooter"
+    },
+    {
+     "id": "road",
+     "label": "Road",
+     "placeholder": "Bedok North Road"
+    },
+    {
+     "id": "rep",
+     "label": "First or repeat offender",
+     "type": "select",
+     "options": [
+      "first offence",
+      "repeat offender"
+     ],
+     "under": [
+      "(a)",
+      "(b)"
+     ]
+    }
+   ],
+   "particulars": "did {mode} {device}, on a road, namely {road}",
+   "notes": [
+    "s.5A(1): an individual must not ride a personal mobility device or drive or ride a mobility vehicle on a road at any time.",
+    "Rule out s.5A(2): crossing by the shortest safe route, or travelling no further than necessary to avoid an obstruction on the adjacent path where that path is impracticable.",
+    "Max (s.5A(3)): fine up to $2,000 or up to 3 months or both; repeat offender, fine up to $5,000 or up to 6 months or both.",
+    "Power-assisted bicycles are not personal mobility devices for this charge; check the classification of the device under the Active Mobility Act 2017 (not in Sources/).",
+    "Evidence: photographs of the device, camera footage showing it on the road and the route taken.",
+    "Source: Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026."
+   ],
+   "examples": [
+    {
+     "title": "E-scooter on a main road",
+     "scenario": "An officer saw the accused riding an electric scooter along the left lane of a main road, not crossing and with the footpath clear.",
+     "values": {
+      "mode": 0,
+      "device": "one black electric scooter",
+      "road": "Bedok North Road",
+      "rep": 0
+     },
+     "tips": [
+      "Photograph the adjacent footpath to show there was no obstruction."
+     ],
+     "accused": {
+      "name": "Chua Boon Hock",
+      "id": "NRIC No. S7745091B",
+      "age": "49"
+     },
+     "when": {
+      "date": "3rd December 2026",
+      "time": "8.05 am",
+      "place": "Bedok North Road, near Blk 539"
+     }
+    }
+   ]
   }
  ]
 }

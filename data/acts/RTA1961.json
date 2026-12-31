@@ -339,5 +339,148 @@
   "bailText": "Bailable (maximum term under 3 years)",
   "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 12 months or both (s.129(2)(i)). Supplementary licence altered (s.11A): first conviction, fine not exceeding $10,000; second or subsequent, fine not exceeding $20,000 or imprisonment not exceeding 12 months or both (s.129(2)(g), (h))",
   "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "5(5)",
+  "offence": "Altering a vehicle or trailer so that its use would breach the construction, weight or equipment rules (illegal modification)",
+  "arrest": "depends",
+  "arrestText": "No arrest clause. First offence (max 2 years): not arrestable under the CPC default; repeat offender (max 4 years): 3 years and upwards, so arrestable.",
+  "process": "Summons (first offence); Warrant (repeat offender)",
+  "bail": "depends",
+  "bailText": "First offence: bailable. Repeat offender (max 4 years): not bailable under the CPC default",
+  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 2 years or both; repeat offender: fine not exceeding $40,000 or imprisonment not exceeding 4 years or both. Non-individuals: fine not exceeding $40,000; repeat offender $80,000 (s.5(7))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "5(6)",
+  "offence": "Using, selling, supplying, offering or altering a non-compliant vehicle or trailer, or causing or permitting it",
+  "arrest": "depends",
+  "arrestText": "No arrest clause. First offence (max 2 years): not arrestable under the CPC default; repeat offender (max 4 years): 3 years and upwards, so arrestable. RTA s.127(6) also lets a uniformed officer arrest the driver or person in charge without warrant, unless s.127(7) applies (licence produced, or name and Singapore address given by a driver who is not a paid, hire or goods-vehicle driver).",
+  "process": "Summons (first offence); Warrant (repeat offender)",
+  "bail": "depends",
+  "bailText": "First offence: bailable. Repeat offender (max 4 years): not bailable under the CPC default",
+  "punishment": "Fine not exceeding $20,000 or imprisonment not exceeding 2 years or both; repeat offender: fine not exceeding $40,000 or imprisonment not exceeding 4 years or both. Non-individuals: fine not exceeding $40,000; repeat offender $80,000 (s.5(7))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "5A(1)",
+  "offence": "Riding a personal mobility device, or driving or riding a mobility vehicle, on a road (other than crossing or avoiding an obstruction under s.5A(2))",
+  "arrest": "conditional",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable. However, RTA s.127 gives a uniformed officer a qualified power of arrest (s.127(1)-(2) for offences in view by a person who is not the driver of a motor vehicle; s.127(6)-(7) for a driver or person in charge of a motor vehicle).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both; repeat offender: fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (s.5A(3))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "5B(1)",
+  "offence": "Riding a personal mobility device or mobility vehicle on a road while towed by, or holding on to, a motor vehicle",
+  "arrest": "conditional",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable. However, RTA s.127 gives a uniformed officer a qualified power of arrest (s.127(1)-(2) for offences in view by a person who is not the driver of a motor vehicle; s.127(6)-(7) for a driver or person in charge of a motor vehicle).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $2,000 or imprisonment not exceeding 3 months or both; repeat offender: fine not exceeding $5,000 or imprisonment not exceeding 6 months or both (s.5B(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "6A(1)",
+  "offence": "Altering a motor vehicle's fuel-measuring equipment so that it does not duly measure or indicate the fuel",
+  "arrest": "no",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 3 months (s.6A(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "6B(1)",
+  "offence": "Leaving or attempting to leave Singapore in a motor vehicle knowing its fuel-measuring equipment has been altered",
+  "arrest": "conditional",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable. RTA s.127(6) also lets a uniformed officer arrest the driver or person in charge without warrant, unless s.127(7) applies (licence produced, or name and Singapore address given by a driver who is not a paid, hire or goods-vehicle driver).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine not exceeding $5,000 or imprisonment not exceeding 3 months (s.6B(1))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "43(3)",
+  "offence": "Applying for or obtaining a driving licence while disqualified from holding or obtaining one",
+  "arrest": "no",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (fine only)",
+  "punishment": "Fine not exceeding $5,000; the licence obtained is of no effect (s.43(3))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "62(4)",
+  "offence": "Driving a motor vehicle while under the age allowed by s.62, or causing or permitting an under-age person to drive",
+  "arrest": "conditional",
+  "arrestText": "No arrest clause in s.62; under 3 years so the CPC default is not arrestable. RTA s.127(6) also lets a uniformed officer arrest the driver or person in charge without warrant, unless s.127(7) applies (licence produced, or name and Singapore address given by a driver who is not a paid, hire or goods-vehicle driver).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "No special penalty in s.62: fine not exceeding $1,000 or imprisonment not exceeding 3 months or both; second or subsequent offence: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (general penalty, s.131(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "69(4)",
+  "offence": "Failing without reasonable excuse to provide a breath specimen for a preliminary breath test when required",
+  "arrest": "conditional",
+  "arrestText": "s.69(5)(b): a police or immigration officer may arrest without warrant a person who failed to provide the specimen if the officer has reasonable cause to suspect the person has alcohol in his or her body; s.69(5)(c) covers reasonable suspicion of drug or intoxicating substance influence. Not while the person is a hospital patient (s.69(6)). Otherwise under 3 years, so not arrestable under the CPC default.",
+  "process": "Summons; see arrest text",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "Fine of $1,000 to $5,000 or imprisonment not exceeding 6 months; second or subsequent conviction: fine of $3,000 to $10,000 and imprisonment not exceeding 12 months (s.69(4))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "93(2)",
+  "offence": "Obstructing a police officer or outsourced enforcement officer examining a vehicle, or failing to deliver it for inspection when ordered",
+  "arrest": "no",
+  "arrestText": "No arrest clause; under 3 years so the CPC default is not arrestable.",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "No special penalty in s.93: fine not exceeding $1,000 or imprisonment not exceeding 3 months or both; second or subsequent offence: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (general penalty, s.131(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "97(1)",
+  "offence": "Taking or retaining hold of, or getting on to, a motor vehicle or trailer in motion on a road to be drawn or carried",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person reasonably suspected of committing or attempting an offence under s.97 (s.97(4))",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "No special penalty in s.97: fine not exceeding $1,000 or imprisonment not exceeding 3 months or both; second or subsequent offence: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (general penalty, s.131(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "97(3)",
+  "offence": "Loitering or importuning in or near a road or public parking place for watching or cleaning unattended vehicles",
+  "arrest": "yes",
+  "arrestText": "May arrest without warrant a person reasonably suspected of committing or attempting an offence under s.97 (s.97(4))",
+  "process": "Warrant",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "No special penalty in s.97: fine not exceeding $1,000 or imprisonment not exceeding 3 months or both; second or subsequent offence: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (general penalty, s.131(2))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
+ },
+ {
+  "section": "127(5)",
+  "offence": "Failing to stop a motor vehicle when required to do so by a police officer in uniform",
+  "arrest": "conditional",
+  "arrestText": "No express arrest clause for this failure itself; under 3 years so the CPC default is not arrestable. RTA s.127(6) also lets a uniformed officer arrest the driver or person in charge without warrant, unless s.127(7) applies (licence produced, or name and Singapore address given by a driver who is not a paid, hire or goods-vehicle driver).",
+  "process": "Summons",
+  "bail": "yes",
+  "bailText": "Bailable (maximum term under 3 years)",
+  "punishment": "No special penalty in s.127: fine not exceeding $1,000 or imprisonment not exceeding 3 months or both; second or subsequent offence: fine not exceeding $2,000 or imprisonment not exceeding 6 months or both (general penalty, s.131(2)). The same applies to failing to stop for a licence examination (s.127(10))",
+  "verified": "Sources/Road Traffic Act 1961.pdf, in force from 23/9/2026"
  }
 ]

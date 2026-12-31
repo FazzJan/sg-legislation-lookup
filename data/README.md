@@ -66,6 +66,14 @@ Run `python3 scripts/validate.py` before committing. CI runs it on every push. I
 
 ## Change log
 
+- **31 Dec 2026 (scheduled review)**: SSO was tried once and returned 403, so everything below was checked against the PDFs in `Sources/`.
+  - **A. CPC First Schedule**: the CPC PDF is unchanged (in force from 15/9/2026) since the full pass finished on 21 Dec, so no block was checked this run.
+  - **B. Row re-audit (21 rows, no changes needed)**: RTA 1961 ss.35(1), 35(2), 43(4), 47(5), 65A(1), 65B, 67, 68, 70, 74(1), 79(1), 81(2), 81(3), 96(1), 97(2), 101(1), 116(7), 119(8), 127, 129(1), 129(2), against `Sources/Road Traffic Act 1961.pdf` (in force from 23/9/2026).
+  - **C. Added (13 rows, RTA 1961)**, same PDF: ss.5(5), 5(6), 5A(1), 5B(1), 6A(1), 6B(1), 43(3), 62(4), 69(4), 93(2), 97(1), 97(3), 127(5). ss.97(1) and 97(3) are arrestable under s.97(4); s.69(4) under s.69(5) in stated cases; ss.5(5) and 5(6) depend on whether the offender is a repeat offender.
+  - **D. Charge templates (4, RTA)**: ss.5(6), 5A(1), 69(4), 127(5), one worked example each. None is in CPC s.124(3) or punishable with death or life imprisonment. There are now 676 templates.
+  - **E/F**: The CPC Part 19 guide and the NPC GeoJSON are unchanged, so no action was needed.
+  - **Still open**: S 600/2026 (MRHA regulations) is not in `Sources/` (please upload), so its 5 rows stay unverified. The vehicle construction rules (for s.5(6)) are not in `Sources/`. The s.5(10) definition of "repeat offender" is worded for power-assisted bicycle offences; check it before charging another vehicle under the repeat tier.
+
 - **28 Dec 2026 (scheduled review)**: SSO was tried once and returned 403, so everything below was checked against the PDFs in `Sources/`.
   - **A. CPC First Schedule**: the CPC PDF is unchanged (in force from 15/9/2026) since the full pass finished on 21 Dec, so no further block was checked. Spot-check of ss.393, 400, 377BG(2), 377BH(2), 377BI(2) and 377BJ(3): the rows follow the Schedule wording, so the punishment wording queried in the 24 and 25 Dec runs is left as the Schedule gives it (rule 1).
   - **B. Row re-audit (21 rows, no changes needed)**: MRHA 2025 ss.7(1)(a), 7(1)(b)-(d), 7(1)(e)-(f), 10, 21, 26, 29, 30, 39, 40 (`Sources/Maintenance of Racial Harmony Act 2025.pdf`, in force from 15/9/2026); PHA 2014 ss.3, 4, 5, 6, 7, 10 (17/8/2026); DPA 1989 ss.4, 16, 17 (1/7/2026); VA 1966 ss.3, 4(2) (2020 Rev Ed). Maximum punishments, and arrest and bail against each Act's arrest power, matched.
